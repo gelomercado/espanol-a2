@@ -1,0 +1,85 @@
+{
+  "day": 10, "date": "2026-12-27", "theme": "My neighbourhood", "minutes": 30, "tests": ["reading"],
+  "goal": "Today you talk about your area and ask where places are.",
+  "vocab": [
+    { "es": "el barrio", "en": "neighbourhood", "ex": "Mi barrio es tranquilo.", "exEn": "My neighbourhood is quiet.", "tl": "baryo" },
+    { "es": "la calle", "en": "street", "ex": "Vivo en la calle Mayor.", "exEn": "I live in Mayor Street.", "tl": "kalye" },
+    { "es": "la plaza", "en": "square", "ex": "La plaza está cerca.", "exEn": "The square is near.", "tl": "plasa" },
+    { "es": "el parque", "en": "park", "ex": "Hay un parque muy bonito.", "exEn": "There is a very nice park.", "tl": "parke" },
+    { "es": "la farmacia", "en": "pharmacy", "ex": "¿Hay una farmacia por aquí?", "exEn": "Is there a pharmacy around here?", "tl": "parmasya" },
+    { "es": "el supermercado", "en": "supermarket", "ex": "El supermercado está en la plaza.", "exEn": "The supermarket is in the square." },
+    { "es": "el banco", "en": "bank; also bench", "ex": "El banco está al lado del hotel.", "exEn": "The bank is next to the hotel.", "tl": "bangko (bank), bangkô (bench)" },
+    { "es": "la iglesia", "en": "church", "ex": "La iglesia es antigua.", "exEn": "The church is old.", "tl": "Iglesia (as in Iglesia ni Cristo)" },
+    { "es": "la estación", "en": "station", "ex": "La estación de metro está lejos.", "exEn": "The metro station is far.", "tl": "istasyon" },
+    { "es": "la parada de autobús", "en": "bus stop", "ex": "Hay una parada de autobús aquí.", "exEn": "There is a bus stop here." },
+    { "es": "cerca / lejos", "en": "near / far", "ex": "El parque está cerca de mi casa.", "exEn": "The park is near my house." },
+    { "es": "aquí / allí", "en": "here / there", "ex": "Mi calle está allí.", "exEn": "My street is there." }
+  ],
+  "grammar": {
+    "title": "hay or está?",
+    "explain": [
+      "Hay means both “there is” and “there are”. It never changes: hay un banco, hay dos bancos.",
+      "Use hay to say that something exists. It goes with un, una, numbers, mucho, or no article: Hay una farmacia.",
+      "Use está or están for where a specific thing is. It goes with el, la, mi, or a name: La farmacia está en la plaza.",
+      "To ask for any pharmacy: ¿Hay una farmacia por aquí? To ask for one you know about: ¿Dónde está la farmacia Gil?"
+    ],
+    "table": {
+      "head": ["hay + …", "está / están + …"],
+      "rows": [
+        ["Hay un parque.", "El parque está allí."],
+        ["Hay tres bares.", "Los bares están en la plaza."],
+        ["No hay metro.", "La estación no está cerca."]
+      ]
+    },
+    "examples": [
+      { "es": "En mi barrio hay muchas tiendas.", "en": "In my neighbourhood there are many shops." },
+      { "es": "¿Dónde está la parada de autobús?", "en": "Where is the bus stop?" },
+      { "es": "No hay bancos en esta calle.", "en": "There are no banks on this street." }
+    ],
+    "mistakes": [
+      { "wrong": "Está un parque en mi barrio.", "right": "Hay un parque en mi barrio.", "why": "With un or una, use hay." },
+      { "wrong": "Hay la farmacia en la plaza.", "right": "La farmacia está en la plaza.", "why": "With el or la, use está." },
+      { "wrong": "Hayan dos bancos.", "right": "Hay dos bancos.", "why": "Hay is the same for one or many." }
+    ]
+  },
+  "phrases": {
+    "situation": "Asking for places in the street.",
+    "items": [
+      { "es": "Perdone, ¿hay un supermercado por aquí?", "en": "Excuse me, is there a supermarket around here?" },
+      { "es": "¿Está lejos?", "en": "Is it far?" },
+      { "es": "Está a cinco minutos.", "en": "It's five minutes away." },
+      { "es": "Está en la calle Goya, número diez.", "en": "It's at 10 Goya Street." },
+      { "es": "Muchas gracias, muy amable.", "en": "Thank you very much, that's very kind." }
+    ]
+  },
+  "exam": [
+    {
+      "test": "reading", "task": "Tarea 4",
+      "instructions": "Lea el texto del blog de Nuria. Conteste a las preguntas y seleccione la opción correcta (A, B o C).",
+      "instructionsEn": "Read Nuria's blog post and choose the correct answers.",
+      "note": "The real task is one longer text, such as a blog or a biography (about 300 words), with 6 questions. Find the sentence in the text that proves each answer.",
+      "texts": [
+        { "title": "Mi barrio favorito", "text": "Hola, soy Nuria y tengo 34 años. Soy de un pueblo pequeño, pero ahora vivo en Zaragoza con mi marido y mi hija.\nNuestro barrio se llama Las Fuentes. No está en el centro, pero hay autobuses y el centro está a quince minutos. Es un barrio tranquilo y los pisos no son caros.\nEn mi calle hay un supermercado, una farmacia y dos bares. El colegio de mi hija está al lado del parque. No hay cine, pero hay una biblioteca muy buena. Yo trabajo allí por las mañanas.\nNuestros vecinos son de muchos países: Marruecos, Rumanía, Ecuador… Hablamos mucho y somos amigos. ¿Y tu barrio? ¿Cómo es?" }
+      ],
+      "items": [
+        { "q": "1. Nuria vive…", "options": ["en una ciudad", "en un pueblo", "sola"], "answer": 0, "why": "She is from a small town, “pero ahora vivo en Zaragoza”, a city." },
+        { "q": "2. El barrio de Nuria está…", "options": ["fuera del centro", "en el centro", "sin autobuses"], "answer": 0, "why": "“No está en el centro, pero hay autobuses”." },
+        { "q": "3. Los pisos del barrio son…", "options": ["baratos", "caros", "muy grandes"], "answer": 0, "why": "“No son caros” = they are fairly cheap (baratos)." },
+        { "q": "4. Al lado del parque hay…", "options": ["un colegio", "una farmacia", "un cine"], "answer": 0, "why": "“El colegio de mi hija está al lado del parque”." },
+        { "q": "5. Nuria trabaja en…", "options": ["la biblioteca", "el supermercado", "el colegio"], "answer": 0, "why": "“Una biblioteca muy buena. Yo trabajo allí”. Allí points back to the library." },
+        { "q": "6. Los vecinos de Nuria son…", "options": ["de diferentes países", "todos de Zaragoza", "de su familia"], "answer": 0, "why": "“De muchos países”." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "En mi calle ___ una farmacia.", "options": ["hay", "está", "es"], "answer": 0, "why": "Una = hay." },
+    { "q": "La farmacia ___ en la plaza.", "options": ["está", "hay", "es"], "answer": 0, "why": "La = está." },
+    { "q": "¿___ un banco por aquí?", "options": ["Hay", "Está", "Están"], "answer": 0, "why": "Any bank, so hay." },
+    { "q": "Los bares ___ cerca.", "options": ["están", "está", "hay"], "answer": 0, "why": "Los = plural = están." },
+    { "q": "En mi barrio ___ tres parques.", "options": ["hay", "hayn", "están"], "answer": 0, "why": "Hay never changes." },
+    { "q": "The opposite of “lejos” is…", "options": ["cerca", "allí", "aquí"], "answer": 0, "why": "Far and near." },
+    { "q": "“Baryo” comes from…", "options": ["barrio", "barato", "baño"], "answer": 0, "why": "El barrio = the neighbourhood." },
+    { "q": "You wait for a bus at…", "options": ["la parada", "la plaza", "la iglesia"], "answer": 0, "why": "La parada de autobús = bus stop." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

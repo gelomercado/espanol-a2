@@ -1,0 +1,81 @@
+{
+  "day": 2, "date": "2026-12-19", "theme": "Introducing yourself", "minutes": 30, "tests": ["speaking"],
+  "goal": "Today you say who you are with the verb ser, the most useful verb in Spanish.",
+  "vocab": [
+    { "es": "ser", "en": "to be (who or what someone is)", "ex": "Soy Daniel.", "exEn": "I am Daniel." },
+    { "es": "el nombre", "en": "first name", "ex": "Mi nombre es Laura.", "exEn": "My name is Laura." },
+    { "es": "el apellido", "en": "surname", "ex": "Mi apellido es Santos.", "exEn": "My surname is Santos.", "tl": "apelyido" },
+    { "es": "el amigo / la amiga", "en": "friend (man / woman)", "ex": "Pablo es mi amigo.", "exEn": "Pablo is my friend.", "tl": "amigo / amiga" },
+    { "es": "el compañero / la compañera", "en": "classmate or colleague", "ex": "Sara es mi compañera de clase.", "exEn": "Sara is my classmate." },
+    { "es": "el señor / la señora", "en": "Mr, gentleman / Mrs, lady", "ex": "La señora Gil es muy amable.", "exEn": "Mrs Gil is very kind." },
+    { "es": "el profesor / la profesora", "en": "teacher", "ex": "El profesor es de Madrid.", "exEn": "The teacher is from Madrid.", "tl": "propesor (in Tagalog, a university teacher)" },
+    { "es": "el / la estudiante", "en": "student", "ex": "Soy estudiante de español.", "exEn": "I am a student of Spanish.", "tl": "estudyante" },
+    { "es": "de", "en": "from / of", "ex": "Soy de Manila.", "exEn": "I am from Manila." },
+    { "es": "y", "en": "and", "ex": "Ana y Luis son amigos.", "exEn": "Ana and Luis are friends." },
+    { "es": "también", "en": "also, too", "ex": "Yo también soy estudiante.", "exEn": "I am a student too." },
+    { "es": "muy", "en": "very", "ex": "Es muy simpático.", "exEn": "He is very nice." }
+  ],
+  "grammar": {
+    "title": "The verb ser and the words for I, you, he, she…",
+    "explain": [
+      "Use ser to say who you are, where you are from and what you do.",
+      "The verb ending already shows the person, so Spanish speakers usually drop yo, tú and so on: “Soy Ana”, not “Yo soy Ana”. Use yo only for contrast.",
+      "In Spain there are two ways to say “you” to a group. Use vosotros with friends and family, and ustedes to be formal. For one person, use tú with friends and usted to be formal.",
+      "To make a sentence negative, put no before the verb: No soy profesor."
+    ],
+    "table": {
+      "head": ["Person", "ser", "English"],
+      "rows": [
+        ["yo", "soy", "I am"],
+        ["tú", "eres", "you are (informal)"],
+        ["él / ella / usted", "es", "he / she is, you are (formal)"],
+        ["nosotros / nosotras", "somos", "we are"],
+        ["vosotros / vosotras", "sois", "you all are (informal, Spain)"],
+        ["ellos / ellas / ustedes", "son", "they are, you all are (formal)"]
+      ]
+    },
+    "examples": [
+      { "es": "Soy Marco y soy de Cebú.", "en": "I am Marco and I am from Cebu." },
+      { "es": "¿Sois estudiantes?", "en": "Are you (all) students?" },
+      { "es": "No somos de España.", "en": "We are not from Spain." }
+    ],
+    "mistakes": [
+      { "wrong": "Soy un estudiante.", "right": "Soy estudiante.", "why": "With jobs and roles, Spanish does not use “a”." },
+      { "wrong": "Ella soy de Madrid.", "right": "Ella es de Madrid.", "why": "The verb must match the person: ella es." },
+      { "wrong": "Mi nombre es llamo Ana.", "right": "Me llamo Ana.", "why": "Choose one: “Me llamo Ana” or “Mi nombre es Ana”." }
+    ]
+  },
+  "phrases": {
+    "situation": "Meeting new people: a language class, a new job, your neighbours.",
+    "items": [
+      { "es": "¿Cómo te llamas?", "en": "What's your name? (informal)" },
+      { "es": "¿Cómo se llama usted?", "en": "What's your name? (formal)" },
+      { "es": "¿De dónde eres?", "en": "Where are you from?" },
+      { "es": "Este es mi amigo Carlos.", "en": "This is my friend Carlos." },
+      { "es": "Mucho gusto.", "en": "Nice to meet you. (same for men and women)" }
+    ]
+  },
+  "exam": [
+    {
+      "test": "speaking", "task": "Tarea 1",
+      "instructions": "Hable de usted y de un amigo o una amiga. Hable de estos puntos:",
+      "instructionsEn": "Talk about yourself and a friend. Cover these points.",
+      "note": "The real task is 2–3 minutes with about 5 points. Today aim for 30–60 seconds.",
+      "bullets": ["cómo se llama usted", "de dónde es", "si es estudiante", "cómo se llama su amigo o amiga", "de dónde es su amigo o amiga"],
+      "prep": 3, "talk": 1,
+      "model": "Hola, buenas tardes. Me llamo Marco y mi apellido es Santos. Soy de Filipinas, de Manila. Soy estudiante de español. Mi amiga se llama Julia. Julia es de Cebú y es profesora. Es muy simpática. Muchas gracias.",
+      "modelEn": "Hello, good afternoon. My name is Marco and my surname is Santos. I am from the Philippines, from Manila. I am a student of Spanish. My friend is called Julia. Julia is from Cebu and she is a teacher. She is very nice. Thank you very much."
+    }
+  ],
+  "quiz": [
+    { "q": "Yo ___ de Filipinas.", "options": ["soy", "eres", "es"], "answer": 0, "why": "Yo goes with soy." },
+    { "q": "¿Tú ___ estudiante?", "options": ["eres", "es", "sois"], "answer": 0, "why": "Tú goes with eres." },
+    { "q": "Ana y yo ___ amigas.", "options": ["somos", "son", "sois"], "answer": 0, "why": "Ana and I = we = somos." },
+    { "q": "You talk to two friends in Spain: “¿___ de Madrid?”", "options": ["Sois", "Son", "Eres"], "answer": 0, "why": "In Spain, vosotros (friends) goes with sois." },
+    { "q": "El señor López ___ profesor.", "options": ["es", "eres", "son"], "answer": 0, "why": "He = es." },
+    { "q": "“I am not a teacher” =", "options": ["No soy profesor.", "Soy no profesor.", "No es profesor."], "answer": 0, "why": "No goes before the verb, and I am = soy." },
+    { "q": "“Apellido” is your…", "options": ["surname", "first name", "country"], "answer": 0, "why": "Like Tagalog apelyido." },
+    { "q": "Which question is formal?", "options": ["¿Cómo se llama usted?", "¿Cómo te llamas?", "¿De dónde eres?"], "answer": 0, "why": "Usted is the formal “you”." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

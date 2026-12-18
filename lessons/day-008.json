@@ -1,0 +1,122 @@
+{
+  "day": 8, "date": "2026-12-25", "theme": "Jobs and the workplace", "minutes": 70, "tests": ["reading", "listening", "writing", "speaking"],
+  "goal": "Friday mini mock: learn to talk about work, then try one small task from each of the four exam tests.",
+  "vocab": [
+    { "es": "el trabajo", "en": "work, job", "ex": "Mi trabajo es interesante.", "exEn": "My job is interesting.", "tl": "trabaho" },
+    { "es": "trabajar", "en": "to work", "ex": "Trabajo en un hospital.", "exEn": "I work in a hospital.", "tl": "magtrabaho" },
+    { "es": "buscar", "en": "to look for", "ex": "Busco trabajo en Madrid.", "exEn": "I am looking for a job in Madrid." },
+    { "es": "la empresa", "en": "company", "ex": "Es una empresa española.", "exEn": "It is a Spanish company." },
+    { "es": "la oficina", "en": "office", "ex": "La oficina es moderna.", "exEn": "The office is modern.", "tl": "opisina" },
+    { "es": "el hospital", "en": "hospital", "ex": "El hospital es muy grande.", "exEn": "The hospital is very big.", "tl": "ospital" },
+    { "es": "la tienda", "en": "shop", "ex": "Trabaja en una tienda de ropa.", "exEn": "She works in a clothes shop.", "tl": "tinda, tindahan" },
+    { "es": "el médico / la médica", "en": "doctor", "ex": "La médica habla inglés.", "exEn": "The doctor speaks English." },
+    { "es": "el enfermero / la enfermera", "en": "nurse", "ex": "Mi prima es enfermera.", "exEn": "My cousin is a nurse." },
+    { "es": "el camarero / la camarera", "en": "waiter / waitress (Spain)", "ex": "El camarero es muy simpático.", "exEn": "The waiter is very nice." },
+    { "es": "el cocinero / la cocinera", "en": "cook", "ex": "Soy cocinero en un hotel.", "exEn": "I am a cook in a hotel.", "tl": "kusinero / kusinera" },
+    { "es": "el abogado / la abogada", "en": "lawyer", "ex": "Necesito un abogado.", "exEn": "I need a lawyer.", "tl": "abogado / abogada" },
+    { "es": "el dependiente / la dependienta", "en": "shop assistant", "ex": "La dependienta trabaja por la tarde.", "exEn": "The shop assistant works in the afternoon." },
+    { "es": "el jefe / la jefa", "en": "boss", "ex": "Mi jefa es de Sevilla.", "exEn": "My boss is from Seville.", "tl": "hepe (in Tagalog, a chief, often of police)" }
+  ],
+  "grammar": {
+    "title": "Regular verbs ending in -ar",
+    "explain": [
+      "Take away -ar and add the ending for the person. Thousands of verbs work like this: hablar, trabajar, estudiar, buscar, comprar, necesitar, escuchar.",
+      "The Spanish present covers both “I work” and, often, “I am working these days”.",
+      "To say your job, use ser with no article: Soy camarera. To say where you work, use trabajar en."
+    ],
+    "table": {
+      "head": ["Person", "trabajar", "Ending"],
+      "rows": [
+        ["yo", "trabajo", "-o"], ["tú", "trabajas", "-as"], ["él / ella / usted", "trabaja", "-a"],
+        ["nosotros/as", "trabajamos", "-amos"], ["vosotros/as", "trabajáis", "-áis"], ["ellos / ellas / ustedes", "trabajan", "-an"]
+      ]
+    },
+    "examples": [
+      { "es": "Estudio español por la noche.", "en": "I study Spanish at night." },
+      { "es": "¿Dónde trabajáis?", "en": "Where do you (all) work?" },
+      { "es": "Mis hermanos buscan trabajo.", "en": "My brothers are looking for work." }
+    ],
+    "mistakes": [
+      { "wrong": "Soy una enfermera.", "right": "Soy enfermera.", "why": "No un or una with jobs." },
+      { "wrong": "Yo trabajar en una tienda.", "right": "Trabajo en una tienda.", "why": "Change the ending. Trabajar is the dictionary form." },
+      { "wrong": "Busco para trabajo.", "right": "Busco trabajo.", "why": "Buscar already includes “for”." }
+    ]
+  },
+  "phrases": {
+    "situation": "Talking about work in Spain.",
+    "items": [
+      { "es": "¿A qué te dedicas?", "en": "What do you do for a living?" },
+      { "es": "Trabajo en una empresa de informática.", "en": "I work for an IT company." },
+      { "es": "Ahora no trabajo. Busco trabajo.", "en": "I'm not working at the moment. I'm looking for a job." },
+      { "es": "Trabajo de lunes a viernes.", "en": "I work from Monday to Friday." },
+      { "es": "Tengo experiencia.", "en": "I have experience." }
+    ]
+  },
+  "exam": [
+    {
+      "test": "reading", "task": "Tarea 1",
+      "instructions": "Lea el correo que Irene ha escrito a su amigo Raúl. Conteste a las preguntas y seleccione la opción correcta (A, B o C).",
+      "instructionsEn": "Read Irene's email to her friend Raúl and answer the questions.",
+      "note": "The real task is one longer email (about 200 words) with 5 questions.",
+      "texts": [
+        { "title": "Correo de Irene", "text": "Hola, Raúl:\n¿Cómo estás? Yo estoy muy contenta porque tengo un trabajo nuevo. Trabajo en un hotel de Málaga, en la oficina. El hotel es grande y mis compañeros son muy simpáticos. Mi jefa se llama Silvia y es italiana.\nTrabajo de lunes a viernes, por la mañana. Por la tarde estudio inglés en una academia, porque en el hotel hablo con personas de muchos países.\n¿Y tú? ¿Trabajas en el restaurante de tu tío?\nUn abrazo,\nIrene" }
+      ],
+      "items": [
+        { "q": "1. Irene escribe a Raúl para…", "options": ["hablar de su trabajo", "buscar trabajo", "visitar un hotel"], "answer": 0, "why": "The main news is “tengo un trabajo nuevo”." },
+        { "q": "2. Irene trabaja en…", "options": ["una oficina", "un restaurante", "una academia"], "answer": 0, "why": "“En un hotel de Málaga, en la oficina”." },
+        { "q": "3. Silvia es…", "options": ["la jefa de Irene", "una compañera de clase", "una amiga de Raúl"], "answer": 0, "why": "“Mi jefa se llama Silvia”." },
+        { "q": "4. Por la tarde Irene…", "options": ["estudia", "trabaja", "habla con Raúl"], "answer": 0, "why": "“Por la tarde estudio inglés”." },
+        { "q": "5. El tío de Raúl tiene…", "options": ["un restaurante", "un hotel", "una academia"], "answer": 0, "why": "“El restaurante de tu tío”." }
+      ]
+    },
+    {
+      "test": "listening", "task": "Tarea 1",
+      "instructions": "Va a escuchar tres conversaciones. Escuchará cada conversación dos veces. Seleccione la imagen correcta (A, B o C).",
+      "instructionsEn": "Listen to three short conversations and choose the correct picture. Play each one twice.",
+      "note": "The real task has 6 conversations with photos.",
+      "tracks": [
+        { "label": "Conversación 1", "lines": [{ "who": "M", "name": "Hombre", "text": "Hola, Ana. ¿Trabajas en el hospital?" }, { "who": "F", "name": "Mujer", "text": "No, mi hermana trabaja en el hospital. Yo soy cocinera." }] },
+        { "label": "Conversación 2", "lines": [{ "who": "F", "name": "Mujer", "text": "¿Qué necesitas para la clase?" }, { "who": "M", "name": "Hombre", "text": "Tengo el libro y el ordenador, pero necesito un bolígrafo." }] },
+        { "label": "Conversación 3", "lines": [{ "who": "F", "name": "Mujer", "text": "Perdón, ¿son estas sus llaves?" }, { "who": "M", "name": "Hombre", "text": "No, mis llaves están aquí. Pero esas gafas sí son mis gafas. ¡Gracias!" }] }
+      ],
+      "items": [
+        { "q": "1. ¿En qué trabaja la mujer?", "options": ["👩‍🍳", "👩‍⚕️", "👩‍🏫"], "answer": 0, "why": "“Yo soy cocinera”. Her sister works in the hospital." },
+        { "q": "2. ¿Qué necesita el hombre?", "options": ["🖊️", "📘", "💻"], "answer": 0, "why": "He already has the book and the computer." },
+        { "q": "3. ¿Qué es del hombre?", "options": ["👓", "🔑", "👜"], "answer": 0, "why": "“Esas gafas sí son mis gafas.” The keys she found are not his: he already has his own." }
+      ]
+    },
+    {
+      "test": "writing", "task": "Tarea 1",
+      "instructions": "Conteste al correo de su amigo Raúl: «Hola, ¿qué tal? ¿Trabajas o estudias? ¿Dónde? ¿Cómo son tus compañeros? Un abrazo, Raúl». En el correo tiene que:",
+      "instructionsEn": "Answer Raúl's email about your work or studies. You must:",
+      "note": "The real task asks for 60–70 words. Today write 30–40.",
+      "bullets": ["saludar", "decir en qué trabaja o qué estudia", "decir dónde", "hablar de sus compañeros", "hacerle una pregunta y despedirse"],
+      "words": [30, 40],
+      "checklist": ["Did you cover all 5 points?", "Did you write your job without un or una?", "Do your -ar verbs end in -o for “I”?", "Is there one question with ¿ and ?"],
+      "model": "Hola, Raúl:\n¿Qué tal? Yo muy bien. Soy camarera y trabajo en un restaurante italiano en Dubái. Mis compañeros son de muchos países y son muy simpáticos. También estudio español. ¿Tú dónde trabajas?\nUn abrazo,\nMaría",
+      "modelEn": "Hi Raúl, How are you? I'm very well. I'm a waitress and I work in an Italian restaurant in Dubai. My colleagues are from many countries and they are very nice. I also study Spanish. Where do you work? A hug, María"
+    },
+    {
+      "test": "speaking", "task": "Tarea 1",
+      "instructions": "Hable de su trabajo o de sus estudios. Hable de:",
+      "instructionsEn": "Talk about your work or studies. Cover these points.",
+      "note": "Real task: 2–3 minutes. Today aim for 1 minute. You may look at notes, but not read them aloud.",
+      "bullets": ["en qué trabaja o qué estudia", "dónde trabaja o estudia", "cómo son sus compañeros", "qué idiomas habla en el trabajo", "qué trabajo busca en España"],
+      "prep": 4, "talk": 1,
+      "model": "Buenas tardes. Voy a hablar de mi trabajo. Soy enfermero y trabajo en un hospital grande en Dubái. Trabajo de lunes a viernes. Mis compañeros son de Filipinas, de la India y de Egipto. Son muy simpáticos. En el trabajo hablo inglés, pero ahora también estudio español. En España busco trabajo en un hospital. Muchas gracias.",
+      "modelEn": "Good afternoon. I am going to talk about my job. I am a nurse and I work in a big hospital in Dubai. I work from Monday to Friday. My colleagues are from the Philippines, India and Egypt. They are very nice. At work I speak English, but now I also study Spanish. In Spain I am looking for a job in a hospital. Thank you very much."
+    }
+  ],
+  "quiz": [
+    { "q": "Yo ___ en una oficina.", "options": ["trabajo", "trabaja", "trabajar"], "answer": 0, "why": "Yo ends in -o." },
+    { "q": "Mis padres ___ español.", "options": ["estudian", "estudia", "estudiamos"], "answer": 0, "why": "They = -an." },
+    { "q": "¿Vosotros ___ inglés?", "options": ["habláis", "hablan", "hablas"], "answer": 0, "why": "Vosotros = -áis." },
+    { "q": "“I am a nurse” (a woman) =", "options": ["Soy enfermera.", "Soy una enfermera.", "Tengo enfermera."], "answer": 0, "why": "No article with jobs." },
+    { "q": "A person who brings food to your table:", "options": ["el camarero", "el cocinero", "el abogado"], "answer": 0, "why": "The cook cooks, the waiter serves." },
+    { "q": "“Busco trabajo” means…", "options": ["I'm looking for a job", "I have a job", "I like my job"], "answer": 0, "why": "Buscar = to look for." },
+    { "q": "“Tindahan” in Spanish is…", "options": ["tienda", "empresa", "oficina"], "answer": 0, "why": "La tienda = shop." },
+    { "q": "¿A qué te dedicas? asks about your…", "options": ["job", "family", "age"], "answer": 0, "why": "It is the usual way to ask about someone's job." },
+    { "q": "Mi jefa ___ con los clientes.", "options": ["habla", "hablas", "hablo"], "answer": 0, "why": "She = -a." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

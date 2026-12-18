@@ -1,0 +1,82 @@
+{
+  "day": 13, "date": "2026-12-30", "theme": "Shopping and prices", "minutes": 30, "tests": ["writing"],
+  "goal": "Today you ask for prices, point at things and pay.",
+  "vocab": [
+    { "es": "cuarenta, cincuenta", "en": "40, 50", "ex": "Son cuarenta euros.", "exEn": "It's forty euros.", "tl": "kuwarenta, singkuwenta" },
+    { "es": "sesenta, setenta", "en": "60, 70", "ex": "Mi padre tiene setenta años.", "exEn": "My father is seventy.", "tl": "sesenta, setenta" },
+    { "es": "ochenta, noventa", "en": "80, 90", "ex": "Ochenta y cinco.", "exEn": "Eighty-five.", "tl": "otsenta, nobenta" },
+    { "es": "cien", "en": "100", "ex": "Cien euros al mes.", "exEn": "A hundred euros a month.", "tl": "siyento (from ciento)" },
+    { "es": "el precio", "en": "price", "ex": "El precio está aquí.", "exEn": "The price is here.", "tl": "presyo" },
+    { "es": "barato / barata", "en": "cheap", "ex": "Esta tienda es barata.", "exEn": "This shop is cheap.", "tl": "barato" },
+    { "es": "caro / cara", "en": "expensive", "ex": "Es muy caro.", "exEn": "It's very expensive." },
+    { "es": "el dinero", "en": "money", "ex": "No tengo dinero aquí.", "exEn": "I don't have money here." },
+    { "es": "la tarjeta", "en": "card", "ex": "¿Puedo pagar con tarjeta?", "exEn": "Can I pay by card?", "tl": "tarheta" },
+    { "es": "en efectivo", "en": "in cash", "ex": "Pago en efectivo.", "exEn": "I pay in cash." },
+    { "es": "comprar", "en": "to buy", "ex": "Compro el pan todos los días.", "exEn": "I buy bread every day." },
+    { "es": "el mercado", "en": "market", "ex": "El mercado abre a las nueve.", "exEn": "The market opens at nine.", "tl": "merkado" },
+    { "es": "la bolsa", "en": "shopping bag", "ex": "¿Quiere una bolsa?", "exEn": "Would you like a bag?", "tl": "bulsa (in Tagalog, a pocket)" }
+  ],
+  "grammar": {
+    "title": "This, that, that over there + numbers to 100",
+    "explain": [
+      "Use este for things near you, ese for things near the other person, and aquel for things far from both. This is like Tagalog ito, iyan, iyon.",
+      "They agree with the noun: este bolso, esta maleta, estos libros, estas gafas.",
+      "If you don't know what a thing is, use esto, eso or aquello: ¿Qué es esto?",
+      "From 31 to 99, put y between tens and units: cuarenta y dos, noventa y nueve. Exactly 100 is cien."
+    ],
+    "table": {
+      "head": ["", "this (ito)", "that (iyan)", "that over there (iyon)"],
+      "rows": [
+        ["el bolso", "este", "ese", "aquel"],
+        ["la maleta", "esta", "esa", "aquella"],
+        ["los libros", "estos", "esos", "aquellos"],
+        ["las gafas", "estas", "esas", "aquellas"]
+      ]
+    },
+    "examples": [
+      { "es": "¿Cuánto cuesta este bolso?", "en": "How much is this handbag?" },
+      { "es": "Esas gafas cuestan sesenta y cinco euros.", "en": "Those glasses cost sixty-five euros." },
+      { "es": "Aquella tienda es muy cara.", "en": "That shop over there is very expensive." }
+    ],
+    "mistakes": [
+      { "wrong": "esto libro", "right": "este libro", "why": "Esto is never used with a noun." },
+      { "wrong": "¿Cuánto cuesta los libros?", "right": "¿Cuánto cuestan los libros?", "why": "Several things: cuestan." },
+      { "wrong": "cuarenta dos", "right": "cuarenta y dos", "why": "You need y between tens and units." }
+    ]
+  },
+  "phrases": {
+    "situation": "Shopping in Spain, from entering the shop to paying.",
+    "items": [
+      { "es": "¿Cuánto cuesta esto?", "en": "How much does this cost?" },
+      { "es": "Solo estoy mirando, gracias.", "en": "I'm just looking, thanks." },
+      { "es": "¿Tiene otro más barato?", "en": "Do you have a cheaper one?" },
+      { "es": "Me llevo este.", "en": "I'll take this one." },
+      { "es": "¿Se puede pagar con tarjeta?", "en": "Can I pay by card?" }
+    ]
+  },
+  "exam": [
+    {
+      "test": "writing", "task": "Tarea 1",
+      "instructions": "Lea el mensaje de su amigo Iván: «¡Hola! Mañana es el cumpleaños de Sara. ¿Qué compramos? ¿Dónde? ¿Cuánto dinero tienes? Un abrazo, Iván». Contéstele. En el mensaje tiene que:",
+      "instructionsEn": "Tomorrow is Sara's birthday and Iván asks what to buy. Answer him. You must:",
+      "note": "The real task asks for 60–70 words. Today write 35–45.",
+      "bullets": ["saludar", "decir qué compra para Sara", "decir dónde está la tienda y el precio", "proponer una hora (suggest a time)", "despedirse"],
+      "words": [35, 45],
+      "checklist": ["Did you cover all 5 points?", "Is este, esta or ese right for the noun?", "Did you use está for where the shop is?", "Is the time written with a las?"],
+      "model": "Hola, Iván:\nTengo una idea para Sara: un bolso. Hay una tienda barata en la calle Mayor. Está al lado del banco. Los bolsos cuestan treinta euros. Yo tengo quince. ¿Compramos el bolso mañana a las diez?\nUn abrazo,\nLeo",
+      "modelEn": "Hi Iván, I have an idea for Sara: a handbag. There is a cheap shop in Mayor Street. It's next to the bank. The handbags cost thirty euros. I have fifteen. Shall we buy the bag tomorrow at ten? A hug, Leo"
+    }
+  ],
+  "quiz": [
+    { "q": "¿Cuánto cuesta ___ maleta? (near you)", "options": ["esta", "este", "esto"], "answer": 0, "why": "Maleta is feminine: esta." },
+    { "q": "___ gafas son caras. (near the other person)", "options": ["Esas", "Esos", "Esa"], "answer": 0, "why": "Gafas is feminine plural: esas." },
+    { "q": "¿Cuánto ___ estos bolígrafos?", "options": ["cuestan", "cuesta", "cuestas"], "answer": 0, "why": "Several things: cuestan." },
+    { "q": "67 =", "options": ["sesenta y siete", "setenta y siete", "sesenta y seis"], "answer": 0, "why": "Sesenta = 60, setenta = 70." },
+    { "q": "The opposite of “caro” is…", "options": ["barato", "grande", "nuevo"], "answer": 0, "why": "Expensive and cheap." },
+    { "q": "You point at something unknown: “¿Qué es ___?”", "options": ["esto", "este", "esta"], "answer": 0, "why": "With no noun and an unknown thing: esto." },
+    { "q": "“En efectivo” means…", "options": ["in cash", "by card", "for free"], "answer": 0, "why": "Cash = en efectivo." },
+    { "q": "“Iyon” (far from both of us) is like…", "options": ["aquel", "este", "ese"], "answer": 0, "why": "Aquel = that over there." },
+    { "q": "You decide to buy it. You say:", "options": ["Me llevo este.", "Solo estoy mirando.", "Es muy caro."], "answer": 0, "why": "Me llevo… = I'll take…" }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

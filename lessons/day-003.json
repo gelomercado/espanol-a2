@@ -1,0 +1,89 @@
+{
+  "day": 3, "date": "2026-12-20", "theme": "Countries, nationalities and languages", "minutes": 30, "tests": ["reading"],
+  "goal": "Today you say your nationality, where you live and which languages you speak.",
+  "vocab": [
+    { "es": "el país", "en": "country", "ex": "España es un país muy bonito.", "exEn": "Spain is a very beautiful country." },
+    { "es": "la ciudad", "en": "city", "ex": "Dubái es una ciudad grande.", "exEn": "Dubai is a big city.", "tl": "siyudad" },
+    { "es": "el mundo", "en": "world", "ex": "Hay estudiantes de todo el mundo.", "exEn": "There are students from all over the world.", "tl": "mundo" },
+    { "es": "la nacionalidad", "en": "nationality", "ex": "¿Cuál es tu nacionalidad?", "exEn": "What is your nationality?", "tl": "nasyonalidad" },
+    { "es": "filipino / filipina", "en": "Filipino", "ex": "Soy filipina.", "exEn": "I am Filipino. (a woman)", "tl": "Pilipino / Pilipina" },
+    { "es": "español / española", "en": "Spanish", "ex": "Mi amiga es española.", "exEn": "My friend is Spanish.", "tl": "Espanyol" },
+    { "es": "inglés / inglesa", "en": "English", "ex": "El profesor es inglés.", "exEn": "The teacher is English.", "tl": "Ingles (the language)" },
+    { "es": "alemán / alemana", "en": "German", "ex": "Eva es alemana.", "exEn": "Eva is German.", "tl": "Aleman" },
+    { "es": "el idioma", "en": "language", "ex": "El español es un idioma bonito.", "exEn": "Spanish is a beautiful language." },
+    { "es": "hablar", "en": "to speak", "ex": "Hablo inglés y tagalo.", "exEn": "I speak English and Tagalog." },
+    { "es": "vivir", "en": "to live", "ex": "Vivo en Dubái.", "exEn": "I live in Dubai." },
+    { "es": "un poco de", "en": "a little (of)", "ex": "Hablo un poco de español.", "exEn": "I speak a little Spanish." }
+  ],
+  "grammar": {
+    "title": "Nationalities change: man, woman, one, many",
+    "explain": [
+      "Adjectives of nationality agree with the person.",
+      "Ending in -o: change to -a for a woman (filipino, filipina). Ending in a consonant: add -a (español, española). The accent mark disappears: inglés, inglesa.",
+      "Some never change for men and women: estadounidense, belga, marroquí.",
+      "For more than one person, add -s after a vowel and -es after a consonant.",
+      "Nationalities and languages are written with a small letter in Spanish."
+    ],
+    "table": {
+      "head": ["Man", "Woman", "Men / mixed", "Women"],
+      "rows": [
+        ["filipino", "filipina", "filipinos", "filipinas"],
+        ["español", "española", "españoles", "españolas"],
+        ["inglés", "inglesa", "ingleses", "inglesas"],
+        ["estadounidense", "estadounidense", "estadounidenses", "estadounidenses"]
+      ]
+    },
+    "examples": [
+      { "es": "Somos filipinos y vivimos en Dubái.", "en": "We are Filipino and we live in Dubai." },
+      { "es": "Marie es francesa.", "en": "Marie is French." },
+      { "es": "Mis compañeros son españoles.", "en": "My colleagues are Spanish." }
+    ],
+    "mistakes": [
+      { "wrong": "Soy Filipino.", "right": "Soy filipino.", "why": "Small letter for nationalities. The country, Filipinas, has a capital." },
+      { "wrong": "Ana es español.", "right": "Ana es española.", "why": "Ana is a woman, so add -a." },
+      { "wrong": "Soy de filipino.", "right": "Soy filipino. / Soy de Filipinas.", "why": "Use de only with the place." }
+    ]
+  },
+  "phrases": {
+    "situation": "Small talk and official questions about where you come from.",
+    "items": [
+      { "es": "¿De dónde es usted?", "en": "Where are you from? (formal)" },
+      { "es": "Soy de Filipinas, pero vivo en Dubái.", "en": "I'm from the Philippines, but I live in Dubai." },
+      { "es": "¿Qué idiomas hablas?", "en": "What languages do you speak?" },
+      { "es": "¿Habla inglés?", "en": "Do you speak English? (formal)" },
+      { "es": "No entiendo. ¿Puede repetir, por favor?", "en": "I don't understand. Can you repeat, please?" }
+    ]
+  },
+  "exam": [
+    {
+      "test": "reading", "task": "Tarea 3", "fixed": true,
+      "instructions": "Lea los tres textos y relacione las preguntas con los textos (A, B o C).",
+      "instructionsEn": "Read three people's texts and match each question to the right person.",
+      "note": "This is the real task format: 3 texts and 6 questions. The exam texts are longer (about 100 words each).",
+      "texts": [
+        { "title": "A. LIZA", "text": "Hola, me llamo Liza. Soy filipina, pero vivo en Madrid. Soy enfermera. Hablo tagalo, inglés y español." },
+        { "title": "B. TOM", "text": "Soy Tom y soy inglés. Vivo en Valencia con dos amigos españoles. Soy profesor de inglés. Hablo un poco de español." },
+        { "title": "C. EVA", "text": "Me llamo Eva. Soy alemana y vivo en Berlín. Soy estudiante. Hablo alemán y francés, pero no hablo español." }
+      ],
+      "items": [
+        { "q": "1. ¿Quién vive en Madrid?", "options": ["Liza", "Tom", "Eva"], "answer": 0, "why": "Liza: “vivo en Madrid”." },
+        { "q": "2. ¿Quién es profesor?", "options": ["Liza", "Tom", "Eva"], "answer": 1, "why": "Tom: “Soy profesor de inglés”." },
+        { "q": "3. ¿Quién no habla español?", "options": ["Liza", "Tom", "Eva"], "answer": 2, "why": "Eva: “no hablo español”." },
+        { "q": "4. ¿Quién vive con amigos?", "options": ["Liza", "Tom", "Eva"], "answer": 1, "why": "Tom lives “con dos amigos españoles”." },
+        { "q": "5. ¿Quién habla tres idiomas?", "options": ["Liza", "Tom", "Eva"], "answer": 0, "why": "Liza speaks Tagalog, English and Spanish." },
+        { "q": "6. ¿Quién es estudiante?", "options": ["Liza", "Tom", "Eva"], "answer": 2, "why": "Eva: “Soy estudiante”." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "María es ___.", "options": ["española", "español", "España"], "answer": 0, "why": "María is a woman: español + a." },
+    { "q": "Mis amigos son ___.", "options": ["filipinos", "filipino", "filipinas"], "answer": 0, "why": "A group of men, or men and women, takes -os." },
+    { "q": "The feminine of “inglés” is…", "options": ["inglesa", "inglésa", "inglese"], "answer": 0, "why": "Add -a and drop the accent mark." },
+    { "q": "“I live in Dubai” =", "options": ["Vivo en Dubái.", "Soy en Dubái.", "Hablo en Dubái."], "answer": 0, "why": "Vivir = to live: vivo." },
+    { "q": "“Hablo un poco de español” means…", "options": ["I speak a little Spanish", "I speak a lot of Spanish", "I don't speak Spanish"], "answer": 0, "why": "Un poco de = a little." },
+    { "q": "Which is written correctly?", "options": ["Soy filipina.", "Soy Filipina.", "Soy de filipina."], "answer": 0, "why": "Nationalities take a small letter and no de." },
+    { "q": "“Siyudad” in Spanish is…", "options": ["ciudad", "país", "mundo"], "answer": 0, "why": "La ciudad = the city." },
+    { "q": "¿Qué ___ hablas?", "options": ["idiomas", "países", "ciudades"], "answer": 0, "why": "You speak languages: idiomas." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

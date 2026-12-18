@@ -1,0 +1,85 @@
+{
+  "day": 4, "date": "2026-12-21", "theme": "Numbers 0-31, age and phone numbers", "minutes": 30, "tests": ["listening"],
+  "goal": "Today you count to 31, say your age and give a phone number. You already know many numbers from Tagalog.",
+  "vocab": [
+    { "es": "cero", "en": "zero", "ex": "Cero grados.", "exEn": "Zero degrees.", "tl": "sero" },
+    { "es": "uno, dos, tres", "en": "1, 2, 3", "ex": "Uno, dos, tres, ¡ya!", "exEn": "One, two, three, go!", "tl": "uno, dos, tres" },
+    { "es": "cuatro, cinco, seis", "en": "4, 5, 6", "ex": "Somos cinco amigos.", "exEn": "We are five friends.", "tl": "kuwatro, singko, sais" },
+    { "es": "siete, ocho, nueve", "en": "7, 8, 9", "ex": "Mi hija tiene ocho años.", "exEn": "My daughter is eight.", "tl": "siyete, otso, nuwebe" },
+    { "es": "diez", "en": "10", "ex": "Diez euros, por favor.", "exEn": "Ten euros, please.", "tl": "diyes" },
+    { "es": "once, doce", "en": "11, 12", "ex": "Tengo doce compañeros.", "exEn": "I have twelve classmates.", "tl": "onse, dose" },
+    { "es": "quince", "en": "15", "ex": "Quince días.", "exEn": "Fifteen days (= two weeks in Spain).", "tl": "kinse" },
+    { "es": "veinte", "en": "20", "ex": "Tiene veinte años.", "exEn": "He is twenty.", "tl": "beinte" },
+    { "es": "treinta", "en": "30", "ex": "Treinta estudiantes.", "exEn": "Thirty students.", "tl": "treinta" },
+    { "es": "el número", "en": "number", "ex": "¿Cuál es tu número?", "exEn": "What is your number?", "tl": "numero" },
+    { "es": "el teléfono", "en": "telephone", "ex": "Mi número de teléfono es…", "exEn": "My phone number is…", "tl": "telepono" },
+    { "es": "el móvil", "en": "mobile phone (Spain)", "ex": "Mi móvil es nuevo.", "exEn": "My mobile is new." },
+    { "es": "el año", "en": "year", "ex": "Un año tiene doce meses.", "exEn": "A year has twelve months." },
+    { "es": "la edad", "en": "age", "ex": "Nombre y edad, por favor.", "exEn": "Name and age, please.", "tl": "edad" },
+    { "es": "tener", "en": "to have", "ex": "Tengo dos móviles.", "exEn": "I have two mobiles." }
+  ],
+  "grammar": {
+    "title": "The verb tener: to have, and to say your age",
+    "explain": [
+      "In Spanish you “have” years: Tengo treinta años = I am 30 years old.",
+      "11–15 have their own names: once, doce, trece, catorce, quince. 16–19 are dieci + number: dieciséis, diecisiete, dieciocho, diecinueve.",
+      "21–29 are one word: veintiuno, veintidós, veintitrés, veinticuatro… From 31, use three words: treinta y uno.",
+      "Before a masculine noun, uno becomes un: veintiún años, treinta y un días."
+    ],
+    "table": {
+      "head": ["Person", "tener"],
+      "rows": [
+        ["yo", "tengo"], ["tú", "tienes"], ["él / ella / usted", "tiene"],
+        ["nosotros/as", "tenemos"], ["vosotros/as", "tenéis"], ["ellos / ellas / ustedes", "tienen"]
+      ]
+    },
+    "examples": [
+      { "es": "¿Cuántos años tienes?", "en": "How old are you?" },
+      { "es": "Tengo veintinueve años.", "en": "I am twenty-nine." },
+      { "es": "No tenemos teléfono en casa.", "en": "We don't have a phone at home." }
+    ],
+    "mistakes": [
+      { "wrong": "Soy 30 años.", "right": "Tengo 30 años.", "why": "Age uses tener, not ser." },
+      { "wrong": "Tengo 30.", "right": "Tengo 30 años.", "why": "Include años in a full sentence. Short answers (“Treinta”) are fine." },
+      { "wrong": "Tengo 30 anos.", "right": "Tengo 30 años.", "why": "The ñ matters. “Ano” means anus!" }
+    ]
+  },
+  "phrases": {
+    "situation": "Giving your details at an office or a clinic. In Spain, mobile numbers have 9 digits.",
+    "items": [
+      { "es": "¿Cuál es su número de teléfono?", "en": "What is your phone number? (formal)" },
+      { "es": "Es el seis, uno, dos, tres, cuatro, cinco, seis, siete, ocho.", "en": "It's 612 345 678." },
+      { "es": "¿Cuántos años tiene usted?", "en": "How old are you? (formal)" },
+      { "es": "¿Puede repetir el número, por favor?", "en": "Can you repeat the number, please?" }
+    ]
+  },
+  "exam": [
+    {
+      "test": "listening", "task": "Tarea 2",
+      "instructions": "Va a escuchar tres anuncios de radio. Cada audio se repite dos veces. Seleccione la opción correcta (A, B o C).",
+      "instructionsEn": "Listen to three radio announcements. Play each one twice, like in the exam, then choose the correct option.",
+      "note": "The real task has 6 announcements. Read each question before you press play: in the exam you get 10 seconds for that.",
+      "tracks": [
+        { "label": "Audio 1", "lines": [{ "who": "F", "text": "¿Tienes entre dieciocho y treinta años? ¿Hablas inglés? La escuela Luna tiene un curso de español para ti. Solo veinte euros." }] },
+        { "label": "Audio 2", "lines": [{ "who": "M", "text": "Buenos días. El restaurante Casa Pepe tiene un menú especial: quince euros. Nuestro teléfono es el seis, cero, cero, uno, dos, tres, uno, dos, tres." }] },
+        { "label": "Audio 3", "lines": [{ "who": "F", "text": "Hola, soy Marta, de Radio Sol. Hoy tenemos un concurso. El premio es un móvil nuevo. ¡Gracias por escuchar!" }] }
+      ],
+      "items": [
+        { "q": "1. El curso de español es para personas de…", "options": ["18 a 30 años", "8 a 13 años", "30 a 60 años"], "answer": 0, "why": "“Entre dieciocho y treinta años” = between 18 and 30." },
+        { "q": "2. El menú del restaurante es de…", "options": ["15 euros", "5 euros", "50 euros"], "answer": 0, "why": "“Quince euros” = 15 euros." },
+        { "q": "3. El premio es…", "options": ["un teléfono", "un curso", "un menú"], "answer": 0, "why": "“Un móvil” is a mobile phone." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "“I am 30” =", "options": ["Tengo treinta años.", "Soy treinta años.", "Estoy treinta años."], "answer": 0, "why": "Age uses tener." },
+    { "q": "14 =", "options": ["catorce", "cuatro", "quince"], "answer": 0, "why": "Catorce = 14, cuatro = 4, quince = 15." },
+    { "q": "16 =", "options": ["dieciséis", "seis", "veintiséis"], "answer": 0, "why": "Diez + seis = dieciséis." },
+    { "q": "22 =", "options": ["veintidós", "veinte dos", "doce"], "answer": 0, "why": "21–29 are written as one word." },
+    { "q": "¿Cuántos años ___ tu amiga?", "options": ["tiene", "tienes", "tengo"], "answer": 0, "why": "Tu amiga = she = tiene." },
+    { "q": "Vosotros ___ un móvil nuevo.", "options": ["tenéis", "tienen", "tenemos"], "answer": 0, "why": "Vosotros goes with tenéis." },
+    { "q": "31 días =", "options": ["treinta y un días", "treinta y uno días", "treintaiuno días"], "answer": 0, "why": "Uno becomes un before a masculine noun." },
+    { "q": "In Spain, a mobile phone is…", "options": ["un móvil", "un número", "un año"], "answer": 0, "why": "Móvil is the word used in Spain." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

@@ -1,0 +1,89 @@
+{
+  "day": 6, "date": "2026-12-23", "theme": "Everyday objects", "minutes": 30, "tests": ["reading"],
+  "goal": "Today you name the things around you and learn when to use el, la, un and una.",
+  "vocab": [
+    { "es": "el libro", "en": "book", "ex": "El libro es de Ana.", "exEn": "The book is Ana's.", "tl": "libro" },
+    { "es": "la mesa", "en": "table", "ex": "La mesa es grande.", "exEn": "The table is big.", "tl": "mesa" },
+    { "es": "la silla", "en": "chair", "ex": "Necesito una silla.", "exEn": "I need a chair.", "tl": "silya" },
+    { "es": "la ventana", "en": "window", "ex": "La ventana está abierta.", "exEn": "The window is open.", "tl": "bintana" },
+    { "es": "la puerta", "en": "door", "ex": "La puerta es blanca.", "exEn": "The door is white." },
+    { "es": "el bolígrafo", "en": "pen", "ex": "¿Tienes un bolígrafo?", "exEn": "Do you have a pen?" },
+    { "es": "el lápiz", "en": "pencil", "ex": "Tengo dos lápices.", "exEn": "I have two pencils.", "tl": "lapis" },
+    { "es": "el papel", "en": "paper", "ex": "Un papel, por favor.", "exEn": "A piece of paper, please.", "tl": "papel" },
+    { "es": "el ordenador", "en": "computer (Spain)", "ex": "Trabajo con el ordenador.", "exEn": "I work with the computer." },
+    { "es": "el bolso", "en": "handbag", "ex": "El móvil está en el bolso.", "exEn": "The mobile is in the handbag." },
+    { "es": "las llaves", "en": "keys", "ex": "¿Dónde están mis llaves?", "exEn": "Where are my keys?" },
+    { "es": "las gafas", "en": "glasses (Spain)", "ex": "Son las gafas de mi padre.", "exEn": "They are my father's glasses." },
+    { "es": "el reloj", "en": "watch, clock", "ex": "Es un reloj muy bonito.", "exEn": "It is a very nice watch.", "tl": "relo" },
+    { "es": "la maleta", "en": "suitcase", "ex": "Tengo una maleta grande.", "exEn": "I have a big suitcase.", "tl": "maleta" }
+  ],
+  "grammar": {
+    "title": "Masculine or feminine? el, la, un, una",
+    "explain": [
+      "Every Spanish noun is masculine or feminine. Most nouns in -o are masculine and most in -a are feminine. Nouns in -ción and -dad are feminine: la estación, la ciudad.",
+      "Learn each noun together with el or la, because there are exceptions: el día, el problema, el idioma, la mano, la foto.",
+      "Plural: add -s after a vowel (libros) and -es after a consonant (papeles). A final z changes to c: lápiz, lápices.",
+      "El and la mean “the”. Un and una mean “a”. Unos and unas mean “some”."
+    ],
+    "table": {
+      "head": ["", "Masculine", "Feminine"],
+      "rows": [
+        ["the (one)", "el libro", "la silla"],
+        ["the (many)", "los libros", "las sillas"],
+        ["a / an", "un libro", "una silla"],
+        ["some", "unos libros", "unas sillas"]
+      ]
+    },
+    "examples": [
+      { "es": "Tengo un bolso y una maleta.", "en": "I have a handbag and a suitcase." },
+      { "es": "Los relojes son caros.", "en": "The watches are expensive." },
+      { "es": "El problema es la puerta.", "en": "The problem is the door." }
+    ],
+    "mistakes": [
+      { "wrong": "la problema", "right": "el problema", "why": "Many nouns in -ma are masculine: el problema, el idioma." },
+      { "wrong": "los lápizes", "right": "los lápices", "why": "Z becomes c before e." },
+      { "wrong": "el mano", "right": "la mano", "why": "Mano ends in -o but is feminine." }
+    ]
+  },
+  "phrases": {
+    "situation": "Asking for things and finding lost objects.",
+    "items": [
+      { "es": "¿Qué es esto?", "en": "What is this?" },
+      { "es": "¿Cómo se dice “key” en español?", "en": "How do you say “key” in Spanish?" },
+      { "es": "¿Tienes un bolígrafo, por favor?", "en": "Do you have a pen, please?" },
+      { "es": "No tengo mis llaves.", "en": "I don't have my keys." },
+      { "es": "¿De quién es este bolso?", "en": "Whose handbag is this?" }
+    ]
+  },
+  "exam": [
+    {
+      "test": "reading", "task": "Tarea 2",
+      "instructions": "Lea los anuncios y seleccione la opción correcta (A, B o C).",
+      "instructionsEn": "Read the notices and choose the correct option.",
+      "note": "The real task has 8 notices. Trick to watch for: wrong options often repeat a word from the text.",
+      "texts": [
+        { "title": "TEXTO 1 · OBJETOS PERDIDOS", "text": "Tenemos unas gafas, un reloj y dos bolsos. ¿Son de usted? Estamos en la oficina 3, de 9 a 14 h." },
+        { "title": "TEXTO 2 · VENDO", "text": "Vendo mesa grande y cuatro sillas. 60 euros. Tengo fotos. Teléfono de Javier: 611 222 333." },
+        { "title": "TEXTO 3 · BIBLIOTECA", "text": "Tenemos ordenadores para los estudiantes. Necesita su carné de la biblioteca. No se puede comer ni hablar por el móvil." },
+        { "title": "TEXTO 4 · ACADEMIA LINGUA", "text": "Para el primer día de clase: un libro, un bolígrafo y papel. El libro está en nuestra tienda." }
+      ],
+      "items": [
+        { "q": "1. En la oficina 3 tienen…", "options": ["cosas perdidas", "gafas baratas", "relojes nuevos"], "answer": 0, "why": "“Objetos perdidos” is lost property." },
+        { "q": "2. Javier…", "options": ["vende cinco cosas", "busca una mesa", "compra sillas"], "answer": 0, "why": "One table + four chairs = five things, and “vendo” = I sell." },
+        { "q": "3. En la biblioteca los estudiantes…", "options": ["pueden usar un ordenador", "pueden comer", "pueden hablar por teléfono"], "answer": 0, "why": "The library has computers for students. Eating and phone calls are not allowed." },
+        { "q": "4. El primer día los estudiantes necesitan…", "options": ["tres cosas", "un ordenador", "una foto"], "answer": 0, "why": "A book, a pen and paper: three things." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "___ silla", "options": ["la", "el", "los"], "answer": 0, "why": "Silla is feminine." },
+    { "q": "___ problema", "options": ["el", "la", "una"], "answer": 0, "why": "Problema ends in -a but is masculine." },
+    { "q": "The plural of “papel” is…", "options": ["papeles", "papels", "papelos"], "answer": 0, "why": "After a consonant, add -es." },
+    { "q": "The plural of “lápiz” is…", "options": ["lápices", "lápizes", "lápizs"], "answer": 0, "why": "Z changes to c." },
+    { "q": "“Some chairs” =", "options": ["unas sillas", "unos sillas", "las sillas"], "answer": 0, "why": "Feminine plural: unas." },
+    { "q": "In Spain, a computer is…", "options": ["un ordenador", "un bolígrafo", "un reloj"], "answer": 0, "why": "Ordenador is the word used in Spain." },
+    { "q": "“Bintana” in Spanish is…", "options": ["ventana", "puerta", "mesa"], "answer": 0, "why": "La ventana = window." },
+    { "q": "You wear them to see better:", "options": ["las gafas", "las llaves", "las maletas"], "answer": 0, "why": "Las gafas = glasses." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

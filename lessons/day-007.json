@@ -1,0 +1,103 @@
+{
+  "day": 7, "date": "2026-12-24", "theme": "Weekly review 1: all about me", "minutes": 30, "tests": ["listening"],
+  "goal": "One week done! Today you bring everything together and learn the question words.",
+  "vocab": [
+    { "es": "¿qué?", "en": "what?", "ex": "¿Qué es esto?", "exEn": "What is this?" },
+    { "es": "¿quién?", "en": "who?", "ex": "¿Quién es ella?", "exEn": "Who is she?" },
+    { "es": "¿dónde?", "en": "where?", "ex": "¿Dónde vives?", "exEn": "Where do you live?" },
+    { "es": "¿de dónde?", "en": "from where?", "ex": "¿De dónde sois?", "exEn": "Where are you all from?" },
+    { "es": "¿cómo?", "en": "how? / what?", "ex": "¿Cómo se llama tu madre?", "exEn": "What is your mother called?" },
+    { "es": "¿cuál?", "en": "which? / what?", "ex": "¿Cuál es tu apellido?", "exEn": "What is your surname?" },
+    { "es": "¿cuántos? / ¿cuántas?", "en": "how many?", "ex": "¿Cuántas hermanas tienes?", "exEn": "How many sisters do you have?" },
+    { "es": "¿por qué?", "en": "why?", "ex": "¿Por qué estudias español?", "exEn": "Why do you study Spanish?" },
+    { "es": "porque", "en": "because", "ex": "Porque voy a vivir en España.", "exEn": "Because I'm going to live in Spain." },
+    { "es": "la pregunta", "en": "question", "ex": "Tengo una pregunta.", "exEn": "I have a question." },
+    { "es": "la respuesta", "en": "answer", "ex": "La respuesta es correcta.", "exEn": "The answer is correct." }
+  ],
+  "grammar": {
+    "title": "Asking questions",
+    "explain": [
+      "Question words always have an accent mark, and written questions open with ¿ and close with ?.",
+      "For a yes/no question, use the same words as the statement and raise your voice at the end: Eres filipino. ¿Eres filipino?",
+      "Prepositions go first: ¿De dónde eres? ¿Con quién vives?",
+      "¿Cuántos? agrees with the noun: ¿cuántos años?, ¿cuántas hijas?",
+      "Why = ¿por qué? (two words, accent). Because = porque (one word, no accent)."
+    ],
+    "table": {
+      "head": ["Question", "Verb to use in the answer"],
+      "rows": [
+        ["¿Cómo te llamas?", "Me llamo…"],
+        ["¿De dónde eres?", "Soy de…"],
+        ["¿Dónde vives?", "Vivo en…"],
+        ["¿Cuántos años tienes?", "Tengo… años."],
+        ["¿Qué idiomas hablas?", "Hablo…"]
+      ]
+    },
+    "examples": [
+      { "es": "¿Con quién vives?", "en": "Who do you live with?" },
+      { "es": "¿Quiénes son tus amigos?", "en": "Who are your friends?" },
+      { "es": "¿Cuál es su nacionalidad?", "en": "What is your nationality? (formal)" }
+    ],
+    "mistakes": [
+      { "wrong": "¿Dónde eres de?", "right": "¿De dónde eres?", "why": "In Spanish, de goes at the start." },
+      { "wrong": "¿Qué es tu nombre?", "right": "¿Cuál es tu nombre?", "why": "To ask for one piece of information, use ¿cuál es…?" },
+      { "wrong": "¿Cuántos hermanas tienes?", "right": "¿Cuántas hermanas tienes?", "why": "Hermanas is feminine." }
+    ]
+  },
+  "phrases": {
+    "situation": "Keeping a conversation going when your Spanish is still new.",
+    "items": [
+      { "es": "¿Cómo se escribe?", "en": "How do you spell it?" },
+      { "es": "¿Qué significa “apellido”?", "en": "What does “apellido” mean?" },
+      { "es": "Una pregunta, por favor.", "en": "A question, please." },
+      { "es": "No lo sé.", "en": "I don't know." },
+      { "es": "¡Feliz Navidad!", "en": "Merry Christmas! (Tonight is Nochebuena, Christmas Eve.)" }
+    ]
+  },
+  "exam": [
+    {
+      "test": "listening", "task": "Tarea 3", "fixed": true,
+      "instructions": "Va a escuchar una conversación entre dos compañeros, Hugo y Nerea. Indique si los enunciados se refieren a Hugo (A), a Nerea (B) o a ninguno de los dos (C). Escuchará la conversación dos veces.",
+      "instructionsEn": "Listen to two classmates, Hugo and Nerea. Decide if each sentence is about Hugo, Nerea or neither of them. Play it twice.",
+      "note": "This is the real format: one conversation, 6 sentences. Read the sentences first: in the exam you have 30 seconds.",
+      "tracks": [
+        {
+          "label": "Conversación",
+          "lines": [
+            { "who": "M", "name": "Hugo", "text": "¡Hola! Me llamo Hugo. ¿Y tú?" },
+            { "who": "F", "name": "Nerea", "text": "Hola, Hugo. Soy Nerea. ¿De dónde eres?" },
+            { "who": "M", "name": "Hugo", "text": "Soy de Portugal, pero vivo aquí, en Sevilla. ¿Y tú, eres española?" },
+            { "who": "F", "name": "Nerea", "text": "Sí, soy de Bilbao. ¿Cuántos años tienes?" },
+            { "who": "M", "name": "Hugo", "text": "Tengo veinticinco años. ¿Y tú?" },
+            { "who": "F", "name": "Nerea", "text": "Yo, veintiocho. ¿Tienes hermanos?" },
+            { "who": "M", "name": "Hugo", "text": "No, pero tengo muchos primos. ¿Y tú?" },
+            { "who": "F", "name": "Nerea", "text": "Sí, tengo dos hermanas. Y estoy casada. Mi marido es inglés." },
+            { "who": "M", "name": "Hugo", "text": "¡Qué bien! Entonces, hablas inglés." },
+            { "who": "F", "name": "Nerea", "text": "Sí, hablo inglés en casa." }
+          ]
+        }
+      ],
+      "items": [
+        { "q": "1. Es de Portugal.", "options": ["Hugo", "Nerea", "Ninguno de los dos"], "answer": 0, "why": "Hugo: “Soy de Portugal”." },
+        { "q": "2. Tiene 28 años.", "options": ["Hugo", "Nerea", "Ninguno de los dos"], "answer": 1, "why": "Nerea: “Yo, veintiocho”. Hugo is 25." },
+        { "q": "3. Tiene hijos.", "options": ["Hugo", "Nerea", "Ninguno de los dos"], "answer": 2, "why": "Nobody talks about children." },
+        { "q": "4. Tiene hermanas.", "options": ["Hugo", "Nerea", "Ninguno de los dos"], "answer": 1, "why": "Nerea has two sisters." },
+        { "q": "5. Tiene muchos primos.", "options": ["Hugo", "Nerea", "Ninguno de los dos"], "answer": 0, "why": "Hugo: “tengo muchos primos”." },
+        { "q": "6. Habla inglés en casa.", "options": ["Hugo", "Nerea", "Ninguno de los dos"], "answer": 1, "why": "Nerea: “hablo inglés en casa”." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "¿___ vives? —En Dubái.", "options": ["Dónde", "Quién", "Cuál"], "answer": 0, "why": "The answer is a place." },
+    { "q": "¿___ eres? —De Filipinas.", "options": ["De dónde", "Dónde", "Cómo"], "answer": 0, "why": "The answer starts with de, so the question does too." },
+    { "q": "¿___ hijos tiene usted?", "options": ["Cuántos", "Cuántas", "Cuál"], "answer": 0, "why": "Hijos is masculine plural." },
+    { "q": "—¿Por qué estudias español? —___ voy a vivir en España.", "options": ["Porque", "Por qué", "Qué"], "answer": 0, "why": "Because = porque, one word." },
+    { "q": "Review: Nosotros ___ filipinos.", "options": ["somos", "sois", "son"], "answer": 0, "why": "Nosotros goes with somos." },
+    { "q": "Review: Mi hermana ___ 18 años.", "options": ["tiene", "es", "está"], "answer": 0, "why": "Age uses tener." },
+    { "q": "Review: ___ ordenador es nuevo.", "options": ["El", "La", "Una"], "answer": 0, "why": "Ordenador is masculine." },
+    { "q": "Review: Mis amigas son ___.", "options": ["inglesas", "ingleses", "inglesa"], "answer": 0, "why": "Feminine plural: inglesas." },
+    { "q": "Review: ___ abuelos viven en Iloilo. (my)", "options": ["Mis", "Mi", "Nuestro"], "answer": 0, "why": "Plural noun: mis." },
+    { "q": "Review: 15 =", "options": ["quince", "cinco", "cincuenta"], "answer": 0, "why": "Like Tagalog kinse." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

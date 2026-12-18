@@ -1,0 +1,80 @@
+{
+  "day": 9, "date": "2026-12-26", "theme": "My home", "minutes": 30, "tests": ["speaking"],
+  "goal": "Today you describe your home and say where things are.",
+  "vocab": [
+    { "es": "la casa", "en": "house, home", "ex": "Estoy en casa.", "exEn": "I am at home." },
+    { "es": "el piso", "en": "flat (Spain); also floor of a building", "ex": "Busco un piso en Valencia.", "exEn": "I am looking for a flat in Valencia.", "tl": "Careful: the Tagalog piso (money) comes from a different Spanish word, peso" },
+    { "es": "la habitación", "en": "room, bedroom", "ex": "El piso tiene tres habitaciones.", "exEn": "The flat has three bedrooms." },
+    { "es": "la cocina", "en": "kitchen", "ex": "La cocina es nueva.", "exEn": "The kitchen is new.", "tl": "kusina" },
+    { "es": "el baño", "en": "bathroom", "ex": "¿Dónde está el baño?", "exEn": "Where is the bathroom?", "tl": "banyo" },
+    { "es": "el salón", "en": "living room", "ex": "Mis padres están en el salón.", "exEn": "My parents are in the living room." },
+    { "es": "la terraza", "en": "terrace, balcony", "ex": "La terraza es pequeña.", "exEn": "The terrace is small." },
+    { "es": "el ascensor", "en": "lift", "ex": "El edificio no tiene ascensor.", "exEn": "The building doesn't have a lift." },
+    { "es": "la cama", "en": "bed", "ex": "El libro está en la cama.", "exEn": "The book is on the bed.", "tl": "kama" },
+    { "es": "el armario", "en": "wardrobe, cupboard", "ex": "El armario está al lado de la puerta.", "exEn": "The wardrobe is next to the door." },
+    { "es": "grande", "en": "big", "ex": "Es una casa grande.", "exEn": "It is a big house." },
+    { "es": "pequeño / pequeña", "en": "small", "ex": "Mi habitación es pequeña.", "exEn": "My bedroom is small." }
+  ],
+  "grammar": {
+    "title": "Where is it? estar + place",
+    "explain": [
+      "Spanish has two verbs for “to be”. Use ser for who or what something is. Use estar for where it is.",
+      "La casa es grande (what it is like), but La casa está en Dubái (where it is).",
+      "Place words that need de: al lado de (next to), encima de (on top of), debajo de (under), delante de (in front of), detrás de (behind), cerca de (near), lejos de (far from).",
+      "De + el becomes del: al lado del baño."
+    ],
+    "table": {
+      "head": ["Person", "estar"],
+      "rows": [
+        ["yo", "estoy"], ["tú", "estás"], ["él / ella / usted", "está"],
+        ["nosotros/as", "estamos"], ["vosotros/as", "estáis"], ["ellos / ellas / ustedes", "están"]
+      ]
+    },
+    "examples": [
+      { "es": "Las llaves están encima de la mesa.", "en": "The keys are on the table." },
+      { "es": "El baño está al lado de la cocina.", "en": "The bathroom is next to the kitchen." },
+      { "es": "¿Estáis en casa?", "en": "Are you (all) at home?" }
+    ],
+    "mistakes": [
+      { "wrong": "El móvil es en la mesa.", "right": "El móvil está en la mesa.", "why": "Location of things takes estar." },
+      { "wrong": "al lado de el baño", "right": "al lado del baño", "why": "De + el = del." },
+      { "wrong": "Debajo la cama", "right": "Debajo de la cama", "why": "Don't forget de." }
+    ]
+  },
+  "phrases": {
+    "situation": "Visiting a flat to rent in Spain.",
+    "items": [
+      { "es": "Llamo por el piso.", "en": "I'm calling about the flat." },
+      { "es": "¿Cuántas habitaciones tiene?", "en": "How many bedrooms does it have?" },
+      { "es": "¿Tiene ascensor?", "en": "Does it have a lift?" },
+      { "es": "¿Está cerca del metro?", "en": "Is it near the metro?" },
+      { "es": "¿Cuánto es al mes?", "en": "How much is it per month?" }
+    ]
+  },
+  "exam": [
+    {
+      "test": "speaking", "task": "Tarea 2",
+      "instructions": "Describa la imagen. Hable de:",
+      "instructionsEn": "Describe the picture. Cover these points.",
+      "note": "In the real exam you choose one of two photos and speak for 2–3 minutes. Useful starters: “En la foto hay…” (in the photo there is…), “La mujer está…”.",
+      "scene": "🪟 🛋️ 👩‍💻 🐈 🚪",
+      "sceneEn": "A living room: a woman sits on a sofa with her laptop. A cat is next to her. There is a window on the left and a door on the right.",
+      "bullets": ["¿Dónde está la mujer?", "¿Cómo es la habitación?", "¿Qué objetos hay? ¿Dónde están?", "¿Quién es la mujer? ¿Cómo se llama? (use your imagination)", "¿Trabaja o estudia?"],
+      "prep": 4, "talk": 1,
+      "model": "En la foto hay una mujer. Está en el salón de su casa. El salón es grande y bonito. Hay un sofá, una ventana y una puerta. La mujer está en el sofá con su ordenador. Su gato está al lado. Creo que se llama Laura y tiene treinta años. Trabaja en casa para una empresa de informática. Está contenta.",
+      "modelEn": "In the photo there is a woman. She is in the living room of her home. The living room is big and pretty. There is a sofa, a window and a door. The woman is on the sofa with her computer. Her cat is next to her. I think she is called Laura and is thirty. She works from home for an IT company. She is happy."
+    }
+  ],
+  "quiz": [
+    { "q": "El baño ___ al lado de la cocina.", "options": ["está", "es", "tiene"], "answer": 0, "why": "Where something is: estar." },
+    { "q": "La cocina ___ pequeña.", "options": ["es", "está", "tiene"], "answer": 0, "why": "What something is like: ser." },
+    { "q": "Yo ___ en casa.", "options": ["estoy", "soy", "está"], "answer": 0, "why": "Yo + location = estoy." },
+    { "q": "El gato está debajo ___ la mesa.", "options": ["de", "a", "en"], "answer": 0, "why": "Debajo de = under." },
+    { "q": "“Next to the living room” =", "options": ["al lado del salón", "al lado de el salón", "al lado el salón"], "answer": 0, "why": "De + el = del." },
+    { "q": "In Spain, a flat is…", "options": ["un piso", "un ascensor", "un salón"], "answer": 0, "why": "Un piso is the everyday word in Spain." },
+    { "q": "“Kusina” in Spanish is…", "options": ["cocina", "cama", "casa"], "answer": 0, "why": "La cocina = the kitchen." },
+    { "q": "The opposite of “grande” is…", "options": ["pequeño", "nuevo", "bonito"], "answer": 0, "why": "Big and small." },
+    { "q": "The opposite of “encima de” is…", "options": ["debajo de", "delante de", "cerca de"], "answer": 0, "why": "On top of and under." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

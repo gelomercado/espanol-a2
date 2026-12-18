@@ -1,0 +1,104 @@
+{
+  "day": 1, "date": "2026-12-18", "theme": "First sounds and greetings", "minutes": 70, "tests": ["reading", "speaking"],
+  "goal": "Today you learn how Spanish sounds in Spain, and how to say hello, thank you and goodbye.",
+  "vocab": [
+    { "es": "hola", "en": "hello", "ex": "Hola, Ana.", "exEn": "Hello, Ana." },
+    { "es": "buenos días", "en": "good morning", "ex": "Buenos días, señora.", "exEn": "Good morning, madam." },
+    { "es": "buenas tardes", "en": "good afternoon / good evening", "ex": "Buenas tardes, Luis.", "exEn": "Good afternoon, Luis." },
+    { "es": "buenas noches", "en": "good night / good evening (after dark)", "ex": "Buenas noches y hasta mañana.", "exEn": "Good night and see you tomorrow." },
+    { "es": "adiós", "en": "goodbye", "ex": "Adiós, Carmen.", "exEn": "Goodbye, Carmen.", "tl": "adyos (old-fashioned Tagalog for goodbye)" },
+    { "es": "hasta luego", "en": "see you later (very common in Spain)", "ex": "Gracias, hasta luego.", "exEn": "Thanks, see you later." },
+    { "es": "¿cómo estás?", "en": "how are you? (informal)", "ex": "Hola, Marta, ¿cómo estás?", "exEn": "Hi Marta, how are you?", "tl": "kumusta comes from the formal version, ¿cómo está?" },
+    { "es": "bien", "en": "well, fine", "ex": "Muy bien, ¿y tú?", "exEn": "Very well, and you?" },
+    { "es": "gracias", "en": "thank you", "ex": "Muchas gracias.", "exEn": "Thank you very much." },
+    { "es": "de nada", "en": "you're welcome", "ex": "—Gracias. —De nada.", "exEn": "—Thanks. —You're welcome." },
+    { "es": "por favor", "en": "please", "ex": "Un café, por favor.", "exEn": "A coffee, please." },
+    { "es": "perdón", "en": "sorry / excuse me", "ex": "Perdón, señor.", "exEn": "Excuse me, sir." },
+    { "es": "sí / no", "en": "yes / no", "ex": "Sí, gracias.", "exEn": "Yes, thank you." },
+    { "es": "me llamo", "en": "my name is", "ex": "Hola, me llamo Rosa.", "exEn": "Hello, my name is Rosa." },
+    { "es": "encantado / encantada", "en": "pleased to meet you (man says / woman says)", "ex": "Encantada, Pedro.", "exEn": "Pleased to meet you, Pedro. (a woman is speaking)" }
+  ],
+  "grammar": {
+    "title": "How to pronounce Spanish in Spain",
+    "explain": [
+      "Good news: the five Spanish vowels a, e, i, o, u sound almost the same as in Tagalog. They are short and never change.",
+      "Most letters always sound the same way, so once you know the rules below you can read any word aloud.",
+      "Stress: if a word has an accent mark (á, é, í, ó, ú), say that part louder: a-DIÓS. With no accent mark, words ending in a vowel, n or s are stressed on the second-to-last part (HO-la, GRA-cias). Other words are stressed on the last part (fa-VOR)."
+    ],
+    "table": {
+      "head": ["Letters", "Sound in Spain", "Example"],
+      "rows": [
+        ["h", "silent, always", "hola = “ola”"],
+        ["j, and g before e/i", "strong h from the throat", "jamón, gente"],
+        ["ll", "like English y", "me llamo = “me yamo”"],
+        ["ñ", "like Tagalog ny", "España"],
+        ["z, and c before e/i", "like English th in “think”", "gracias = “gra-thias”"],
+        ["c before a/o/u, and qu", "like k", "café, qué"],
+        ["gu before e/i", "like g in “go” (the u is silent)", "guitarra"],
+        ["v and b", "the same soft b", "favor, bien"],
+        ["rr, and r at the start", "a strong rolled r", "perro, Rosa"]
+      ]
+    },
+    "examples": [
+      { "es": "Hola, me llamo Jorge.", "en": "Hello, my name is Jorge." },
+      { "es": "Gracias, buenas noches.", "en": "Thank you, good night." },
+      { "es": "El queso de España.", "en": "The cheese from Spain." }
+    ],
+    "mistakes": [
+      { "wrong": "saying the h in “hola”", "right": "“ola”", "why": "The letter h is never pronounced." },
+      { "wrong": "“gra-sias”", "right": "“gra-thias”", "why": "“Gra-sias” is correct in Latin America and parts of southern Spain. In most of Spain you will hear th." },
+      { "wrong": "Buenos tardes", "right": "Buenas tardes", "why": "Día takes buenos, but tarde and noche take buenas." }
+    ]
+  },
+  "phrases": {
+    "situation": "In a shop or café in Spain, people greet when they come in and say goodbye when they leave.",
+    "items": [
+      { "es": "Hola, buenas.", "en": "Hi there. (short, friendly, any time of day)" },
+      { "es": "Un café con leche, por favor.", "en": "A coffee with milk, please." },
+      { "es": "Perdón, no hablo mucho español.", "en": "Sorry, I don't speak much Spanish." },
+      { "es": "Más despacio, por favor.", "en": "More slowly, please." },
+      { "es": "Gracias, hasta luego.", "en": "Thanks, see you later." }
+    ]
+  },
+  "exam": [
+    {
+      "test": "reading", "task": "Tarea 2",
+      "instructions": "Lea los textos y seleccione la opción correcta (A, B o C).",
+      "instructionsEn": "Read the short notices and choose the correct option (A, B or C).",
+      "note": "In the real exam this task has 8 short notices, with one question each. Today you do 3 very easy ones. Look for words you know.",
+      "texts": [
+        { "title": "TEXTO 1 · Café Sol", "text": "¡Buenos días! Café con leche: 2 euros." },
+        { "title": "TEXTO 2 · Clase de español", "text": "Hola, me llamo Elena y soy profesora de español. Teléfono: 600 111 222. Gracias." },
+        { "title": "TEXTO 3 · Hotel Mar", "text": "Silencio, por favor. Buenas noches." }
+      ],
+      "items": [
+        { "q": "Texto 1. This notice is from…", "options": ["a café", "a school", "a hotel"], "answer": 0, "why": "“Café con leche” is coffee with milk, with its price." },
+        { "q": "Texto 2. Elena is…", "options": ["a Spanish teacher", "a doctor", "a student"], "answer": 0, "why": "“Profesora de español” means Spanish teacher." },
+        { "q": "Texto 3. The notice asks guests to…", "options": ["be quiet", "pay now", "say their name"], "answer": 0, "why": "“Silencio, por favor” means “Silence, please”." }
+      ]
+    },
+    {
+      "test": "speaking", "task": "Tarea 1",
+      "instructions": "Preséntese. Hable de estos puntos:",
+      "instructionsEn": "Introduce yourself. Talk about these points.",
+      "note": "In the real exam you speak alone for 2–3 minutes on a topic. Today, three sentences are enough. Say them aloud three times.",
+      "bullets": ["salude (say hello)", "diga su nombre (say your name)", "despídase (say goodbye)"],
+      "prep": 3, "talk": 1,
+      "model": "Hola, buenas tardes. Me llamo Rosa. Encantada. Muchas gracias y hasta luego.",
+      "modelEn": "Hello, good afternoon. My name is Rosa. Pleased to meet you. Thank you very much and see you later. (A man says “encantado”.)"
+    }
+  ],
+  "quiz": [
+    { "q": "How do you say “good afternoon”?", "options": ["buenas tardes", "buenos tardes", "buenas días"], "answer": 0, "why": "Tarde is feminine, so it takes buenas." },
+    { "q": "Which letter is silent in “hola”?", "options": ["h", "l", "o"], "answer": 0, "why": "The Spanish h is always silent." },
+    { "q": "In most of Spain, the c in “gracias” sounds like…", "options": ["th in “think”", "k in “kite”", "ch in “chair”"], "answer": 0, "why": "C before e or i sounds like th in most of Spain." },
+    { "q": "Someone says “Gracias”. You answer:", "options": ["De nada", "Perdón", "Por favor"], "answer": 0, "why": "De nada = you're welcome." },
+    { "q": "Someone asks “¿Cómo estás?”. You answer:", "options": ["Bien, gracias, ¿y tú?", "Me llamo Ana", "Adiós"], "answer": 0, "why": "¿Cómo estás? asks how you are, not your name." },
+    { "q": "What does “me llamo” mean?", "options": ["my name is", "I am fine", "see you later"], "answer": 0, "why": "Literally “I call myself”." },
+    { "q": "A woman meets someone for the first time. She says:", "options": ["Encantada", "Encantado", "Buenas"], "answer": 0, "why": "A woman uses the -a form, encantada." },
+    { "q": "Which part of “adiós” is loudest?", "options": ["-diós", "a-", "both the same"], "answer": 0, "why": "The accent mark on ó shows where the stress goes." },
+    { "q": "The ll in “me llamo” sounds like…", "options": ["y in “yes”", "l in “lemon”", "h in “hat”"], "answer": 0, "why": "Ll sounds like English y." },
+    { "q": "You bump into someone on the metro. You say:", "options": ["¡Perdón!", "¡De nada!", "¡Encantado!"], "answer": 0, "why": "Perdón = sorry or excuse me." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

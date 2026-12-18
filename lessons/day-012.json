@@ -1,0 +1,87 @@
+{
+  "day": 12, "date": "2026-12-29", "theme": "Food and ordering in a bar", "minutes": 30, "tests": ["listening"],
+  "goal": "Today you order food and drink in a Spanish bar.",
+  "vocab": [
+    { "es": "el café", "en": "coffee; café", "ex": "Un café solo, por favor.", "exEn": "A black coffee, please.", "tl": "kape" },
+    { "es": "el agua", "en": "water", "ex": "Agua sin gas, por favor.", "exEn": "Still water, please." },
+    { "es": "la leche", "en": "milk", "ex": "Café con leche.", "exEn": "Coffee with milk.", "tl": "letse (as in letse plan, leche flan)" },
+    { "es": "el zumo", "en": "juice (Spain)", "ex": "Un zumo de naranja.", "exEn": "An orange juice." },
+    { "es": "la cerveza", "en": "beer", "ex": "Dos cervezas, por favor.", "exEn": "Two beers, please.", "tl": "serbesa" },
+    { "es": "el pan", "en": "bread", "ex": "¿Tiene más pan?", "exEn": "Do you have more bread?", "tl": "pan (as in pan de sal)" },
+    { "es": "el queso", "en": "cheese", "ex": "El queso es de vaca.", "exEn": "It is cow's cheese.", "tl": "keso" },
+    { "es": "el bocadillo", "en": "baguette sandwich (Spain)", "ex": "Un bocadillo de jamón.", "exEn": "A ham sandwich." },
+    { "es": "la tortilla", "en": "Spanish omelette with potato", "ex": "Un pincho de tortilla.", "exEn": "A small slice of omelette." },
+    { "es": "la sopa", "en": "soup", "ex": "La sopa está caliente.", "exEn": "The soup is hot.", "tl": "sopas (in Tagalog, macaroni soup)" },
+    { "es": "comer", "en": "to eat; to have lunch", "ex": "Como a las dos.", "exEn": "I have lunch at two." },
+    { "es": "beber", "en": "to drink", "ex": "Bebo mucha agua.", "exEn": "I drink a lot of water." },
+    { "es": "el vaso", "en": "glass", "ex": "Un vaso de agua, por favor.", "exEn": "A glass of water, please.", "tl": "baso" },
+    { "es": "la cuenta", "en": "bill", "ex": "La cuenta, por favor.", "exEn": "The bill, please.", "tl": "kuwenta" }
+  ],
+  "grammar": {
+    "title": "Regular verbs ending in -er and -ir",
+    "explain": [
+      "They work like -ar verbs but with e. Useful -er verbs: comer, beber, leer, vender, aprender. Useful -ir verbs: vivir, escribir, abrir, recibir.",
+      "The two groups are the same except for nosotros and vosotros: comemos and coméis, but vivimos and vivís."
+    ],
+    "table": {
+      "head": ["Person", "comer", "vivir"],
+      "rows": [
+        ["yo", "como", "vivo"], ["tú", "comes", "vives"], ["él / ella / usted", "come", "vive"],
+        ["nosotros/as", "comemos", "vivimos"], ["vosotros/as", "coméis", "vivís"], ["ellos / ellas / ustedes", "comen", "viven"]
+      ]
+    },
+    "examples": [
+      { "es": "¿Coméis carne?", "en": "Do you (all) eat meat?" },
+      { "es": "Mi hermana no bebe café.", "en": "My sister doesn't drink coffee." },
+      { "es": "El bar abre a las siete.", "en": "The bar opens at seven." }
+    ],
+    "mistakes": [
+      { "wrong": "Nosotros vivemos aquí.", "right": "Nosotros vivimos aquí.", "why": "-ir verbs take -imos." },
+      { "wrong": "Ella coma pan.", "right": "Ella come pan.", "why": "-er verbs take -e, not -a." },
+      { "wrong": "la agua", "right": "el agua", "why": "Agua is feminine (agua fría), but takes el because it starts with a stressed a." }
+    ]
+  },
+  "phrases": {
+    "situation": "In a Spanish bar. People order directly and politely.",
+    "items": [
+      { "es": "Hola, ¿me pone un café con leche?", "en": "Hi, can I have a coffee with milk?" },
+      { "es": "Para mí, un bocadillo de queso.", "en": "For me, a cheese sandwich." },
+      { "es": "¿Algo más?", "en": "Anything else? (the waiter asks)" },
+      { "es": "No, nada más, gracias.", "en": "No, nothing else, thanks." },
+      { "es": "¿Cuánto es?", "en": "How much is it?" },
+      { "es": "¡Que aproveche!", "en": "Enjoy your meal!" }
+    ]
+  },
+  "exam": [
+    {
+      "test": "listening", "task": "Tarea 1",
+      "instructions": "Va a escuchar cuatro conversaciones. Escuchará cada conversación dos veces. Seleccione la imagen correcta (A, B o C).",
+      "instructionsEn": "Listen to four conversations and choose the correct picture. Play each one twice.",
+      "note": "Typical trap: you hear two or three of the pictures mentioned, but only one answers the question.",
+      "tracks": [
+        { "label": "Conversación 1", "lines": [{ "who": "M", "name": "Camarero", "text": "Buenos días. ¿Un café?" }, { "who": "F", "name": "Mujer", "text": "No, hoy no. Un zumo de naranja, por favor." }, { "who": "M", "name": "Camarero", "text": "Muy bien. ¿Algo más?" }, { "who": "F", "name": "Mujer", "text": "No, nada más." }] },
+        { "label": "Conversación 2", "lines": [{ "who": "F", "name": "Mujer", "text": "¿Qué comes, Pablo? ¿Sopa?" }, { "who": "M", "name": "Hombre", "text": "No, en el trabajo no como sopa. Como un bocadillo." }] },
+        { "label": "Conversación 3", "lines": [{ "who": "M", "name": "Hombre", "text": "¿Tenemos pan y leche en casa?" }, { "who": "F", "name": "Mujer", "text": "Tenemos pan y queso, pero no tenemos leche." }, { "who": "M", "name": "Hombre", "text": "Vale, compro leche." }] },
+        { "label": "Conversación 4", "lines": [{ "who": "F", "name": "Mujer", "text": "¿A qué hora comes?" }, { "who": "M", "name": "Hombre", "text": "Mis padres comen a la una, pero yo como a las tres." }] }
+      ],
+      "items": [
+        { "q": "1. ¿Qué bebe la mujer?", "options": ["🍊", "☕", "🍺"], "answer": 0, "why": "“Un zumo de naranja”. She says no to coffee." },
+        { "q": "2. ¿Qué come el hombre en el trabajo?", "options": ["🥖", "🍲", "🧀"], "answer": 0, "why": "“Como un bocadillo”." },
+        { "q": "3. ¿Qué compra el hombre?", "options": ["🥛", "🍞", "🧀"], "answer": 0, "why": "They already have bread and cheese. “Compro leche”." },
+        { "q": "4. ¿A qué hora come el hombre?", "options": ["🕒", "🕐", "🕑"], "answer": 0, "why": "“Yo como a las tres”. His parents eat at one." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Nosotros ___ a las dos.", "options": ["comemos", "comimos", "coméis"], "answer": 0, "why": "-er verbs: nosotros -emos." },
+    { "q": "Mis amigos ___ en Madrid.", "options": ["viven", "viviven", "vivan"], "answer": 0, "why": "They = -en." },
+    { "q": "¿Vosotros ___ en un piso?", "options": ["vivís", "vivéis", "viven"], "answer": 0, "why": "-ir verbs: vosotros -ís." },
+    { "q": "In Spain, juice is…", "options": ["zumo", "agua", "leche"], "answer": 0, "why": "Un zumo de naranja = an orange juice." },
+    { "q": "You want to pay. You say:", "options": ["La cuenta, por favor.", "¡Que aproveche!", "¿Algo más?"], "answer": 0, "why": "La cuenta = the bill." },
+    { "q": "___ agua está fría.", "options": ["El", "La", "Los"], "answer": 0, "why": "El agua, but with a feminine adjective: fría." },
+    { "q": "“Para mí, una cerveza” means…", "options": ["A beer for me", "A beer for my friend", "I don't want a beer"], "answer": 0, "why": "Para mí = for me." },
+    { "q": "Yo no ___ café por la noche.", "options": ["bebo", "bebe", "beber"], "answer": 0, "why": "Yo = -o." },
+    { "q": "“Baso” in Spanish is…", "options": ["vaso", "bolso", "queso"], "answer": 0, "why": "El vaso = the glass." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

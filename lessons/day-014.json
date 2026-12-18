@@ -1,0 +1,86 @@
+{
+  "day": 14, "date": "2026-12-31", "theme": "Weekly review 2: home, time and food", "minutes": 30, "tests": ["reading"],
+  "goal": "Two weeks done! Today you sort out ser and estar and read a longer email.",
+  "vocab": [
+    { "es": "contento / contenta", "en": "happy (right now)", "ex": "Hoy estoy muy contenta.", "exEn": "I am very happy today.", "tl": "kontento (in Tagalog, satisfied)" },
+    { "es": "triste", "en": "sad", "ex": "¿Por qué estás triste?", "exEn": "Why are you sad?" },
+    { "es": "cansado / cansada", "en": "tired", "ex": "Estamos cansados.", "exEn": "We are tired." },
+    { "es": "enfermo / enferma", "en": "ill", "ex": "Mi hijo está enfermo.", "exEn": "My son is ill." },
+    { "es": "ocupado / ocupada", "en": "busy", "ex": "El médico está ocupado.", "exEn": "The doctor is busy.", "tl": "okupado" },
+    { "es": "abierto / abierta", "en": "open", "ex": "La farmacia está abierta.", "exEn": "The pharmacy is open." },
+    { "es": "cerrado / cerrada", "en": "closed", "ex": "El banco está cerrado.", "exEn": "The bank is closed.", "tl": "sarado" },
+    { "es": "nuevo / nueva", "en": "new", "ex": "El piso es nuevo.", "exEn": "The flat is new." },
+    { "es": "bonito / bonita", "en": "pretty, nice", "ex": "Es una plaza muy bonita.", "exEn": "It's a very pretty square." },
+    { "es": "simpático / simpática", "en": "nice, friendly", "ex": "Los vecinos son simpáticos.", "exEn": "The neighbours are friendly." },
+    { "es": "tranquilo / tranquila", "en": "quiet, calm", "ex": "El barrio es tranquilo.", "exEn": "The neighbourhood is quiet." }
+  ],
+  "grammar": {
+    "title": "ser or estar: the basic choice",
+    "explain": [
+      "SER tells you what something is: identity, nationality, job, character, what it is like, the time.",
+      "ESTAR tells you where it is and how it is right now: location, mood, health, open or closed.",
+      "Quick test: does it answer “where?” or “how is it at the moment?” Then use estar. Otherwise use ser.",
+      "One exception: events use ser for place. La clase es en la oficina 3 (the class takes place there)."
+    ],
+    "table": {
+      "head": ["ser", "estar"],
+      "rows": [
+        ["Soy Ana. (identity)", "Estoy en casa. (place)"],
+        ["Es enfermera. (job)", "Está enferma. (health)"],
+        ["El bar es bonito. (what it's like)", "El bar está cerrado. (state)"],
+        ["Son las ocho. (time)", "Están contentos. (mood)"]
+      ]
+    },
+    "examples": [
+      { "es": "Mi jefe es simpático, pero hoy está cansado.", "en": "My boss is friendly, but today he is tired." },
+      { "es": "La tienda es nueva y está en la plaza.", "en": "The shop is new and it is in the square." },
+      { "es": "¿Estáis ocupados?", "en": "Are you (all) busy?" }
+    ],
+    "mistakes": [
+      { "wrong": "Soy cansado.", "right": "Estoy cansado.", "why": "Tired is how you are right now." },
+      { "wrong": "Mi hermana está enfermera.", "right": "Mi hermana es enfermera.", "why": "A job takes ser. (Está enferma = she is ill.)" },
+      { "wrong": "El supermercado es abierto.", "right": "El supermercado está abierto.", "why": "Open and closed take estar." }
+    ]
+  },
+  "phrases": {
+    "situation": "Saying how you feel, and New Year's Eve (Nochevieja). At midnight, people in Spain eat twelve grapes.",
+    "items": [
+      { "es": "¿Qué tal estás?", "en": "How are you doing?" },
+      { "es": "Estoy un poco cansado.", "en": "I'm a bit tired. (a man; a woman says cansada)" },
+      { "es": "Lo siento, hoy estoy ocupada.", "en": "Sorry, I'm busy today. (a woman)" },
+      { "es": "No pasa nada.", "en": "It's OK, no problem." },
+      { "es": "¡Feliz Año Nuevo!", "en": "Happy New Year!" }
+    ]
+  },
+  "exam": [
+    {
+      "test": "reading", "task": "Tarea 1",
+      "instructions": "Lea el correo que Óscar ha escrito a su amiga Beatriz. Conteste a las preguntas y seleccione la opción correcta (A, B o C).",
+      "instructionsEn": "Read Óscar's email to his friend Beatriz and choose the correct answers.",
+      "note": "Same format as the exam: one email and 5 questions. Try to finish in 8 minutes.",
+      "texts": [
+        { "title": "Correo de Óscar", "text": "Hola, Beatriz:\n¿Qué tal estás? Te escribo desde mi piso nuevo. Está en Valencia, en un barrio tranquilo cerca del mar. No es muy grande: tiene dos habitaciones, una cocina pequeña y un salón con terraza. No hay ascensor, pero el precio es bueno.\nVivo con Marcos, un compañero de trabajo. Es cocinero y trabaja por la noche. Yo trabajo en la oficina de ocho a tres. Por eso, por la tarde estoy solo en casa y estudio italiano.\nHoy estoy un poco triste porque mi familia está lejos, pero los vecinos son muy simpáticos. La señora del segundo tiene ochenta años y todos los domingos comemos con ella.\n¿Tienes trabajo este fin de semana? Hay un tren de Madrid a Valencia el sábado a las nueve y media. ¡Aquí tienes tu casa!\nUn abrazo,\nÓscar" }
+      ],
+      "items": [
+        { "q": "1. El piso de Óscar…", "options": ["tiene terraza", "tiene ascensor", "es muy caro"], "answer": 0, "why": "“Un salón con terraza”. There is no lift and the price is good." },
+        { "q": "2. Marcos…", "options": ["trabaja por la noche", "trabaja por la mañana", "no trabaja"], "answer": 0, "why": "“Es cocinero y trabaja por la noche”." },
+        { "q": "3. Por la tarde Óscar…", "options": ["estudia un idioma", "trabaja en la oficina", "come con Marcos"], "answer": 0, "why": "“Estudio italiano”, which is a language." },
+        { "q": "4. Hoy Óscar está triste porque…", "options": ["su familia no está cerca", "los vecinos no son simpáticos", "no tiene trabajo"], "answer": 0, "why": "“Mi familia está lejos” = not near." },
+        { "q": "5. Óscar escribe a Beatriz para…", "options": ["invitarla a su casa", "hablar de su trabajo nuevo", "comprar un billete"], "answer": 0, "why": "He asks if she is free, gives a train time and says “¡Aquí tienes tu casa!”, a warm invitation." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Hoy ___ muy cansada.", "options": ["estoy", "soy", "tengo"], "answer": 0, "why": "How you are now: estar." },
+    { "q": "Mi primo ___ abogado.", "options": ["es", "está", "tiene"], "answer": 0, "why": "A job: ser." },
+    { "q": "La farmacia ___ cerrada.", "options": ["está", "es", "hay"], "answer": 0, "why": "Open or closed: estar." },
+    { "q": "___ las cinco y media.", "options": ["Son", "Están", "Es"], "answer": 0, "why": "Time: ser, plural." },
+    { "q": "“Está enferma” means…", "options": ["she is ill", "she is a nurse", "she is busy"], "answer": 0, "why": "Enferma = ill. Enfermera = nurse." },
+    { "q": "Review: En mi barrio ___ dos supermercados.", "options": ["hay", "están", "son"], "answer": 0, "why": "To say that something exists: hay." },
+    { "q": "Review: Nosotros ___ en Dubái.", "options": ["vivimos", "vivemos", "viven"], "answer": 0, "why": "-ir verbs: nosotros -imos." },
+    { "q": "Review: 8:15 =", "options": ["las ocho y cuarto", "las ocho menos cuarto", "las ocho y media"], "answer": 0, "why": "Y cuarto = quarter past." },
+    { "q": "Review: ___ libros son de Ana. (near me)", "options": ["Estos", "Estas", "Esto"], "answer": 0, "why": "Masculine plural: estos." },
+    { "q": "Review: Mi hermana ___ en una tienda.", "options": ["trabaja", "trabajo", "trabajas"], "answer": 0, "why": "She = -a." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

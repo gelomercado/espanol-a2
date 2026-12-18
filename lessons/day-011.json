@@ -1,0 +1,91 @@
+{
+  "day": 11, "date": "2026-12-28", "theme": "Days, time and timetables", "minutes": 30, "tests": ["listening"],
+  "goal": "Today you tell the time and understand opening hours. Tagalog helps a lot here.",
+  "vocab": [
+    { "es": "la hora", "en": "hour, time", "ex": "¿Qué hora es?", "exEn": "What time is it?", "tl": "oras" },
+    { "es": "el minuto", "en": "minute", "ex": "Cinco minutos, por favor.", "exEn": "Five minutes, please.", "tl": "minuto" },
+    { "es": "lunes, martes, miércoles", "en": "Monday, Tuesday, Wednesday", "ex": "El lunes trabajo.", "exEn": "On Monday I work.", "tl": "Lunes, Martes, Miyerkules" },
+    { "es": "jueves, viernes", "en": "Thursday, Friday", "ex": "Los viernes estudio más.", "exEn": "On Fridays I study more.", "tl": "Huwebes, Biyernes" },
+    { "es": "sábado, domingo", "en": "Saturday, Sunday", "ex": "El domingo estoy en casa.", "exEn": "On Sunday I am at home.", "tl": "Sabado, Linggo (Linggo comes from domingo)" },
+    { "es": "la semana", "en": "week", "ex": "Una semana tiene siete días.", "exEn": "A week has seven days.", "tl": "Semana (as in Semana Santa)" },
+    { "es": "el fin de semana", "en": "weekend", "ex": "¡Buen fin de semana!", "exEn": "Have a nice weekend!" },
+    { "es": "hoy", "en": "today", "ex": "Hoy es lunes.", "exEn": "Today is Monday." },
+    { "es": "mañana", "en": "tomorrow", "ex": "Mañana es martes.", "exEn": "Tomorrow is Tuesday." },
+    { "es": "la mañana", "en": "morning", "ex": "Trabajo por la mañana.", "exEn": "I work in the morning." },
+    { "es": "la tarde", "en": "afternoon, evening", "ex": "La clase es por la tarde.", "exEn": "The class is in the afternoon." },
+    { "es": "la noche", "en": "night", "ex": "Estudio por la noche.", "exEn": "I study at night." },
+    { "es": "el horario", "en": "timetable, opening hours", "ex": "¿Cuál es el horario?", "exEn": "What are the opening hours?", "tl": "oraryo" }
+  ],
+  "grammar": {
+    "title": "Telling the time",
+    "explain": [
+      "It is one o'clock = Es la una. For all other hours, use son las: Son las dos.",
+      "Add minutes with y up to half past, and use menos after half past: las dos y diez (2:10), las tres menos diez (2:50).",
+      "Quarter = cuarto. Half = media: las dos y cuarto, las dos y media, las tres menos cuarto.",
+      "At what time? = ¿A qué hora? Answer with a la or a las: A las nueve.",
+      "Spain uses the 24-hour clock on timetables: 18:00 is read “las dieciocho horas” or simply “las seis de la tarde”."
+    ],
+    "table": {
+      "head": ["Time", "Spanish", "Tagalog"],
+      "rows": [
+        ["1:00", "Es la una.", "ala-una"],
+        ["2:00", "Son las dos.", "alas-dos"],
+        ["3:30", "Son las tres y media.", "alas-tres y medya"],
+        ["5:15", "Son las cinco y cuarto.", ""],
+        ["7:45", "Son las ocho menos cuarto.", ""]
+      ]
+    },
+    "examples": [
+      { "es": "La clase es a las siete y media.", "en": "The class is at half past seven." },
+      { "es": "El banco abre a las ocho y media y cierra a las dos.", "en": "The bank opens at 8:30 and closes at 2." },
+      { "es": "Trabajo de nueve a cinco.", "en": "I work from nine to five." }
+    ],
+    "mistakes": [
+      { "wrong": "Son la una.", "right": "Es la una.", "why": "One is singular." },
+      { "wrong": "Trabajo en lunes.", "right": "Trabajo el lunes.", "why": "Use el (one Monday) or los (every Monday), never en." },
+      { "wrong": "Es a las ocho. (to say what time it is now)", "right": "Son las ocho.", "why": "A las means “at”. Son las means “it is”." }
+    ]
+  },
+  "phrases": {
+    "situation": "Asking about opening hours and transport times.",
+    "items": [
+      { "es": "¿Qué hora es, por favor?", "en": "What time is it, please?" },
+      { "es": "¿A qué hora abre la farmacia?", "en": "What time does the pharmacy open?" },
+      { "es": "¿A qué hora cierra?", "en": "What time does it close?" },
+      { "es": "¿A qué hora es el autobús?", "en": "What time is the bus?" },
+      { "es": "Está cerrado los domingos.", "en": "It's closed on Sundays." }
+    ]
+  },
+  "exam": [
+    {
+      "test": "listening", "task": "Tarea 4", "fixed": true,
+      "instructions": "Va a escuchar cuatro mensajes. Cada mensaje se repite dos veces. Seleccione el enunciado que corresponde a cada mensaje. Hay enunciados que no necesita.",
+      "instructionsEn": "Listen to four messages and match each one with a sentence. There are extra sentences you don't need. Play each message twice.",
+      "note": "The real task has 7 messages plus an example, and 11 sentences. You get 45 seconds to read them first.",
+      "tracks": [
+        { "label": "Mensaje 1", "lines": [{ "who": "F", "text": "Atención, señores clientes. Son las nueve menos cuarto. El supermercado cierra en quince minutos. Muchas gracias." }] },
+        { "label": "Mensaje 2", "lines": [{ "who": "M", "text": "Hola, Sonia, soy Dani. La clase de mañana no es a las seis. Es a las siete y media. ¡Hasta mañana!" }] },
+        { "label": "Mensaje 3", "lines": [{ "who": "F", "text": "Este es el contestador de la doctora Ruiz. La consulta está abierta de lunes a jueves, de diez a dos. Los viernes está cerrada." }] },
+        { "label": "Mensaje 4", "lines": [{ "who": "M", "text": "Buenas tardes. Trabajo en la estación de autobuses. Tenemos aquí su maleta. Estamos en la oficina cuatro. Gracias." }] }
+      ],
+      "items": [
+        { "q": "Mensaje 1", "options": ["Tienen una cosa de esta persona.", "Hay otro horario para la clase.", "Cierra a las nueve.", "No trabaja los viernes.", "El autobús está en la estación.", "Abre los domingos."], "answer": 2, "why": "8:45 + 15 minutes = it closes at 9." },
+        { "q": "Mensaje 2", "options": ["Tienen una cosa de esta persona.", "Hay otro horario para la clase.", "Cierra a las nueve.", "No trabaja los viernes.", "El autobús está en la estación.", "Abre los domingos."], "answer": 1, "why": "The class is at 7:30, not at 6." },
+        { "q": "Mensaje 3", "options": ["Tienen una cosa de esta persona.", "Hay otro horario para la clase.", "Cierra a las nueve.", "No trabaja los viernes.", "El autobús está en la estación.", "Abre los domingos."], "answer": 3, "why": "“Los viernes está cerrada”." },
+        { "q": "Mensaje 4", "options": ["Tienen una cosa de esta persona.", "Hay otro horario para la clase.", "Cierra a las nueve.", "No trabaja los viernes.", "El autobús está en la estación.", "Abre los domingos."], "answer": 0, "why": "They have the person's suitcase. The bus is a trap: he only says where he works." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "1:00 =", "options": ["Es la una.", "Son la una.", "Son las una."], "answer": 0, "why": "One is singular: es la una." },
+    { "q": "4:30 =", "options": ["Son las cuatro y media.", "Son las cuatro y cuarto.", "Son las cinco y media."], "answer": 0, "why": "Media = half." },
+    { "q": "8:45 =", "options": ["Son las nueve menos cuarto.", "Son las ocho menos cuarto.", "Son las nueve y cuarto."], "answer": 0, "why": "A quarter before nine." },
+    { "q": "La clase es ___ siete.", "options": ["a las", "son las", "en las"], "answer": 0, "why": "At seven = a las siete." },
+    { "q": "Hoy es miércoles. Mañana es…", "options": ["jueves", "martes", "viernes"], "answer": 0, "why": "Like Tagalog: Miyerkules, Huwebes." },
+    { "q": "“On Saturdays” =", "options": ["los sábados", "en sábados", "a sábados"], "answer": 0, "why": "Every Saturday = los sábados." },
+    { "q": "“Linggo” (the day) comes from…", "options": ["domingo", "lunes", "sábado"], "answer": 0, "why": "Domingo became Linggo." },
+    { "q": "Trabajo ___ la mañana.", "options": ["por", "en", "a"], "answer": 0, "why": "In the morning = por la mañana." },
+    { "q": "“¿A qué hora cierra?” asks…", "options": ["what time it closes", "what time it opens", "what time it is"], "answer": 0, "why": "Cierra = it closes. Abre = it opens." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}

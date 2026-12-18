@@ -1,0 +1,81 @@
+{
+  "day": 5, "date": "2026-12-22", "theme": "My family", "minutes": 30, "tests": ["writing"],
+  "goal": "Today you talk about your family and write your first short email.",
+  "vocab": [
+    { "es": "la familia", "en": "family", "ex": "Mi familia vive en Filipinas.", "exEn": "My family lives in the Philippines.", "tl": "pamilya" },
+    { "es": "el padre / la madre", "en": "father / mother", "ex": "Mi madre se llama Teresa.", "exEn": "My mother is called Teresa." },
+    { "es": "los padres", "en": "parents", "ex": "Mis padres son de Cebú.", "exEn": "My parents are from Cebu." },
+    { "es": "el hermano / la hermana", "en": "brother / sister", "ex": "Tengo un hermano y dos hermanas.", "exEn": "I have one brother and two sisters." },
+    { "es": "el hijo / la hija", "en": "son / daughter", "ex": "Su hijo tiene tres años.", "exEn": "Their son is three." },
+    { "es": "el marido / la mujer", "en": "husband / wife", "ex": "Mi marido es español.", "exEn": "My husband is Spanish." },
+    { "es": "el abuelo / la abuela", "en": "grandfather / grandmother", "ex": "Mi abuela tiene ochenta años.", "exEn": "My grandmother is eighty." },
+    { "es": "el tío / la tía", "en": "uncle / aunt", "ex": "Mi tía vive en Barcelona.", "exEn": "My aunt lives in Barcelona.", "tl": "tiyo / tiya" },
+    { "es": "el primo / la prima", "en": "cousin", "ex": "Tengo muchos primos.", "exEn": "I have many cousins." },
+    { "es": "la pareja", "en": "partner / couple", "ex": "Vivo con mi pareja.", "exEn": "I live with my partner.", "tl": "pareha (in Tagalog, a pair)" },
+    { "es": "casado / casada", "en": "married", "ex": "Mi hermana está casada.", "exEn": "My sister is married.", "tl": "kasado" },
+    { "es": "soltero / soltera", "en": "single", "ex": "Estoy soltero.", "exEn": "I am single.", "tl": "soltero / soltera" }
+  ],
+  "grammar": {
+    "title": "My, your, his, her: mi, tu, su…",
+    "explain": [
+      "The possessive goes before the noun. Add -s when the thing or person owned is plural: mi hermano, mis hermanos.",
+      "Only nuestro and vuestro also change for masculine and feminine: nuestra casa, nuestros padres.",
+      "Su can mean his, her, their or your (formal). The context tells you which."
+    ],
+    "table": {
+      "head": ["Owner", "One", "More than one"],
+      "rows": [
+        ["yo", "mi", "mis"],
+        ["tú", "tu", "tus"],
+        ["él / ella / usted", "su", "sus"],
+        ["nosotros/as", "nuestro / nuestra", "nuestros / nuestras"],
+        ["vosotros/as", "vuestro / vuestra", "vuestros / vuestras"],
+        ["ellos / ellas / ustedes", "su", "sus"]
+      ]
+    },
+    "examples": [
+      { "es": "Mis hermanos viven en Manila.", "en": "My brothers (and sisters) live in Manila." },
+      { "es": "Nuestra madre es profesora.", "en": "Our mother is a teacher." },
+      { "es": "¿Vuestros hijos hablan español?", "en": "Do your children speak Spanish?" }
+    ],
+    "mistakes": [
+      { "wrong": "mi padres", "right": "mis padres", "why": "Parents are plural, so use mis." },
+      { "wrong": "la mi hermana", "right": "mi hermana", "why": "No el or la before mi, tu, su." },
+      { "wrong": "Su hijos (one mother, two sons)", "right": "Sus hijos", "why": "The -s depends on the sons, not on the mother." }
+    ]
+  },
+  "phrases": {
+    "situation": "Talking about family with colleagues and neighbours.",
+    "items": [
+      { "es": "¿Tienes hermanos?", "en": "Do you have brothers or sisters?" },
+      { "es": "Somos cuatro en mi familia.", "en": "There are four of us in my family." },
+      { "es": "¿Estás casado o soltero?", "en": "Are you married or single? (to a man)" },
+      { "es": "No tengo hijos.", "en": "I don't have children." },
+      { "es": "¡Qué familia tan bonita!", "en": "What a lovely family!" }
+    ]
+  },
+  "exam": [
+    {
+      "test": "writing", "task": "Tarea 1",
+      "instructions": "Lea el correo de su amiga Lucía: «¡Hola! ¿Cómo estás? ¿Cómo es tu familia? ¿Tienes hermanos? Un beso, Lucía». Contéstele. En el correo tiene que:",
+      "instructionsEn": "Your friend Lucía asks about your family. Answer her email. You must:",
+      "note": "The real task asks for 60–70 words and 5 points. Today write 25–35 words.",
+      "bullets": ["saludar (say hello)", "decir cómo se llaman sus padres o hermanos (names)", "decir dónde vive su familia (where they live)", "despedirse (say goodbye)"],
+      "words": [25, 35],
+      "checklist": ["Did you answer every point?", "Is it mis, not mi, for more than one person?", "Did you start with a greeting and end with “Un beso” or “Un abrazo”?", "Did you count your words?"],
+      "model": "Hola, Lucía:\nEstoy muy bien, gracias. Mi familia vive en Manila. Mis padres se llaman Rosa y Juan. Tengo una hermana, Grace. Tiene veinte años y es estudiante.\nUn beso,\nCarla",
+      "modelEn": "Hi Lucía, I'm very well, thanks. My family lives in Manila. My parents are called Rosa and Juan. I have a sister, Grace. She is twenty and she is a student. A kiss, Carla"
+    }
+  ],
+  "quiz": [
+    { "q": "___ padres viven en Cebú. (my)", "options": ["Mis", "Mi", "Su"], "answer": 0, "why": "Padres is plural: mis." },
+    { "q": "“Our house” =", "options": ["nuestra casa", "nuestro casa", "vuestra casa"], "answer": 0, "why": "Casa is feminine: nuestra." },
+    { "q": "The mother of your mother is your…", "options": ["abuela", "tía", "hermana"], "answer": 0, "why": "Abuela = grandmother." },
+    { "q": "The son of your uncle is your…", "options": ["primo", "hermano", "hijo"], "answer": 0, "why": "Primo = cousin." },
+    { "q": "“Los padres” means…", "options": ["the parents", "the fathers-in-law", "the brothers"], "answer": 0, "why": "Father + mother = los padres." },
+    { "q": "Ana tiene dos hijos. ___ hijos son pequeños.", "options": ["Sus", "Su", "Tus"], "answer": 0, "why": "Her + plural = sus." },
+    { "q": "To your friends: “¿___ familia es grande?”", "options": ["Vuestra", "Vuestro", "Nuestra"], "answer": 0, "why": "Your (vosotros) + feminine noun = vuestra." },
+    { "q": "“Mi mujer” means…", "options": ["my wife", "my mother", "my daughter"], "answer": 0, "why": "La mujer is “woman”, and mi mujer is “my wife”." }
+  ],
+  "review": { "daysBack": [1, 3, 7, 14] }
+}
