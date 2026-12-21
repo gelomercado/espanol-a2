@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Español A2</title>
-<meta name="description" content="A daily Spanish lesson for the DELE A2 exam">
+<meta name="description" content="Daily Spanish study for the DELE A2 exam">
 <meta name="theme-color" content="#14171c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -13,17 +13,12 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="main.css">
 </head>
 <body>
-<main id="app" aria-live="off"><p class="loading">Loading today's lesson…</p></main>
+<main id="app" tabindex="-1"><p class="loading">Loading…</p></main>
 <div id="toast" role="status" hidden></div>
-<nav id="bar" aria-label="Lessons">
-  <button id="prev" type="button">‹ Previous</button>
-  <button id="today" type="button">Today</button>
-  <button id="next" type="button">Next ›</button>
-  <button id="list" type="button">All days</button>
-</nav>
-<script src="app.js"></script>
+<nav id="bar" aria-label="Main"></nav>
+<script src="main.js"></script>
 </body>
 </html>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img">
+<rect width="680" height="430" fill="#f3ead9"/><rect y="330" width="680" height="100" fill="#c9a77c"/>
+<!-- map -->
+<g><rect x="30" y="36" width="250" height="138" rx="4" fill="#bfe0ee" stroke="#8a6a44" stroke-width="5"/>
+<g fill="#7fae6b"><path d="M48 62q18-12 44-6l10 12-14 10-4 16-14 6-16-16z"/><path d="M84 104l18 4 6 14-12 30-10-4-6-24z"/><path d="M138 60l22-8 14 8-4 14-24 6z"/><path d="M140 88l26-2 14 16-12 34-14 2-6-24-12-10z"/><path d="M176 54l58-4 26 14-10 18-20 4-8 16-14-14-20 2-12-18z"/><path d="M226 128l24-4 8 14-14 10-18-6z"/></g></g>
+<!-- board -->
+<rect x="330" y="30" width="310" height="160" rx="4" fill="#2f5d4c" stroke="#8a6a44" stroke-width="7"/>
+<text x="400" y="122" font-family="Georgia, serif" font-size="56" fill="#fff">¡Hola!</text>
+<!-- teacher -->
+<g><path d="M566 330v-118q0-30 30-30t30 30v118z" fill="#7a3b69"/><path d="M572 212l-34-62" stroke="#7a3b69" stroke-width="17" stroke-linecap="round"/><circle cx="535" cy="143" r="9" fill="#e8b98f"/><path d="M531 138l-9-10" stroke="#fff" stroke-width="5"/>
+<path d="M568 148q0-38 28-38t28 38v36h-56z" fill="#5a3522"/><circle cx="596" cy="150" r="22" fill="#e8b98f"/><path d="M573 146q8-22 24-20 18 0 22 20-14-10-24-10t-22 10z" fill="#5a3522"/><circle cx="588" cy="152" r="2.4"/><circle cx="604" cy="152" r="2.4"/><path d="M588 161q8 6 16 0" fill="none" stroke="#7a2e22" stroke-width="2.5"/></g>
+<!-- students: faces front, behind table -->
+<g id="s1"><path d="M52 330v-30q0-32 40-32t40 32v30z" fill="#d95d4e"/><path d="M60 234q0-44 32-44t32 44v42H60z" fill="#1f1a1c"/><circle cx="92" cy="236" r="25" fill="#f0c9a4"/><path d="M66 232q4-28 26-28t26 28z" fill="#1f1a1c"/><circle cx="83" cy="239" r="2.6"/><circle cx="101" cy="239" r="2.6"/><path d="M84 248q8 6 16 0" fill="none" stroke="#7a2e22" stroke-width="2.5"/></g>
+<g><path d="M192 330v-30q0-32 40-32t40 32v30z" fill="#3f78b5"/><circle cx="232" cy="236" r="25" fill="#ecc19a"/><path d="M206 232q-2-30 26-31 30 1 26 31-8-14-26-14t-26 14z" fill="#4a2f1d"/><circle cx="223" cy="239" r="2.6"/><circle cx="241" cy="239" r="2.6"/><path d="M219 250q13 14 26 0-6 14-13 14t-13-14z" fill="#4a2f1d"/><path d="M225 248q7 5 14 0" fill="none" stroke="#7a2e22" stroke-width="2.5"/></g>
+<g><path d="M332 330v-30q0-32 40-32t40 32v30z" fill="#e0a32e"/><circle cx="372" cy="236" r="25" fill="#c98f62"/><path d="M346 232q-4-32 26-32t26 32q-6-12-26-12t-26 12z" fill="#17120f"/><circle cx="363" cy="239" r="2.6"/><circle cx="381" cy="239" r="2.6"/><path d="M363 248q9 8 18 0" fill="none" stroke="#6b2418" stroke-width="2.5"/></g>
+<g><path d="M472 330v-30q0-32 40-32t40 32v30z" fill="#3b9a7e"/><path d="M482 236q-4-44 30-44t30 44q8 24-2 36h-56q-10-12-2-36z" fill="#7a4a28"/><circle cx="512" cy="236" r="25" fill="#e9bd94"/><path d="M487 230q6-24 25-24t25 24q-14-10-25-10t-25 10z" fill="#7a4a28"/><circle cx="503" cy="239" r="2.6"/><circle cx="521" cy="239" r="2.6"/><path d="M504 248q8 6 16 0" fill="none" stroke="#7a2e22" stroke-width="2.5"/></g>
+<!-- table -->
+<rect x="20" y="322" width="570" height="26" rx="5" fill="#8a5a34"/><rect x="44" y="348" width="16" height="82" fill="#6f4527"/><rect x="550" y="348" width="16" height="82" fill="#6f4527"/>
+<!-- flags on stands -->
+<g stroke="#444" stroke-width="3"><path d="M66 324v-46M206 324v-46M346 324v-46M486 324v-46"/></g>
+<g stroke="#0003"><rect x="67" y="278" width="48" height="32" fill="#fff"/><rect x="207" y="278" width="48" height="32" fill="#fff"/><rect x="347" y="278" width="48" height="32" fill="#fff"/><rect x="487" y="278" width="48" height="32" fill="#c60b1e"/></g>
+<circle cx="91" cy="294" r="9.6" fill="#bc002d"/>
+<rect x="207" y="278" width="16" height="32" fill="#009246"/><rect x="239" y="278" width="16" height="32" fill="#ce2b37"/>
+<path d="M347 278h48v16h-48z" fill="#0038a8"/><path d="M347 294h48v16h-48z" fill="#ce1126"/><path d="M347 278l28 16-28 16z" fill="#fff"/><circle cx="356" cy="294" r="3.6" fill="#fcd116"/>
+<rect x="487" y="286" width="48" height="16" fill="#ffc400"/><rect x="497" y="289" width="7" height="9" rx="2" fill="#ad1519"/>
+</svg>

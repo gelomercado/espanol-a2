@@ -1,0 +1,1242 @@
+{
+ "day": 1,
+ "topic": "Saludos, presentaciones y números 0–10",
+ "topicEn": "Greetings, introductions and numbers 0–10",
+ "minutes": 165,
+ "goals": [
+  "greet people and say goodbye at the right time of day",
+  "say your name and where you are from, using **ser**",
+  "count from 0 to 10 and understand a phone number",
+  "recognise Reading 1: an email with 5 questions"
+ ],
+ "sections": [
+  {
+   "id": "start",
+   "title": "How the exam works",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "| Test | Time | Tasks | Points |\n|---|---|---|---|\n| Reading | 60 min | 4 tasks, 25 questions | 25 |\n| Listening | 40 min | 4 tasks, 25 questions | 25 |\n| Writing | 45 min | 2 tasks | 25 |\n| Speaking | 12 min + 12 min to prepare | 3 tasks | 25 |\n\nYou need **30 out of 50** in **both** groups:\n\n- Group 1: **Reading + Writing**\n- Group 2: **Listening + Speaking**\n\nA high score in one group cannot rescue the other. Wrong answers in reading and listening **lose no points**, so **never leave a blank**.\n\nWriting and speaking are marked 0 to 3, and **2 = A2 level**. Basic mistakes are fine if people understand you and you complete every point of the task.",
+     "title": "The DELE A2 and how you pass"
+    },
+    {
+     "type": "text",
+     "md": "- Work through the steps in order. You can stop at any time: your answers stay saved on this phone.\n- Tap a speaker button to hear the Spanish. Listening tasks play like the exam: listen **twice**, answer, and only then read the transcript.\n- In exam tasks you see the answers after you finish the whole task, like the real test.\n- When you finish the day, tap **Copy my results** and paste them in your project chat. Your writing gets marked there, and your mistakes come back in later days.",
+     "title": "How each day works"
+    }
+   ]
+  },
+  {
+   "id": "sounds",
+   "title": "Sounds and accents",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Spanish is spelled almost exactly as it sounds. Learn these rules once and you can read anything aloud.",
+     "title": "Spanish sounds (Spain)"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Spelling",
+      "Sound",
+      "Hear it"
+     ],
+     "say": 2,
+     "rows": [
+      [
+       "a, e, i, o, u",
+       "always short and clear, never “ay” or “ow”",
+       "casa, mesa, sí, no, uno"
+      ],
+      [
+       "h",
+       "always silent",
+       "hola"
+      ],
+      [
+       "z, and c before e / i",
+       "“th” as in think",
+       "zumo, cero, gracias, cinco"
+      ],
+      [
+       "c before a / o / u, and qu",
+       "“k”",
+       "casa, cómo, qué"
+      ],
+      [
+       "j, and g before e / i",
+       "a strong “h” from the throat",
+       "jamón, gente"
+      ],
+      [
+       "g before a / o / u, or another consonant",
+       "“g” as in go",
+       "gusto, gracias"
+      ],
+      [
+       "ll and y",
+       "“y” as in yes",
+       "me llamo, yo"
+      ],
+      [
+       "ñ",
+       "“ny” as in canyon",
+       "España, mañana"
+      ],
+      [
+       "r in the middle",
+       "one quick tap",
+       "pero"
+      ],
+      [
+       "rr, and r at the start",
+       "rolled",
+       "perro, Roma"
+      ],
+      [
+       "v",
+       "the same as b",
+       "vale"
+      ]
+     ]
+    },
+    {
+     "type": "grid",
+     "title": "The alphabet: 27 letters",
+     "items": [
+      [
+       "a",
+       "a"
+      ],
+      [
+       "b",
+       "be"
+      ],
+      [
+       "c",
+       "ce"
+      ],
+      [
+       "d",
+       "de"
+      ],
+      [
+       "e",
+       "e"
+      ],
+      [
+       "f",
+       "efe"
+      ],
+      [
+       "g",
+       "ge"
+      ],
+      [
+       "h",
+       "hache"
+      ],
+      [
+       "i",
+       "i"
+      ],
+      [
+       "j",
+       "jota"
+      ],
+      [
+       "k",
+       "ka"
+      ],
+      [
+       "l",
+       "ele"
+      ],
+      [
+       "m",
+       "eme"
+      ],
+      [
+       "n",
+       "ene"
+      ],
+      [
+       "ñ",
+       "eñe"
+      ],
+      [
+       "o",
+       "o"
+      ],
+      [
+       "p",
+       "pe"
+      ],
+      [
+       "q",
+       "cu"
+      ],
+      [
+       "r",
+       "erre"
+      ],
+      [
+       "s",
+       "ese"
+      ],
+      [
+       "t",
+       "te"
+      ],
+      [
+       "u",
+       "u"
+      ],
+      [
+       "v",
+       "uve"
+      ],
+      [
+       "w",
+       "uve doble"
+      ],
+      [
+       "x",
+       "equis"
+      ],
+      [
+       "y",
+       "ye"
+      ],
+      [
+       "z",
+       "zeta"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "Every Spanish word has one stressed syllable. Two rules tell you where it is:\n\n1. Words ending in a **vowel, -n or -s** → stress on the **second-to-last** syllable: **HO**-la, **NOM**-bre, **BUE**-nas.\n2. Words ending in **any other consonant** → stress on the **last** syllable: es-pa-**ÑOL**, Ma-**DRID**, us-**TED**.\n\nA written accent (´) means \"this word breaks the rule, stress here\": a-di**ÓS**, tam-bi**ÉN**, in-gl**ÉS**, **NÚ**-me-ro, te-**LÉ**-fo-no.\n\nAlso remember:\n\n- Question words always carry an accent: ¿**cómo**?, ¿**qué**?, ¿**dónde**?\n- Questions and exclamations open with an upside-down mark: **¿**Qué tal? **¡**Hola!\n- Some short words change meaning with the accent: **tú** (you) / **tu** (your), **él** (he) / **el** (the), **sí** (yes) / **si** (if).\n\nIn the exam, **missing accents count as spelling mistakes**, so get used to writing them from Day 1.",
+     "title": "Stress and written accents"
+    }
+   ]
+  },
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "Check the sounds",
+     "items": [
+      {
+       "q": "In Spain, the z in “zumo” and the c in “cero” sound like English…",
+       "options": [
+        "s",
+        "th",
+        "k"
+       ],
+       "answer": 1,
+       "why": "Z, and c before e or i, sound like “th” in “think”."
+      },
+      {
+       "q": "Which letter is always silent in Spanish?",
+       "options": [
+        "h",
+        "j",
+        "v"
+       ],
+       "answer": 0,
+       "why": "The h is never pronounced: hola = “ola”."
+      },
+      {
+       "q": "How does ñ sound in “España”?",
+       "options": [
+        "“n” as in no",
+        "“ny” as in canyon",
+        "“nk” as in bank"
+       ],
+       "answer": 1,
+       "why": "España = “es-PA-nya”."
+      },
+      {
+       "q": "Which part of “nombre” is stressed?",
+       "options": [
+        "NOM",
+        "bre",
+        "both the same"
+       ],
+       "answer": 0,
+       "why": "It ends in a vowel, so the stress falls on the second-to-last syllable: NOM-bre."
+      },
+      {
+       "q": "Why does “adiós” have a written accent?",
+       "options": [
+        "It is a question word.",
+        "It breaks the rule: the stress is on the last syllable.",
+        "All words ending in -s have one."
+       ],
+       "answer": 1,
+       "why": "Words ending in -s are normally stressed on the second-to-last syllable. The accent shows that the last one is stressed: a-DIÓS."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "items": [
+      {
+       "es": "hola",
+       "en": "hello"
+      },
+      {
+       "es": "buenos días",
+       "en": "good morning",
+       "note": "Until lunch, about 2 p.m. in Spain."
+      },
+      {
+       "es": "buenas tardes",
+       "en": "good afternoon / good evening",
+       "note": "From lunch until dark."
+      },
+      {
+       "es": "buenas noches",
+       "en": "good evening / good night",
+       "note": "After dark. It is a hello and a goodbye."
+      },
+      {
+       "es": "adiós",
+       "en": "goodbye",
+       "tl": "adyos"
+      },
+      {
+       "es": "hasta luego",
+       "en": "see you later / bye",
+       "note": "A normal “bye” in Spain, even if you won't see the person later."
+      },
+      {
+       "es": "¿Qué tal?",
+       "en": "How are you? / How's it going?",
+       "tl": "Kumusta? comes from ¿Cómo está?, another way to say “How are you?”"
+      },
+      {
+       "es": "(muy) bien, gracias",
+       "en": "(very) well, thank you",
+       "say": "muy bien, gracias"
+      },
+      {
+       "es": "¿Cómo te llamas?",
+       "en": "What's your name? (informal)"
+      },
+      {
+       "es": "Me llamo…",
+       "en": "My name is…"
+      },
+      {
+       "es": "encantado / encantada",
+       "en": "nice to meet you (a man says / a woman says)",
+       "note": "It does not mean “enchanted”."
+      },
+      {
+       "es": "mucho gusto",
+       "en": "nice to meet you (anyone)"
+      },
+      {
+       "es": "¿De dónde eres?",
+       "en": "Where are you from? (informal)"
+      },
+      {
+       "es": "Soy de…",
+       "en": "I'm from…"
+      },
+      {
+       "es": "el nombre",
+       "en": "first name"
+      },
+      {
+       "es": "el apellido",
+       "en": "surname",
+       "tl": "apelyido"
+      }
+     ],
+     "title": "Greetings and introductions"
+    },
+    {
+     "type": "grid",
+     "title": "Numbers 0–10",
+     "items": [
+      [
+       "0",
+       "cero"
+      ],
+      [
+       "1",
+       "uno"
+      ],
+      [
+       "2",
+       "dos"
+      ],
+      [
+       "3",
+       "tres"
+      ],
+      [
+       "4",
+       "cuatro"
+      ],
+      [
+       "5",
+       "cinco"
+      ],
+      [
+       "6",
+       "seis"
+      ],
+      [
+       "7",
+       "siete"
+      ],
+      [
+       "8",
+       "ocho"
+      ],
+      [
+       "9",
+       "nueve"
+      ],
+      [
+       "10",
+       "diez"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "Say them the Spain way: **c**ero = “THEH-ro”, **c**inco = “THEEN-ko”, die**z** = “dyeth”.\n\n🇵🇭 Filipinos already count time in Spanish: *alas dos* comes from **a las dos** (at two o'clock)."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: ser and pronouns",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "| Pronoun | ser | English |\n|---|---|---|\n| yo | **soy** | I am |\n| tú | **eres** | you are (informal, one person) |\n| él / ella / usted | **es** | he is / she is / you are (formal, one person) |\n| nosotros / nosotras | **somos** | we are |\n| vosotros / vosotras | **sois** | you are (informal, more than one person, Spain) |\n| ellos / ellas / ustedes | **son** | they are / you are (formal, more than one person) |\n\n**Key points**\n\n- Use **ser** for your **name**, **where you are from** (*ser de* + place) and **who you are** (student, teacher…).\n- Spanish usually **drops the pronoun**, because the verb already shows the person: *Soy {name}.* = I'm {name}.\n- **Usted** (formal \"you\") takes the same verb as *él / ella*: *Usted es…*. Exam instructions and examiners use *usted* with you.\n- **Vosotros** is used all the time in Spain for \"you all\" among friends. In Latin America people say *ustedes* instead.\n- **-as** forms (*nosotras*, *vosotras*, *ellas*) are for groups of only women.\n- Negative: put **no** before the verb: *No soy de Madrid.*"
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "(Yo) soy {name}.",
+       "I'm {name}."
+      ],
+      [
+       "¿Eres de Manila? — Sí, soy de Manila.",
+       "Are you from Manila? Yes, I'm from Manila."
+      ],
+      [
+       "Ella es Lucía. Es de Sevilla.",
+       "She is Lucía. She's from Seville."
+      ],
+      [
+       "Nosotros somos de Valencia.",
+       "We are from Valencia."
+      ],
+      [
+       "¿Vosotros sois de Madrid? — No, somos de Bilbao.",
+       "Are you (all) from Madrid? No, we're from Bilbao."
+      ],
+      [
+       "Usted es el señor García, ¿verdad?",
+       "You are Mr García, right?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "dialogue",
+     "title": "En la clase de español",
+     "lines": [
+      {
+       "who": "F",
+       "text": "¡Buenos días! Soy Carmen, la profesora. ¿Cómo te llamas?",
+       "name": "Carmen"
+      },
+      {
+       "who": "M",
+       "text": "Hola, me llamo Rafael. Soy de Manila.",
+       "name": "Rafael"
+      },
+      {
+       "who": "F",
+       "text": "Encantada, Rafael. ¿Y tú?",
+       "name": "Carmen"
+      },
+      {
+       "who": "F",
+       "text": "Me llamo Sara. Soy de Lisboa, en Portugal.",
+       "name": "Sara"
+      },
+      {
+       "who": "F",
+       "text": "Mucho gusto, Sara. Y vosotros, ¿de dónde sois?",
+       "name": "Carmen"
+      },
+      {
+       "who": "F",
+       "text": "Nosotros somos de Dubái. Él es Omar y yo soy Leila.",
+       "name": "Leila"
+      },
+      {
+       "who": "F",
+       "text": "¡Muy bien! Yo soy de Toledo, en España. Bueno, ¿qué tal, chicos?",
+       "name": "Carmen"
+      },
+      {
+       "who": "M",
+       "text": "¡Muy bien, gracias!",
+       "name": "Todos"
+      }
+     ],
+     "gloss": "*bueno* = well / OK · *chicos* = guys · *todos* = everyone"
+    },
+    {
+     "type": "quiz",
+     "title": "¿Verdadero o falso?",
+     "items": [
+      {
+       "q": "Carmen es la profesora.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 0,
+       "why": "“Soy Carmen, la profesora.”"
+      },
+      {
+       "q": "Rafael es de Lisboa.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 1,
+       "why": "Rafael says “Soy de Manila”. Sara is the one from Lisboa."
+      },
+      {
+       "q": "Sara es de Portugal.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 0,
+       "why": "“Soy de Lisboa, en Portugal.”"
+      },
+      {
+       "q": "Omar y Leila son de Dubái.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 0,
+       "why": "“Nosotros somos de Dubái. Él es Omar y yo soy Leila.”"
+      },
+      {
+       "q": "Carmen es de Madrid.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 1,
+       "why": "“Yo soy de Toledo, en España.”"
+      },
+      {
+       "q": "Carmen dice (says) “encantada” a Rafael.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 0,
+       "why": "“Encantada, Rafael.” Carmen is a woman, so she says encantada."
+      }
+     ],
+     "skill": "reading"
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Hola, buenos días.",
+       "tip": "the h is silent"
+      },
+      {
+       "es": "Me llamo {name}.",
+       "tip": "ll = “y”"
+      },
+      {
+       "es": "Soy de Filipinas y vivo en {city}.",
+       "tip": "vivo en = I live in"
+      },
+      {
+       "es": "Encantado. Encantada.",
+       "tip": "a man says encantado, a woman says encantada"
+      },
+      {
+       "es": "¿De dónde eres?",
+       "tip": "stress: DÓN-de, E-res"
+      },
+      {
+       "es": "Cero, cinco, diez.",
+       "tip": "“th” sound: THEH-ro, THEEN-ko, dyeth"
+      },
+      {
+       "es": "Gracias, hasta luego.",
+       "tip": "GRA-thyas"
+      },
+      {
+       "es": "Somos de España.",
+       "tip": "ñ = “ny”"
+      }
+     ]
+    },
+    {
+     "type": "listen",
+     "title": "En el gimnasio (At the gym)",
+     "instructionsEn": "Listen twice, then choose. The transcript opens after you check your answers.",
+     "tracks": [
+      {
+       "label": "En el gimnasio",
+       "lines": [
+        {
+         "who": "F",
+         "text": "Buenas tardes."
+        },
+        {
+         "who": "M",
+         "text": "Buenas tardes."
+        },
+        {
+         "who": "F",
+         "text": "¿Cómo te llamas?"
+        },
+        {
+         "who": "M",
+         "text": "Me llamo Daniel."
+        },
+        {
+         "who": "F",
+         "text": "¿Y tu apellido?"
+        },
+        {
+         "who": "M",
+         "text": "Ruiz. Erre, u, i, zeta."
+        },
+        {
+         "who": "F",
+         "text": "¿De dónde eres, Daniel?"
+        },
+        {
+         "who": "M",
+         "text": "Soy de Granada, pero vivo aquí, en Madrid."
+        },
+        {
+         "who": "F",
+         "text": "Muy bien. ¿Tu número de teléfono?"
+        },
+        {
+         "who": "M",
+         "text": "Seis, uno, dos, ocho, cuatro, siete, cero, nueve, tres."
+        },
+        {
+         "who": "F",
+         "text": "Seis, uno, dos, ocho, cuatro, siete, cero, nueve, tres. Gracias, Daniel. ¡Hasta luego!"
+        },
+        {
+         "who": "M",
+         "text": "¡Adiós!"
+        }
+       ],
+       "gloss": "*tu* = your · *aquí* = here"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Cuál es el apellido de Daniel? (What is Daniel's surname?)",
+       "options": [
+        "Ruis",
+        "Ruiz",
+        "Ruíz"
+       ],
+       "answer": 1,
+       "why": "He spells it: erre, u, i, zeta. “Ruis” ends in s, and the surname Ruiz has no written accent."
+      },
+      {
+       "q": "Daniel es de…",
+       "options": [
+        "Madrid",
+        "Granada",
+        "Sevilla"
+       ],
+       "answer": 1,
+       "why": "“Soy de Granada.” Madrid is the trap: he lives there (vivo en), but he is from Granada (soy de)."
+      },
+      {
+       "q": "Su número de teléfono es…",
+       "options": [
+        "612 847 093",
+        "612 847 039",
+        "621 847 093"
+       ],
+       "answer": 0,
+       "why": "The other two swap digits, a classic number trap. In the exam, write the digits down as you hear them."
+      },
+      {
+       "q": "¿Cuándo es la conversación? (When is it?)",
+       "options": [
+        "por la mañana (morning)",
+        "por la tarde (afternoon)",
+        "por la noche (night)"
+       ],
+       "answer": 1,
+       "why": "They both say “Buenas tardes”."
+      },
+      {
+       "q": "Al final (at the end), la recepcionista dice…",
+       "options": [
+        "“Hasta mañana.”",
+        "“Hasta luego.”",
+        "“Buenas noches.”"
+       ],
+       "answer": 1,
+       "why": "Daniel says “¡Adiós!”, but the question asks about the receptionist."
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Meet a new classmate",
+     "instructionsEn": "Imagine you meet a new classmate. Hear each question and answer aloud in a full sentence.",
+     "examiner": [
+      [
+       "¡Hola! ¿Qué tal?",
+       "Hi! How are you?"
+      ],
+      [
+       "¿Cómo te llamas?",
+       "What's your name?"
+      ],
+      [
+       "¿De dónde eres?",
+       "Where are you from?"
+      ],
+      [
+       "¿Eres estudiante?",
+       "Are you a student?"
+      ]
+     ],
+     "bank": [
+      [
+       "Muy bien, gracias, ¿y tú?",
+       "Very well, thanks, and you?"
+      ],
+      [
+       "Me llamo…",
+       "My name is…"
+      ],
+      [
+       "Soy de…",
+       "I'm from…"
+      ],
+      [
+       "Vivo en {city}.",
+       "I live in {city}."
+      ],
+      [
+       "Sí, soy estudiante de español.",
+       "Yes, I'm a Spanish student."
+      ],
+      [
+       "¡Encantado! / ¡Encantada!",
+       "Nice to meet you!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "Hello to your class group",
+     "instructionsEn": "Write 4–5 sentences to your new Spanish class WhatsApp group.",
+     "words": [
+      25,
+      40
+     ],
+     "points": [
+      "greet everyone",
+      "say your name and surname",
+      "say where you are from and where you live",
+      "say you are a Spanish student",
+      "say goodbye"
+     ],
+     "template": "¡Hola a todos! ¿Qué tal? Me llamo ____ y mi apellido es ____. Soy de ____, pero vivo en ____. Soy estudiante de español. ¡Hasta luego!",
+     "bank": [
+      [
+       "¡Hola a todos!",
+       "Hi everyone!"
+      ],
+      [
+       "Mi apellido es…",
+       "My surname is…"
+      ],
+      [
+       "pero",
+       "but"
+      ],
+      [
+       "vivo en…",
+       "I live in…"
+      ],
+      [
+       "y",
+       "and"
+      ],
+      [
+       "Un abrazo",
+       "a hug (friendly sign-off)"
+      ]
+     ],
+     "models": [
+      {
+       "level": 2,
+       "text": "¡Hola a todos! ¿Qué tal? Me llamo {name}. Mi apellido es Santos. Soy de Filipinas y vivo en {city}. Soy estudiante de español. ¡Hasta luego!",
+       "note": "Every point covered, simple sentences."
+      },
+      {
+       "level": 3,
+       "text": "¡Hola a todos! ¿Qué tal? Me llamo {name} y mi apellido es Santos. Soy de Filipinas, pero vivo en {city}. Soy estudiante de español. ¡Encantado de estar aquí! ¡Hasta luego! Un abrazo, {name}",
+       "note": "Sentences joined with *y* and *pero*, a friendly opening and sign-off. *Encantado de estar aquí* = happy to be here (a woman writes *Encantada*). *Santos* is only an example surname."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "items": [
+      {
+       "es": "Lea",
+       "en": "Read"
+      },
+      {
+       "es": "Elija la opción correcta",
+       "en": "Choose the correct option"
+      },
+      {
+       "es": "Marque",
+       "en": "Mark (on the answer sheet)"
+      },
+      {
+       "es": "Prepare",
+       "en": "Prepare"
+      },
+      {
+       "es": "Hable de…",
+       "en": "Talk about…"
+      }
+     ],
+     "title": "Exam instruction words",
+     "compact": true
+    },
+    {
+     "type": "quiz",
+     "exam": "R1",
+     "skill": "reading",
+     "title": "Reading · Tarea 1",
+     "instructions": "Usted va a leer un correo electrónico. Lea el texto y conteste a las preguntas. Elija la opción correcta (a, b o c).",
+     "instructionsEn": "You are going to read an email. Read the text and answer the questions. Choose the correct option.",
+     "note": "Short version. The real email has 250–300 words, with 5 questions.",
+     "texts": [
+      {
+       "title": "Asunto: ¡Hola desde Madrid!",
+       "text": "¡Hola, {name}!\n\n¿Qué tal? Me llamo Lucía Romero y soy tu compañera de intercambio. Soy de Sevilla, pero vivo en Madrid. Mi amigo Javier es de Valencia. Nosotros somos estudiantes de inglés.\n\nEn el intercambio, yo soy tu profesora de español y tú eres mi profe de inglés. ¡Perfecto!\n\nMi número de teléfono es el seis, cero, cinco, dos, dos, ocho, uno, nueve, siete.\n\n¡Hasta luego!\n\nUn abrazo,\nLucía",
+       "gloss": "*asunto* = subject · *compañera de intercambio* = language-exchange partner · *profe* = teacher (informal)"
+      }
+     ],
+     "items": [
+      {
+       "q": "Lucía es…",
+       "options": [
+        "de Madrid.",
+        "de Sevilla.",
+        "de Valencia."
+       ],
+       "answer": 1,
+       "why": "“Soy de Sevilla.” Madrid is where she lives, and Valencia is where Javier is from."
+      },
+      {
+       "q": "Lucía vive en…",
+       "options": [
+        "Sevilla.",
+        "Valencia.",
+        "Madrid."
+       ],
+       "answer": 2,
+       "why": "“Vivo en Madrid.” Sevilla is where she is from."
+      },
+      {
+       "q": "Javier es…",
+       "options": [
+        "de Sevilla.",
+        "de Valencia.",
+        "profesor de inglés."
+       ],
+       "answer": 1,
+       "why": "“Mi amigo Javier es de Valencia.” He is a student of English, not a teacher."
+      },
+      {
+       "q": "El número de teléfono de Lucía es el…",
+       "options": [
+        "605 228 197.",
+        "605 282 197.",
+        "650 228 197."
+       ],
+       "answer": 0,
+       "why": "Seis, cero, cinco / dos, dos, ocho / uno, nueve, siete. The others swap digits."
+      },
+      {
+       "q": "¿Quién es profesora de español? (Who is a Spanish teacher?)",
+       "options": [
+        "Lucía.",
+        "{name}.",
+        "Javier."
+       ],
+       "answer": 0,
+       "why": "“Yo soy tu profesora de español.” {name} teaches English, and Javier is a student."
+      }
+     ],
+     "lesson": "The wrong options in Reading 1 often use real names and places from the text, but connected to the wrong person or verb. Always check **who** and **which verb** (*es de* or *vive en*)."
+    },
+    {
+     "type": "speak",
+     "exam": "S1",
+     "title": "Speaking · Tarea 1",
+     "instructions": "Prepare una presentación de 45 segundos sobre usted. Hable de su nombre, de dónde es y dónde vive. Salude al principio y despídase al final.",
+     "instructionsEn": "Prepare a 45-second talk about yourself. Say your name, where you are from and where you live. Greet at the start and say goodbye at the end.",
+     "note": "Short version. In the real exam you talk for 2–3 minutes.",
+     "prep": 180,
+     "talk": 45,
+     "points": [
+      "saludo (greeting)",
+      "nombre y apellido",
+      "de dónde es",
+      "dónde vive",
+      "despedida (goodbye)"
+     ],
+     "examiner": [
+      [
+       "¿Cómo se llama usted?",
+       "What's your name? (formal)"
+      ],
+      [
+       "¿De dónde es usted?",
+       "Where are you from?"
+      ],
+      [
+       "¿Dónde vive?",
+       "Where do you live?"
+      ],
+      [
+       "¿Es usted estudiante?",
+       "Are you a student?"
+      ]
+     ],
+     "cards": [
+      "Saludo: ¡Hola! Buenos días.",
+      "Nombre: Me llamo… / Mi apellido es…",
+      "Origen: Soy de…",
+      "Vivo en {city}. Soy estudiante de español.",
+      "Despedida: ¡Encantado/a! Gracias. ¡Adiós!"
+     ],
+     "model": "¡Hola! Buenos días. Me llamo {name} y mi apellido es Santos. Soy de Filipinas, pero vivo en {city}. Soy estudiante de español. Mi número favorito es el siete. ¡Encantado! Muchas gracias. ¡Adiós!",
+     "gloss": "*muchas gracias* = thank you very much · *favorito* = favourite · A woman says *¡Encantada!* Change the details to yours."
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "tip",
+     "md": "**Never leave a blank.** In reading and listening, a wrong answer costs nothing. If you don't know, rule out the options that are clearly wrong and guess."
+    },
+    {
+     "type": "quiz",
+     "title": "A. Complete with the correct form of ser",
+     "items": [
+      {
+       "q": "Yo ____ de Filipinas.",
+       "accept": [
+        "soy"
+       ],
+       "why": "yo soy"
+      },
+      {
+       "q": "¿Tú ____ Lucía?",
+       "accept": [
+        "eres"
+       ],
+       "why": "tú eres"
+      },
+      {
+       "q": "Ella ____ de Sevilla.",
+       "accept": [
+        "es"
+       ],
+       "why": "ella es"
+      },
+      {
+       "q": "Nosotros ____ de Manila.",
+       "accept": [
+        "somos"
+       ],
+       "why": "nosotros somos"
+      },
+      {
+       "q": "Vosotras ____ de Madrid, ¿verdad?",
+       "accept": [
+        "sois"
+       ],
+       "why": "vosotras sois"
+      },
+      {
+       "q": "Ellos ____ Omar y Leila.",
+       "accept": [
+        "son"
+       ],
+       "why": "ellos son"
+      },
+      {
+       "q": "Usted ____ el señor García.",
+       "accept": [
+        "es"
+       ],
+       "why": "Usted takes the same verb as él and ella."
+      },
+      {
+       "q": "Ustedes ____ de Dubái.",
+       "accept": [
+        "son"
+       ],
+       "why": "Ustedes takes the same verb as ellos and ellas."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Write the missing pronoun",
+     "items": [
+      {
+       "q": "____ eres de Toledo.",
+       "accept": [
+        "tú"
+       ],
+       "why": "Eres goes with tú."
+      },
+      {
+       "q": "____ somos estudiantes.",
+       "accept": [
+        "nosotros",
+        "nosotras"
+       ],
+       "why": "Somos goes with nosotros or nosotras."
+      },
+      {
+       "q": "____ sois de Valencia.",
+       "accept": [
+        "vosotros",
+        "vosotras"
+       ],
+       "why": "Sois goes with vosotros or vosotras."
+      },
+      {
+       "q": "____ soy {name}.",
+       "accept": [
+        "yo"
+       ],
+       "why": "Soy goes with yo."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. What do you say?",
+     "items": [
+      {
+       "q": "It's 9 a.m. You arrive at work.",
+       "accept": [
+        "buenos días",
+        "hola, buenos días"
+       ],
+       "why": "Buenos días, until lunch.",
+       "loose": true
+      },
+      {
+       "q": "It's 4 p.m. You walk into a shop in Madrid.",
+       "accept": [
+        "buenas tardes",
+        "hola, buenas tardes"
+       ],
+       "why": "Buenas tardes, from lunch until dark.",
+       "loose": true
+      },
+      {
+       "q": "It's 10 p.m. You arrive at a friend's dinner.",
+       "accept": [
+        "buenas noches",
+        "hola, buenas noches"
+       ],
+       "why": "Buenas noches is also a greeting.",
+       "loose": true
+      },
+      {
+       "q": "Someone says “Me llamo Ana.” You answer:",
+       "accept": [
+        "encantado",
+        "encantada",
+        "mucho gusto",
+        "encantado, ana",
+        "encantada, ana",
+        "mucho gusto, ana"
+       ],
+       "why": "Encantado (man), encantada (woman) or mucho gusto (anyone).",
+       "loose": true
+      },
+      {
+       "q": "A friend asks “¿Qué tal?” You answer:",
+       "accept": [
+        "bien, gracias",
+        "muy bien, gracias",
+        "bien, gracias, ¿y tú?",
+        "muy bien, gracias, ¿y tú?",
+        "bien",
+        "muy bien",
+        "bien, ¿y tú?",
+        "muy bien, ¿y tú?"
+       ],
+       "why": "(Muy) bien, gracias. ¿Y tú?",
+       "loose": true
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "D. Write the number in Spanish words",
+     "items": [
+      {
+       "q": "7",
+       "accept": [
+        "siete"
+       ],
+       "why": "7 = siete"
+      },
+      {
+       "q": "0",
+       "accept": [
+        "cero"
+       ],
+       "why": "0 = cero"
+      },
+      {
+       "q": "4",
+       "accept": [
+        "cuatro"
+       ],
+       "why": "4 = cuatro"
+      },
+      {
+       "q": "9",
+       "accept": [
+        "nueve"
+       ],
+       "why": "9 = nueve"
+      },
+      {
+       "q": "Tres más cinco son ____.",
+       "accept": [
+        "ocho"
+       ],
+       "why": "3 + 5 = 8. Más = plus, son = equals."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "E. Add the missing accents and opening marks",
+     "items": [
+      {
+       "q": "adios",
+       "accept": [
+        "adiós"
+       ],
+       "why": "The accent shows that the last syllable is stressed.",
+       "strict": true
+      },
+      {
+       "q": "De donde eres?",
+       "accept": [
+        "¿De dónde eres?"
+       ],
+       "why": "Question words carry an accent, and questions open with ¿.",
+       "strict": true
+      },
+      {
+       "q": "tambien",
+       "accept": [
+        "también"
+       ],
+       "why": "tam-BIÉN: the last syllable is stressed.",
+       "strict": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

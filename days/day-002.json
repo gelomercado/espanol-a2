@@ -1,0 +1,950 @@
+{
+ "day": 2,
+ "topic": "El alfabeto, datos personales y números 11–30",
+ "topicEn": "Spelling, personal details and numbers 11–30",
+ "minutes": 105,
+ "goals": [
+  "spell your name and email aloud, and understand someone spelling theirs",
+  "ask and answer questions about personal details",
+  "understand numbers 11–30 in phone numbers, ages and addresses"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From Día 1",
+     "items": [
+      {
+       "q": "Nosotros ____ de Manila.",
+       "accept": [
+        "somos"
+       ],
+       "why": "nosotros somos"
+      },
+      {
+       "q": "Vosotros ____ de Madrid.",
+       "accept": [
+        "sois"
+       ],
+       "why": "vosotros sois"
+      },
+      {
+       "q": "It's 10 a.m. You meet your teacher. What do you say?",
+       "accept": [
+        "buenos días",
+        "hola, buenos días"
+       ],
+       "why": "Buenos días, until lunch."
+      },
+      {
+       "q": "Write the number 8 in Spanish.",
+       "accept": [
+        "ocho"
+       ],
+       "why": "8 = ocho"
+      },
+      {
+       "q": "“Soy de Sevilla, pero vivo en Madrid.” Where is this person from?",
+       "options": [
+        "Sevilla",
+        "Madrid",
+        "Valencia"
+       ],
+       "answer": 0,
+       "why": "Soy de = I'm from. Vivo en = I live in. This trap keeps coming back in the exam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "words",
+     "items": [
+      {
+       "es": "la edad",
+       "en": "age",
+       "tl": "edad"
+      },
+      {
+       "es": "¿Cuántos años tienes?",
+       "en": "How old are you?",
+       "note": "Answer: Tengo… años. (literally “I have… years”)"
+      },
+      {
+       "es": "la dirección",
+       "en": "address",
+       "tl": "direksiyon",
+       "note": "It can also mean “direction”."
+      },
+      {
+       "es": "la calle",
+       "en": "street",
+       "tl": "kalye"
+      },
+      {
+       "es": "el código postal",
+       "en": "postcode"
+      },
+      {
+       "es": "el número de teléfono móvil",
+       "en": "mobile phone number"
+      },
+      {
+       "es": "el correo electrónico",
+       "en": "email (address)"
+      },
+      {
+       "es": "la arroba",
+       "en": "@"
+      },
+      {
+       "es": "el punto",
+       "en": "dot (.)"
+      },
+      {
+       "es": "la fecha de nacimiento",
+       "en": "date of birth",
+       "tl": "petsa comes from fecha (date)"
+      },
+      {
+       "es": "la nacionalidad",
+       "en": "nationality"
+      },
+      {
+       "es": "soltero / soltera",
+       "en": "single",
+       "tl": "soltero / soltera"
+      },
+      {
+       "es": "casado / casada",
+       "en": "married",
+       "tl": "kasado"
+      },
+      {
+       "es": "el pasaporte",
+       "en": "passport",
+       "tl": "pasaporte"
+      },
+      {
+       "es": "el DNI",
+       "en": "Spanish ID card",
+       "say": "el de ene i"
+      },
+      {
+       "es": "el NIE",
+       "en": "foreigner's ID number in Spain",
+       "say": "el nie"
+      },
+      {
+       "es": "la firma",
+       "en": "signature",
+       "tl": "pirma",
+       "note": "Not “company”: a company is una empresa."
+      },
+      {
+       "es": "¿Cómo se escribe?",
+       "en": "How do you spell it?"
+      },
+      {
+       "es": "¿Puedes repetir, por favor?",
+       "en": "Can you repeat, please?"
+      }
+     ],
+     "title": "Los datos personales"
+    },
+    {
+     "type": "text",
+     "md": "Spanish people have **two surnames** (*apellidos*): the first is usually the father's, the second the mother's. *Marta López García* has the surnames López García, so forms say **Apellidos** in the plural.\n\nSpaniards say phone numbers in groups and pairs: 644 12 20 30 = *seis, cuatro, cuatro, doce, veinte, treinta*.",
+     "title": "Good to know in Spain"
+    },
+    {
+     "type": "words",
+     "items": [
+      {
+       "es": "con tilde",
+       "en": "with an accent",
+       "note": "José = jota, o, ese, e con tilde"
+      },
+      {
+       "es": "en mayúscula",
+       "en": "in capitals"
+      },
+      {
+       "es": "en minúscula",
+       "en": "in small letters"
+      },
+      {
+       "es": "todo junto",
+       "en": "all together, no spaces"
+      },
+      {
+       "es": "el guion",
+       "en": "hyphen (-)"
+      },
+      {
+       "es": "el guion bajo",
+       "en": "underscore (_)"
+      }
+     ],
+     "title": "Spelling aloud"
+    },
+    {
+     "type": "text",
+     "md": "*Hugo* → **hache, u, ge, o** · *Begoña* → **be, e, ge, o, eñe, a**"
+    },
+    {
+     "type": "grid",
+     "title": "Numbers 11–30",
+     "items": [
+      [
+       "11",
+       "once"
+      ],
+      [
+       "12",
+       "doce"
+      ],
+      [
+       "13",
+       "trece"
+      ],
+      [
+       "14",
+       "catorce"
+      ],
+      [
+       "15",
+       "quince"
+      ],
+      [
+       "16",
+       "dieciséis"
+      ],
+      [
+       "17",
+       "diecisiete"
+      ],
+      [
+       "18",
+       "dieciocho"
+      ],
+      [
+       "19",
+       "diecinueve"
+      ],
+      [
+       "20",
+       "veinte"
+      ],
+      [
+       "21",
+       "veintiuno"
+      ],
+      [
+       "22",
+       "veintidós"
+      ],
+      [
+       "23",
+       "veintitrés"
+      ],
+      [
+       "24",
+       "veinticuatro"
+      ],
+      [
+       "25",
+       "veinticinco"
+      ],
+      [
+       "26",
+       "veintiséis"
+      ],
+      [
+       "27",
+       "veintisiete"
+      ],
+      [
+       "28",
+       "veintiocho"
+      ],
+      [
+       "29",
+       "veintinueve"
+      ],
+      [
+       "30",
+       "treinta"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "- 16–19 and 21–29 are **one word**. Watch the accents on **dieciséis, veintidós, veintitrés, veintiséis**.\n- on**c**e, do**c**e, tre**c**e, cator**c**e and quin**c**e all have the “th” sound: “ON-theh”, “DOH-theh”.\n- 🇵🇭 *onse, dose, trese, katorse, kinse, beinte, trenta* are these numbers."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: question words",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "| Spanish | English | Example |\n|---|---|---|\n| ¿Qué? | What? | ¿Qué es el NIE? |\n| ¿Cuál? / ¿Cuáles? | Which? / What? (choosing from data) | ¿Cuál es tu dirección? |\n| ¿Quién? / ¿Quiénes? | Who? | ¿Quién es? |\n| ¿Cómo? | How? | ¿Cómo se escribe? |\n| ¿Dónde? | Where? | ¿Dónde vives? |\n| ¿De dónde? | Where… from? | ¿De dónde eres? |\n| ¿Cuándo? | When? | ¿Cuándo es el examen? |\n| ¿Cuánto / Cuánta / Cuántos / Cuántas? | How much? / How many? | ¿Cuántos años tienes? |\n| ¿Por qué? — Porque… | Why? — Because… | ¿Por qué estudias español? — Porque… |\n\n**Key points**\n\n- Question words **always carry an accent** and the question opens with **¿**.\n- With **ser** + personal data, use **¿Cuál es…?**, not *¿Qué es…?*: ¿**Cuál** es tu número de teléfono? (*¿Qué es tu número?* is a typical English-speaker mistake.)\n- **¿Cuántos?** agrees with the noun: ¿Cuánt**os** años? (años is masculine plural).\n- **¿Por qué?** (two words, accent) asks \"why\". **Porque** (one word, no accent) answers \"because\".\n- *tu* (no accent) = your, informal. *su* = your, formal (or his/her). Exam forms and officials use **su**: ¿Cuál es **su** nombre?"
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "¿Cómo te llamas? — Me llamo {name}.",
+       "What's your name? My name is {name}."
+      ],
+      [
+       "¿Cuál es tu apellido? — Mi apellido es Santos.",
+       "What's your surname? My surname is Santos."
+      ],
+      [
+       "¿Dónde vives? — Vivo en {city}.",
+       "Where do you live? I live in {city}."
+      ],
+      [
+       "¿Cuál es tu número de móvil? — Es el 644 12 20 30.",
+       "What's your mobile number? It's 644 12 20 30."
+      ],
+      [
+       "¿Cuántos años tienes? — Tengo veintiocho años.",
+       "How old are you? I'm 28."
+      ],
+      [
+       "¿Cómo se escribe «Hugo»? — Hache, u, ge, o.",
+       "How do you spell “Hugo”? H, U, G, O."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "Ficha de inscripción (registration form)",
+     "items": [
+      {
+       "q": "¿Cuál es el nombre de la chica (girl)?",
+       "accept": [
+        "Marta",
+        "es marta",
+        "se llama marta",
+        "el nombre es marta"
+       ],
+       "why": "Nombre: Marta.",
+       "loose": true
+      },
+      {
+       "q": "¿Cuáles son sus apellidos?",
+       "accept": [
+        "López García",
+        "son lópez garcía",
+        "sus apellidos son lópez garcía"
+       ],
+       "why": "Apellidos: López García.",
+       "loose": true
+      },
+      {
+       "q": "¿Cuántos años tiene?",
+       "accept": [
+        "27",
+        "27 años",
+        "veintisiete",
+        "veintisiete años",
+        "tiene 27 años",
+        "tiene veintisiete años"
+       ],
+       "why": "Edad: 27. Tiene veintisiete años.",
+       "loose": true
+      },
+      {
+       "q": "¿En qué calle vive? (On which street does she live?)",
+       "accept": [
+        "En la calle Mayor",
+        "calle mayor",
+        "la calle mayor",
+        "vive en la calle mayor",
+        "mayor",
+        "en calle mayor"
+       ],
+       "why": "En la calle Mayor.",
+       "loose": true
+      },
+      {
+       "q": "¿Es soltera o casada?",
+       "options": [
+        "Es soltera.",
+        "Es casada."
+       ],
+       "answer": 0,
+       "why": "Estado civil: soltera."
+      },
+      {
+       "q": "¿Qué idioma (language) estudia?",
+       "accept": [
+        "inglés",
+        "estudia inglés",
+        "el inglés"
+       ],
+       "why": "Curso: inglés.",
+       "loose": true
+      }
+     ],
+     "skill": "reading",
+     "texts": [
+      {
+       "title": "ESCUELA DE IDIOMAS «SOL»",
+       "text": "Nombre: Marta\nApellidos: López García\nNacionalidad: española\nFecha de nacimiento: 14/03/1999\nEdad: 27\nEstado civil: soltera\nDirección: calle Mayor, 21, 2.º B\nCódigo postal y ciudad: 28013 Madrid\nTeléfono móvil: 622 15 30 18\nCorreo electrónico: marta.lopez@correo.es\nDocumento: DNI\nCurso: inglés\nFirma: Marta López",
+       "gloss": "*escuela de idiomas* = language school · *estado civil* = marital status · *2.º B* = 2nd floor, door B · *curso* = course"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Once, doce, trece, catorce, quince.",
+       "tip": "“th” in all five"
+      },
+      {
+       "es": "Dieciséis, diecisiete, dieciocho, diecinueve, veinte."
+      },
+      {
+       "es": "Veintidós, veintitrés, veintiséis, treinta."
+      },
+      {
+       "es": "¿Cómo se escribe tu apellido?"
+      },
+      {
+       "es": "Ese, a, ene, te, o, ese.",
+       "tip": "Santos"
+      },
+      {
+       "es": "Mi correo es ana, punto, santos, arroba, correo, punto, com.",
+       "tip": "ana.santos@correo.com"
+      },
+      {
+       "es": "¿Puedes repetir, por favor?"
+      },
+      {
+       "es": "¿Cuál es su número de teléfono?"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "At the language school reception",
+     "instructionsEn": "The receptionist is talking to you. Hear each question and answer aloud with your real details.",
+     "examiner": [
+      [
+       "Buenas tardes. ¿Cómo se llama usted?",
+       "Good afternoon. What's your name?"
+      ],
+      [
+       "¿Cómo se escribe su apellido?",
+       "How do you spell your surname?"
+      ],
+      [
+       "¿De dónde es?",
+       "Where are you from?"
+      ],
+      [
+       "¿Cuántos años tiene?",
+       "How old are you?"
+      ],
+      [
+       "¿Cuál es su número de teléfono?",
+       "What is your phone number?"
+      ],
+      [
+       "¿Y su correo electrónico?",
+       "And your email?"
+      ]
+     ],
+     "bank": [
+      [
+       "Me llamo…",
+       "My name is…"
+      ],
+      [
+       "Se escribe…",
+       "It's spelled…"
+      ],
+      [
+       "Tengo… años.",
+       "I'm… years old."
+      ],
+      [
+       "Es el…",
+       "It's… (a number)"
+      ],
+      [
+       "Mi correo es… arroba… punto…",
+       "My email is… at… dot…"
+      ],
+      [
+       "¿Puede repetir, por favor?",
+       "Can you repeat, please? (formal)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "Your registration form",
+     "instructionsEn": "Write 2–3 sentences about yourself, using the details you would put on a form.",
+     "points": [
+      "name",
+      "age",
+      "where you are from",
+      "where you live",
+      "email"
+     ],
+     "template": "Me llamo ____ y tengo ____ años. Soy de ____ y vivo en ____. Mi correo electrónico es ____.",
+     "models": [
+      {
+       "level": 0,
+       "text": "Me llamo {name} y tengo treinta años. Soy de Filipinas y vivo en {city}. Mi correo electrónico es ana.santos@correo.com.",
+       "note": "An example. Use your own details, but remember *tengo* for age."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "items": [
+      {
+       "es": "Escuche",
+       "en": "Listen"
+      },
+      {
+       "es": "Seleccione la imagen correcta",
+       "en": "Select the correct picture"
+      },
+      {
+       "es": "dos veces",
+       "en": "twice"
+      },
+      {
+       "es": "Escriba un correo",
+       "en": "Write an email"
+      },
+      {
+       "es": "En él debe…",
+       "en": "In it you must…"
+      },
+      {
+       "es": "palabras",
+       "en": "words"
+      }
+     ],
+     "title": "Exam instruction words",
+     "compact": true
+    },
+    {
+     "type": "tip",
+     "md": "**Listening 1: study the pictures before the audio starts.** Find what is different between them: a number, a letter, an object. That difference is what you listen for."
+    },
+    {
+     "type": "listen",
+     "exam": "L1",
+     "title": "Listening · Tarea 1",
+     "instructions": "Usted va a escuchar cinco diálogos. Escuchará cada diálogo dos veces. Seleccione la imagen correcta (a, b o c).",
+     "instructionsEn": "You will hear five dialogues, each one twice. Select the correct picture.",
+     "note": "Short version. The real task has 6 conversations of 50–80 words.",
+     "tracks": [
+      {
+       "label": "Diálogo 1",
+       "lines": [
+        {
+         "who": "M",
+         "text": "Hola, ¿cómo te llamas?"
+        },
+        {
+         "who": "F",
+         "text": "Me llamo Begoña."
+        },
+        {
+         "who": "M",
+         "text": "¿Cómo se escribe?"
+        },
+        {
+         "who": "F",
+         "text": "Be, e, ge, o, eñe, a."
+        }
+       ]
+      },
+      {
+       "label": "Diálogo 2",
+       "lines": [
+        {
+         "who": "F",
+         "text": "¿Cuántos años tienes, Pablo?"
+        },
+        {
+         "who": "M",
+         "text": "Tengo quince años. ¿Y tú?"
+        },
+        {
+         "who": "F",
+         "text": "Yo tengo trece."
+        }
+       ]
+      },
+      {
+       "label": "Diálogo 3",
+       "lines": [
+        {
+         "who": "F",
+         "text": "¿Cuál es tu número de móvil?"
+        },
+        {
+         "who": "M",
+         "text": "Es el seis, cuatro, cuatro, doce, veinte, treinta."
+        },
+        {
+         "who": "F",
+         "text": "¿Puedes repetir, por favor?"
+        },
+        {
+         "who": "M",
+         "text": "Sí: seis, cuatro, cuatro, doce, veinte, treinta."
+        }
+       ]
+      },
+      {
+       "label": "Diálogo 4",
+       "lines": [
+        {
+         "who": "F",
+         "text": "Javi, ¿y tu correo electrónico?"
+        },
+        {
+         "who": "M",
+         "text": "Javi, punto, ruiz, arroba, correo, punto, es."
+        },
+        {
+         "who": "F",
+         "text": "¿Todo en minúscula?"
+        },
+        {
+         "who": "M",
+         "text": "Sí, todo en minúscula."
+        }
+       ]
+      },
+      {
+       "label": "Diálogo 5",
+       "lines": [
+        {
+         "who": "F",
+         "text": "Buenas tardes. Su DNI, por favor."
+        },
+        {
+         "who": "M",
+         "text": "No tengo DNI, soy de Filipinas. Aquí tiene mi pasaporte."
+        },
+        {
+         "who": "F",
+         "text": "Muy bien, gracias."
+        }
+       ],
+       "gloss": "*No tengo* = I don't have · *Aquí tiene* = Here you are"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Cómo se escribe el nombre de la chica?",
+       "options": [
+        "BEGOÑA",
+        "VEGOÑA",
+        "BEGONA"
+       ],
+       "pics": [
+        "🏷️",
+        "🏷️",
+        "🏷️"
+       ],
+       "answer": 0,
+       "why": "“Be, e, ge, o, eñe, a.” V is uve and n is ene, but she says be and eñe."
+      },
+      {
+       "q": "¿Cuántos años tiene Pablo?",
+       "options": [
+        "13",
+        "15",
+        "50"
+       ],
+       "pics": [
+        "🎂",
+        "🎂",
+        "🎂"
+       ],
+       "answer": 1,
+       "why": "Pablo says “Tengo quince años”. 13 is the other person, a classic “who said it?” trap. 50 is cincuenta."
+      },
+      {
+       "q": "¿Cuál es el número de móvil del chico?",
+       "options": [
+        "644 12 20 30",
+        "644 20 12 30",
+        "644 12 30 20"
+       ],
+       "pics": [
+        "📱",
+        "📱",
+        "📱"
+       ],
+       "answer": 0,
+       "why": "“Doce, veinte, treinta.” The others use the same numbers in the wrong order."
+      },
+      {
+       "q": "¿Cuál es el correo electrónico de Javi?",
+       "options": [
+        "javi.ruiz@correo.es",
+        "javi_ruiz@correo.es",
+        "javiruiz@correo.es"
+       ],
+       "pics": [
+        "✉️",
+        "✉️",
+        "✉️"
+       ],
+       "answer": 0,
+       "why": "“Javi, punto, ruiz…” An underscore is guion bajo, and no dot at all is todo junto."
+      },
+      {
+       "q": "¿Qué documento da (gives) el hombre?",
+       "options": [
+        "a Spanish ID card (DNI)",
+        "a passport",
+        "a driving licence"
+       ],
+       "pics": [
+        "🪪",
+        "🛂",
+        "🚗"
+       ],
+       "answer": 1,
+       "why": "“Aquí tiene mi pasaporte.” The DNI is the trap: she asks for it, but he says “No tengo DNI”."
+      }
+     ],
+     "lesson": "In Listening 1 you often hear **two** of the options. Listen for who says it, and for negatives (**no** tengo)."
+    },
+    {
+     "type": "write",
+     "exam": "W1",
+     "title": "Writing · Tarea 1",
+     "instructions": "Usted ha recibido este correo de su compañera de intercambio, Lucía. Escriba un correo de respuesta.",
+     "instructionsEn": "You have received this email from your exchange partner, Lucía. Write a reply. In it you must cover every point.",
+     "note": "Short version. The real task asks for 60–70 words.",
+     "words": [
+      25,
+      35
+     ],
+     "source": {
+      "title": "Asunto: Tus datos",
+      "text": "¡Hola, {name}!\n\n¿Qué tal? Soy Lucía, tu compañera de intercambio. Para el intercambio, necesito tus datos: ¿cuántos años tienes? ¿Cuál es tu correo electrónico? ¿Y tu número de móvil?\n\nYo tengo veintiséis años. Mi correo es lucia.romero@correo.es.\n\nUn abrazo,\nLucía",
+      "gloss": "*necesito tus datos* = I need your details"
+     },
+     "points": [
+      "saludar (greet)",
+      "decir su edad (age)",
+      "escribir su correo electrónico",
+      "decir su número de móvil",
+      "despedirse (say goodbye)"
+     ],
+     "bank": [
+      [
+       "Querida Lucía:",
+       "Dear Lucía, (to a woman)"
+      ],
+      [
+       "Gracias por tu correo.",
+       "Thanks for your email."
+      ],
+      [
+       "Tengo… años.",
+       "I'm… years old."
+      ],
+      [
+       "Mi número de móvil es el…",
+       "My mobile number is…"
+      ],
+      [
+       "también",
+       "also"
+      ],
+      [
+       "Hasta pronto,",
+       "See you soon,"
+      ],
+      [
+       "Un abrazo,",
+       "a hug (friendly)"
+      ],
+      [
+       "Saludos,",
+       "Regards,"
+      ]
+     ],
+     "template": "¡Hola, Lucía! ¿Qué tal? Gracias por tu correo. Tengo ____ años. Mi correo electrónico es ____ y mi número de móvil es el ____. ¡Hasta pronto! Un abrazo, ____",
+     "models": [
+      {
+       "level": 2,
+       "text": "¡Hola, Lucía! ¿Qué tal? Yo tengo treinta años. Mi correo electrónico es ana.santos@correo.com. Mi número de móvil es el 050 123 45 67. ¡Hasta pronto! Un abrazo, {name}",
+       "note": "Every point covered, simple sentences."
+      },
+      {
+       "level": 3,
+       "text": "¡Hola, Lucía! ¿Qué tal? Gracias por tu correo y por tus datos. Yo tengo treinta años. Mi correo electrónico es ana.santos@correo.com y mi número de móvil es el 050 123 45 67. ¡Hasta pronto! Un abrazo, {name}",
+       "note": "Joined with *y*, polite and natural. *por tus datos* = for your details"
+      }
+     ],
+     "mistakes": [
+      [
+       "Soy treinta años.",
+       "Tengo treinta años.",
+       "Spanish uses tener for age."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Complete with the right question word",
+     "items": [
+      {
+       "q": "¿____ te llamas? — Me llamo Ana.",
+       "accept": [
+        "cómo"
+       ],
+       "why": "¿Cómo te llamas?"
+      },
+      {
+       "q": "¿____ es tu dirección? — Calle Mayor, 21.",
+       "accept": [
+        "cuál"
+       ],
+       "why": "With ser + personal data, use ¿Cuál es…?, not ¿Qué es…?"
+      },
+      {
+       "q": "¿____ eres? — Soy de Granada.",
+       "accept": [
+        "de dónde"
+       ],
+       "why": "¿De dónde eres? asks where you are from."
+      },
+      {
+       "q": "¿____ años tienes? — Tengo veinte años.",
+       "accept": [
+        "cuántos"
+       ],
+       "why": "Años is masculine plural, so cuántos."
+      },
+      {
+       "q": "¿____ es? — Es Javier, mi amigo.",
+       "accept": [
+        "quién"
+       ],
+       "why": "Quién asks about a person."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Write the number in Spanish words",
+     "items": [
+      {
+       "q": "15",
+       "accept": [
+        "quince"
+       ],
+       "why": "15 = quince"
+      },
+      {
+       "q": "22",
+       "accept": [
+        "veintidós"
+       ],
+       "why": "One word, with an accent."
+      },
+      {
+       "q": "16",
+       "accept": [
+        "dieciséis"
+       ],
+       "why": "One word, with an accent."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Listen to the spelling and write the word",
+     "items": [
+      {
+       "q": "Name",
+       "accept": [
+        "Santos"
+       ],
+       "why": "Ese, a, ene, te, o, ese.",
+       "say": "ese, a, ene, te, o, ese"
+      },
+      {
+       "q": "Document",
+       "accept": [
+        "pasaporte"
+       ],
+       "why": "Pe, a, ese, a, pe, o, erre, te, e.",
+       "say": "pe, a, ese, a, pe, o, erre, te, e"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,742 @@
+{
+ "day": 4,
+ "topic": "Profesiones y lugares de trabajo",
+ "topicEn": "Jobs and workplaces",
+ "minutes": 105,
+ "goals": [
+  "say what you do and where you work",
+  "use the right masculine or feminine job word, with no article after *ser*",
+  "catch the key fact in short radio adverts"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From Días 1 to 3",
+     "items": [
+      {
+       "q": "Hans y Anna son de Alemania. Son ____.",
+       "accept": [
+        "alemanes"
+       ],
+       "why": "No accent in the plural."
+      },
+      {
+       "q": "What language do they speak in Japan? (in Spanish)",
+       "accept": [
+        "japonés",
+        "el japonés"
+       ],
+       "why": "Japonés."
+      },
+      {
+       "q": "¿____ años tienes? — Tengo veinte años.",
+       "accept": [
+        "cuántos"
+       ],
+       "why": "Años is masculine plural."
+      },
+      {
+       "q": "Vosotras ____ de Sevilla.",
+       "accept": [
+        "sois"
+       ],
+       "why": "vosotras sois"
+      },
+      {
+       "q": "Correct this sentence: Soy Filipino y hablo Inglés.",
+       "accept": [
+        "Soy filipino y hablo inglés",
+        "Soy filipina y hablo inglés",
+        "Yo soy filipino y hablo inglés",
+        "Yo soy filipina y hablo inglés"
+       ],
+       "why": "Nationalities and languages are written in small letters: Soy filipino y hablo inglés. (A woman writes filipina.)",
+       "strict": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "items": [
+      {
+       "es": "¿A qué te dedicas?",
+       "en": "What do you do (for a living)?"
+      },
+      {
+       "es": "¿En qué trabajas?",
+       "en": "What do you do?"
+      },
+      {
+       "es": "Trabajo en…",
+       "en": "I work in / at…",
+       "note": "Trabajo en un hotel. Trabajo is also the noun “work”."
+      },
+      {
+       "es": "el trabajo",
+       "en": "work, job",
+       "tl": "trabaho"
+      },
+      {
+       "es": "el médico / la médica",
+       "en": "doctor",
+       "note": "“Medicine” is la medicina."
+      },
+      {
+       "es": "el enfermero / la enfermera",
+       "en": "nurse"
+      },
+      {
+       "es": "el profesor / la profesora",
+       "en": "teacher",
+       "tl": "maestro / maestra: in Spanish, a primary-school teacher"
+      },
+      {
+       "es": "el camarero / la camarera",
+       "en": "waiter / waitress",
+       "note": "Nothing to do with cameras."
+      },
+      {
+       "es": "el cocinero / la cocinera",
+       "en": "cook, chef",
+       "tl": "kusinero"
+      },
+      {
+       "es": "el ingeniero / la ingeniera",
+       "en": "engineer",
+       "tl": "inhinyero"
+      },
+      {
+       "es": "el dependiente / la dependienta",
+       "en": "shop assistant",
+       "note": "Not “dependent”."
+      },
+      {
+       "es": "el conductor / la conductora",
+       "en": "driver"
+      },
+      {
+       "es": "el / la recepcionista",
+       "en": "receptionist",
+       "say": "el recepcionista, la recepcionista"
+      },
+      {
+       "es": "el / la policía",
+       "en": "police officer",
+       "say": "el policía, la policía"
+      },
+      {
+       "es": "el / la estudiante",
+       "en": "student",
+       "say": "el estudiante, la estudiante"
+      },
+      {
+       "es": "en paro",
+       "en": "unemployed (Spain)"
+      }
+     ],
+     "title": "Las profesiones"
+    },
+    {
+     "type": "words",
+     "items": [
+      {
+       "es": "el hospital",
+       "en": "hospital"
+      },
+      {
+       "es": "la oficina",
+       "en": "office",
+       "tl": "opisina"
+      },
+      {
+       "es": "el restaurante",
+       "en": "restaurant"
+      },
+      {
+       "es": "la tienda",
+       "en": "shop",
+       "tl": "tindahan comes from tienda"
+      },
+      {
+       "es": "la escuela",
+       "en": "school",
+       "tl": "eskuwela"
+      },
+      {
+       "es": "el colegio",
+       "en": "school"
+      },
+      {
+       "es": "la fábrica",
+       "en": "factory",
+       "note": "Not “fabric”: that is la tela."
+      },
+      {
+       "es": "el hotel",
+       "en": "hotel"
+      },
+      {
+       "es": "el aeropuerto",
+       "en": "airport"
+      },
+      {
+       "es": "en casa",
+       "en": "at home"
+      }
+     ],
+     "title": "Los lugares de trabajo"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: noun gender and jobs",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Every Spanish noun is masculine (**el**) or feminine (**la**). Learn each noun **with its article**.\n\n**Clues that usually work**\n\n| Ending | Gender | Examples |\n|---|---|---|\n| **-o** | masculine | el trabajo, el médico |\n| **-a** | feminine | la oficina, la tienda |\n| **-ción, -sión, -dad, -tad** | feminine | la profesión, la dirección, la nacionalidad, la ciudad |\n| **-ma** (from Greek) | masculine | el idioma, el problema |\n\n**Common exceptions to learn now:** el día (day), el mapa, el idioma, el problema · la mano (hand), la foto, la radio, la moto.\n\n**Words ending in -e or a consonant** can be either: el hotel, el restaurante, la calle, la nacionalidad. Learn them with the article.\n\n**Jobs: masculine and feminine**\n\n| Masculine | Feminine | Rule |\n|---|---|---|\n| médic**o**, enfermer**o** | médic**a**, enfermer**a** | -o → -a |\n| profes**or**, conduct**or** | profes**ora**, conduct**ora** | -or → -ora |\n| dependient**e** | dependient**a** | (this one changes in Spain) |\n| el estudiant**e**, el recepcion**ista**, el policía | **la** estudiante, **la** recepcionista, **la** policía | -e, -ista and policía stay the same: only the article changes |\n\n**No article with jobs after *ser***\n\n| ✓ Spanish | ✗ Don't say | English |\n|---|---|---|\n| Soy enfermera. | ~~Soy una enfermera.~~ | I'm a nurse. |\n| Es profesor. | ~~Es un profesor.~~ | He's a teacher. |\n| Son camareros. | ~~Son unos camareros.~~ | They're waiters. |\n\n(You'll later see *un / una* when the job has a describing word: *Es un médico muy bueno*, \"He's a very good doctor\". For now, no article.)"
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Ana es enfermera y trabaja en un hospital.",
+       "Ana is a nurse and works in a hospital."
+      ],
+      [
+       "Marco es cocinero. Trabaja en un restaurante.",
+       "Marco is a cook. He works in a restaurant."
+      ],
+      [
+       "Priya es ingeniera.",
+       "Priya is an engineer."
+      ],
+      [
+       "Soy recepcionista en un hotel de {city}.",
+       "I'm a receptionist at a hotel in {city}."
+      ],
+      [
+       "Luis y Sara son estudiantes.",
+       "Luis and Sara are students."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "¿A qué se dedican?",
+     "items": [
+      {
+       "q": "¿Cuál es la profesión de Ana?",
+       "accept": [
+        "enfermera",
+        "es enfermera",
+        "ana es enfermera"
+       ],
+       "why": "Es enfermera.",
+       "loose": true
+      },
+      {
+       "q": "¿Dónde trabaja Marco?",
+       "accept": [
+        "en un restaurante",
+        "trabaja en un restaurante",
+        "en un restaurante en barcelona",
+        "un restaurante",
+        "restaurante"
+       ],
+       "why": "En un restaurante (en Barcelona).",
+       "loose": true
+      },
+      {
+       "q": "¿De dónde es Marco?",
+       "accept": [
+        "De Italia",
+        "es de italia",
+        "es italiano",
+        "italiano",
+        "italia"
+       ],
+       "why": "De Italia. He lives in Barcelona, but he is from Italy.",
+       "loose": true
+      },
+      {
+       "q": "¿Quién es ingeniera?",
+       "accept": [
+        "Priya",
+        "es priya",
+        "priya es ingeniera"
+       ],
+       "why": "Priya."
+      },
+      {
+       "q": "¿Qué idiomas habla Priya?",
+       "accept": [
+        "hindi, inglés y un poco de español",
+        "habla hindi, inglés y un poco de español",
+        "hindi, inglés y español",
+        "habla hindi, inglés y español"
+       ],
+       "why": "Hindi, inglés y un poco de español.",
+       "loose": true
+      },
+      {
+       "q": "¿Luis es camarero todos los días (every day)?",
+       "options": [
+        "Sí",
+        "No"
+       ],
+       "answer": 1,
+       "why": "Only los fines de semana (at weekends). He is a student."
+      }
+     ],
+     "skill": "reading",
+     "texts": [
+      {
+       "text": "Ana: Soy española, de Valencia. Soy enfermera y trabajo en un hospital. Hablo español e inglés.\n\nMarco: Soy italiano, pero vivo en Barcelona. Soy cocinero en un restaurante.\n\nPriya: Soy india. Soy ingeniera y trabajo en una oficina en Madrid. Hablo hindi, inglés y un poco de español.\n\nLuis: Soy estudiante en la universidad. Los fines de semana soy camarero en un bar.",
+       "gloss": "*trabajo / trabaja* = I work / he, she works · *la universidad* = university · *los fines de semana* = at weekends · *dónde* = where"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "¿A qué te dedicas?",
+       "tip": "de-DI-kas"
+      },
+      {
+       "es": "Soy enfermero. Soy enfermera."
+      },
+      {
+       "es": "Trabajo en un hospital.",
+       "tip": "the h is silent: os-pi-TAL. The j in trabajo is a strong “h”."
+      },
+      {
+       "es": "Es cocinero en un restaurante.",
+       "tip": "ko-thi-NE-ro"
+      },
+      {
+       "es": "Ella es profesora y él es policía.",
+       "tip": "po-li-THÍ-a"
+      },
+      {
+       "es": "Soy recepcionista en un hotel.",
+       "tip": "re-thep-thyo-NIS-ta"
+      },
+      {
+       "es": "Mi profesión es interesante."
+      },
+      {
+       "es": "La dirección, la nacionalidad, la ciudad.",
+       "tip": "thyu-DAD"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Your work",
+     "instructionsEn": "Hear each question and answer aloud in a full sentence, as in the speaking test.",
+     "examiner": [
+      [
+       "¿A qué se dedica usted?",
+       "What do you do? (formal)"
+      ],
+      [
+       "¿Dónde trabaja?",
+       "Where do you work?"
+      ],
+      [
+       "¿De dónde son sus compañeros de trabajo?",
+       "Where are your colleagues from?"
+      ],
+      [
+       "¿Qué idiomas habla en el trabajo?",
+       "What languages do you speak at work?"
+      ]
+     ],
+     "bank": [
+      [
+       "Soy… (sin un / una)",
+       "I'm a… (no article)"
+      ],
+      [
+       "Trabajo en un… / una…",
+       "I work in a…"
+      ],
+      [
+       "Mis compañeros son de…",
+       "My colleagues are from…"
+      ],
+      [
+       "En el trabajo hablo…",
+       "At work I speak…"
+      ],
+      [
+       "Ahora estoy en paro.",
+       "I'm unemployed at the moment."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "Your job and a friend's job",
+     "instructionsEn": "Write 3 sentences.",
+     "points": [
+      "your job (or *Soy estudiante*) and where you work",
+      "the languages you speak at work",
+      "a friend's job and workplace"
+     ],
+     "template": "Soy ____ y trabajo en ____. En el trabajo hablo ____. Mi amigo / amiga ____ es ____ y trabaja en ____.",
+     "models": [
+      {
+       "level": 0,
+       "text": "Soy recepcionista y trabajo en un hotel. En el trabajo hablo inglés y un poco de árabe. Mi amiga Ana es enfermera y trabaja en un hospital.",
+       "note": "No *un / una* before the job, and the job agrees with the person: *mi amiga es enfermera*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "items": [
+      {
+       "es": "el anuncio de radio",
+       "en": "radio advert"
+      },
+      {
+       "es": "Lea las preguntas",
+       "en": "Read the questions"
+      },
+      {
+       "es": "el texto",
+       "en": "text"
+      },
+      {
+       "es": "En él debe…",
+       "en": "In it you must…"
+      },
+      {
+       "es": "hablar de…",
+       "en": "talk about…"
+      },
+      {
+       "es": "explicar",
+       "en": "explain"
+      }
+     ],
+     "title": "Exam instruction words",
+     "compact": true
+    },
+    {
+     "type": "tip",
+     "md": "**Listening 2: read the three options first, and decide what kind of detail you need**: a job, a number, yes or no. Use the first listening to choose and the second to check."
+    },
+    {
+     "type": "listen",
+     "exam": "L2",
+     "title": "Listening · Tarea 2",
+     "instructions": "Usted va a escuchar cuatro anuncios de radio. Escuchará cada anuncio dos veces. Lea las preguntas y seleccione la opción correcta (a, b o c).",
+     "instructionsEn": "You will hear four radio adverts, each one twice. Read the questions and select the correct option.",
+     "note": "Short version. The real task has 6 adverts or news items of 40–60 words.",
+     "tracks": [
+      {
+       "label": "Anuncio 1",
+       "lines": [
+        {
+         "who": "F",
+         "text": "¿Busca trabajo? El restaurante La Paloma, en Sevilla, busca camareros y cocineros. Llame al nueve, cinco, cuatro, veintidós, dieciocho, treinta."
+        }
+       ],
+       "gloss": "*¿Busca trabajo?* = Are you looking for work? · *Llame al…* = Call…"
+      },
+      {
+       "label": "Anuncio 2",
+       "lines": [
+        {
+         "who": "M",
+         "text": "Academia Sol: clases de inglés para profesionales. Profesores nativos y grupos de seis estudiantes. ¡La primera clase es gratis!"
+        }
+       ]
+      },
+      {
+       "label": "Anuncio 3",
+       "lines": [
+        {
+         "who": "F",
+         "text": "Hospital San Juan, de Málaga: necesitamos enfermeros y enfermeras con inglés. Más información en nuestra página web."
+        }
+       ],
+       "gloss": "*necesitamos* = we need · *nuestra página web* = our website"
+      },
+      {
+       "label": "Anuncio 4",
+       "lines": [
+        {
+         "who": "M",
+         "text": "Nueva tienda de ropa en el centro de Bilbao. Buscamos dependientes jóvenes. No es necesario tener experiencia."
+        }
+       ],
+       "gloss": "*nueva* = new · *ropa* = clothes · *el centro* = the city centre · *jóvenes* = young"
+      }
+     ],
+     "items": [
+      {
+       "q": "El restaurante La Paloma busca…",
+       "options": [
+        "camareros y dependientes.",
+        "camareros y cocineros.",
+        "cocineros y recepcionistas."
+       ],
+       "answer": 1,
+       "why": "“Busca camareros y cocineros.” Each wrong option keeps one right job and adds one that is not mentioned."
+      },
+      {
+       "q": "En la Academia Sol…",
+       "options": [
+        "la primera clase es gratis (free).",
+        "los grupos son de dieciséis estudiantes.",
+        "los profesores son españoles."
+       ],
+       "answer": 0,
+       "why": "“¡La primera clase es gratis!” The groups have seis (6), not dieciséis (16), and the teachers are native speakers of English."
+      },
+      {
+       "q": "El hospital San Juan necesita (needs)…",
+       "options": [
+        "médicos que hablan inglés.",
+        "enfermeros que hablan inglés.",
+        "recepcionistas."
+       ],
+       "answer": 1,
+       "why": "“Necesitamos enfermeros y enfermeras con inglés.” Doctors seem likely in a hospital, but the advert never mentions them."
+      },
+      {
+       "q": "Para trabajar en la tienda…",
+       "options": [
+        "es necesario tener experiencia.",
+        "es necesario hablar inglés.",
+        "no es necesario tener experiencia."
+       ],
+       "answer": 2,
+       "why": "“No es necesario tener experiencia.” The trap is the same sentence without no. English was in Anuncio 3."
+      }
+     ],
+     "lesson": "In Listening 2, options often mix in words from **other adverts** or drop a small word like *no*. Answer only from the advert you're on."
+    },
+    {
+     "type": "write",
+     "exam": "W2",
+     "title": "Writing · Tarea 2",
+     "instructions": "Escriba un texto sobre su trabajo. En él debe hablar de todos los puntos.",
+     "instructionsEn": "Write a text about your work and cover every point. If you study, write about your school. If you don't work now, write about a friend's job.",
+     "note": "Short version. The real task asks for 70–80 words.",
+     "words": [
+      25,
+      35
+     ],
+     "points": [
+      "su profesión",
+      "dónde trabaja",
+      "de dónde son sus compañeros",
+      "qué idiomas habla en el trabajo"
+     ],
+     "bank": [
+      [
+       "Trabajo en un hospital / una oficina…",
+       "I work in a hospital / an office…"
+      ],
+      [
+       "Mis compañeros son de muchos países: …",
+       "My colleagues are from many countries: …"
+      ],
+      [
+       "En el trabajo hablo… y un poco de…",
+       "At work I speak… and a little…"
+      ],
+      [
+       "también",
+       "also"
+      ]
+     ],
+     "template": "Soy ____ y trabajo en ____ en {city}. Mis compañeros son de muchos países: ____, ____ y ____. En el trabajo hablo ____ y un poco de ____. ¡Mi trabajo es interesante!",
+     "models": [
+      {
+       "level": 2,
+       "text": "Soy recepcionista. Trabajo en un hotel en {city}. Mis compañeros son filipinos, indios y egipcios. En el trabajo hablo inglés y un poco de árabe.",
+       "note": "Every point covered, simple sentences. *egipcios* = Egyptian"
+      },
+      {
+       "level": 3,
+       "text": "Soy recepcionista y trabajo en un hotel en {city}. Mis compañeros son de muchos países: filipinos, indios y egipcios. En el trabajo hablo inglés y también un poco de árabe. ¡Mi trabajo es interesante!",
+       "note": "Linked with *y* and *también*, plus a personal comment."
+      }
+     ],
+     "mistakes": [
+      [
+       "Soy un recepcionista.",
+       "Soy recepcionista.",
+       "No article with jobs after ser."
+      ],
+      [
+       "Mis compañeros son filipino.",
+       "Mis compañeros son filipinos.",
+       "Plural people need a plural adjective."
+      ],
+      [
+       "Trabajo a un hotel.",
+       "Trabajo en un hotel.",
+       "Use en for the place where you work."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. ¿El o la?",
+     "items": [
+      {
+       "q": "____ hospital",
+       "options": [
+        "el",
+        "la"
+       ],
+       "answer": 0,
+       "why": "El hospital. Learn it with its article."
+      },
+      {
+       "q": "____ profesión",
+       "options": [
+        "el",
+        "la"
+       ],
+       "answer": 1,
+       "why": "Words in -ción and -sión are feminine."
+      },
+      {
+       "q": "____ idioma",
+       "options": [
+        "el",
+        "la"
+       ],
+       "answer": 0,
+       "why": "An exception: many words in -ma are masculine."
+      },
+      {
+       "q": "____ foto",
+       "options": [
+        "el",
+        "la"
+       ],
+       "answer": 1,
+       "why": "An exception: short for la fotografía."
+      },
+      {
+       "q": "____ problema",
+       "options": [
+        "el",
+        "la"
+       ],
+       "answer": 0,
+       "why": "An exception: many words in -ma are masculine."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Write the feminine form",
+     "items": [
+      {
+       "q": "el cocinero → la ____",
+       "accept": [
+        "cocinera"
+       ],
+       "why": "-o changes to -a."
+      },
+      {
+       "q": "el profesor → la ____",
+       "accept": [
+        "profesora"
+       ],
+       "why": "-or changes to -ora."
+      },
+      {
+       "q": "el dentista → la ____",
+       "accept": [
+        "dentista"
+       ],
+       "why": "-ista stays the same. Only the article changes."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Correct the mistakes",
+     "items": [
+      {
+       "q": "Soy un enfermero. (one mistake)",
+       "accept": [
+        "soy enfermero",
+        "yo soy enfermero"
+       ],
+       "why": "No article with jobs after ser."
+      },
+      {
+       "q": "Ella es camarero en una restaurante. (two mistakes)",
+       "accept": [
+        "ella es camarera en un restaurante",
+        "es camarera en un restaurante"
+       ],
+       "why": "She's a woman: camarera. Restaurante is masculine: un restaurante."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

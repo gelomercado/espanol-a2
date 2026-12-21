@@ -1,6 +1,8 @@
 {
   "startDate": "2026-12-18",
-  "examDate": "2027-05-22",
+  "examDate": "2027-04-02",
+  "registrationCloses": "2027-02-10",
   "timezone": "Asia/Dubai",
+  "daysReady": 4,
   "lessonsReady": 14
 }
