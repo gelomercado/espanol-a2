@@ -17,6 +17,7 @@ let config, plan, curriculum, openedOn;
             t = texts, p = ticked points, m = self-marks 0-3, done = date finished
    mine = words added from the dictionary, looked = last words looked up */
 const KEY = 'dele-a2-progress';
+const VERSION = 3; // the same number as "version" in config.json: see newVersion()
 let state = { done: {}, scores: {}, texts: {}, theme: 'dark', days: {}, srs: {}, miss: {}, active: {}, best: {}, mine: {}, looked: [], name: '', city: '', slow: false };
 try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* start fresh */ }
 function save() {
@@ -295,6 +296,7 @@ async function render() {
   const id = ++renderId;
   stopAll();
   closeSheet();
+  const from = here[0]; if (from === 'dictionary') browse.y = scrollY;
   here = location.hash.slice(2).split('/').filter(Boolean).map(decodeURIComponent);
   const [a, b, c] = here;
   session = null;
@@ -311,7 +313,7 @@ async function render() {
   const tab = a === 'days' || a === 'day' || a === 'short' ? 'days' : a === 'word' || a === 'dictionary' ? 'dictionary' : a === 'words' || a === 'progress' ? a : 'today';
   $('bar').innerHTML = [['today', 'Today', ''], ['days', 'Days', 'days'], ['words', 'Words', 'words'], ['dictionary', 'Dictionary', 'dictionary'], ['progress', 'Progress', 'progress']]
     .map(([t, name, h]) => `<a href="#/${h}" ${t === tab ? 'aria-current="page"' : ''}>${ICON[t]}<span>${name}</span></a>`).join('');
-  scrollTo(0, 0);
+  scrollTo(0, a === 'dictionary' && from === 'word' ? browse.y : 0); // back from a word: same place in the list
   if (session) drawSession();
   const open = app.querySelector('.scroll-here'); if (open) open.scrollIntoView({ block: 'center' });
 }
@@ -786,11 +788,54 @@ function formRow(d, f) {
   const e = byWord(d, f.of).find(x => x.word === f.of);
   return wordRow(f.of, e ? brief(e) : 'see this word', `${f.form} · ${howText(f.how)}`);
 }
+/* The dictionary as a list, A to Z. Everyday words first; "All" shows every entry. */
+const LETTERS = [...'abcdefghijklmnñopqrstuvwxyz'], browse = { letter: 'a', from: '', all: false, shown: 60, y: 0 }, EVERYDAY = 6000;
+const inOrder = k => k.replace(/ñ/g, 'n\uffff'); // ñ has its own place after n
+function listOf(d, letter, all) { // positions in d.rows, in alphabetical order
+  const id = letter + all; d.lists = d.lists || {};
+  if (!d.lists[id]) {
+    const out = [];
+    d.keys.forEach((k, i) => {
+      if (k[0] !== letter) return;
+      if (!all) { const [w, rank, main] = d.rows[i].split('\t', 3); if (!(main || (+rank && +rank <= EVERYDAY && w === w.toLowerCase())) || /^-|-$/.test(w)) return; }
+      out.push([inOrder(k), i]);
+    });
+    d.lists[id] = out.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1])).map(x => x[1]);
+  }
+  return d.lists[id];
+}
+const browseRows = (d, a, z) => listOf(d, browse.letter, browse.all).slice(a, z).map(i => { const e = entry(d, i); return wordRow(e.word, brief(e)); }).join('');
+function browseHtml(d) {
+  const { letter, from, all } = browse, list = listOf(d, letter, all), pairs = [...new Set(list.map(i => d.keys[i].slice(0, 2)).filter(p => /^[a-zñ]{2}$/.test(p)))];
+  const start = from ? Math.max(0, list.findIndex(i => inOrder(d.keys[i]) >= inOrder(from))) : 0, next = LETTERS[LETTERS.indexOf(letter) + 1];
+  browse.start = start;
+  const pick = (what, x, on, name) => `<button type="button" data-do="${what}" data-x="${x}" class="${on ? 'primary' : ''}" aria-pressed="${on}">${name}</button>`;
+  return `<div class="two">${pick('browseAll', '', !all, 'Everyday words')}${pick('browseAll', '1', all, 'All words')}</div>
+    <div class="letters" role="group" aria-label="Letters">${LETTERS.map(l => pick('letter', l, l === letter, l.toUpperCase())).join('')}</div>
+    ${all && list.length > 60 ? `<div class="pairs" role="group" aria-label="First two letters">${pairs.map(p => pick('from', p, p === from, p[0].toUpperCase() + p[1])).join('')}</div>` : ''}
+    <h3 id="az">${(from || letter)[0].toUpperCase() + (from || letter).slice(1)} <span class="soft small">${all ? `${list.length.toLocaleString('en')} entries with ${letter.toUpperCase()}` : plural(list.length, 'everyday word')}</span></h3>
+    ${list.length ? '' : `<p class="soft">No everyday words start with ${letter.toUpperCase()}. Tap “All words” to see the rare ones.</p>`}
+    <div id="list">${browseRows(d, start, start + browse.shown)}</div>
+    ${next ? `<button type="button" class="wide" data-do="letter" data-x="${next}">Next letter: ${next.toUpperCase()}</button>` : ''}`;
+}
+async function browseTo(change) {
+  Object.assign(browse, { from: '', shown: 60 }, change);
+  const d = await openDict(); if (asked || !$('found')) return;
+  $('found').innerHTML = await searchHtml(d, '');
+  const p = document.querySelector('.pairs [aria-pressed=true]'); if (p) p.parentElement.scrollLeft = p.offsetLeft - p.parentElement.offsetLeft - 60;
+}
+addEventListener('scroll', async () => { // more words as you scroll down
+  const box = $('list'); if (!box || box.dataset.busy || box.getBoundingClientRect().bottom > innerHeight + 1500) return;
+  box.dataset.busy = 1;
+  const d = await openDict(), a = browse.start + browse.shown;
+  if (a < listOf(d, browse.letter, browse.all).length && box.isConnected) { box.insertAdjacentHTML('beforeend', browseRows(d, a, a + 60)); browse.shown += 60; }
+  delete box.dataset.busy;
+}, { passive: true });
 async function searchHtml(d, q) {
   const k = keyOf(q); let h = '';
   if (!k) {
     const looked = (state.looked || []).slice(0, 8).map(w => byWord(d, w).find(e => e.word === w)).filter(Boolean);
-    return looked.length ? `<h3>Looked up before</h3>${looked.map(e => wordRow(e.word, brief(e))).join('')}` : '';
+    return (looked.length ? reveal('Looked up before', looked.map(e => wordRow(e.word, brief(e))).join('')) : '') + browseHtml(d);
   }
   const exact = byWord(d, q), forms = await formsOf(d, q), known = forms.filter(f => d.at.has(keyOf(f.of))), many = k.includes(' ');
   const variant = many && !exact.length ? await phraseOf(d, k.split(' ')) : null; // "tengo hambre" → tener hambre
@@ -848,8 +893,8 @@ async function dictPage() {
   let list;
   try { const d = await openDict(); list = await searchHtml(d, asked); } catch (e) { list = '<div class="notice"><p>The dictionary is not saved on your phone yet. Connect to the internet and open this page once.</p><button type="button" class="primary" data-do="retry">Try again</button></div>'; }
   return `<h1>Dictionary</h1><input type="search" id="ask" data-do="ask" value="${esc(asked)}" aria-label="Search the dictionary" placeholder="Any Spanish or English word" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="search">
-    <p class="soft small">Type it as you see it: <b lang="es">soy</b>, <b lang="es">enfermeras</b>, <b lang="es">echar de menos</b>. Accents are optional.</p>
-    <div id="found">${list}</div><p class="soft small" id="offline">${offlineText()}</p><p class="soft small">${SOURCE}</p>`;
+    <p class="soft small">Any form works: <b lang="es">soy</b>, <b lang="es">enfermeras</b>.</p>
+    <p class="soft small" id="offline">${offlineText()}</p><div id="found">${list}</div><p class="soft small">${SOURCE}</p>`;
 }
 const TENSES = [['Present', 'I speak, I am speaking'], ['Past: finished action', 'I spoke'], ['Past: habit or background', 'I used to speak, I was speaking'], ['Future', 'I will speak'], ['Conditional', 'I would speak'], ['Present subjunctive', 'used after “I want that…”, “I hope that…”']];
 async function verbHtml(d, word) {
@@ -1003,6 +1048,9 @@ const DO = {
     if (on) toast('Added. You will find it in Words.');
   },
   closeSheet,
+  browseAll: (b, x) => browseTo({ all: !!x }),
+  letter: async (b, x) => { const below = b.classList.contains('wide'); await browseTo({ letter: x }); if (below) $('az').scrollIntoView(); },
+  from: (b, x) => browseTo({ from: x }),
   flip: () => { session.open = true; drawSession(); },
   grade: (b, x) => {
     const s = session, w = s.list[s.i], r = state.srs[w.es] || { b: 0 }, again = s.list.indexOf(w) < s.i;
@@ -1100,7 +1148,7 @@ document.addEventListener('visibilitychange', () => {
 /* ---------- start ---------- */
 // Saves everything on this phone. Lessons are fetched again once a day, so a corrected lesson replaces the old copy.
 const offline = { have: 0, total: 0, failed: false };
-const offlineText = () => (offline.total && offline.have === offline.total ? '✓ Everything is saved on this phone. The app works without internet.'
+const offlineText = () => (offline.total && offline.have === offline.total ? '✓ Everything is saved on this phone.'
   : offline.failed ? 'Not everything is saved for offline use yet. Open the app with internet to finish.' : `Saving the app for offline use: ${offline.have} of ${offline.total || '…'} files. Keep it open for a moment.`);
 function tellOffline() { const p = $('offline'); if (p) p.textContent = offlineText(); }
 async function saveOffline() {
@@ -1136,6 +1184,16 @@ async function saveOffline() {
     for (const r of await c.keys()) { const f = new URL(r.url).pathname.split('/dict/')[1]; if (f && f.endsWith('.txt') && !parts.includes('dict/' + f)) await c.delete(r); }
   }
 }
+// config.json is newer than this script: fetch the new script and open the app again, once, so nobody has to open it twice.
+async function newVersion() {
+  try {
+    if (!config.version || config.version <= VERSION || sessionStorage.getItem('version') === String(config.version)) return false;
+    sessionStorage.setItem('version', config.version);
+    const c = await savedCache();
+    for (const f of ['main.js', 'main.css', './']) { const r = await fetch(f, { cache: 'reload' }); if (!r.ok) return false; if (c) await c.put(f, r); }
+    location.reload(); return true;
+  } catch (e) { return false; }
+}
 async function start() {
   setTheme();
   try {
@@ -1144,6 +1202,7 @@ async function start() {
     app.innerHTML = '<div class="notice"><p>Could not load the lessons. Check your internet connection.</p><button type="button" class="primary" data-do="retry">Try again</button></div>';
     return;
   }
+  if (await newVersion()) return;
   lessons.clear(); days.clear();
   if (!$('sheet')) document.body.insertAdjacentHTML('beforeend', '<aside id="sheet" role="dialog" aria-label="Meaning" hidden></aside>');
   await render();
