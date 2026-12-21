@@ -1,0 +1,2650 @@
+
+zabalmedinas		zabalmedina	0
+zabazoques		zabazoque	0
+zabecas		zabeca	0
+zaborda		zabordar	5,6
+zaborda	zabordá	zabordar	7
+zabordaba		zabordar	26
+zabordabais		zabordar	65
+zabordabamos	zabordábamos	zabordar	66
+zabordaban		zabordar	38
+zabordabas		zabordar	64
+zabordad		zabordar	24
+zabordada		zabordado	15
+zabordadas		zabordado	35
+zabordado		zabordar	22
+zabordados		zabordado	33
+zabordais	zabordáis	zabordar	40
+zabordamos		zabordar	50
+zabordan		zabordar	9
+zabordando		zabordar	46
+zabordara		zabordar	23
+zabordara	zabordará	zabordar	52
+zabordarais		zabordar	61
+zabordaramos	zabordáramos	zabordar	56
+zabordaran		zabordar	60
+zabordaran	zabordarán	zabordar	57
+zabordaras		zabordar	45
+zabordaras	zabordarás	zabordar	62
+zabordare	zabordaré	zabordar	54
+zabordareis	zabordaréis	zabordar	67
+zabordaremos		zabordar	63
+zabordaria	zabordaría	zabordar	53
+zabordariais	zabordaríais	zabordar	69
+zabordariamos	zabordaríamos	zabordar	55
+zabordarian	zabordarían	zabordar	70
+zabordarias	zabordarías	zabordar	68
+zabordaron		zabordar	51
+zabordas		zabordar	20
+zabordas	zabordás	zabordar	28
+zabordase		zabordar	23
+zabordaseis		zabordar	61
+zabordasemos	zabordásemos	zabordar	56
+zabordasen		zabordar	60
+zabordases		zabordar	45
+zabordaste		zabordar	36
+zabordasteis		zabordar	59
+zaborde		zabordar	3,4
+zaborde	zabordé	zabordar	2
+zabordeis	zabordéis	zabordar	48
+zabordemos		zabordar	49,47
+zaborden		zabordar	18,19
+zabordes		zabordar	12
+zabordes	zabordés	zabordar	1
+zabordo		zabordar	13
+zabordo	zabordó	zabordar	30
+zabulla		zabullir	3,4
+zabullais	zabulláis	zabullir	48
+zabullamos		zabullir	49,47
+zabullan		zabullir	18,19
+zabullas		zabullir	12
+zabullas	zabullás	zabullir	1
+zabulle		zabullir	5,6
+zabullen		zabullir	9
+zabullendo		zabullir	46
+zabullendola	zabulléndola	zabullir	141
+zabullendolas	zabulléndolas	zabullir	158
+zabullendole	zabulléndole	zabullir	117
+zabullendoles	zabulléndoles	zabullir	136
+zabullendolo	zabulléndolo	zabullir	103
+zabullendolos	zabulléndolos	zabullir	165
+zabullendome	zabulléndome	zabullir	127
+zabullendonos	zabulléndonos	zabullir	131
+zabullendoos	zabulléndoos	zabullir	174
+zabullendose	zabulléndose	zabullir	120
+zabullendote	zabulléndote	zabullir	119
+zabullera		zabullir	23
+zabullerais		zabullir	61
+zabulleramos	zabulléramos	zabullir	56
+zabulleran		zabullir	60
+zabulleras		zabullir	45
+zabulleron		zabullir	51
+zabulles		zabullir	20
+zabullese		zabullir	23
+zabulleseis		zabullir	61
+zabullesemos	zabullésemos	zabullir	56
+zabullesen		zabullir	60
+zabulleses		zabullir	45
+zabulli	zabullí	zabullir	2,7
+zabullia	zabullía	zabullir	26
+zabulliais	zabullíais	zabullir	65
+zabulliamos	zabullíamos	zabullir	66
+zabullian	zabullían	zabullir	38
+zabullias	zabullías	zabullir	64
+zabullid		zabullir	24
+zabullida		zabullido	15
+zabullidas		zabullido	35
+zabullido		zabullir	22
+zabullidos		zabullido	33
+zabullimos		zabullir	50
+zabullira	zabullirá	zabullir	52
+zabulliran	zabullirán	zabullir	57
+zabulliras	zabullirás	zabullir	62
+zabullire	zabulliré	zabullir	54
+zabullireis	zabulliréis	zabullir	67
+zabulliremos		zabullir	63
+zabulliria	zabulliría	zabullir	53
+zabulliriais	zabulliríais	zabullir	69
+zabulliriamos	zabulliríamos	zabullir	55
+zabullirian	zabullirían	zabullir	70
+zabullirias	zabullirías	zabullir	68
+zabullirla		zabullir	89
+zabullirlas		zabullir	113
+zabullirle		zabullir	91
+zabullirles		zabullir	99
+zabullirlo		zabullir	90
+zabullirlos		zabullir	101
+zabullirme		zabullir	31
+zabullirnos		zabullir	97
+zabulliros		zabullir	87
+zabullirse		zabullir	32
+zabullirte		zabullir	80
+zabullis	zabullís	zabullir	28,40
+zabulliste		zabullir	36
+zabullisteis		zabullir	59
+zabullo		zabullir	13
+zabullo	zabulló	zabullir	30
+zacamecates		zacamecate	0
+zacapaneca		zacapaneco	15
+zacapanecas		zacapaneco	35	zacapaneca	0
+zacapanecos		zacapaneco	33,0
+zacatales		zacatal	0
+zacateca		zacateco	15
+zacatecana		zacatecano	15
+zacatecanas		zacatecano	35	zacatecana	0
+zacatecanos		zacatecano	33,0
+zacatecas		zacateco	35	zacateca	0
+zacatecos		zacateco	33,0
+zacateros		zacatero	0
+zacates		zacate	0
+zacatuches		zacatuche	0
+zacuaros		zacuaro	0
+zafa		zafar	5,6
+zafa	zafá	zafar	7
+zafaba		zafar	26
+zafabais		zafar	65
+zafabamos	zafábamos	zafar	66
+zafaban		zafar	38
+zafabas		zafar	64
+zafacones		zafacón	0
+zafad		zafar	24
+zafada		zafado	15
+zafadas		zafado	35
+zafado		zafar	22
+zafados		zafado	33
+zafais	zafáis	zafar	40
+zafamos		zafar	50
+zafan		zafar	9
+zafando		zafar	46
+zafandola	zafándola	zafar	141
+zafandolas	zafándolas	zafar	158
+zafandole	zafándole	zafar	117
+zafandoles	zafándoles	zafar	136
+zafandolo	zafándolo	zafar	103
+zafandolos	zafándolos	zafar	165
+zafandome	zafándome	zafar	127
+zafandonos	zafándonos	zafar	131
+zafandoos	zafándoos	zafar	174
+zafandose	zafándose	zafar	120
+zafandote	zafándote	zafar	119
+zafara		zafar	23
+zafara	zafará	zafar	52
+zafarais		zafar	61
+zafaramos	zafáramos	zafar	56
+zafaran		zafar	60
+zafaran	zafarán	zafar	57
+zafaras		zafar	45
+zafaras	zafarás	zafar	62
+zafare	zafaré	zafar	54
+zafareis	zafaréis	zafar	67
+zafaremos		zafar	63
+zafaria	zafaría	zafar	53
+zafariais	zafaríais	zafar	69
+zafariamos	zafaríamos	zafar	55
+zafarian	zafarían	zafar	70
+zafarias	zafarías	zafar	68
+zafarla		zafar	89
+zafarlas		zafar	113
+zafarle		zafar	91
+zafarles		zafar	99
+zafarlo		zafar	90
+zafarlos		zafar	101
+zafarme		zafar	31
+zafarnos		zafar	97
+zafaron		zafar	51
+zafaros		zafar	87
+zafarranchos		zafarrancho	0
+zafarse		zafar	32
+zafarte		zafar	80
+zafas		zafar	20
+zafas	zafás	zafar	28
+zafase		zafar	23
+zafaseis		zafar	61
+zafasemos	zafásemos	zafar	56
+zafasen		zafar	60
+zafases		zafar	45
+zafaste		zafar	36
+zafasteis		zafar	59
+zafe		zafar	3,4
+zafe	zafé	zafar	2
+zafeis	zaféis	zafar	48
+zafemos		zafar	49,47
+zafen		zafar	18,19
+zafes		zafar	12
+zafes	zafés	zafar	1
+zafia		zafio	15
+zafias		zafio	35
+zafios		zafio	33
+zafires		zafir	0
+zafiros		zafiro	0
+zafo		zafar	13
+zafo	zafó	zafar	30
+zafrales		zafral	0
+zafras		zafra	0
+zafrea		zafrear	5,6
+zafrea	zafreá	zafrear	7
+zafreaba		zafrear	26
+zafreabais		zafrear	65
+zafreabamos	zafreábamos	zafrear	66
+zafreaban		zafrear	38
+zafreabas		zafrear	64
+zafread		zafrear	24
+zafreada		zafreado	15
+zafreadas		zafreado	35
+zafreado		zafrear	22
+zafreados		zafreado	33
+zafreais	zafreáis	zafrear	40
+zafreamos		zafrear	50
+zafrean		zafrear	9
+zafreando		zafrear	46
+zafreara		zafrear	23
+zafreara	zafreará	zafrear	52
+zafrearais		zafrear	61
+zafrearamos	zafreáramos	zafrear	56
+zafrearan		zafrear	60
+zafrearan	zafrearán	zafrear	57
+zafrearas		zafrear	45
+zafrearas	zafrearás	zafrear	62
+zafreare	zafrearé	zafrear	54
+zafreareis	zafrearéis	zafrear	67
+zafrearemos		zafrear	63
+zafrearia	zafrearía	zafrear	53
+zafreariais	zafrearíais	zafrear	69
+zafreariamos	zafrearíamos	zafrear	55
+zafrearian	zafrearían	zafrear	70
+zafrearias	zafrearías	zafrear	68
+zafrearon		zafrear	51
+zafreas		zafrear	20
+zafreas	zafreás	zafrear	28
+zafrease		zafrear	23
+zafreaseis		zafrear	61
+zafreasemos	zafreásemos	zafrear	56
+zafreasen		zafrear	60
+zafreases		zafrear	45
+zafreaste		zafrear	36
+zafreasteis		zafrear	59
+zafree		zafrear	3,4
+zafree	zafreé	zafrear	2
+zafreeis	zafreéis	zafrear	48
+zafreemos		zafrear	49,47
+zafreen		zafrear	18,19
+zafrees		zafrear	12
+zafrees	zafreés	zafrear	1
+zafreo		zafrear	13
+zafreo	zafreó	zafrear	30
+zagalas		zagala	0
+zagales		zagal	0
+zagaletonas		zagaletona	0
+zagaletones		zagaletón	0
+zagalillos		zagalillo	0
+zagas		zaga	0
+zaguales		zagual	0
+zaguanes		zaguán	0
+zaguas		zagua	0
+zaguates		zaguate	0
+zagueros		zaguero	0
+zaheri	zaherí	zaherir	2,7
+zaheria	zahería	zaherir	26
+zaheriais	zaheríais	zaherir	65
+zaheriamos	zaheríamos	zaherir	66
+zaherian	zaherían	zaherir	38
+zaherias	zaherías	zaherir	64
+zaherid		zaherir	24
+zaherida		zaherido	15
+zaheridas		zaherido	35
+zaherido		zaherir	22
+zaheridos		zaherido	33
+zaherimos		zaherir	50
+zaherira	zaherirá	zaherir	52
+zaheriran	zaherirán	zaherir	57
+zaheriras	zaherirás	zaherir	62
+zaherire	zaheriré	zaherir	54
+zaherireis	zaheriréis	zaherir	67
+zaheriremos		zaherir	63
+zaheriria	zaheriría	zaherir	53
+zaheririais	zaheriríais	zaherir	69
+zaheririamos	zaheriríamos	zaherir	55
+zaheririan	zaherirían	zaherir	70
+zaheririas	zaherirías	zaherir	68
+zaherirla		zaherir	89
+zaherirlas		zaherir	113
+zaherirle		zaherir	91
+zaherirles		zaherir	99
+zaherirlo		zaherir	90
+zaherirlos		zaherir	101
+zaherirme		zaherir	31
+zaherirnos		zaherir	97
+zaheriros		zaherir	87
+zaherirse		zaherir	32
+zaherirte		zaherir	80
+zaheris	zaherís	zaherir	28,40
+zaheriste		zaherir	36
+zaheristeis		zaherir	59
+zaherite		zaherir	8
+zahiera		zaherir	3,4
+zahieran		zaherir	18,19
+zahieras		zaherir	12
+zahiere		zaherir	5,6
+zahieren		zaherir	9
+zahieres		zaherir	20
+zahiero		zaherir	13
+zahinas	zahínas	zahína	0
+zahirais	zahiráis	zaherir	48
+zahiramos		zaherir	49,47
+zahiras	zahirás	zaherir	1
+zahiriendo		zaherir	46
+zahiriendola	zahiriéndola	zaherir	141
+zahiriendolas	zahiriéndolas	zaherir	158
+zahiriendole	zahiriéndole	zaherir	117
+zahiriendoles	zahiriéndoles	zaherir	136
+zahiriendolo	zahiriéndolo	zaherir	103
+zahiriendolos	zahiriéndolos	zaherir	165
+zahiriendome	zahiriéndome	zaherir	127
+zahiriendonos	zahiriéndonos	zaherir	131
+zahiriendoos	zahiriéndoos	zaherir	174
+zahiriendose	zahiriéndose	zaherir	120
+zahiriendote	zahiriéndote	zaherir	119
+zahiriera		zaherir	23
+zahirierais		zaherir	61
+zahirieramos	zahiriéramos	zaherir	56
+zahirieran		zaherir	60
+zahirieras		zaherir	45
+zahirieron		zaherir	51
+zahiriese		zaherir	23
+zahirieseis		zaherir	61
+zahiriesemos	zahiriésemos	zaherir	56
+zahiriesen		zaherir	60
+zahirieses		zaherir	45
+zahirio	zahirió	zaherir	30
+zahora		zahorar	5,6
+zahoras		zahora	0	zahorar	20
+zahories	zahoríes	zahorí	0
+zahoris	zahorís	zahorí	0
+zahurdas	zahúrdas	zahúrda	0
+zaidas		zaida	0
+zaina		zaino	15
+zainas		zaino	35
+zainos		zaino	33
+zaireña		zaireño	15
+zaireñas		zaireño	35	zaireña	0
+zaireños		zaireño	33,0
+zalamas		zalama	0
+zalamera		zalamero	15
+zalameras		zalamero	35	zalamera	0
+zalamerias	zalamerías	zalamería	0
+zalameros		zalamero	33,0
+zalas	zalás	zalá	0
+zaleas		zalea	0
+zalemas		zalema	0
+zalmedinas		zalmedina	0
+zamarras		zamarra	0
+zamarrea		zamarrear	5,6
+zamarrea	zamarreá	zamarrear	7
+zamarreaba		zamarrear	26
+zamarreabais		zamarrear	65
+zamarreabamos	zamarreábamos	zamarrear	66
+zamarreaban		zamarrear	38
+zamarreabas		zamarrear	64
+zamarread		zamarrear	24
+zamarreada		zamarreado	15
+zamarreadas		zamarreado	35
+zamarreado		zamarrear	22
+zamarreados		zamarreado	33
+zamarreais	zamarreáis	zamarrear	40
+zamarreamos		zamarrear	50
+zamarrean		zamarrear	9
+zamarreando		zamarrear	46
+zamarreandola	zamarreándola	zamarrear	141
+zamarreandolas	zamarreándolas	zamarrear	158
+zamarreandole	zamarreándole	zamarrear	117
+zamarreandoles	zamarreándoles	zamarrear	136
+zamarreandolo	zamarreándolo	zamarrear	103
+zamarreandolos	zamarreándolos	zamarrear	165
+zamarreandome	zamarreándome	zamarrear	127
+zamarreandonos	zamarreándonos	zamarrear	131
+zamarreandoos	zamarreándoos	zamarrear	174
+zamarreandose	zamarreándose	zamarrear	120
+zamarreandote	zamarreándote	zamarrear	119
+zamarreara		zamarrear	23
+zamarreara	zamarreará	zamarrear	52
+zamarrearais		zamarrear	61
+zamarrearamos	zamarreáramos	zamarrear	56
+zamarrearan		zamarrear	60
+zamarrearan	zamarrearán	zamarrear	57
+zamarrearas		zamarrear	45
+zamarrearas	zamarrearás	zamarrear	62
+zamarreare	zamarrearé	zamarrear	54
+zamarreareis	zamarrearéis	zamarrear	67
+zamarrearemos		zamarrear	63
+zamarrearia	zamarrearía	zamarrear	53
+zamarreariais	zamarrearíais	zamarrear	69
+zamarreariamos	zamarrearíamos	zamarrear	55
+zamarrearian	zamarrearían	zamarrear	70
+zamarrearias	zamarrearías	zamarrear	68
+zamarrearla		zamarrear	89
+zamarrearlas		zamarrear	113
+zamarrearle		zamarrear	91
+zamarrearles		zamarrear	99
+zamarrearlo		zamarrear	90
+zamarrearlos		zamarrear	101
+zamarrearme		zamarrear	31
+zamarrearnos		zamarrear	97
+zamarrearon		zamarrear	51
+zamarrearos		zamarrear	87
+zamarrearse		zamarrear	32
+zamarrearte		zamarrear	80
+zamarreas		zamarrear	20
+zamarreas	zamarreás	zamarrear	28
+zamarrease		zamarrear	23
+zamarreaseis		zamarrear	61
+zamarreasemos	zamarreásemos	zamarrear	56
+zamarreasen		zamarrear	60
+zamarreases		zamarrear	45
+zamarreaste		zamarrear	36
+zamarreasteis		zamarrear	59
+zamarree		zamarrear	3,4
+zamarree	zamarreé	zamarrear	2
+zamarreeis	zamarreéis	zamarrear	48
+zamarreemos		zamarrear	49,47
+zamarreen		zamarrear	18,19
+zamarrees		zamarrear	12
+zamarrees	zamarreés	zamarrear	1
+zamarreo		zamarrear	13
+zamarreo	zamarreó	zamarrear	30
+zamarrillas		zamarrilla	0
+zamarros		zamarro	0
+zamba		zambo	15
+zambales		zambal	0
+zambas		zambo	35	zamba	0
+zambiana		zambiano	15
+zambianas		zambiano	35	zambiana	0
+zambianos		zambiano	33,0
+zamboangueña		zamboangueño	15
+zamboangueñas		zamboangueño	35
+zamboangueños		zamboangueño	33,0
+zambombas		zambomba	0
+zambombazos		zambombazo	0
+zambos		zambo	33,0
+zambras		zambra	0
+zambulla		zambullir	3,4
+zambullais	zambulláis	zambullir	48
+zambullamonos	zambullámonos	zambullir	81
+zambullamos		zambullir	49,47
+zambullan		zambullir	18,19
+zambullanse	zambúllanse	zambullir	41
+zambullas		zambullir	12
+zambullas	zambullás	zambullir	1
+zambullase	zambúllase	zambullir	79
+zambulle		zambullir	5,6
+zambullen		zambullir	9
+zambullendo		zambullir	46
+zambullendola	zambulléndola	zambullir	141
+zambullendolas	zambulléndolas	zambullir	158
+zambullendole	zambulléndole	zambullir	117
+zambullendoles	zambulléndoles	zambullir	136
+zambullendolo	zambulléndolo	zambullir	103
+zambullendolos	zambulléndolos	zambullir	165
+zambullendome	zambulléndome	zambullir	127
+zambullendonos	zambulléndonos	zambullir	131
+zambullendoos	zambulléndoos	zambullir	174
+zambullendose	zambulléndose	zambullir	120
+zambullendote	zambulléndote	zambullir	119
+zambullera		zambullir	23
+zambullerais		zambullir	61
+zambulleramos	zambulléramos	zambullir	56
+zambulleran		zambullir	60
+zambulleras		zambullir	45
+zambulleron		zambullir	51
+zambulles		zambullir	20
+zambullese		zambullir	23
+zambulleseis		zambullir	61
+zambullesemos	zambullésemos	zambullir	56
+zambullesen		zambullir	60
+zambulleses		zambullir	45
+zambullete	zambúllete	zambullir	14
+zambulli	zambullí	zambullir	2,7
+zambullia	zambullía	zambullir	26
+zambulliais	zambullíais	zambullir	65
+zambulliamos	zambullíamos	zambullir	66
+zambullian	zambullían	zambullir	38
+zambullias	zambullías	zambullir	64
+zambullid		zambullir	24
+zambullida		zambullido	15
+zambullidas		zambullida	0	zambullido	35
+zambullido		zambullir	22
+zambullidores		zambullidor	0
+zambullidos		zambullido	33
+zambullimos		zambullir	50
+zambullios	zambullíos	zambullir	78
+zambullira	zambullirá	zambullir	52
+zambulliran	zambullirán	zambullir	57
+zambulliras	zambullirás	zambullir	62
+zambullire	zambulliré	zambullir	54
+zambullireis	zambulliréis	zambullir	67
+zambulliremos		zambullir	63
+zambulliria	zambulliría	zambullir	53
+zambulliriais	zambulliríais	zambullir	69
+zambulliriamos	zambulliríamos	zambullir	55
+zambullirian	zambullirían	zambullir	70
+zambullirias	zambullirías	zambullir	68
+zambullirla		zambullir	89
+zambullirlas		zambullir	113
+zambullirle		zambullir	91
+zambullirles		zambullir	99
+zambullirlo		zambullir	90
+zambullirlos		zambullir	101
+zambullirme		zambullir	31
+zambullirnos		zambullir	97
+zambulliros		zambullir	87
+zambullirse		zambullir	32
+zambullirte		zambullir	80
+zambullis	zambullís	zambullir	28,40
+zambulliste		zambullir	36
+zambullisteis		zambullir	59
+zambullo		zambullir	13
+zambullo	zambulló	zambullir	30
+zamburiñas		zamburiña	0
+zamorana		zamorano	15
+zamoranas		zamorano	35	zamorana	0
+zamoranos		zamorano	33,0
+zampa		zampar	5,6
+zampa	zampá	zampar	7
+zampaba		zampar	26
+zampabais		zampar	65
+zampabamos	zampábamos	zampar	66
+zampaban		zampar	38
+zampabas		zampar	64
+zampad		zampar	24
+zampada		zampado	15
+zampadas		zampado	35
+zampado		zampar	22
+zampados		zampado	33
+zampais	zampáis	zampar	40
+zampamos		zampar	50
+zampan		zampar	9
+zampando		zampar	46
+zampandola	zampándola	zampar	141
+zampandolas	zampándolas	zampar	158
+zampandole	zampándole	zampar	117
+zampandoles	zampándoles	zampar	136
+zampandolo	zampándolo	zampar	103
+zampandolos	zampándolos	zampar	165
+zampandome	zampándome	zampar	127
+zampandonos	zampándonos	zampar	131
+zampandoos	zampándoos	zampar	174
+zampandose	zampándose	zampar	120
+zampandote	zampándote	zampar	119
+zampara		zampar	23
+zampara	zampará	zampar	52
+zamparais		zampar	61
+zamparamos	zampáramos	zampar	56
+zamparan		zampar	60
+zamparan	zamparán	zampar	57
+zamparas		zampar	45
+zamparas	zamparás	zampar	62
+zampare	zamparé	zampar	54
+zampareis	zamparéis	zampar	67
+zamparemos		zampar	63
+zamparia	zamparía	zampar	53
+zampariais	zamparíais	zampar	69
+zampariamos	zamparíamos	zampar	55
+zamparian	zamparían	zampar	70
+zamparias	zamparías	zampar	68
+zamparla		zampar	89
+zamparlas		zampar	113
+zamparle		zampar	91
+zamparles		zampar	99
+zamparlo		zampar	90
+zamparlos		zampar	101
+zamparme		zampar	31
+zamparnos		zampar	97
+zamparon		zampar	51
+zamparos		zampar	87
+zamparse		zampar	32
+zamparte		zampar	80
+zampas		zampar	20
+zampas	zampás	zampar	28
+zampase		zampar	23
+zampaseis		zampar	61
+zampasemos	zampásemos	zampar	56
+zampasen		zampar	60
+zampases		zampar	45
+zampaste		zampar	36
+zampasteis		zampar	59
+zampate		zampar	8
+zampe		zampar	3,4
+zampe	zampé	zampar	2
+zampeis	zampéis	zampar	48
+zampemos		zampar	49,47
+zampen		zampar	18,19
+zampes		zampar	12
+zampes	zampés	zampar	1
+zampo		zampar	13
+zampo	zampó	zampar	30
+zampona		zampón	15
+zamponas		zampón	35	zampona	0
+zampones		zampón	33,0
+zampoñas		zampoña	0
+zampullines		zampullín	0
+zampullines cuellinegros		zampullín cuellinegro	0
+zamuros		zamuro	0
+zanahorias		zanahoria	0
+zanates		zanate	0
+zancadas		zancada	0
+zancadillas		zancadilla	0
+zancadillea		zancadillear	5,6
+zancadillea	zancadilleá	zancadillear	7
+zancadilleaba		zancadillear	26
+zancadilleabais		zancadillear	65
+zancadilleabamos	zancadilleábamos	zancadillear	66
+zancadilleaban		zancadillear	38
+zancadilleabas		zancadillear	64
+zancadillead		zancadillear	24
+zancadilleada		zancadilleado	15
+zancadilleadas		zancadilleado	35
+zancadilleado		zancadillear	22
+zancadilleados		zancadilleado	33
+zancadilleais	zancadilleáis	zancadillear	40
+zancadilleamos		zancadillear	50
+zancadillean		zancadillear	9
+zancadilleando		zancadillear	46
+zancadilleandola	zancadilleándola	zancadillear	141
+zancadilleandolas	zancadilleándolas	zancadillear	158
+zancadilleandole	zancadilleándole	zancadillear	117
+zancadilleandoles	zancadilleándoles	zancadillear	136
+zancadilleandolo	zancadilleándolo	zancadillear	103
+zancadilleandolos	zancadilleándolos	zancadillear	165
+zancadilleandome	zancadilleándome	zancadillear	127
+zancadilleandonos	zancadilleándonos	zancadillear	131
+zancadilleandoos	zancadilleándoos	zancadillear	174
+zancadilleandose	zancadilleándose	zancadillear	120
+zancadilleandote	zancadilleándote	zancadillear	119
+zancadilleara		zancadillear	23
+zancadilleara	zancadilleará	zancadillear	52
+zancadillearais		zancadillear	61
+zancadillearamos	zancadilleáramos	zancadillear	56
+zancadillearan		zancadillear	60
+zancadillearan	zancadillearán	zancadillear	57
+zancadillearas		zancadillear	45
+zancadillearas	zancadillearás	zancadillear	62
+zancadilleare	zancadillearé	zancadillear	54
+zancadilleareis	zancadillearéis	zancadillear	67
+zancadillearemos		zancadillear	63
+zancadillearia	zancadillearía	zancadillear	53
+zancadilleariais	zancadillearíais	zancadillear	69
+zancadilleariamos	zancadillearíamos	zancadillear	55
+zancadillearian	zancadillearían	zancadillear	70
+zancadillearias	zancadillearías	zancadillear	68
+zancadillearla		zancadillear	89
+zancadillearlas		zancadillear	113
+zancadillearle		zancadillear	91
+zancadillearles		zancadillear	99
+zancadillearlo		zancadillear	90
+zancadillearlos		zancadillear	101
+zancadillearme		zancadillear	31
+zancadillearnos		zancadillear	97
+zancadillearon		zancadillear	51
+zancadillearos		zancadillear	87
+zancadillearse		zancadillear	32
+zancadillearte		zancadillear	80
+zancadilleas		zancadillear	20
+zancadilleas	zancadilleás	zancadillear	28
+zancadillease		zancadillear	23
+zancadilleaseis		zancadillear	61
+zancadilleasemos	zancadilleásemos	zancadillear	56
+zancadilleasen		zancadillear	60
+zancadilleases		zancadillear	45
+zancadilleaste		zancadillear	36
+zancadilleasteis		zancadillear	59
+zancadillee		zancadillear	3,4
+zancadillee	zancadilleé	zancadillear	2
+zancadilleeis	zancadilleéis	zancadillear	48
+zancadilleemos		zancadillear	49,47
+zancadilleen		zancadillear	18,19
+zancadillees		zancadillear	12
+zancadillees	zancadilleés	zancadillear	1
+zancadilleo		zancadillear	13
+zancadilleo	zancadilleó	zancadillear	30
+zancajadas		zancajada	0
+zancajea		zancajear	5,6
+zancajea	zancajeá	zancajear	7
+zancajeaba		zancajear	26
+zancajeabais		zancajear	65
+zancajeabamos	zancajeábamos	zancajear	66
+zancajeaban		zancajear	38
+zancajeabas		zancajear	64
+zancajead		zancajear	24
+zancajeada		zancajeado	15
+zancajeadas		zancajeado	35
+zancajeado		zancajear	22
+zancajeados		zancajeado	33
+zancajeais	zancajeáis	zancajear	40
+zancajeamos		zancajear	50
+zancajean		zancajear	9
+zancajeando		zancajear	46
+zancajeara		zancajear	23
+zancajeara	zancajeará	zancajear	52
+zancajearais		zancajear	61
+zancajearamos	zancajeáramos	zancajear	56
+zancajearan		zancajear	60
+zancajearan	zancajearán	zancajear	57
+zancajearas		zancajear	45
+zancajearas	zancajearás	zancajear	62
+zancajeare	zancajearé	zancajear	54
+zancajeareis	zancajearéis	zancajear	67
+zancajearemos		zancajear	63
+zancajearia	zancajearía	zancajear	53
+zancajeariais	zancajearíais	zancajear	69
+zancajeariamos	zancajearíamos	zancajear	55
+zancajearian	zancajearían	zancajear	70
+zancajearias	zancajearías	zancajear	68
+zancajearon		zancajear	51
+zancajeas		zancajear	20
+zancajeas	zancajeás	zancajear	28
+zancajease		zancajear	23
+zancajeaseis		zancajear	61
+zancajeasemos	zancajeásemos	zancajear	56
+zancajeasen		zancajear	60
+zancajeases		zancajear	45
+zancajeaste		zancajear	36
+zancajeasteis		zancajear	59
+zancajee		zancajear	3,4
+zancajee	zancajeé	zancajear	2
+zancajeeis	zancajeéis	zancajear	48
+zancajeemos		zancajear	49,47
+zancajeen		zancajear	18,19
+zancajees		zancajear	12
+zancajees	zancajeés	zancajear	1
+zancajeo		zancajear	13
+zancajeo	zancajeó	zancajear	30
+zancajos		zancajo	0
+zancas		zanca	0
+zanclienses		zancliense	0
+zancos		zanco	0
+zancuda		zancudo	15
+zancudas		zancudo	35	zancuda	0
+zancudos		zancudo	33,0
+zanfonas		zanfona	0
+zanfonias	zanfonías	zanfonía	0
+zanfoñas		zanfoña	0
+zanganas	zánganas	zángana	0
+zanganea		zanganear	5,6
+zanganea	zanganeá	zanganear	7
+zanganeaba		zanganear	26
+zanganeabais		zanganear	65
+zanganeabamos	zanganeábamos	zanganear	66
+zanganeaban		zanganear	38
+zanganeabas		zanganear	64
+zanganead		zanganear	24
+zanganeada		zanganeado	15
+zanganeadas		zanganeado	35
+zanganeado		zanganear	22
+zanganeados		zanganeado	33
+zanganeais	zanganeáis	zanganear	40
+zanganeamos		zanganear	50
+zanganean		zanganear	9
+zanganeando		zanganear	46
+zanganeara		zanganear	23
+zanganeara	zanganeará	zanganear	52
+zanganearais		zanganear	61
+zanganearamos	zanganeáramos	zanganear	56
+zanganearan		zanganear	60
+zanganearan	zanganearán	zanganear	57
+zanganearas		zanganear	45
+zanganearas	zanganearás	zanganear	62
+zanganeare	zanganearé	zanganear	54
+zanganeareis	zanganearéis	zanganear	67
+zanganearemos		zanganear	63
+zanganearia	zanganearía	zanganear	53
+zanganeariais	zanganearíais	zanganear	69
+zanganeariamos	zanganearíamos	zanganear	55
+zanganearian	zanganearían	zanganear	70
+zanganearias	zanganearías	zanganear	68
+zanganearon		zanganear	51
+zanganeas		zanganear	20
+zanganeas	zanganeás	zanganear	28
+zanganease		zanganear	23
+zanganeaseis		zanganear	61
+zanganeasemos	zanganeásemos	zanganear	56
+zanganeasen		zanganear	60
+zanganeases		zanganear	45
+zanganeaste		zanganear	36
+zanganeasteis		zanganear	59
+zanganee		zanganear	3,4
+zanganee	zanganeé	zanganear	2
+zanganeeis	zanganeéis	zanganear	48
+zanganeemos		zanganear	49,47
+zanganeen		zanganear	18,19
+zanganees		zanganear	12
+zanganees	zanganeés	zanganear	1
+zanganeo		zanganear	13
+zanganeo	zanganeó	zanganear	30
+zanganos	zánganos	zángano	0
+zangolotina		zangolotino	15
+zangolotinas		zangolotino	35	zangolotina	0
+zangolotinos		zangolotino	33,0
+zanja		zanjar	5,6
+zanja	zanjá	zanjar	7
+zanjaba		zanjar	26
+zanjabais		zanjar	65
+zanjabamos	zanjábamos	zanjar	66
+zanjaban		zanjar	38
+zanjabas		zanjar	64
+zanjad		zanjar	24
+zanjada		zanjado	15
+zanjadas		zanjado	35
+zanjado		zanjar	22
+zanjadoras		zanjadora	0
+zanjados		zanjado	33
+zanjais	zanjáis	zanjar	40
+zanjamos		zanjar	50
+zanjan		zanjar	9
+zanjando		zanjar	46
+zanjandola	zanjándola	zanjar	141
+zanjandolas	zanjándolas	zanjar	158
+zanjandole	zanjándole	zanjar	117
+zanjandoles	zanjándoles	zanjar	136
+zanjandolo	zanjándolo	zanjar	103
+zanjandolos	zanjándolos	zanjar	165
+zanjandome	zanjándome	zanjar	127
+zanjandonos	zanjándonos	zanjar	131
+zanjandoos	zanjándoos	zanjar	174
+zanjandose	zanjándose	zanjar	120
+zanjandote	zanjándote	zanjar	119
+zanjara		zanjar	23
+zanjara	zanjará	zanjar	52
+zanjarais		zanjar	61
+zanjaramos	zanjáramos	zanjar	56
+zanjaran		zanjar	60
+zanjaran	zanjarán	zanjar	57
+zanjaras		zanjar	45
+zanjaras	zanjarás	zanjar	62
+zanjare	zanjaré	zanjar	54
+zanjareis	zanjaréis	zanjar	67
+zanjaremos		zanjar	63
+zanjaria	zanjaría	zanjar	53
+zanjariais	zanjaríais	zanjar	69
+zanjariamos	zanjaríamos	zanjar	55
+zanjarian	zanjarían	zanjar	70
+zanjarias	zanjarías	zanjar	68
+zanjarla		zanjar	89
+zanjarlas		zanjar	113
+zanjarle		zanjar	91
+zanjarles		zanjar	99
+zanjarlo		zanjar	90
+zanjarlos		zanjar	101
+zanjarme		zanjar	31
+zanjarnos		zanjar	97
+zanjaron		zanjar	51
+zanjaros		zanjar	87
+zanjarse		zanjar	32
+zanjarte		zanjar	80
+zanjas		zanja	0	zanjar	20
+zanjas	zanjás	zanjar	28
+zanjase		zanjar	23
+zanjaseis		zanjar	61
+zanjasemos	zanjásemos	zanjar	56
+zanjasen		zanjar	60
+zanjases		zanjar	45
+zanjaste		zanjar	36
+zanjasteis		zanjar	59
+zanje		zanjar	3,4
+zanje	zanjé	zanjar	2
+zanjea		zanjear	5,6
+zanjea	zanjeá	zanjear	7
+zanjeaba		zanjear	26
+zanjeabais		zanjear	65
+zanjeabamos	zanjeábamos	zanjear	66
+zanjeaban		zanjear	38
+zanjeabas		zanjear	64
+zanjead		zanjear	24
+zanjeada		zanjeado	15
+zanjeadas		zanjeado	35
+zanjeado		zanjear	22
+zanjeados		zanjeado	33
+zanjeais	zanjeáis	zanjear	40
+zanjeamos		zanjear	50
+zanjean		zanjear	9
+zanjeando		zanjear	46
+zanjeara		zanjear	23
+zanjeara	zanjeará	zanjear	52
+zanjearais		zanjear	61
+zanjearamos	zanjeáramos	zanjear	56
+zanjearan		zanjear	60
+zanjearan	zanjearán	zanjear	57
+zanjearas		zanjear	45
+zanjearas	zanjearás	zanjear	62
+zanjeare	zanjearé	zanjear	54
+zanjeareis	zanjearéis	zanjear	67
+zanjearemos		zanjear	63
+zanjearia	zanjearía	zanjear	53
+zanjeariais	zanjearíais	zanjear	69
+zanjeariamos	zanjearíamos	zanjear	55
+zanjearian	zanjearían	zanjear	70
+zanjearias	zanjearías	zanjear	68
+zanjearon		zanjear	51
+zanjeas		zanjear	20
+zanjeas	zanjeás	zanjear	28
+zanjease		zanjear	23
+zanjeaseis		zanjear	61
+zanjeasemos	zanjeásemos	zanjear	56
+zanjeasen		zanjear	60
+zanjeases		zanjear	45
+zanjeaste		zanjear	36
+zanjeasteis		zanjear	59
+zanjee		zanjear	3,4
+zanjee	zanjeé	zanjear	2
+zanjeeis	zanjeéis	zanjear	48
+zanjeemos		zanjear	49,47
+zanjeen		zanjear	18,19
+zanjees		zanjear	12
+zanjees	zanjeés	zanjear	1
+zanjeis	zanjéis	zanjar	48
+zanjemos		zanjar	49,47
+zanjen		zanjar	18,19
+zanjeo		zanjear	13
+zanjeo	zanjeó	zanjear	30
+zanjeros		zanjero	0
+zanjes		zanjar	12
+zanjes	zanjés	zanjar	1
+zanjo		zanjar	13
+zanjo	zanjó	zanjar	30
+zanjones		zanjón	0
+zanquea		zanquear	5,6
+zanquea	zanqueá	zanquear	7
+zanqueaba		zanquear	26
+zanqueabais		zanquear	65
+zanqueabamos	zanqueábamos	zanquear	66
+zanqueaban		zanquear	38
+zanqueabas		zanquear	64
+zanquead		zanquear	24
+zanqueada		zanqueado	15
+zanqueadas		zanqueado	35
+zanqueado		zanquear	22
+zanqueados		zanqueado	33
+zanqueais	zanqueáis	zanquear	40
+zanqueamos		zanquear	50
+zanquean		zanquear	9
+zanqueando		zanquear	46
+zanqueara		zanquear	23
+zanqueara	zanqueará	zanquear	52
+zanquearais		zanquear	61
+zanquearamos	zanqueáramos	zanquear	56
+zanquearan		zanquear	60
+zanquearan	zanquearán	zanquear	57
+zanquearas		zanquear	45
+zanquearas	zanquearás	zanquear	62
+zanqueare	zanquearé	zanquear	54
+zanqueareis	zanquearéis	zanquear	67
+zanquearemos		zanquear	63
+zanquearia	zanquearía	zanquear	53
+zanqueariais	zanquearíais	zanquear	69
+zanqueariamos	zanquearíamos	zanquear	55
+zanquearian	zanquearían	zanquear	70
+zanquearias	zanquearías	zanquear	68
+zanquearon		zanquear	51
+zanqueas		zanquear	20
+zanqueas	zanqueás	zanquear	28
+zanquease		zanquear	23
+zanqueaseis		zanquear	61
+zanqueasemos	zanqueásemos	zanquear	56
+zanqueasen		zanquear	60
+zanqueases		zanquear	45
+zanqueaste		zanquear	36
+zanqueasteis		zanquear	59
+zanquee		zanquear	3,4
+zanquee	zanqueé	zanquear	2
+zanqueeis	zanqueéis	zanquear	48
+zanqueemos		zanquear	49,47
+zanqueen		zanquear	18,19
+zanquees		zanquear	12
+zanquees	zanqueés	zanquear	1
+zanqueo		zanquear	13
+zanqueo	zanqueó	zanquear	30
+zanqueras		zanquera	0
+zanqueros		zanquero	0
+zanzibaries	zanzibaríes	zanzibarí	0
+zanzibaris	zanzibarís	zanzibarí	0
+zapa		zapar	5,6
+zapa	zapá	zapar	7
+zapaba		zapar	26
+zapabais		zapar	65
+zapabamos	zapábamos	zapar	66
+zapaban		zapar	38
+zapabas		zapar	64
+zapad		zapar	24
+zapada		zapado	15
+zapadas		zapado	35
+zapado		zapar	22
+zapadores		zapador	0
+zapados		zapado	33
+zapais	zapáis	zapar	40
+zapala		zapar	17
+zapale		zapar	21
+zapale	zápale	zapar	34
+zapallitos		zapallito	0
+zapallos		zapallo	0
+zapallos ancos		zapallo anco	0
+zapalo		zapar	27
+zapalotes		zapalote	0
+zapamos		zapar	50
+zapan		zapar	9
+zapando		zapar	46
+zapandola	zapándola	zapar	141
+zapandolas	zapándolas	zapar	158
+zapandole	zapándole	zapar	117
+zapandoles	zapándoles	zapar	136
+zapandolo	zapándolo	zapar	103
+zapandolos	zapándolos	zapar	165
+zapandome	zapándome	zapar	127
+zapandonos	zapándonos	zapar	131
+zapandoos	zapándoos	zapar	174
+zapandose	zapándose	zapar	120
+zapandote	zapándote	zapar	119
+zapanes		zapán	0
+zapapicos		zapapico	0
+zapara		zapar	23
+zapara	zapará	zapar	52
+zapara	zápara	záparo	15
+zaparais		zapar	61
+zaparamos	zapáramos	zapar	56
+zaparan		zapar	60
+zaparan	zaparán	zapar	57
+zaparas		zapar	45
+zaparas	zaparás	zapar	62
+zaparas	záparas	záparo	35	zápara	0
+zapare	zaparé	zapar	54
+zapareis	zaparéis	zapar	67
+zaparemos		zapar	63
+zaparia	zaparía	zapar	53
+zapariais	zaparíais	zapar	69
+zapariamos	zaparíamos	zapar	55
+zaparian	zaparían	zapar	70
+zaparias	zaparías	zapar	68
+zaparla		zapar	89
+zaparlas		zapar	113
+zaparle		zapar	91
+zaparles		zapar	99
+zaparlo		zapar	90
+zaparlos		zapar	101
+zaparme		zapar	31
+zaparnos		zapar	97
+zaparon		zapar	51
+zaparos		zapar	87
+zaparos	záparos	záparo	33,0
+zaparse		zapar	32
+zaparte		zapar	80
+zapas		zapa	0	zapar	20
+zapas	zapás	zapar	28
+zapase		zapar	23
+zapaseis		zapar	61
+zapasemos	zapásemos	zapar	56
+zapasen		zapar	60
+zapases		zapar	45
+zapaste		zapar	36
+zapasteis		zapar	59
+zapatacones		zapatacón	0
+zapatas		zapata	0
+zapatazos		zapatazo	0
+zapatea		zapatear	5,6
+zapatea	zapateá	zapatear	7
+zapateaba		zapatear	26
+zapateabais		zapatear	65
+zapateabamos	zapateábamos	zapatear	66
+zapateaban		zapatear	38
+zapateabas		zapatear	64
+zapatead		zapatear	24
+zapateada		zapateado	15
+zapateadas		zapateado	35
+zapateado		zapatear	22
+zapateados		zapateado	0,33
+zapateais	zapateáis	zapatear	40
+zapateamos		zapatear	50
+zapatean		zapatear	9
+zapateando		zapatear	46
+zapateandola	zapateándola	zapatear	141
+zapateandolas	zapateándolas	zapatear	158
+zapateandole	zapateándole	zapatear	117
+zapateandoles	zapateándoles	zapatear	136
+zapateandolo	zapateándolo	zapatear	103
+zapateandolos	zapateándolos	zapatear	165
+zapateandome	zapateándome	zapatear	127
+zapateandonos	zapateándonos	zapatear	131
+zapateandoos	zapateándoos	zapatear	174
+zapateandose	zapateándose	zapatear	120
+zapateandote	zapateándote	zapatear	119
+zapateara		zapatear	23
+zapateara	zapateará	zapatear	52
+zapatearais		zapatear	61
+zapatearamos	zapateáramos	zapatear	56
+zapatearan		zapatear	60
+zapatearan	zapatearán	zapatear	57
+zapatearas		zapatear	45
+zapatearas	zapatearás	zapatear	62
+zapateare	zapatearé	zapatear	54
+zapateareis	zapatearéis	zapatear	67
+zapatearemos		zapatear	63
+zapatearia	zapatearía	zapatear	53
+zapateariais	zapatearíais	zapatear	69
+zapateariamos	zapatearíamos	zapatear	55
+zapatearian	zapatearían	zapatear	70
+zapatearias	zapatearías	zapatear	68
+zapatearla		zapatear	89
+zapatearlas		zapatear	113
+zapatearle		zapatear	91
+zapatearles		zapatear	99
+zapatearlo		zapatear	90
+zapatearlos		zapatear	101
+zapatearme		zapatear	31
+zapatearnos		zapatear	97
+zapatearon		zapatear	51
+zapatearos		zapatear	87
+zapatearse		zapatear	32
+zapatearte		zapatear	80
+zapateas		zapatear	20
+zapateas	zapateás	zapatear	28
+zapatease		zapatear	23
+zapateaseis		zapatear	61
+zapateasemos	zapateásemos	zapatear	56
+zapateasen		zapatear	60
+zapateases		zapatear	45
+zapateaste		zapatear	36
+zapateasteis		zapatear	59
+zapatee		zapatear	3,4
+zapatee	zapateé	zapatear	2
+zapateeis	zapateéis	zapatear	48
+zapateemos		zapatear	49,47
+zapateen		zapatear	18,19
+zapatees		zapatear	12
+zapatees	zapateés	zapatear	1
+zapateo		zapatear	13
+zapateo	zapateó	zapatear	30
+zapateos		zapateo	0
+zapatera		zapatero	15
+zapateras		zapatero	35	zapatera	0
+zapateras remendonas		zapatera remendona	0
+zapaterias	zapaterías	zapatería	0
+zapateriles		zapateril	0
+zapateristas		zapaterista	0
+zapateros		zapatero	33,0
+zapateros remendones		zapatero remendón	0
+zapatetas		zapateta	0
+zapaticos		zapatico	0
+zapatiestas		zapatiesta	0
+zapatillas		zapatilla	0
+zapatillas de estar por casa		zapatilla de estar por casa	0
+zapatillazos		zapatillazo	0
+zapatismos		zapatismo	0
+zapatistas		zapatista	0
+zapatitos		zapatito	0
+zapatones		zapatón	0
+zapatos		zapato	0
+zapatos de aguja		zapato de aguja	0
+zape		zapar	3,4
+zape	zapé	zapar	2
+zapea		zapear	5,6
+zapea	zapeá	zapear	7
+zapeaba		zapear	26
+zapeabais		zapear	65
+zapeabamos	zapeábamos	zapear	66
+zapeaban		zapear	38
+zapeabas		zapear	64
+zapead		zapear	24
+zapeada		zapeado	15
+zapeadas		zapeado	35
+zapeado		zapear	22
+zapeados		zapeado	33
+zapeais	zapeáis	zapear	40
+zapeamos		zapear	50
+zapean		zapear	9
+zapeando		zapear	46
+zapeara		zapear	23
+zapeara	zapeará	zapear	52
+zapearais		zapear	61
+zapearamos	zapeáramos	zapear	56
+zapearan		zapear	60
+zapearan	zapearán	zapear	57
+zapearas		zapear	45
+zapearas	zapearás	zapear	62
+zapeare	zapearé	zapear	54
+zapeareis	zapearéis	zapear	67
+zapearemos		zapear	63
+zapearia	zapearía	zapear	53
+zapeariais	zapearíais	zapear	69
+zapeariamos	zapearíamos	zapear	55
+zapearian	zapearían	zapear	70
+zapearias	zapearías	zapear	68
+zapearon		zapear	51
+zapeas		zapear	20
+zapeas	zapeás	zapear	28
+zapease		zapear	23
+zapeaseis		zapear	61
+zapeasemos	zapeásemos	zapear	56
+zapeasen		zapear	60
+zapeases		zapear	45
+zapeaste		zapear	36
+zapeasteis		zapear	59
+zapee		zapear	3,4
+zapee	zapeé	zapear	2
+zapeeis	zapeéis	zapear	48
+zapeemos		zapear	49,47
+zapeen		zapear	18,19
+zapees		zapear	12
+zapees	zapeés	zapear	1
+zapeis	zapéis	zapar	48
+zapemos		zapar	49,47
+zapen		zapar	18,19
+zapeo		zapear	13
+zapeo	zapeó	zapear	30
+zapeos		zapeo	0
+zaperocos		zaperoco	0
+zapes		zapar	12
+zapes	zapés	zapar	1
+zapo		zapar	13
+zapo	zapó	zapar	30
+zaporoga		zaporogo	15
+zaporoga	zapóroga	zapórogo	15
+zaporogas		zaporogo	35	zaporoga	0
+zaporogas	zapórogas	zapórogo	35	zapóroga	0
+zaporogos		zaporogo	33,0
+zaporogos	zapórogos	zapórogo	33,0
+zapotazos		zapotazo	0
+zapoteca		zapoteco	15
+zapotecas		zapoteco	35	zapoteca	0
+zapotecos		zapoteco	33,0
+zapotes		zapote	0
+zapotes mameyes		zapote mamey	0
+zapotes negros		zapote negro	0
+zappings		zapping	0
+zaques		zaque	0
+zaquizamies	zaquizamíes	zaquizamí	0
+zaquizamis	zaquizamís	zaquizamí	0
+zarabandas		zarabanda	0
+zarabutea		zarabutear	5,6
+zarabutea	zarabuteá	zarabutear	7
+zarabuteaba		zarabutear	26
+zarabuteabais		zarabutear	65
+zarabuteabamos	zarabuteábamos	zarabutear	66
+zarabuteaban		zarabutear	38
+zarabuteabas		zarabutear	64
+zarabutead		zarabutear	24
+zarabuteada		zarabuteado	15
+zarabuteadas		zarabuteado	35
+zarabuteado		zarabutear	22
+zarabuteados		zarabuteado	33
+zarabuteais	zarabuteáis	zarabutear	40
+zarabuteale	zarabutéale	zarabutear	34
+zarabuteame	zarabutéame	zarabutear	10
+zarabuteamos		zarabutear	50
+zarabutean		zarabutear	9
+zarabuteando		zarabutear	46
+zarabuteandola	zarabuteándola	zarabutear	141
+zarabuteandole	zarabuteándole	zarabutear	117
+zarabuteandolo	zarabuteándolo	zarabutear	103
+zarabuteandome	zarabuteándome	zarabutear	127
+zarabuteandose	zarabuteándose	zarabutear	120
+zarabuteandote	zarabuteándote	zarabutear	119
+zarabuteara		zarabutear	23
+zarabuteara	zarabuteará	zarabutear	52
+zarabutearais		zarabutear	61
+zarabutearamos	zarabuteáramos	zarabutear	56
+zarabutearan		zarabutear	60
+zarabutearan	zarabutearán	zarabutear	57
+zarabutearas		zarabutear	45
+zarabutearas	zarabutearás	zarabutear	62
+zarabuteare	zarabutearé	zarabutear	54
+zarabuteareis	zarabutearéis	zarabutear	67
+zarabutearemos		zarabutear	63
+zarabutearia	zarabutearía	zarabutear	53
+zarabuteariais	zarabutearíais	zarabutear	69
+zarabuteariamos	zarabutearíamos	zarabutear	55
+zarabutearian	zarabutearían	zarabutear	70
+zarabutearias	zarabutearías	zarabutear	68
+zarabutearle		zarabutear	91
+zarabutearles		zarabutear	99
+zarabutearme		zarabutear	31
+zarabutearnos		zarabutear	97
+zarabutearon		zarabutear	51
+zarabutearos		zarabutear	87
+zarabutearse		zarabutear	32
+zarabutearte		zarabutear	80
+zarabuteas		zarabutear	20
+zarabuteas	zarabuteás	zarabutear	28
+zarabutease		zarabutear	23
+zarabuteaseis		zarabutear	61
+zarabuteasemos	zarabuteásemos	zarabutear	56
+zarabuteasen		zarabutear	60
+zarabuteases		zarabutear	45
+zarabuteaste		zarabutear	36
+zarabuteasteis		zarabutear	59
+zarabuteate	zarabutéate	zarabutear	14
+zarabutee		zarabutear	3,4
+zarabutee	zarabuteé	zarabutear	2
+zarabuteeis	zarabuteéis	zarabutear	48
+zarabuteemos		zarabutear	49,47
+zarabuteen		zarabutear	18,19
+zarabutees		zarabutear	12
+zarabutees	zarabuteés	zarabutear	1
+zarabuteo		zarabutear	13
+zarabuteo	zarabuteó	zarabutear	30
+zaragatas		zaragata	0
+zaragocies	zaragocíes	zaragocí	0
+zaragocis	zaragocís	zaragocí	0
+zaragocistas		zaragocista	0
+zaragozana		zaragozano	15
+zaragozanas		zaragozano	35	zaragozana	0
+zaragozanos		zaragozano	33,0
+zaragutea		zaragutear	5,6
+zaragutea	zaraguteá	zaragutear	7
+zaraguteaba		zaragutear	26
+zaraguteabais		zaragutear	65
+zaraguteabamos	zaraguteábamos	zaragutear	66
+zaraguteaban		zaragutear	38
+zaraguteabas		zaragutear	64
+zaragutead		zaragutear	24
+zaraguteada		zaraguteado	15
+zaraguteadas		zaraguteado	35
+zaraguteado		zaragutear	22
+zaraguteados		zaraguteado	33
+zaraguteais	zaraguteáis	zaragutear	40
+zaraguteamos		zaragutear	50
+zaragutean		zaragutear	9
+zaraguteando		zaragutear	46
+zaraguteara		zaragutear	23
+zaraguteara	zaraguteará	zaragutear	52
+zaragutearais		zaragutear	61
+zaragutearamos	zaraguteáramos	zaragutear	56
+zaragutearan		zaragutear	60
+zaragutearan	zaragutearán	zaragutear	57
+zaragutearas		zaragutear	45
+zaragutearas	zaragutearás	zaragutear	62
+zaraguteare	zaragutearé	zaragutear	54
+zaraguteareis	zaragutearéis	zaragutear	67
+zaragutearemos		zaragutear	63
+zaragutearia	zaragutearía	zaragutear	53
+zaraguteariais	zaragutearíais	zaragutear	69
+zaraguteariamos	zaragutearíamos	zaragutear	55
+zaragutearian	zaragutearían	zaragutear	70
+zaragutearias	zaragutearías	zaragutear	68
+zaragutearon		zaragutear	51
+zaraguteas		zaragutear	20
+zaraguteas	zaraguteás	zaragutear	28
+zaragutease		zaragutear	23
+zaraguteaseis		zaragutear	61
+zaraguteasemos	zaraguteásemos	zaragutear	56
+zaraguteasen		zaragutear	60
+zaraguteases		zaragutear	45
+zaraguteaste		zaragutear	36
+zaraguteasteis		zaragutear	59
+zaragutee		zaragutear	3,4
+zaragutee	zaraguteé	zaragutear	2
+zaraguteeis	zaraguteéis	zaragutear	48
+zaraguteemos		zaragutear	49,47
+zaraguteen		zaragutear	18,19
+zaragutees		zaragutear	12
+zaragutees	zaraguteés	zaragutear	1
+zaraguteo		zaragutear	13
+zaraguteo	zaraguteó	zaragutear	30
+zarandaja		zarandajo	15
+zarandajas		zarandajo	35	zarandaja	0
+zarandajos		zarandajo	33
+zarandas		zaranda	0
+zarandea		zarandear	5,6
+zarandea	zarandeá	zarandear	7
+zarandeaba		zarandear	26
+zarandeabais		zarandear	65
+zarandeabamos	zarandeábamos	zarandear	66
+zarandeaban		zarandear	38
+zarandeabas		zarandear	64
+zarandead		zarandear	24
+zarandeada		zarandeado	15
+zarandeadas		zarandeado	35
+zarandeado		zarandear	22
+zarandeados		zarandeado	33
+zarandeais	zarandeáis	zarandear	40
+zarandeamos		zarandear	50
+zarandean		zarandear	9
+zarandeando		zarandear	46
+zarandeandola	zarandeándola	zarandear	141
+zarandeandolas	zarandeándolas	zarandear	158
+zarandeandole	zarandeándole	zarandear	117
+zarandeandoles	zarandeándoles	zarandear	136
+zarandeandolo	zarandeándolo	zarandear	103
+zarandeandolos	zarandeándolos	zarandear	165
+zarandeandome	zarandeándome	zarandear	127
+zarandeandonos	zarandeándonos	zarandear	131
+zarandeandoos	zarandeándoos	zarandear	174
+zarandeandose	zarandeándose	zarandear	120
+zarandeandote	zarandeándote	zarandear	119
+zarandeara		zarandear	23
+zarandeara	zarandeará	zarandear	52
+zarandearais		zarandear	61
+zarandearamos	zarandeáramos	zarandear	56
+zarandearan		zarandear	60
+zarandearan	zarandearán	zarandear	57
+zarandearas		zarandear	45
+zarandearas	zarandearás	zarandear	62
+zarandeare	zarandearé	zarandear	54
+zarandeareis	zarandearéis	zarandear	67
+zarandearemos		zarandear	63
+zarandearia	zarandearía	zarandear	53
+zarandeariais	zarandearíais	zarandear	69
+zarandeariamos	zarandearíamos	zarandear	55
+zarandearian	zarandearían	zarandear	70
+zarandearias	zarandearías	zarandear	68
+zarandearla		zarandear	89
+zarandearlas		zarandear	113
+zarandearle		zarandear	91
+zarandearles		zarandear	99
+zarandearlo		zarandear	90
+zarandearlos		zarandear	101
+zarandearme		zarandear	31
+zarandearnos		zarandear	97
+zarandearon		zarandear	51
+zarandearos		zarandear	87
+zarandearse		zarandear	32
+zarandearte		zarandear	80
+zarandeas		zarandear	20
+zarandeas	zarandeás	zarandear	28
+zarandease		zarandear	23
+zarandeaseis		zarandear	61
+zarandeasemos	zarandeásemos	zarandear	56
+zarandeasen		zarandear	60
+zarandeases		zarandear	45
+zarandeaste		zarandear	36
+zarandeasteis		zarandear	59
+zarandee		zarandear	3,4
+zarandee	zarandeé	zarandear	2
+zarandeeis	zarandeéis	zarandear	48
+zarandeemos		zarandear	49,47
+zarandeen		zarandear	18,19
+zarandees		zarandear	12
+zarandees	zarandeés	zarandear	1
+zarandeo		zarandear	13
+zarandeo	zarandeó	zarandear	30
+zarandeos		zarandeo	0
+zarapateras		zarapatera	0
+zarapitos		zarapito	0
+zaratamoztarras		zaratamoztarra	0
+zaratanes		zaratán	0
+zarateña		zarateño	15
+zarateñas		zarateño	35	zarateña	0
+zarateños		zarateño	33,0
+zaratos		zarato	0
+zarautztarras		zarautztarra	0
+zarauztarras		zarauztarra	0
+zarca		zarco	15
+zarcas		zarco	35
+zarceros		zarcero	0
+zarcetas		zarceta	0
+zarceña		zarceño	15
+zarceñas		zarceño	35	zarceña	0
+zarceños		zarceño	33,0
+zarcillos		zarcillo	0
+zarcos		zarco	33
+zares		zar	0
+zareviches	zaréviches	zarévich	0
+zarigueyas	zarigüeyas	zarigüeya	0
+zarinas		zarina	0
+zarismos		zarismo	0
+zaristas		zarista	0
+zarmas		zarma	0
+zarongos		zarongo	0
+zarpa		zarpar	5,6
+zarpa	zarpá	zarpar	7
+zarpaba		zarpar	26
+zarpabais		zarpar	65
+zarpabamos	zarpábamos	zarpar	66
+zarpaban		zarpar	38
+zarpabas		zarpar	64
+zarpad		zarpar	24
+zarpada		zarpado	15
+zarpadas		zarpado	35	zarpada	0
+zarpado		zarpar	22
+zarpados		zarpado	33,0
+zarpais	zarpáis	zarpar	40
+zarpamos		zarpar	50
+zarpan		zarpar	9
+zarpando		zarpar	46
+zarpara		zarpar	23
+zarpara	zarpará	zarpar	52
+zarparais		zarpar	61
+zarparamos	zarpáramos	zarpar	56
+zarparan		zarpar	60
+zarparan	zarparán	zarpar	57
+zarparas		zarpar	45
+zarparas	zarparás	zarpar	62
+zarpare	zarparé	zarpar	54
+zarpareis	zarparéis	zarpar	67
+zarparemos		zarpar	63
+zarparia	zarparía	zarpar	53
+zarpariais	zarparíais	zarpar	69
+zarpariamos	zarparíamos	zarpar	55
+zarparian	zarparían	zarpar	70
+zarparias	zarparías	zarpar	68
+zarparon		zarpar	51
+zarpas		zarpa	0	zarpar	20
+zarpas	zarpás	zarpar	28
+zarpase		zarpar	23
+zarpaseis		zarpar	61
+zarpasemos	zarpásemos	zarpar	56
+zarpasen		zarpar	60
+zarpases		zarpar	45
+zarpaste		zarpar	36
+zarpasteis		zarpar	59
+zarpazos		zarpazo	0
+zarpe		zarpar	3,4
+zarpe	zarpé	zarpar	2
+zarpeis	zarpéis	zarpar	48
+zarpemos		zarpar	49,47
+zarpen		zarpar	18,19
+zarpes		zarpar	12
+zarpes	zarpés	zarpar	1
+zarpo		zarpar	13
+zarpo	zarpó	zarpar	30
+zarrapastras		zarrapastra	0
+zarrapastrona		zarrapastrón	15
+zarrapastronas		zarrapastrón	35	zarrapastrona	0
+zarrapastrones		zarrapastrón	33,0
+zarrapastros		zarrapastro	0
+zarrapastrosa		zarrapastroso	15
+zarrapastrosas		zarrapastroso	35
+zarrapastrosos		zarrapastroso	33
+zarrias		zarria	0
+zarumeña		zarumeño	15
+zarumeñas		zarumeño	35	zarumeña	0
+zarumeños		zarumeño	33,0
+zarzaleros		zarzalero	0
+zarzales		zarzal	0
+zarzamoras		zarzamora	0
+zarzaparillas		zarzaparilla	0
+zarzaparrillas		zarzaparrilla	0
+zarzarrosas		zarzarrosa	0
+zarzas		zarza	0
+zarzos		zarzo	0
+zarzuelas		zarzuela	0
+zascandilea		zascandilear	5,6
+zascandilea	zascandileá	zascandilear	7
+zascandileaba		zascandilear	26
+zascandileabais		zascandilear	65
+zascandileabamos	zascandileábamos	zascandilear	66
+zascandileaban		zascandilear	38
+zascandileabas		zascandilear	64
+zascandilead		zascandilear	24
+zascandileada		zascandileado	15
+zascandileadas		zascandileado	35
+zascandileado		zascandilear	22
+zascandileados		zascandileado	33
+zascandileais	zascandileáis	zascandilear	40
+zascandileamos		zascandilear	50
+zascandilean		zascandilear	9
+zascandileando		zascandilear	46
+zascandileara		zascandilear	23
+zascandileara	zascandileará	zascandilear	52
+zascandilearais		zascandilear	61
+zascandilearamos	zascandileáramos	zascandilear	56
+zascandilearan		zascandilear	60
+zascandilearan	zascandilearán	zascandilear	57
+zascandilearas		zascandilear	45
+zascandilearas	zascandilearás	zascandilear	62
+zascandileare	zascandilearé	zascandilear	54
+zascandileareis	zascandilearéis	zascandilear	67
+zascandilearemos		zascandilear	63
+zascandilearia	zascandilearía	zascandilear	53
+zascandileariais	zascandilearíais	zascandilear	69
+zascandileariamos	zascandilearíamos	zascandilear	55
+zascandilearian	zascandilearían	zascandilear	70
+zascandilearias	zascandilearías	zascandilear	68
+zascandilearon		zascandilear	51
+zascandileas		zascandilear	20
+zascandileas	zascandileás	zascandilear	28
+zascandilease		zascandilear	23
+zascandileaseis		zascandilear	61
+zascandileasemos	zascandileásemos	zascandilear	56
+zascandileasen		zascandilear	60
+zascandileases		zascandilear	45
+zascandileaste		zascandilear	36
+zascandileasteis		zascandilear	59
+zascandilee		zascandilear	3,4
+zascandilee	zascandileé	zascandilear	2
+zascandileeis	zascandileéis	zascandilear	48
+zascandileemos		zascandilear	49,47
+zascandileen		zascandilear	18,19
+zascandilees		zascandilear	12
+zascandilees	zascandileés	zascandilear	1
+zascandileo		zascandilear	13
+zascandileo	zascandileó	zascandilear	30
+zascandiles		zascandil	0
+zascas		zasca	0
+zases		zas	0
+zavaletiana		zavaletiano	15
+zavaletianas		zavaletiano	35
+zavaletianos		zavaletiano	33
+zaza		zazo	15
+zazas		zazo	35
+zazos		zazo	33
+zazosa		zazoso	15
+zazosas		zazoso	35
+zazosos		zazoso	33
+zazues	zazúes	zazú	0
+zazus	zazús	zazú	0
+zearalenonas		zearalenona	0
+zeatinas		zeatina	0
+zeaxantinas		zeaxantina	0
+zebras		zebra	0
+zegries	zegríes	zegrí	0
+zegris	zegrís	zegrí	0
+zeladoras		zeladora	0
+zeladores		zelador	0
+zelandesa		zelandés	15
+zelandesas		zelandés	35
+zelandeses		zelandés	33
+zeldas		zelda	0
+zempasuchiles	zempasúchiles	zempasúchil	0
+zenites	zénites	zénit	0
+zenits	zénits	zénit	0
+zenues	zenúes	zenú	0
+zenus	zenús	zenú	0
+zeolitas		zeolita	0
+zepas	ZEPAs	ZEPA	0
+zepelines		zepelín	0
+zeptogramos		zeptogramo	0
+zetas		zeta	0
+zettabytes		zettabyte	0
+zettametros		zettametro	0
+zeugmas		zeugma	0
+zeugmatica	zeugmática	zeugmático	15
+zeugmaticas	zeugmáticas	zeugmático	35
+zeugmaticos	zeugmáticos	zeugmático	33
+zidovudinas		zidovudina	0
+zifios		zifio	0
+zifios calderones boreales		zifio calderón boreal	0
+zig zags	zig-zags	zig-zag	0
+zigomorfa		zigomorfo	15
+zigomorfas		zigomorfo	35
+zigomorfos		zigomorfo	33
+zigotos		zigoto	0
+zigurats		zigurat	0
+zigzags		zigzag	0
+zigzaguea		zigzaguear	5,6
+zigzaguea	zigzagueá	zigzaguear	7
+zigzagueaba		zigzaguear	26
+zigzagueabais		zigzaguear	65
+zigzagueabamos	zigzagueábamos	zigzaguear	66
+zigzagueaban		zigzaguear	38
+zigzagueabas		zigzaguear	64
+zigzaguead		zigzaguear	24
+zigzagueada		zigzagueado	15
+zigzagueadas		zigzagueado	35
+zigzagueado		zigzaguear	22
+zigzagueados		zigzagueado	33
+zigzagueais	zigzagueáis	zigzaguear	40
+zigzagueamos		zigzaguear	50
+zigzaguean		zigzaguear	9
+zigzagueando		zigzaguear	46
+zigzagueantes		zigzagueante	0
+zigzagueara		zigzaguear	23
+zigzagueara	zigzagueará	zigzaguear	52
+zigzaguearais		zigzaguear	61
+zigzaguearamos	zigzagueáramos	zigzaguear	56
+zigzaguearan		zigzaguear	60
+zigzaguearan	zigzaguearán	zigzaguear	57
+zigzaguearas		zigzaguear	45
+zigzaguearas	zigzaguearás	zigzaguear	62
+zigzagueare	zigzaguearé	zigzaguear	54
+zigzagueareis	zigzaguearéis	zigzaguear	67
+zigzaguearemos		zigzaguear	63
+zigzaguearia	zigzaguearía	zigzaguear	53
+zigzagueariais	zigzaguearíais	zigzaguear	69
+zigzagueariamos	zigzaguearíamos	zigzaguear	55
+zigzaguearian	zigzaguearían	zigzaguear	70
+zigzaguearias	zigzaguearías	zigzaguear	68
+zigzaguearon		zigzaguear	51
+zigzagueas		zigzaguear	20
+zigzagueas	zigzagueás	zigzaguear	28
+zigzaguease		zigzaguear	23
+zigzagueaseis		zigzaguear	61
+zigzagueasemos	zigzagueásemos	zigzaguear	56
+zigzagueasen		zigzaguear	60
+zigzagueases		zigzaguear	45
+zigzagueaste		zigzaguear	36
+zigzagueasteis		zigzaguear	59
+zigzaguee		zigzaguear	3,4
+zigzaguee	zigzagueé	zigzaguear	2
+zigzagueeis	zigzagueéis	zigzaguear	48
+zigzagueemos		zigzaguear	49,47
+zigzagueen		zigzaguear	18,19
+zigzaguees		zigzaguear	12
+zigzaguees	zigzagueés	zigzaguear	1
+zigzagueo		zigzaguear	13
+zigzagueo	zigzagueó	zigzaguear	30
+zigzagueos		zigzagueo	0
+zigzagues		zigzag	0
+zijos		zijo	0
+zikas		zika	0
+zimasas		zimasa	0
+zimbabuenses		zimbabuense	0
+zimogenos	zimógenos	zimógeno	0
+zincografias	zincografías	zincografía	0
+zines		zine	0
+zingara	zíngara	zíngaro	15
+zingaras	zíngaras	zíngaro	35	zíngara	0
+zingaros	zíngaros	zíngaro	33,0
+zinnias		zinnia	0
+ziperes	zíperes	zíper	0
+zipizapes		zipizape	0
+ziprasidonas		ziprasidona	0
+zips		zip	0
+zircones		zircón	0
+zirconitas		zirconita	0
+ziries	ziríes	zirí	0
+ziris	zirís	zirí	0
+ziyanidas	ziyánidas	ziyánida	0
+zizañas		zizaña	0
+zlotys		zloty	0
+zoca		zoco	15
+zocalos	zócalos	zócalo	0
+zocas		zoco	35	zoca	0
+zocata		zocato	15
+zocatas		zocato	35
+zocatos		zocato	33
+zoclos		zoclo	0
+zocos		zoco	33,0
+zodiacales		zodiacal	0
+zodiacos		zodiaco	0
+zodiacos	zodíacos	zodíaco	0
+zodiacs		zodiac	0
+zodiacs	zódiacs	zódiac	0
+zojos		zojo	0
+zombies		zombie	0
+zombifica		zombificar	5,6
+zombifica	zombificá	zombificar	7
+zombificaba		zombificar	26
+zombificabais		zombificar	65
+zombificabamos	zombificábamos	zombificar	66
+zombificaban		zombificar	38
+zombificabas		zombificar	64
+zombificaciones		zombificación	0
+zombificad		zombificar	24
+zombificada		zombificado	15
+zombificadas		zombificado	35
+zombificado		zombificar	22
+zombificados		zombificado	33
+zombificais	zombificáis	zombificar	40
+zombificamos		zombificar	50
+zombifican		zombificar	9
+zombificando		zombificar	46
+zombificara		zombificar	23
+zombificara	zombificará	zombificar	52
+zombificarais		zombificar	61
+zombificaramos	zombificáramos	zombificar	56
+zombificaran		zombificar	60
+zombificaran	zombificarán	zombificar	57
+zombificaras		zombificar	45
+zombificaras	zombificarás	zombificar	62
+zombificare	zombificaré	zombificar	54
+zombificareis	zombificaréis	zombificar	67
+zombificaremos		zombificar	63
+zombificaria	zombificaría	zombificar	53
+zombificariais	zombificaríais	zombificar	69
+zombificariamos	zombificaríamos	zombificar	55
+zombificarian	zombificarían	zombificar	70
+zombificarias	zombificarías	zombificar	68
+zombificaron		zombificar	51
+zombificas		zombificar	20
+zombificas	zombificás	zombificar	28
+zombificase		zombificar	23
+zombificaseis		zombificar	61
+zombificasemos	zombificásemos	zombificar	56
+zombificasen		zombificar	60
+zombificases		zombificar	45
+zombificaste		zombificar	36
+zombificasteis		zombificar	59
+zombifico		zombificar	13
+zombifico	zombificó	zombificar	30
+zombifique		zombificar	3,4
+zombifique	zombifiqué	zombificar	2
+zombifiqueis	zombifiquéis	zombificar	48
+zombifiquemos		zombificar	49,47
+zombifiquen		zombificar	18,19
+zombifiques		zombificar	12
+zombifiques	zombifiqués	zombificar	1
+zombis		zombi	0
+zompancles		zompancle	0
+zompantlis		zompantli	0
+zompopas		zompopa	0
+zompoperas		zompopera	0
+zompopos		zompopo	0
+zonaciones		zonación	0
+zonada		zonado	15
+zonadas		zonado	35
+zonados		zonado	33
+zonajes		zonaje	0
+zonales		zonal	0
+zonas		zona	0
+zonas de confort		zona de confort	0
+zonas de desove		zona de desove	0
+zonas de exclusion aerea	zonas de exclusión aérea	zona de exclusión aérea	0
+zonas de guerra		zona de guerra	0
+zonas erogenas	zonas erógenas	zona erógena	0
+zonas horarias		zona horaria	0
+zonas rojas		zona roja	0
+zonceras		zoncera	0
+zoneitas	zoneítas	zoneíta	0
+zoniana		zoniano	15
+zonianas		zoniano	35	zoniana	0
+zonianos		zoniano	33,0
+zonifica		zonificar	5,6
+zonifica	zonificá	zonificar	7
+zonificaba		zonificar	26
+zonificabais		zonificar	65
+zonificabamos	zonificábamos	zonificar	66
+zonificaban		zonificar	38
+zonificabas		zonificar	64
+zonificaciones		zonificación	0
+zonificad		zonificar	24
+zonificada		zonificado	15
+zonificadas		zonificado	35
+zonificado		zonificar	22
+zonificados		zonificado	33
+zonificais	zonificáis	zonificar	40
+zonificamos		zonificar	50
+zonifican		zonificar	9
+zonificando		zonificar	46
+zonificara		zonificar	23
+zonificara	zonificará	zonificar	52
+zonificarais		zonificar	61
+zonificaramos	zonificáramos	zonificar	56
+zonificaran		zonificar	60
+zonificaran	zonificarán	zonificar	57
+zonificaras		zonificar	45
+zonificaras	zonificarás	zonificar	62
+zonificare	zonificaré	zonificar	54
+zonificareis	zonificaréis	zonificar	67
+zonificaremos		zonificar	63
+zonificaria	zonificaría	zonificar	53
+zonificariais	zonificaríais	zonificar	69
+zonificariamos	zonificaríamos	zonificar	55
+zonificarian	zonificarían	zonificar	70
+zonificarias	zonificarías	zonificar	68
+zonificaron		zonificar	51
+zonificas		zonificar	20
+zonificas	zonificás	zonificar	28
+zonificase		zonificar	23
+zonificaseis		zonificar	61
+zonificasemos	zonificásemos	zonificar	56
+zonificasen		zonificar	60
+zonificases		zonificar	45
+zonificaste		zonificar	36
+zonificasteis		zonificar	59
+zonifico		zonificar	13
+zonifico	zonificó	zonificar	30
+zonifique		zonificar	3,4
+zonifique	zonifiqué	zonificar	2
+zonifiqueis	zonifiquéis	zonificar	48
+zonifiquemos		zonificar	49,47
+zonifiquen		zonificar	18,19
+zonifiques		zonificar	12
+zonifiques	zonifiqués	zonificar	1
+zonoedros		zonoedro	0
+zontes		zonte	0
+zontles		zontle	0
+zonulas	zónulas	zónula	0
+zonulinas		zonulina	0
+zonza		zonzo	15
+zonzas		zonzo	35	zonza	0
+zonzos		zonzo	33,0
+zoobotanica	zoobotánica	zoobotánico	15
+zoobotanicas	zoobotánicas	zoobotánico	35
+zoobotanicos	zoobotánicos	zoobotánico	33
+zoocrias	zoocrías	zoocría	0
+zoofila	zoófila	zoófilo	15
+zoofilas	zoófilas	zoófilo	35	zoófila	0
+zoofilias		zoofilia	0
+zoofilica	zoofílica	zoofílico	15
+zoofilicas	zoofílicas	zoofílico	35
+zoofilicos	zoofílicos	zoofílico	33
+zoofilos	zoófilos	zoófilo	33,0
+zoofitos	zoófitos	zoófito	0
+zoofobias		zoofobia	0
+zoogeografias	zoogeografías	zoogeografía	0
+zoogeografica	zoogeográfica	zoogeográfico	15
+zoogeograficas	zoogeográficas	zoogeográfico	35
+zoogeograficos	zoogeográficos	zoogeográfico	33
+zooides		zooide	0
+zoologas	zoólogas	zoóloga	0
+zoologias	zoologías	zoología	0
+zoologica	zoológica	zoológico	15
+zoologicas	zoológicas	zoológico	35
+zoologicos	zoológicos	zoológico	33,0
+zoologos	zoólogos	zoólogo	0
+zoomanias	zoomanías	zoomanía	0
+zoomorfa		zoomorfo	15
+zoomorfas		zoomorfo	35
+zoomorfica	zoomórfica	zoomórfico	15
+zoomorficas	zoomórficas	zoomórfico	35
+zoomorfice		zoomorfizar	3,4
+zoomorfice	zoomorficé	zoomorfizar	2
+zoomorficeis	zoomorficéis	zoomorfizar	48
+zoomorficemos		zoomorfizar	49,47
+zoomorficen		zoomorfizar	18,19
+zoomorfices		zoomorfizar	12
+zoomorfices	zoomorficés	zoomorfizar	1
+zoomorficos	zoomórficos	zoomórfico	33
+zoomorfiza		zoomorfizar	5,6
+zoomorfiza	zoomorfizá	zoomorfizar	7
+zoomorfizaba		zoomorfizar	26
+zoomorfizabais		zoomorfizar	65
+zoomorfizabamos	zoomorfizábamos	zoomorfizar	66
+zoomorfizaban		zoomorfizar	38
+zoomorfizabas		zoomorfizar	64
+zoomorfizad		zoomorfizar	24
+zoomorfizada		zoomorfizado	15
+zoomorfizadas		zoomorfizado	35
+zoomorfizado		zoomorfizar	22
+zoomorfizados		zoomorfizado	33
+zoomorfizais	zoomorfizáis	zoomorfizar	40
+zoomorfizamos		zoomorfizar	50
+zoomorfizan		zoomorfizar	9
+zoomorfizando		zoomorfizar	46
+zoomorfizara		zoomorfizar	23
+zoomorfizara	zoomorfizará	zoomorfizar	52
+zoomorfizarais		zoomorfizar	61
+zoomorfizaramos	zoomorfizáramos	zoomorfizar	56
+zoomorfizaran		zoomorfizar	60
+zoomorfizaran	zoomorfizarán	zoomorfizar	57
+zoomorfizaras		zoomorfizar	45
+zoomorfizaras	zoomorfizarás	zoomorfizar	62
+zoomorfizare	zoomorfizaré	zoomorfizar	54
+zoomorfizareis	zoomorfizaréis	zoomorfizar	67
+zoomorfizaremos		zoomorfizar	63
+zoomorfizaria	zoomorfizaría	zoomorfizar	53
+zoomorfizariais	zoomorfizaríais	zoomorfizar	69
+zoomorfizariamos	zoomorfizaríamos	zoomorfizar	55
+zoomorfizarian	zoomorfizarían	zoomorfizar	70
+zoomorfizarias	zoomorfizarías	zoomorfizar	68
+zoomorfizaron		zoomorfizar	51
+zoomorfizas		zoomorfizar	20
+zoomorfizas	zoomorfizás	zoomorfizar	28
+zoomorfizase		zoomorfizar	23
+zoomorfizaseis		zoomorfizar	61
+zoomorfizasemos	zoomorfizásemos	zoomorfizar	56
+zoomorfizasen		zoomorfizar	60
+zoomorfizases		zoomorfizar	45
+zoomorfizaste		zoomorfizar	36
+zoomorfizasteis		zoomorfizar	59
+zoomorfizo		zoomorfizar	13
+zoomorfizo	zoomorfizó	zoomorfizar	30
+zoomorfos		zoomorfo	33
+zooms		zoom	0
+zoonotica	zoonótica	zoonótico	15
+zoonoticas	zoonóticas	zoonótico	35
+zoonoticos	zoonóticos	zoonótico	33
+zoos		zoo	0
+zoosanitaria		zoosanitario	15
+zoosanitarias		zoosanitario	35
+zoosanitarios		zoosanitario	33,0
+zoosporas		zoospora	0
+zootecnias		zootecnia	0
+zootecnica	zootécnica	zootécnico	15
+zootecnicas	zootécnicas	zootécnico	35	zootécnica	0
+zootecnicos	zootécnicos	zootécnico	33,0
+zootecnistas		zootecnista	0
+zooterapias		zooterapia	0
+zootropos	zoótropos	zoótropo	0
+zooxantelada		zooxantelado	15
+zooxanteladas		zooxantelado	35
+zooxantelados		zooxantelado	33
+zooxantelas		zooxantela	0
+zopenca		zopenco	15
+zopencas		zopenco	35	zopenca	0
+zopencos		zopenco	33,0
+zopes		zope	0
+zopilotes		zopilote	0
+zopilotes rey		zopilote rey	0
+zoques		zoque	0
+zoquetes		zoquete	0
+zordalas		zordala	0
+zorejas		zoreja	0
+zornotzarras		zornotzarra	0
+zoroastriana		zoroastriano	15
+zoroastrianas		zoroastriano	35
+zoroastrianos		zoroastriano	33
+zoroastrica	zoroástrica	zoroástrico	15
+zoroastricas	zoroástricas	zoroástrico	35
+zoroastricos	zoroástricos	zoroástrico	33
+zoroastristas		zoroastrista	0
+zorongos		zorongo	0
+zorra		zorro	15
+zorras		zorro	35	zorra	0
+zorrastrona		zorrastrón	15
+zorrastronas		zorrastrón	35
+zorrastrones		zorrastrón	33,0
+zorrea		zorrear	5,6
+zorrea	zorreá	zorrear	7
+zorreaba		zorrear	26
+zorreabais		zorrear	65
+zorreabamos	zorreábamos	zorrear	66
+zorreaban		zorrear	38
+zorreabas		zorrear	64
+zorread		zorrear	24
+zorreada		zorreado	15
+zorreadas		zorreado	35
+zorreado		zorrear	22
+zorreados		zorreado	33
+zorreais	zorreáis	zorrear	40
+zorreamos		zorrear	50
+zorrean		zorrear	9
+zorreando		zorrear	46
+zorreara		zorrear	23
+zorreara	zorreará	zorrear	52
+zorrearais		zorrear	61
+zorrearamos	zorreáramos	zorrear	56
+zorrearan		zorrear	60
+zorrearan	zorrearán	zorrear	57
+zorrearas		zorrear	45
+zorrearas	zorrearás	zorrear	62
+zorreare	zorrearé	zorrear	54
+zorreareis	zorrearéis	zorrear	67
+zorrearemos		zorrear	63
+zorrearia	zorrearía	zorrear	53
+zorreariais	zorrearíais	zorrear	69
+zorreariamos	zorrearíamos	zorrear	55
+zorrearian	zorrearían	zorrear	70
+zorrearias	zorrearías	zorrear	68
+zorrearon		zorrear	51
+zorreas		zorrear	20
+zorreas	zorreás	zorrear	28
+zorrease		zorrear	23
+zorreaseis		zorrear	61
+zorreasemos	zorreásemos	zorrear	56
+zorreasen		zorrear	60
+zorreases		zorrear	45
+zorreaste		zorrear	36
+zorreasteis		zorrear	59
+zorree		zorrear	3,4
+zorree	zorreé	zorrear	2
+zorreeis	zorreéis	zorrear	48
+zorreemos		zorrear	49,47
+zorreen		zorrear	18,19
+zorrees		zorrear	12
+zorrees	zorreés	zorrear	1
+zorreo		zorrear	13
+zorreo	zorreó	zorrear	30
+zorretes		zorrete	0
+zorrillas		zorrilla	0
+zorrillos		zorrillo	0
+zorrinos		zorrino	0
+zorritas		zorrita	0
+zorritos		zorrito	0
+zorrones		zorrón	33,0
+zorros		zorro	33,0
+zorros chilotes		zorro chilote	0
+zorros de darwin	zorros de Darwin	zorro de Darwin	0
+zorros grises		zorro gris	0
+zorros patagonicos	zorros patagónicos	zorro patagónico	0
+zorros voladores		zorro volador	0
+zorruna		zorruno	15
+zorrunas		zorruno	35
+zorrunos		zorruno	33
+zorzales		zorzal	0
+zorzales hormigueros		zorzal hormiguero	0
+zorzales reales		zorzal real	0
+zorzalitos		zorzalito	0
+zotehuelas		zotehuela	0
+zotes		zote	0
+zotoles		zotol	0
+zoyates		zoyate	0
+zozobra		zozobrar	5,6
+zozobra	zozobrá	zozobrar	7
+zozobraba		zozobrar	26
+zozobrabais		zozobrar	65
+zozobrabamos	zozobrábamos	zozobrar	66
+zozobraban		zozobrar	38
+zozobrabas		zozobrar	64
+zozobrad		zozobrar	24
+zozobrada		zozobrado	15
+zozobradas		zozobrado	35
+zozobrado		zozobrar	22
+zozobrados		zozobrado	33
+zozobrais	zozobráis	zozobrar	40
+zozobramos		zozobrar	50
+zozobran		zozobrar	9
+zozobrando		zozobrar	46
+zozobrara		zozobrar	23
+zozobrara	zozobrará	zozobrar	52
+zozobrarais		zozobrar	61
+zozobraramos	zozobráramos	zozobrar	56
+zozobraran		zozobrar	60
+zozobraran	zozobrarán	zozobrar	57
+zozobraras		zozobrar	45
+zozobraras	zozobrarás	zozobrar	62
+zozobrare	zozobraré	zozobrar	54
+zozobrareis	zozobraréis	zozobrar	67
+zozobraremos		zozobrar	63
+zozobraria	zozobraría	zozobrar	53
+zozobrariais	zozobraríais	zozobrar	69
+zozobrariamos	zozobraríamos	zozobrar	55
+zozobrarian	zozobrarían	zozobrar	70
+zozobrarias	zozobrarías	zozobrar	68
+zozobraron		zozobrar	51
+zozobras		zozobra	0	zozobrar	20
+zozobras	zozobrás	zozobrar	28
+zozobrase		zozobrar	23
+zozobraseis		zozobrar	61
+zozobrasemos	zozobrásemos	zozobrar	56
+zozobrasen		zozobrar	60
+zozobrases		zozobrar	45
+zozobraste		zozobrar	36
+zozobrasteis		zozobrar	59
+zozobre		zozobrar	3,4
+zozobre	zozobré	zozobrar	2
+zozobreis	zozobréis	zozobrar	48
+zozobremos		zozobrar	49,47
+zozobren		zozobrar	18,19
+zozobres		zozobrar	12
+zozobres	zozobrés	zozobrar	1
+zozobro		zozobrar	13
+zozobro	zozobró	zozobrar	30
+zuavos		zuavo	0
+zuce		zuzar	3,4
+zuce	zucé	zuzar	2
+zuceis	zucéis	zuzar	48
+zucemos		zuzar	49,47
+zucen		zuzar	18,19
+zuces		zuzar	12
+zuces	zucés	zuzar	1
+zueca		zueco	15
+zuecas		zueco	35
+zuecos		zueco	33,0
+zuliana		zuliano	15
+zulianas		zuliano	35	zuliana	0
+zulianos		zuliano	33,0
+zullas		zulla	0
+zulos		zulo	0
+zulues	zulúes	zulú	0
+zulus	zulús	zulú	0
+zumacales		zumacal	0
+zumacares		zumacar	0
+zumaiarras		zumaiarra	0
+zumaques		zumaque	0
+zumayas		zumaya	0
+zumba		zumbar	5,6
+zumba	zumbá	zumbao	15	zumbar	7
+zumbaba		zumbar	26
+zumbabais		zumbar	65
+zumbabamos	zumbábamos	zumbar	66
+zumbaban		zumbar	38
+zumbabas		zumbar	64
+zumbad		zumbar	24
+zumbada		zumbado	15
+zumbadas		zumbado	35
+zumbado		zumbar	22
+zumbadoras		zumbadora	0
+zumbadores		zumbador	0
+zumbados		zumbado	33
+zumbais	zumbáis	zumbar	40
+zumbambicos		zumbambico	0
+zumbamos		zumbar	50
+zumban		zumbar	9
+zumbando		zumbar	46
+zumbandola	zumbándola	zumbar	141
+zumbandolas	zumbándolas	zumbar	158
+zumbandole	zumbándole	zumbar	117
+zumbandoles	zumbándoles	zumbar	136
+zumbandolo	zumbándolo	zumbar	103
+zumbandolos	zumbándolos	zumbar	165
+zumbandome	zumbándome	zumbar	127
+zumbandonos	zumbándonos	zumbar	131
+zumbandoos	zumbándoos	zumbar	174
+zumbandose	zumbándose	zumbar	120
+zumbandote	zumbándote	zumbar	119
+zumbaos		zumbao	33	zumbar	78
+zumbara		zumbar	23
+zumbara	zumbará	zumbar	52
+zumbarais		zumbar	61
+zumbaramos	zumbáramos	zumbar	56
+zumbaran		zumbar	60
+zumbaran	zumbarán	zumbar	57
+zumbaras		zumbar	45
+zumbaras	zumbarás	zumbar	62
+zumbare	zumbaré	zumbar	54
+zumbareis	zumbaréis	zumbar	67
+zumbaremos		zumbar	63
+zumbaria	zumbaría	zumbar	53
+zumbariais	zumbaríais	zumbar	69
+zumbariamos	zumbaríamos	zumbar	55
+zumbarian	zumbarían	zumbar	70
+zumbarias	zumbarías	zumbar	68
+zumbarla		zumbar	89
+zumbarlas		zumbar	113
+zumbarle		zumbar	91
+zumbarles		zumbar	99
+zumbarlo		zumbar	90
+zumbarlos		zumbar	101
+zumbarme		zumbar	31
+zumbarnos		zumbar	97
+zumbaron		zumbar	51
+zumbaros		zumbar	87
+zumbarse		zumbar	32
+zumbarte		zumbar	80
+zumbas		zumba	0	zumbar	20
+zumbas	zumbás	zumbao	35	zumbar	28
+zumbase		zumbar	23
+zumbaseis		zumbar	61
+zumbasemos	zumbásemos	zumbar	56
+zumbasen		zumbar	60
+zumbases		zumbar	45
+zumbaste		zumbar	36
+zumbasteis		zumbar	59
+zumbe		zumbar	3,4
+zumbe	zumbé	zumbar	2
+zumbeis	zumbéis	zumbar	48
+zumbemos		zumbar	49,47
+zumben		zumbar	18,19
+zumbes		zumbar	12
+zumbes	zumbés	zumbar	1
+zumbidos		zumbido	0
+zumbo		zumbar	13
+zumbo	zumbó	zumbar	30
+zumbona		zumbón	15
+zumbonas		zumbón	35	zumbona	0
+zumbones		zumbón	33,0
+zumillos		zumillo	0
+zumos		zumo	0
+zumosa		zumoso	15
+zumosas		zumoso	35
+zumosos		zumoso	33
+zunchos		zuncho	0
+zungaros	zúngaros	zúngaro	0
+zungas		zunga	0
+zunzuncitos		zunzuncito	0
+zunzunes		zunzún	0
+zuquinis		zuquini	0
+zurce		zurcir	5,6
+zurcen		zurcir	9
+zurces		zurcir	20
+zurci	zurcí	zurcir	2,7
+zurcia	zurcía	zurcir	26
+zurciais	zurcíais	zurcir	65
+zurciamos	zurcíamos	zurcir	66
+zurcian	zurcían	zurcir	38
+zurcias	zurcías	zurcir	64
+zurcid		zurcir	24
+zurcida		zurcido	15
+zurcidas		zurcido	35
+zurcido		zurcir	22
+zurcidora		zurcidor	15
+zurcidoras		zurcidor	35	zurcidora	0
+zurcidores		zurcidor	33,0
+zurcidos		zurcido	33
+zurciendo		zurcir	46
+zurciendola	zurciéndola	zurcir	141
+zurciendolas	zurciéndolas	zurcir	158
+zurciendole	zurciéndole	zurcir	117
+zurciendoles	zurciéndoles	zurcir	136
+zurciendolo	zurciéndolo	zurcir	103
+zurciendolos	zurciéndolos	zurcir	165
+zurciendome	zurciéndome	zurcir	127
+zurciendonos	zurciéndonos	zurcir	131
+zurciendoos	zurciéndoos	zurcir	174
+zurciendose	zurciéndose	zurcir	120
+zurciendote	zurciéndote	zurcir	119
+zurciera		zurcir	23
+zurcierais		zurcir	61
+zurcieramos	zurciéramos	zurcir	56
+zurcieran		zurcir	60
+zurcieras		zurcir	45
+zurcieron		zurcir	51
+zurciese		zurcir	23
+zurcieseis		zurcir	61
+zurciesemos	zurciésemos	zurcir	56
+zurciesen		zurcir	60
+zurcieses		zurcir	45
+zurcimos		zurcir	50
+zurcio	zurció	zurcir	30
+zurcira	zurcirá	zurcir	52
+zurciran	zurcirán	zurcir	57
+zurciras	zurcirás	zurcir	62
+zurcire	zurciré	zurcir	54
+zurcireis	zurciréis	zurcir	67
+zurciremos		zurcir	63
+zurciria	zurciría	zurcir	53
+zurciriais	zurciríais	zurcir	69
+zurciriamos	zurciríamos	zurcir	55
+zurcirian	zurcirían	zurcir	70
+zurcirias	zurcirías	zurcir	68
+zurcirla		zurcir	89
+zurcirlas		zurcir	113
+zurcirle		zurcir	91
+zurcirles		zurcir	99
+zurcirlo		zurcir	90
+zurcirlos		zurcir	101
+zurcirme		zurcir	31
+zurcirnos		zurcir	97
+zurciros		zurcir	87
+zurcirse		zurcir	32
+zurcirte		zurcir	80
+zurcis	zurcís	zurcir	28,40
+zurciste		zurcir	36
+zurcisteis		zurcir	59
+zurda		zurdo	15
+zurdas		zurdo	35	zurda	0
+zurdazos		zurdazo	0
+zurderas		zurdera	0
+zurdita		zurdito	15
+zurditas		zurdito	35
+zurditos		zurdito	33
+zurdos		zurdo	33,0
+zurea		zurear	5,6
+zurea	zureá	zurear	7
+zureaba		zurear	26
+zureabais		zurear	65
+zureabamos	zureábamos	zurear	66
+zureaban		zurear	38
+zureabas		zurear	64
+zuread		zurear	24
+zureada		zureado	15
+zureadas		zureado	35
+zureado		zurear	22
+zureados		zureado	33
+zureais	zureáis	zurear	40
+zureamos		zurear	50
+zurean		zurear	9
+zureando		zurear	46
+zureara		zurear	23
+zureara	zureará	zurear	52
+zurearais		zurear	61
+zurearamos	zureáramos	zurear	56
+zurearan		zurear	60
+zurearan	zurearán	zurear	57
+zurearas		zurear	45
+zurearas	zurearás	zurear	62
+zureare	zurearé	zurear	54
+zureareis	zurearéis	zurear	67
+zurearemos		zurear	63
+zurearia	zurearía	zurear	53
+zureariais	zurearíais	zurear	69
+zureariamos	zurearíamos	zurear	55
+zurearian	zurearían	zurear	70
+zurearias	zurearías	zurear	68
+zurearon		zurear	51
+zureas		zurear	20
+zureas	zureás	zurear	28
+zurease		zurear	23
+zureaseis		zurear	61
+zureasemos	zureásemos	zurear	56
+zureasen		zurear	60
+zureases		zurear	45
+zureaste		zurear	36
+zureasteis		zurear	59
+zuree		zurear	3,4
+zuree	zureé	zurear	2
+zureeis	zureéis	zurear	48
+zureemos		zurear	49,47
+zureen		zurear	18,19
+zurees		zurear	12
+zurees	zureés	zurear	1
+zureo		zurear	13
+zureo	zureó	zurear	30
+zureos		zureo	0
+zuriquesa		zuriqués	15
+zuriquesas		zuriqués	35	zuriquesa	0
+zuriqueses		zuriqués	33,0
+zuritas		zurita	0
+zuros		zuro	0
+zurra		zurrar	5,6	zurrir	3,4
+zurra	zurrá	zurrar	7
+zurraba		zurrar	26
+zurrabais		zurrar	65
+zurrabamos	zurrábamos	zurrar	66
+zurraban		zurrar	38
+zurrabas		zurrar	64
+zurracapotes		zurracapote	0
+zurrad		zurrar	24
+zurrada		zurrado	15
+zurradas		zurrado	35
+zurrado		zurrar	22
+zurrados		zurrado	33
+zurrais	zurráis	zurrar	40	zurrir	48
+zurramos		zurrar	50	zurrir	49,47
+zurran		zurrar	9	zurrir	18,19
+zurrando		zurrar	46
+zurrandola	zurrándola	zurrar	141
+zurrandolas	zurrándolas	zurrar	158
+zurrandole	zurrándole	zurrar	117
+zurrandoles	zurrándoles	zurrar	136
+zurrandolo	zurrándolo	zurrar	103
+zurrandolos	zurrándolos	zurrar	165
+zurrandome	zurrándome	zurrar	127
+zurrandonos	zurrándonos	zurrar	131
+zurrandoos	zurrándoos	zurrar	174
+zurrandose	zurrándose	zurrar	120
+zurrandote	zurrándote	zurrar	119
+zurrara		zurrar	23
+zurrara	zurrará	zurrar	52
+zurrarais		zurrar	61
+zurraramos	zurráramos	zurrar	56
+zurraran		zurrar	60
+zurraran	zurrarán	zurrar	57
+zurraras		zurrar	45
+zurraras	zurrarás	zurrar	62
+zurrare	zurraré	zurrar	54
+zurrareis	zurraréis	zurrar	67
+zurraremos		zurrar	63
+zurraria	zurraría	zurrar	53
+zurrariais	zurraríais	zurrar	69
+zurrariamos	zurraríamos	zurrar	55
+zurrarian	zurrarían	zurrar	70
+zurrarias	zurrarías	zurrar	68
+zurrarla		zurrar	89
+zurrarlas		zurrar	113
+zurrarle		zurrar	91
+zurrarles		zurrar	99
+zurrarlo		zurrar	90
+zurrarlos		zurrar	101
+zurrarme		zurrar	31
+zurrarnos		zurrar	97
+zurraron		zurrar	51
+zurraros		zurrar	87
+zurrarse		zurrar	32
+zurrarte		zurrar	80
+zurras		zurra	0	zurrar	20	zurrir	12
+zurras	zurrás	zurrar	28	zurrir	1
+zurrase		zurrar	23
+zurraseis		zurrar	61
+zurrasemos	zurrásemos	zurrar	56
+zurrasen		zurrar	60
+zurrases		zurrar	45
+zurraste		zurrar	36
+zurrasteis		zurrar	59
+zurre		zurrar	3,4	zurrir	5,6
+zurre	zurré	zurrar	2
+zurreis	zurréis	zurrar	48
+zurremos		zurrar	49,47
+zurren		zurrar	18,19	zurrir	9
+zurres		zurrar	12	zurrir	20
+zurres	zurrés	zurrar	1
+zurri	zurrí	zurrir	2,7
+zurria	zurriá	zurriar	7
+zurria	zurría	zurriar	5,6	zurrir	26
+zurriaba		zurriar	26
+zurriabais		zurriar	65
+zurriabamos	zurriábamos	zurriar	66
+zurriaban		zurriar	38
+zurriabas		zurriar	64
+zurriad		zurriar	24
+zurriada		zurriado	15
+zurriadas		zurriado	35
+zurriado		zurriar	22
+zurriados		zurriado	33
+zurriagazos		zurriagazo	0
+zurriagos		zurriago	0
+zurriais	zurriáis	zurriar	40
+zurriais	zurríais	zurrir	65
+zurriamos		zurriar	50
+zurriamos	zurríamos	zurrir	66
+zurrian	zurrían	zurriar	9	zurrir	38
+zurriando		zurriar	46
+zurriandola	zurriándola	zurriar	141
+zurriandolas	zurriándolas	zurriar	158
+zurriandole	zurriándole	zurriar	117
+zurriandoles	zurriándoles	zurriar	136
+zurriandolo	zurriándolo	zurriar	103
+zurriandolos	zurriándolos	zurriar	165
+zurriandome	zurriándome	zurriar	127
+zurriandonos	zurriándonos	zurriar	131
+zurriandoos	zurriándoos	zurriar	174
+zurriandose	zurriándose	zurriar	120
+zurriandote	zurriándote	zurriar	119
+zurriara		zurriar	23
+zurriara	zurriará	zurriar	52
+zurriarais		zurriar	61
+zurriaramos	zurriáramos	zurriar	56
+zurriaran		zurriar	60
+zurriaran	zurriarán	zurriar	57
+zurriaras		zurriar	45
+zurriaras	zurriarás	zurriar	62
+zurriare	zurriaré	zurriar	54
+zurriareis	zurriaréis	zurriar	67
+zurriaremos		zurriar	63
+zurriaria	zurriaría	zurriar	53
+zurriariais	zurriaríais	zurriar	69
+zurriariamos	zurriaríamos	zurriar	55
+zurriarian	zurriarían	zurriar	70
+zurriarias	zurriarías	zurriar	68
+zurriarla		zurriar	89
+zurriarlas		zurriar	113
+zurriarle		zurriar	91
+zurriarles		zurriar	99
+zurriarlo		zurriar	90
+zurriarlos		zurriar	101
+zurriarme		zurriar	31
+zurriarnos		zurriar	97
+zurriaron		zurriar	51
+zurriaros		zurriar	87
+zurriarse		zurriar	32
+zurriarte		zurriar	80
+zurrias	zurriás	zurriar	28
+zurrias	zurrías	zurriar	20	zurrir	64
+zurriase		zurriar	23
+zurriaseis		zurriar	61
+zurriasemos	zurriásemos	zurriar	56
+zurriasen		zurriar	60
+zurriases		zurriar	45
+zurriaste		zurriar	36
+zurriasteis		zurriar	59
+zurribandas		zurribanda	0
+zurriburris		zurriburri	0
+zurrid		zurrir	24
+zurrida		zurrido	15
+zurridas		zurrido	35
+zurrido		zurrir	22
+zurridos		zurrido	0,33
+zurrie	zurrié	zurriar	2
+zurrie	zurríe	zurriar	3,4
+zurrieis	zurriéis	zurriar	48
+zurriemos		zurriar	49,47
+zurrien	zurríen	zurriar	18,19
+zurriendo		zurrir	46
+zurriera		zurrir	23
+zurrierais		zurrir	61
+zurrieramos	zurriéramos	zurrir	56
+zurrieran		zurrir	60
+zurrieras		zurrir	45
+zurrieron		zurrir	51
+zurries	zurriés	zurriar	1
+zurries	zurríes	zurriar	12
+zurriese		zurrir	23
+zurrieseis		zurrir	61
+zurriesemos	zurriésemos	zurrir	56
+zurriesen		zurrir	60
+zurrieses		zurrir	45
+zurrimos		zurrir	50
+zurrio	zurrió	zurriar	30	zurrir	30
+zurrio	zurrío	zurriar	13
+zurrira	zurrirá	zurrir	52
+zurriran	zurrirán	zurrir	57
+zurriras	zurrirás	zurrir	62
+zurrire	zurriré	zurrir	54
+zurrireis	zurriréis	zurrir	67
+zurriremos		zurrir	63
+zurriria	zurriría	zurrir	53
+zurririais	zurriríais	zurrir	69
+zurririamos	zurriríamos	zurrir	55
+zurririan	zurrirían	zurrir	70
+zurririas	zurrirías	zurrir	68
+zurris	zurrís	zurrir	28,40
+zurriste		zurrir	36
+zurristeis		zurrir	59
+zurro		zurrar	13	zurrir	13
+zurro	zurró	zurrar	30
+zurronas		zurrona	0
+zurrones		zurrón	0
+zurubies	zurubíes	zurubí	0
+zurubis	zurubís	zurubí	0
+zurullos		zurullo	0
+zurumba		zurumbo	15
+zurumbas		zurumbo	35
+zurumbos		zurumbo	33
+zurza		zurcir	3,4
+zurzais	zurzáis	zurcir	48
+zurzamos		zurcir	49,47
+zurzan		zurcir	18,19
+zurzas		zurcir	12
+zurzas	zurzás	zurcir	1
+zurzo		zurcir	13
+zutanas		zutana	0
+zutanos		zutano	0
+zuza		zuzar	5,6
+zuza	zuzá	zuzar	7
+zuzaba		zuzar	26
+zuzabais		zuzar	65
+zuzabamos	zuzábamos	zuzar	66
+zuzaban		zuzar	38
+zuzabas		zuzar	64
+zuzad		zuzar	24
+zuzada		zuzado	15
+zuzadas		zuzado	35
+zuzado		zuzar	22
+zuzados		zuzado	33
+zuzais	zuzáis	zuzar	40
+zuzamos		zuzar	50
+zuzan		zuzar	9
+zuzando		zuzar	46
+zuzara		zuzar	23
+zuzara	zuzará	zuzar	52
+zuzarais		zuzar	61
+zuzaramos	zuzáramos	zuzar	56
+zuzaran		zuzar	60
+zuzaran	zuzarán	zuzar	57
+zuzaras		zuzar	45
+zuzaras	zuzarás	zuzar	62
+zuzare	zuzaré	zuzar	54
+zuzareis	zuzaréis	zuzar	67
+zuzaremos		zuzar	63
+zuzaria	zuzaría	zuzar	53
+zuzariais	zuzaríais	zuzar	69
+zuzariamos	zuzaríamos	zuzar	55
+zuzarian	zuzarían	zuzar	70
+zuzarias	zuzarías	zuzar	68
+zuzaron		zuzar	51
+zuzas		zuzar	20
+zuzas	zuzás	zuzar	28
+zuzase		zuzar	23
+zuzaseis		zuzar	61
+zuzasemos	zuzásemos	zuzar	56
+zuzasen		zuzar	60
+zuzases		zuzar	45
+zuzaste		zuzar	36
+zuzasteis		zuzar	59
+zuzo		zuzar	13
+zuzo	zuzó	zuzar	30
+zuñas		zuña	0
+zwingliana		zwingliano	15
+zwinglianas		zwingliano	35	zwingliana	0
+zwinglianos		zwingliano	33,0
+zwitteriones		zwitterión	0
+zwitterionica	zwitteriónica	zwitteriónico	15
+zwitterionicas	zwitteriónicas	zwitteriónico	35
+zwitterionicos	zwitteriónicos	zwitteriónico	33

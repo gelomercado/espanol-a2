@@ -61,7 +61,7 @@
       "test": "listening", "task": "Tarea 4", "fixed": true,
       "instructions": "Va a escuchar cuatro mensajes. Cada mensaje se repite dos veces. Seleccione el enunciado que corresponde a cada mensaje. Hay enunciados que no necesita.",
       "instructionsEn": "Listen to four messages and match each one with a sentence. There are extra sentences you don't need. Play each message twice.",
-      "note": "The real task has 7 messages plus an example, and 11 sentences. You get 45 seconds to read them first.",
+      "note": "The real task has 7 messages plus an example, and 11 sentences. You get a short time to read them first.",
       "tracks": [
         { "label": "Mensaje 1", "lines": [{ "who": "F", "text": "Atención, señores clientes. Son las nueve menos cuarto. El supermercado cierra en quince minutos. Muchas gracias." }] },
         { "label": "Mensaje 2", "lines": [{ "who": "M", "text": "Hola, Sonia, soy Dani. La clase de mañana no es a las seis. Es a las siete y media. ¡Hasta mañana!" }] },

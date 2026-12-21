@@ -57,7 +57,7 @@
       "test": "reading", "task": "Tarea 4",
       "instructions": "Lea el texto del blog de Nuria. Conteste a las preguntas y seleccione la opción correcta (A, B o C).",
       "instructionsEn": "Read Nuria's blog post and choose the correct answers.",
-      "note": "The real task is one longer text, such as a blog or a biography (about 300 words), with 6 questions. Find the sentence in the text that proves each answer.",
+      "note": "The real task is one longer text, such as a blog or a biography (about 400 words), with 6 questions. Find the sentence in the text that proves each answer.",
       "texts": [
         { "title": "Mi barrio favorito", "text": "Hola, soy Nuria y tengo 34 años. Soy de un pueblo pequeño, pero ahora vivo en Zaragoza con mi marido y mi hija.\nNuestro barrio se llama Las Fuentes. No está en el centro, pero hay autobuses y el centro está a quince minutos. Es un barrio tranquilo y los pisos no son caros.\nEn mi calle hay un supermercado, una farmacia y dos bares. El colegio de mi hija está al lado del parque. No hay cine, pero hay una biblioteca muy buena. Yo trabajo allí por las mañanas.\nNuestros vecinos son de muchos países: Marruecos, Rumanía, Ecuador… Hablamos mucho y somos amigos. ¿Y tu barrio? ¿Cómo es?" }
       ],

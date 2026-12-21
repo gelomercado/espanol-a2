@@ -53,8 +53,13 @@
       ],
       [
        "h",
-       "always silent",
+       "always silent (except in ch)",
        "hola"
+      ],
+      [
+       "ch",
+       "“ch” as in chair",
+       "ocho, noche"
       ],
       [
        "z, and c before e / i",
@@ -75,6 +80,11 @@
        "g before a / o / u, or another consonant",
        "“g” as in go",
        "gusto, gracias"
+      ],
+      [
+       "gu before e / i",
+       "“g” as in go, the u is silent",
+       "guitarra"
       ],
       [
        "ll and y",
@@ -219,7 +229,7 @@
     },
     {
      "type": "text",
-     "md": "Every Spanish word has one stressed syllable. Two rules tell you where it is:\n\n1. Words ending in a **vowel, -n or -s** → stress on the **second-to-last** syllable: **HO**-la, **NOM**-bre, **BUE**-nas.\n2. Words ending in **any other consonant** → stress on the **last** syllable: es-pa-**ÑOL**, Ma-**DRID**, us-**TED**.\n\nA written accent (´) means \"this word breaks the rule, stress here\": a-di**ÓS**, tam-bi**ÉN**, in-gl**ÉS**, **NÚ**-me-ro, te-**LÉ**-fo-no.\n\nAlso remember:\n\n- Question words always carry an accent: ¿**cómo**?, ¿**qué**?, ¿**dónde**?\n- Questions and exclamations open with an upside-down mark: **¿**Qué tal? **¡**Hola!\n- Some short words change meaning with the accent: **tú** (you) / **tu** (your), **él** (he) / **el** (the), **sí** (yes) / **si** (if).\n\nIn the exam, **missing accents count as spelling mistakes**, so get used to writing them from Day 1.",
+     "md": "Every Spanish word has one stressed syllable. Two rules tell you where it is:\n\n1. Words ending in a **vowel, -n or -s** → stress on the **second-to-last** syllable: **HO**-la, **NOM**-bre, **BUE**-nas.\n2. Words ending in **any other consonant** → stress on the **last** syllable: es-pa-**ÑOL**, Ma-**DRID**, us-**TED**.\n\nA written accent (´) means \"this word breaks the rule, stress here\": a-**DIÓS**, tam-**BIÉN**, in-**GLÉS**, **NÚ**-me-ro, te-**LÉ**-fo-no.\n\nAlso remember:\n\n- Question words always carry an accent: ¿**cómo**?, ¿**qué**?, ¿**dónde**?\n- Questions and exclamations open with an upside-down mark: **¿**Qué tal? **¡**Hola!\n- Some short words change meaning with the accent: **tú** (you) / **tu** (your), **él** (he) / **el** (the), **sí** (yes) / **si** (if).\n\nIn the exam, **missing accents count as spelling mistakes**, so get used to writing them from Day 1.",
      "title": "Stress and written accents"
     }
    ]

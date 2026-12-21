@@ -1,0 +1,276 @@
+
+0 ª	0.ª	0.º	15
+0 ªs	0.ªs	0.º	35
+0 ºs	0.ºs	0.º	33
+1 ª	1.ª	1.º	15
+1 ªs	1.ªs	1.º	35
+1 ºs	1.ºs	1.º	33
+10 ª	10.ª	10.º	15
+10 ªs	10.ªs	10.º	35
+10 ºs	10.ºs	10.º	33
+100 ª	100.ª	100.º	15
+100tificas	100tíficas	100tífica	0
+100tificos	100tíficos	100tífico	0
+11 ª	11.ª	11.º	15
+11 ªs	11.ªs	11.º	35
+11 ºs	11.ºs	11.º	33
+12 ª	12.ª	12.º	15
+12 ªs	12.ªs	12.º	35
+12 ºs	12.ºs	12.º	33
+2 ª	2.ª	2.º	15
+2 ªs	2.ªs	2.º	35
+2 ºs	2.ºs	2.º	33
+22 ª	22.ª	22.º	15
+22 ªs	22.ªs	22.º	35
+22 ºs	22.ºs	22.º	33
+2a		2o	15
+2as		2o	35
+2os		2o	33
+3 ªs	3.ªs	3.º	35
+3 ºs	3.ºs	3.º	33
+31 ª	31.ª	31.º	15
+31 ªs	31.ªs	31.º	35
+31 ºs	31.ºs	31.º	33
+33 ª	33.ª	33.º	15
+33 ªs	33.ªs	33.º	35
+33 ºs	33.ºs	33.º	33
+34 ª	34.ª	34.º	15
+34 ªs	34.ªs	34.º	35
+34 ºs	34.ºs	34.º	33
+35 ª	35.ª	35.º	15
+35 ªs	35.ªs	35.º	35
+35 ºs	35.ºs	35.º	33
+36 ª	36.ª	36.º	15
+36 ªs	36.ªs	36.º	35
+36 ºs	36.ºs	36.º	33
+4 ª	4.ª	4.º	15
+4 ªs	4.ªs	4.º	35
+4 ºs	4.ºs	4.º	33
+49 ª	49.ª	49.º	15
+49 ªs	49.ªs	49.º	35
+49 ºs	49.ºs	49.º	33
+4ª		4º	15
+5 ª	5.ª	5.º	15
+5 ªs	5.ªs	5.º	35
+5 ºs	5.ºs	5.º	33
+51 ª	51.ª	51.º	15
+55 ª	55.ª	55.º	15
+55 ªs	55.ªs	55.º	35
+55 ºs	55.ºs	55.º	33
+56 ª	56.ª	56.º	15
+56 ªs	56.ªs	56.º	35
+56 ºs	56.ºs	56.º	33
+6 ªs	6.ªs	6.º	35
+6 ºs	6.ºs	6.º	33
+60 ª	60.ª	60.º	15
+7 ª	7.ª	7.º	15
+7 ªs	7.ªs	7.º	35
+7 ºs	7.ºs	7.º	33
+8 ª	8.ª	8.º	15
+8 ªs	8.ªs	8.º	35
+8 ºs	8.ºs	8.º	33
+85 ª	85.ª	85.º	15
+85 ªs	85.ªs	85.º	35
+85 ºs	85.ºs	85.º	33
+9 ª	9.ª	9.º	15
+9 ªs	9.ªs	9.º	35
+9 ºs	9.ºs	9.º	33
+ñaco		ñacar	13
+ñajos		ñajo	0
+ñames		ñame	0
+ñamolis		ñamoli	0
+ñandubayes		ñandubay	0
+ñandues	ñandúes	ñandú	0
+ñandues comunes	ñandúes comunes	ñandú común	0
+ñandues petizos	ñandúes petizos	ñandú petizo	0
+ñandus	ñandús	ñandú	0
+ñandus comunes	ñandús comunes	ñandú común	0
+ñandus petizos	ñandús petizos	ñandú petizo	0
+ñanga		ñango	15
+ñangaras	ñángaras	ñángara	0
+ñangas		ñango	35	ñanga	0
+ñangos		ñango	33,0
+ñangotaba		ñangotarse	83
+ñangotabais		ñangotarse	65
+ñangotabamos	ñangotábamos	ñangotarse	66
+ñangotaban		ñangotarse	38
+ñangotabas		ñangotarse	64
+ñangotada		ñangotado	15
+ñangotadas		ñangotado	35
+ñangotado		ñangotarse	22
+ñangotados		ñangotado	33
+ñangotais	ñangotáis	ñangotarse	40
+ñangotamos		ñangotarse	50
+ñangotan		ñangotarse	9
+ñangotandome	ñangotándome	ñangotarse	46
+ñangotandonos	ñangotándonos	ñangotarse	46
+ñangotandoos	ñangotándoos	ñangotarse	46
+ñangotandose	ñangotándose	ñangotarse	46
+ñangotandote	ñangotándote	ñangotarse	46
+ñangotaos		ñangotarse	24
+ñangotara		ñangotarse	71
+ñangotara	ñangotará	ñangotarse	52
+ñangotarais		ñangotarse	61
+ñangotaramos	ñangotáramos	ñangotarse	56
+ñangotaran		ñangotarse	60
+ñangotaran	ñangotarán	ñangotarse	57
+ñangotaras		ñangotarse	45
+ñangotaras	ñangotarás	ñangotarse	62
+ñangotare	ñangotaré	ñangotarse	54
+ñangotareis	ñangotaréis	ñangotarse	67
+ñangotaremos		ñangotarse	63
+ñangotaria	ñangotaría	ñangotarse	84
+ñangotariais	ñangotaríais	ñangotarse	69
+ñangotariamos	ñangotaríamos	ñangotarse	55
+ñangotarian	ñangotarían	ñangotarse	70
+ñangotarias	ñangotarías	ñangotarse	68
+ñangotarla		ñangotar	89
+ñangotarlas		ñangotar	113
+ñangotarle		ñangotar	91
+ñangotarles		ñangotar	99
+ñangotarlo		ñangotar	90
+ñangotarlos		ñangotar	101
+ñangotarme		ñangotarse	98
+ñangotarnos		ñangotarse	98
+ñangotaron		ñangotarse	51
+ñangotaros		ñangotarse	98
+ñangotarse		ñangotar	32
+ñangotarte		ñangotarse	98
+ñangotas		ñangotarse	20
+ñangotas	ñangotás	ñangotarse	28
+ñangotase		ñangotarse	71
+ñangotaseis		ñangotarse	61
+ñangotasemos	ñangotásemos	ñangotarse	56
+ñangotasen		ñangotarse	60
+ñangotases		ñangotarse	45
+ñangotaste		ñangotarse	36
+ñangotasteis		ñangotarse	59
+ñangotate		ñangotarse	7
+ñangotate	ñangótate	ñangotarse	6
+ñangote		ñangotarse	29
+ñangote	ñangoté	ñangotarse	2
+ñangoteis	ñangotéis	ñangotarse	48
+ñangotemonos	ñangotémonos	ñangotarse	47
+ñangotense	ñangótense	ñangotarse	19
+ñangotes		ñangotarse	12
+ñangotes	ñangotés	ñangotarse	1
+ñangotese	ñangótese	ñangotarse	4
+ñangoto		ñangotarse	13
+ñangoto	ñangotó	ñangotarse	30
+ñapas		ñapa	0
+ñas		ña	0
+ñata		ñato	15
+ñatas		ñato	35	ñata	0
+ñatitas		ñatita	0
+ñatos		ñato	33,0
+ñañas		ñaña	0
+ñañiga	ñáñiga	ñáñigo	15
+ñañigas	ñáñigas	ñáñigo	35
+ñañigos	ñáñigos	ñáñigo	33
+ñañitas		ñañita	0
+ñaños		ñaño	0
+ñeca		ñeco	15
+ñecas		ñeco	35	ñeca	0
+ñecos		ñeco	33,0
+ñeembucuenses		ñeembucuense	0
+ñeembuqueña		ñeembuqueño	15
+ñeembuqueñas		ñeembuqueño	35	ñeembuqueña	0
+ñeembuqueños		ñeembuqueño	33,0
+ñefles		ñefle	0
+ñemas		ñema	0
+ñembyenses		ñembyense	0
+ñenga		ñengo	15
+ñengas		ñengo	35	ñenga	0
+ñengos		ñengo	33,0
+ñeques		ñeque	0
+ñeras		ñera	0
+ñeros		ñero	0
+ñires		ñire	0
+ñirres		ñirre	0
+ñisñiles		ñisñil	0
+ñiñas		ñiña	0
+ñiños		ñiño	0
+ñobas		ñoba	0
+ñoca		ñoco	15
+ñocas		ñoco	35	ñoca	0
+ñocos		ñoco	33,0
+ñongas		ñonga	0
+ñoqueras		ñoquera	0
+ñoquis		ñoqui	0
+ñoras		ñora	0
+ñores		ñor	0
+ñorsas		ñorsa	0
+ñorsos		ñorso	0
+ñoña		ñoño	15
+ñoñas		ñoño	35
+ñoñea		ñoñear	5,6
+ñoñea	ñoñeá	ñoñear	7
+ñoñeaba		ñoñear	26
+ñoñeabais		ñoñear	65
+ñoñeabamos	ñoñeábamos	ñoñear	66
+ñoñeaban		ñoñear	38
+ñoñeabas		ñoñear	64
+ñoñead		ñoñear	24
+ñoñeada		ñoñeado	15
+ñoñeadas		ñoñeado	35
+ñoñeado		ñoñear	22
+ñoñeados		ñoñeado	33
+ñoñeais	ñoñeáis	ñoñear	40
+ñoñeamos		ñoñear	50
+ñoñean		ñoñear	9
+ñoñeando		ñoñear	46
+ñoñeara		ñoñear	23
+ñoñeara	ñoñeará	ñoñear	52
+ñoñearais		ñoñear	61
+ñoñearamos	ñoñeáramos	ñoñear	56
+ñoñearan		ñoñear	60
+ñoñearan	ñoñearán	ñoñear	57
+ñoñearas		ñoñear	45
+ñoñearas	ñoñearás	ñoñear	62
+ñoñeare	ñoñearé	ñoñear	54
+ñoñeareis	ñoñearéis	ñoñear	67
+ñoñearemos		ñoñear	63
+ñoñearia	ñoñearía	ñoñear	53
+ñoñeariais	ñoñearíais	ñoñear	69
+ñoñeariamos	ñoñearíamos	ñoñear	55
+ñoñearian	ñoñearían	ñoñear	70
+ñoñearias	ñoñearías	ñoñear	68
+ñoñearon		ñoñear	51
+ñoñeas		ñoñear	20
+ñoñeas	ñoñeás	ñoñear	28
+ñoñease		ñoñear	23
+ñoñeaseis		ñoñear	61
+ñoñeasemos	ñoñeásemos	ñoñear	56
+ñoñeasen		ñoñear	60
+ñoñeases		ñoñear	45
+ñoñeaste		ñoñear	36
+ñoñeasteis		ñoñear	59
+ñoñee		ñoñear	3,4
+ñoñee	ñoñeé	ñoñear	2
+ñoñeeis	ñoñeéis	ñoñear	48
+ñoñeemos		ñoñear	49,47
+ñoñeen		ñoñear	18,19
+ñoñees		ñoñear	12
+ñoñees	ñoñeés	ñoñear	1
+ñoñeo		ñoñear	13
+ñoñeo	ñoñeó	ñoñear	30
+ñoñerias	ñoñerías	ñoñería	0
+ñoños		ñoño	33,0
+ñublenses		ñublense	0
+ñublina		ñublino	15
+ñublinas		ñublino	35	ñublina	0
+ñublinos		ñublino	33,0
+ñublos		ñublo	0
+ñublosa		ñubloso	15
+ñublosas		ñubloso	35
+ñublosos		ñubloso	33
+ñuca		ñuco	15
+ñucas		ñuco	35	ñuca	0
+ñucos		ñuco	33,0
+ñudos		ñudo	0
+ñudosa		ñudoso	15
+ñudosas		ñudoso	35
+ñudosos		ñudoso	33
+ñus		ñu	0
+ñustas		ñusta	0
+ñuñucos		ñuñuco	0

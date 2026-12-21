@@ -1,0 +1,2624 @@
+
+uachis		uachi	0
+ualabies	ualabíes	ualabí	0
+ualabis	ualabís	ualabí	0
+uapities	uapitíes	uapití	0
+uapitis	uapitís	uapití	0
+uberice		uberizar	3,4
+uberice	ubericé	uberizar	2
+ubericeis	ubericéis	uberizar	48
+ubericemos		uberizar	49,47
+ubericen		uberizar	18,19
+uberices		uberizar	12
+uberices	ubericés	uberizar	1
+uberiza		uberizar	5,6
+uberiza	uberizá	uberizar	7
+uberizaba		uberizar	26
+uberizabais		uberizar	65
+uberizabamos	uberizábamos	uberizar	66
+uberizaban		uberizar	38
+uberizabas		uberizar	64
+uberizad		uberizar	24
+uberizada		uberizado	15
+uberizadas		uberizado	35
+uberizado		uberizar	22
+uberizados		uberizado	33
+uberizais	uberizáis	uberizar	40
+uberizamos		uberizar	50
+uberizan		uberizar	9
+uberizando		uberizar	46
+uberizara		uberizar	23
+uberizara	uberizará	uberizar	52
+uberizarais		uberizar	61
+uberizaramos	uberizáramos	uberizar	56
+uberizaran		uberizar	60
+uberizaran	uberizarán	uberizar	57
+uberizaras		uberizar	45
+uberizaras	uberizarás	uberizar	62
+uberizare	uberizaré	uberizar	54
+uberizareis	uberizaréis	uberizar	67
+uberizaremos		uberizar	63
+uberizaria	uberizaría	uberizar	53
+uberizariais	uberizaríais	uberizar	69
+uberizariamos	uberizaríamos	uberizar	55
+uberizarian	uberizarían	uberizar	70
+uberizarias	uberizarías	uberizar	68
+uberizaron		uberizar	51
+uberizas		uberizar	20
+uberizas	uberizás	uberizar	28
+uberizase		uberizar	23
+uberizaseis		uberizar	61
+uberizasemos	uberizásemos	uberizar	56
+uberizasen		uberizar	60
+uberizases		uberizar	45
+uberizaste		uberizar	36
+uberizasteis		uberizar	59
+uberizo		uberizar	13
+uberizo	uberizó	uberizar	30
+uberrima	ubérrima	ubérrimo	15
+uberrimas	ubérrimas	ubérrimo	35
+uberrimos	ubérrimos	ubérrimo	33
+ubersexuales		ubersexual	0
+ubetenses		ubetense	0
+ubica		ubicar	5,6
+ubica	ubicá	ubicar	7
+ubicaba		ubicar	26
+ubicabais		ubicar	65
+ubicabamos	ubicábamos	ubicar	66
+ubicaban		ubicar	38
+ubicabas		ubicar	64
+ubicables		ubicable	0
+ubicaciones		ubicación	0
+ubicad		ubicar	24
+ubicada		ubicado	15
+ubicadas		ubicado	35
+ubicado		ubicar	22
+ubicadores		ubicador	0
+ubicados		ubicado	33
+ubicais	ubicáis	ubicar	40
+ubicamos		ubicar	50
+ubican		ubicar	9
+ubicando		ubicar	46
+ubicandola	ubicándola	ubicar	141
+ubicandolas	ubicándolas	ubicar	158
+ubicandole	ubicándole	ubicar	117
+ubicandoles	ubicándoles	ubicar	136
+ubicandolo	ubicándolo	ubicar	103
+ubicandolos	ubicándolos	ubicar	165
+ubicandome	ubicándome	ubicar	127
+ubicandonos	ubicándonos	ubicar	131
+ubicandoos	ubicándoos	ubicar	174
+ubicandose	ubicándose	ubicar	120
+ubicandote	ubicándote	ubicar	119
+ubicara		ubicar	23
+ubicara	ubicará	ubicar	52
+ubicarais		ubicar	61
+ubicaramos	ubicáramos	ubicar	56
+ubicaran		ubicar	60
+ubicaran	ubicarán	ubicar	57
+ubicaras		ubicar	45
+ubicaras	ubicarás	ubicar	62
+ubicare	ubicaré	ubicar	54
+ubicareis	ubicaréis	ubicar	67
+ubicaremos		ubicar	63
+ubicaria	ubicaría	ubicar	53
+ubicariais	ubicaríais	ubicar	69
+ubicariamos	ubicaríamos	ubicar	55
+ubicarian	ubicarían	ubicar	70
+ubicarias	ubicarías	ubicar	68
+ubicarla		ubicar	89
+ubicarlas		ubicar	113
+ubicarle		ubicar	91
+ubicarles		ubicar	99
+ubicarlo		ubicar	90
+ubicarlos		ubicar	101
+ubicarme		ubicar	31
+ubicarnos		ubicar	97
+ubicaron		ubicar	51
+ubicaros		ubicar	87
+ubicarse		ubicar	32
+ubicarte		ubicar	80
+ubicas		ubicar	20
+ubicas	ubicás	ubicar	28
+ubicase		ubicar	23
+ubicaseis		ubicar	61
+ubicasemos	ubicásemos	ubicar	56
+ubicasen		ubicar	60
+ubicases		ubicar	45
+ubicaste		ubicar	36
+ubicasteis		ubicar	59
+ubicate		ubicar	8
+ubico		ubicar	13
+ubico	ubicó	ubicar	30
+ubicua		ubicuo	15
+ubicuas		ubicuo	35
+ubicuidades		ubicuidad	0
+ubicuitinas		ubicuitina	0
+ubicuos		ubicuo	33
+ubija		ubijo	15
+ubijos		ubijo	33,0
+ubios		ubio	0
+ubique		ubicar	3,4
+ubique	ubiqué	ubicar	2
+ubiqueis	ubiquéis	ubicar	48
+ubiquemonos	ubiquémonos	ubicar	81
+ubiquemos		ubicar	49,47
+ubiquen		ubicar	18,19
+ubiques		ubicar	12
+ubiques	ubiqués	ubicar	1
+ubiquidades		ubiquidad	0
+ubiquinonas		ubiquinona	0
+ubiquitaria		ubiquitario	15
+ubiquitarias		ubiquitario	35
+ubiquitarios		ubiquitario	33
+ubiquitinaciones		ubiquitinación	0
+ubiquitinas		ubiquitina	0
+ubiquitinizaciones		ubiquitinización	0
+ubres		ubre	0
+ucamaris		ucamari	0
+ucases		ucase	0
+ucayalina		ucayalino	15
+ucayalinas		ucayalino	35	ucayalina	0
+ucayalinos		ucayalino	33,0
+ucedistas		ucedista	0
+ucesistas		ucesista	0
+ucevistas		ucevista	0
+uchepos		uchepo	0
+uchuvas		uchuva	0
+ucrania		ucranio	15
+ucraniana		ucraniano	15
+ucranianas		ucraniano	35	ucraniana	0
+ucranianizaciones		ucranianización	0
+ucranianos		ucraniano	33,0
+ucranias		ucranio	35	ucrania	0
+ucranios		ucranio	33,0
+ucronias	ucronías	ucronía	0
+ucronica	ucrónica	ucrónico	15
+ucronicas	ucrónicas	ucrónico	35
+ucronicos	ucrónicos	ucrónico	33
+ucumaris		ucumari	0
+udies	udíes	udí	0
+udineses		udinese	0
+udis	udís	udí	0
+udmurta		udmurto	15
+udmurtos		udmurto	33,0
+udometros	udómetros	udómetro	0
+ues	úes	u	0
+ufana		ufano	15
+ufanaba		ufanarse	83
+ufanabais		ufanarse	65
+ufanabamos	ufanábamos	ufanarse	66
+ufanaban		ufanarse	38
+ufanabas		ufanarse	64
+ufanada		ufanado	15
+ufanadas		ufanado	35
+ufanado		ufanarse	22
+ufanados		ufanado	33
+ufanais	ufanáis	ufanarse	40
+ufanamos		ufanarse	50
+ufanan		ufanarse	9
+ufanandome	ufanándome	ufanarse	46
+ufanandonos	ufanándonos	ufanarse	46
+ufanandoos	ufanándoos	ufanarse	46
+ufanandose	ufanándose	ufanarse	46
+ufanandote	ufanándote	ufanarse	46
+ufanaos		ufanarse	24
+ufanara		ufanarse	71
+ufanara	ufanará	ufanarse	52
+ufanarais		ufanarse	61
+ufanaramos	ufanáramos	ufanarse	56
+ufanaran		ufanarse	60
+ufanaran	ufanarán	ufanarse	57
+ufanaras		ufanarse	45
+ufanaras	ufanarás	ufanarse	62
+ufanare	ufanaré	ufanarse	54
+ufanareis	ufanaréis	ufanarse	67
+ufanaremos		ufanarse	63
+ufanaria	ufanaría	ufanarse	84
+ufanariais	ufanaríais	ufanarse	69
+ufanariamos	ufanaríamos	ufanarse	55
+ufanarian	ufanarían	ufanarse	70
+ufanarias	ufanarías	ufanarse	68
+ufanarme		ufanarse	98
+ufanarnos		ufanarse	98
+ufanaron		ufanarse	51
+ufanaros		ufanarse	98
+ufanarse		ufanar	32
+ufanarte		ufanarse	98
+ufanas		ufano	35	ufanarse	20
+ufanas	ufanás	ufanarse	28
+ufanase		ufanarse	71
+ufanaseis		ufanarse	61
+ufanasemos	ufanásemos	ufanarse	56
+ufanasen		ufanarse	60
+ufanases		ufanarse	45
+ufanaste		ufanarse	36
+ufanasteis		ufanarse	59
+ufanate	ufánate	ufanarse	6
+ufane		ufanarse	29
+ufane	ufané	ufanarse	2
+ufaneis	ufanéis	ufanarse	48
+ufanemonos	ufanémonos	ufanarse	47
+ufanense	ufánense	ufanarse	19
+ufanes		ufanarse	12
+ufanes	ufanés	ufanarse	1
+ufanese	ufánese	ufanarse	4
+ufano		ufanar	13
+ufano	ufanó	ufanarse	30
+ufanos		ufano	33
+ufologas	ufólogas	ufóloga	0
+ufologias	ufologías	ufología	0
+ufologica	ufológica	ufológico	15
+ufologicas	ufológicas	ufológico	35
+ufologicos	ufológicos	ufológico	33
+ufologos	ufólogos	ufólogo	0
+ugandesa		ugandés	15
+ugandesas		ugandés	35	ugandesa	0
+ugandeses		ugandés	33,0
+ugaritica	ugarítica	ugarítico	15
+ugariticas	ugaríticas	ugarítico	35
+ugariticos	ugaríticos	ugarítico	33
+ugetistas		ugetista	0
+ugria		ugrio	15
+ugrias		ugrio	35
+ugrios		ugrio	33
+ugrofinesa		ugrofinés	15
+ugrofinesas		ugrofinés	35
+ugrofineses		ugrofinés	33
+uigures		uigur	0
+uintaterios		uintaterio	0
+ujieres		ujier	0
+ukamaris		ukamari	0
+ukeleles		ukelele	0
+ukelines		ukelín	0
+ukumaris		ukumari	0
+ulcera		ulcerar	5,6
+ulcera	ulcerá	ulcerar	7
+ulceraba		ulcerar	26
+ulcerabais		ulcerar	65
+ulcerabamos	ulcerábamos	ulcerar	66
+ulceraban		ulcerar	38
+ulcerabas		ulcerar	64
+ulceraciones		ulceración	0
+ulcerad		ulcerar	24
+ulcerada		ulcerado	15
+ulceradas		ulcerado	35
+ulcerado		ulcerar	22
+ulcerados		ulcerado	33
+ulcerais	ulceráis	ulcerar	40
+ulceramos		ulcerar	50
+ulceran		ulcerar	9
+ulcerando		ulcerar	46
+ulcerandola	ulcerándola	ulcerar	141
+ulcerandolas	ulcerándolas	ulcerar	158
+ulcerandole	ulcerándole	ulcerar	117
+ulcerandoles	ulcerándoles	ulcerar	136
+ulcerandolo	ulcerándolo	ulcerar	103
+ulcerandolos	ulcerándolos	ulcerar	165
+ulcerandome	ulcerándome	ulcerar	127
+ulcerandonos	ulcerándonos	ulcerar	131
+ulcerandoos	ulcerándoos	ulcerar	174
+ulcerandose	ulcerándose	ulcerar	120
+ulcerandote	ulcerándote	ulcerar	119
+ulcerara		ulcerar	23
+ulcerara	ulcerará	ulcerar	52
+ulcerarais		ulcerar	61
+ulceraramos	ulceráramos	ulcerar	56
+ulceraran		ulcerar	60
+ulceraran	ulcerarán	ulcerar	57
+ulceraras		ulcerar	45
+ulceraras	ulcerarás	ulcerar	62
+ulcerare	ulceraré	ulcerar	54
+ulcerareis	ulceraréis	ulcerar	67
+ulceraremos		ulcerar	63
+ulceraria	ulceraría	ulcerar	53
+ulcerariais	ulceraríais	ulcerar	69
+ulcerariamos	ulceraríamos	ulcerar	55
+ulcerarian	ulcerarían	ulcerar	70
+ulcerarias	ulcerarías	ulcerar	68
+ulcerarla		ulcerar	89
+ulcerarlas		ulcerar	113
+ulcerarle		ulcerar	91
+ulcerarles		ulcerar	99
+ulcerarlo		ulcerar	90
+ulcerarlos		ulcerar	101
+ulcerarme		ulcerar	31
+ulcerarnos		ulcerar	97
+ulceraron		ulcerar	51
+ulceraros		ulcerar	87
+ulcerarse		ulcerar	32
+ulcerarte		ulcerar	80
+ulceras		ulcerar	20
+ulceras	ulcerás	ulcerar	28
+ulceras	úlceras	úlcera	0
+ulcerase		ulcerar	23
+ulceraseis		ulcerar	61
+ulcerasemos	ulcerásemos	ulcerar	56
+ulcerasen		ulcerar	60
+ulcerases		ulcerar	45
+ulceraste		ulcerar	36
+ulcerasteis		ulcerar	59
+ulcerate		ulcerar	8
+ulcere		ulcerar	3,4
+ulcere	ulceré	ulcerar	2
+ulcereis	ulceréis	ulcerar	48
+ulceremos		ulcerar	49,47
+ulceren		ulcerar	18,19
+ulceres		ulcerar	12
+ulceres	ulcerés	ulcerar	1
+ulcero		ulcerar	13
+ulcero	ulceró	ulcerar	30
+ulcerosa		ulceroso	15
+ulcerosas		ulceroso	35
+ulcerosos		ulceroso	33
+ulcos		ulco	0
+ulemas		ulema	0
+ulexitas		ulexita	0
+uliginosa		uliginoso	15
+uliginosas		uliginoso	35
+uliginosos		uliginoso	33
+ullucos		ulluco	0
+ulmos		ulmo	0
+ulnares		ulnar	0
+ulnas		ulna	0
+ulsterizaciones		ulsterización	0
+ulteriores		ulterior	0
+ultima		ultimar	5,6
+ultima	ultimá	ultimar	7
+ultima	última	último	15
+ultimaba		ultimar	26
+ultimabais		ultimar	65
+ultimabamos	ultimábamos	ultimar	66
+ultimaban		ultimar	38
+ultimabas		ultimar	64
+ultimaciones		ultimación	0
+ultimad		ultimar	24
+ultimada		ultimado	15
+ultimadas		ultimado	35
+ultimado		ultimar	22
+ultimados		ultimado	33
+ultimais	ultimáis	ultimar	40
+ultimamos		ultimar	50
+ultiman		ultimar	9
+ultimando		ultimar	46
+ultimandola	ultimándola	ultimar	141
+ultimandolas	ultimándolas	ultimar	158
+ultimandole	ultimándole	ultimar	117
+ultimandoles	ultimándoles	ultimar	136
+ultimandolo	ultimándolo	ultimar	103
+ultimandolos	ultimándolos	ultimar	165
+ultimandome	ultimándome	ultimar	127
+ultimandonos	ultimándonos	ultimar	131
+ultimandoos	ultimándoos	ultimar	174
+ultimandose	ultimándose	ultimar	120
+ultimandote	ultimándote	ultimar	119
+ultimara		ultimar	23
+ultimara	ultimará	ultimar	52
+ultimarais		ultimar	61
+ultimaramos	ultimáramos	ultimar	56
+ultimaran		ultimar	60
+ultimaran	ultimarán	ultimar	57
+ultimaras		ultimar	45
+ultimaras	ultimarás	ultimar	62
+ultimare	ultimaré	ultimar	54
+ultimareis	ultimaréis	ultimar	67
+ultimaremos		ultimar	63
+ultimaria	ultimaría	ultimar	53
+ultimariais	ultimaríais	ultimar	69
+ultimariamos	ultimaríamos	ultimar	55
+ultimarian	ultimarían	ultimar	70
+ultimarias	ultimarías	ultimar	68
+ultimarla		ultimar	89
+ultimarlas		ultimar	113
+ultimarle		ultimar	91
+ultimarles		ultimar	99
+ultimarlo		ultimar	90
+ultimarlos		ultimar	101
+ultimarme		ultimar	31
+ultimarnos		ultimar	97
+ultimaron		ultimar	51
+ultimaros		ultimar	87
+ultimarse		ultimar	32
+ultimarte		ultimar	80
+ultimas		ultimar	20
+ultimas	ultimás	ultimar	28
+ultimas	últimas	último	35
+ultimas gotas	últimas gotas	última gota	0
+ultimase		ultimar	23
+ultimaseis		ultimar	61
+ultimasemos	ultimásemos	ultimar	56
+ultimasen		ultimar	60
+ultimases		ultimar	45
+ultimaste		ultimar	36
+ultimasteis		ultimar	59
+ultimate		ultimar	8
+ultimatos		ultimato	0
+ultimatums	ultimátums	ultimátum	0
+ultime		ultimar	3,4
+ultime	ultimé	ultimar	2
+ultimeis	ultiméis	ultimar	48
+ultimemos		ultimar	49,47
+ultimen		ultimar	18,19
+ultimes		ultimar	12
+ultimes	ultimés	ultimar	1
+ultimisima	ultimísima	ultimísimo	15
+ultimisimas	ultimísimas	ultimísimo	35
+ultimisimos	ultimísimos	ultimísimo	33
+ultimita		ultimito	15
+ultimitas		ultimito	35
+ultimitos		ultimito	33
+ultimo		ultimar	13
+ultimo	ultimó	ultimar	30
+ultimogenitos	ultimogénitos	ultimogénito	0
+ultimos	últimos	último	33
+ultimos monos	últimos monos	último mono	0
+ultimos recursos	últimos recursos	último recurso	0
+ultis		ulti	0
+ultrabaja		ultrabajo	15
+ultrabajas		ultrabajo	35
+ultrabajos		ultrabajo	33
+ultrabasicas	ultrabásicas	ultrabásico	35
+ultrablanda		ultrablando	15
+ultrablandas		ultrablando	35
+ultrablandos		ultrablando	33
+ultracatolica	ultracatólica	ultracatólico	15
+ultracatolicas	ultracatólicas	ultracatólico	35
+ultracatolicismos		ultracatolicismo	0
+ultracatolicos	ultracatólicos	ultracatólico	33
+ultracentrifuga		ultracentrifugar	5,6
+ultracentrifuga	ultracentrifugá	ultracentrifugar	7
+ultracentrifugaba		ultracentrifugar	26
+ultracentrifugabais		ultracentrifugar	65
+ultracentrifugabamos	ultracentrifugábamos	ultracentrifugar	66
+ultracentrifugaban		ultracentrifugar	38
+ultracentrifugabas		ultracentrifugar	64
+ultracentrifugad		ultracentrifugar	24
+ultracentrifugada		ultracentrifugado	15
+ultracentrifugadas		ultracentrifugado	35
+ultracentrifugado		ultracentrifugar	22
+ultracentrifugadoras		ultracentrifugadora	0
+ultracentrifugados		ultracentrifugado	33
+ultracentrifugais	ultracentrifugáis	ultracentrifugar	40
+ultracentrifugamos		ultracentrifugar	50
+ultracentrifugan		ultracentrifugar	9
+ultracentrifugando		ultracentrifugar	46
+ultracentrifugara		ultracentrifugar	23
+ultracentrifugara	ultracentrifugará	ultracentrifugar	52
+ultracentrifugarais		ultracentrifugar	61
+ultracentrifugaramos	ultracentrifugáramos	ultracentrifugar	56
+ultracentrifugaran		ultracentrifugar	60
+ultracentrifugaran	ultracentrifugarán	ultracentrifugar	57
+ultracentrifugaras		ultracentrifugar	45
+ultracentrifugaras	ultracentrifugarás	ultracentrifugar	62
+ultracentrifugare	ultracentrifugaré	ultracentrifugar	54
+ultracentrifugareis	ultracentrifugaréis	ultracentrifugar	67
+ultracentrifugaremos		ultracentrifugar	63
+ultracentrifugaria	ultracentrifugaría	ultracentrifugar	53
+ultracentrifugariais	ultracentrifugaríais	ultracentrifugar	69
+ultracentrifugariamos	ultracentrifugaríamos	ultracentrifugar	55
+ultracentrifugarian	ultracentrifugarían	ultracentrifugar	70
+ultracentrifugarias	ultracentrifugarías	ultracentrifugar	68
+ultracentrifugaron		ultracentrifugar	51
+ultracentrifugas		ultracentrifugar	20
+ultracentrifugas	ultracentrifugás	ultracentrifugar	28
+ultracentrifugas	ultracentrífugas	ultracentrífuga	0
+ultracentrifugase		ultracentrifugar	23
+ultracentrifugaseis		ultracentrifugar	61
+ultracentrifugasemos	ultracentrifugásemos	ultracentrifugar	56
+ultracentrifugasen		ultracentrifugar	60
+ultracentrifugases		ultracentrifugar	45
+ultracentrifugaste		ultracentrifugar	36
+ultracentrifugasteis		ultracentrifugar	59
+ultracentrifugate		ultracentrifugar	8
+ultracentrifugo		ultracentrifugar	13
+ultracentrifugo	ultracentrifugó	ultracentrifugar	30
+ultracentrifugue		ultracentrifugar	3,4
+ultracentrifugue	ultracentrifugué	ultracentrifugar	2
+ultracentrifugueis	ultracentrifuguéis	ultracentrifugar	48
+ultracentrifuguemos		ultracentrifugar	49,47
+ultracentrifuguen		ultracentrifugar	18,19
+ultracentrifugues		ultracentrifugar	12
+ultracentrifugues	ultracentrifugués	ultracentrifugar	1
+ultrachavistas		ultrachavista	0
+ultrachics		ultrachic	0
+ultraconservadora		ultraconservador	15
+ultraconservadoras		ultraconservador	35	ultraconservadora	0
+ultraconservadores		ultraconservador	33,0
+ultracorta		ultracorto	15
+ultracortos		ultracorto	33
+ultraderechas		ultraderecha	0
+ultraderechistas		ultraderechista	0
+ultradiana		ultradiano	15
+ultradianas		ultradiano	35
+ultradianos		ultradiano	33
+ultraestructurales		ultraestructural	0
+ultraestructuras		ultraestructura	0
+ultrafemenina		ultrafemenino	15
+ultrafemeninas		ultrafemenino	35
+ultrafemeninos		ultrafemenino	33
+ultrafiltraciones		ultrafiltración	0
+ultrafina		ultrafino	15
+ultrafinas		ultrafino	35
+ultrafinos		ultrafino	33
+ultrafria	ultrafría	ultrafrío	15
+ultrafrias	ultrafrías	ultrafrío	35
+ultrafrios	ultrafríos	ultrafrío	33
+ultraislamica	ultraislámica	ultraislámico	15
+ultraislamicas	ultraislámicas	ultraislámico	35
+ultraislamicos	ultraislámicos	ultraislámico	33
+ultraismos	ultraísmos	ultraísmo	0
+ultraistas	ultraístas	ultraísta	0
+ultraizquierdas		ultraizquierda	0
+ultraizquierdistas		ultraizquierdista	0
+ultraja		ultrajar	5,6
+ultraja	ultrajá	ultrajar	7
+ultrajaba		ultrajar	26
+ultrajabais		ultrajar	65
+ultrajabamos	ultrajábamos	ultrajar	66
+ultrajaban		ultrajar	38
+ultrajabas		ultrajar	64
+ultrajad		ultrajar	24
+ultrajada		ultrajado	15
+ultrajadas		ultrajado	35
+ultrajado		ultrajar	22
+ultrajadora		ultrajador	15
+ultrajadoras		ultrajador	35
+ultrajadores		ultrajador	33
+ultrajados		ultrajado	33
+ultrajais	ultrajáis	ultrajar	40
+ultrajamos		ultrajar	50
+ultrajan		ultrajar	9
+ultrajando		ultrajar	46
+ultrajandola	ultrajándola	ultrajar	141
+ultrajandolas	ultrajándolas	ultrajar	158
+ultrajandole	ultrajándole	ultrajar	117
+ultrajandoles	ultrajándoles	ultrajar	136
+ultrajandolo	ultrajándolo	ultrajar	103
+ultrajandolos	ultrajándolos	ultrajar	165
+ultrajandome	ultrajándome	ultrajar	127
+ultrajandonos	ultrajándonos	ultrajar	131
+ultrajandoos	ultrajándoos	ultrajar	174
+ultrajandose	ultrajándose	ultrajar	120
+ultrajandote	ultrajándote	ultrajar	119
+ultrajantes		ultrajante	0
+ultrajara		ultrajar	23
+ultrajara	ultrajará	ultrajar	52
+ultrajarais		ultrajar	61
+ultrajaramos	ultrajáramos	ultrajar	56
+ultrajaran		ultrajar	60
+ultrajaran	ultrajarán	ultrajar	57
+ultrajaras		ultrajar	45
+ultrajaras	ultrajarás	ultrajar	62
+ultrajare	ultrajaré	ultrajar	54
+ultrajareis	ultrajaréis	ultrajar	67
+ultrajaremos		ultrajar	63
+ultrajaria	ultrajaría	ultrajar	53
+ultrajariais	ultrajaríais	ultrajar	69
+ultrajariamos	ultrajaríamos	ultrajar	55
+ultrajarian	ultrajarían	ultrajar	70
+ultrajarias	ultrajarías	ultrajar	68
+ultrajarla		ultrajar	89
+ultrajarlas		ultrajar	113
+ultrajarle		ultrajar	91
+ultrajarles		ultrajar	99
+ultrajarlo		ultrajar	90
+ultrajarlos		ultrajar	101
+ultrajarme		ultrajar	31
+ultrajarnos		ultrajar	97
+ultrajaron		ultrajar	51
+ultrajaros		ultrajar	87
+ultrajarse		ultrajar	32
+ultrajarte		ultrajar	80
+ultrajas		ultrajar	20
+ultrajas	ultrajás	ultrajar	28
+ultrajase		ultrajar	23
+ultrajaseis		ultrajar	61
+ultrajasemos	ultrajásemos	ultrajar	56
+ultrajasen		ultrajar	60
+ultrajases		ultrajar	45
+ultrajaste		ultrajar	36
+ultrajasteis		ultrajar	59
+ultraje		ultrajar	3,4
+ultraje	ultrajé	ultrajar	2
+ultrajeis	ultrajéis	ultrajar	48
+ultrajemos		ultrajar	49,47
+ultrajen		ultrajar	18,19
+ultrajes		ultraje	0	ultrajar	12
+ultrajes	ultrajés	ultrajar	1
+ultrajo		ultrajar	13
+ultrajo	ultrajó	ultrajar	30
+ultrajosa		ultrajoso	15
+ultrajosas		ultrajoso	35
+ultrajosos		ultrajoso	33
+ultrakirchneristas		ultrakirchnerista	0
+ultralempina		ultralempino	15
+ultralempinas		ultralempino	35	ultralempina	0
+ultralempinos		ultralempino	33,0
+ultraliberales		ultraliberal	0
+ultraligera		ultraligero	15
+ultraligeras		ultraligero	35
+ultraligeros		ultraligero	33
+ultraliviana		ultraliviano	15
+ultralivianas		ultraliviano	35
+ultralivianos		ultraliviano	33
+ultralujosa		ultralujoso	15
+ultralujosas		ultralujoso	35
+ultralujosos		ultralujoso	33
+ultramafica	ultramáfica	ultramáfico	15
+ultramaficas	ultramáficas	ultramáfico	35
+ultramaficos	ultramáficos	ultramáfico	33
+ultramaratones		ultramaratón	0
+ultramares		ultramar	0
+ultramarina		ultramarino	15
+ultramarinas		ultramarino	35
+ultramarinos		ultramarino	33,0
+ultramoderna		ultramoderno	15
+ultramodernas		ultramoderno	35
+ultramodernos		ultramoderno	33
+ultramonarquica	ultramonárquica	ultramonárquico	15
+ultramonarquicas	ultramonárquicas	ultramonárquico	35
+ultramonarquicos	ultramonárquicos	ultramonárquico	33
+ultramontana		ultramontano	15
+ultramontanas		ultramontano	35
+ultramontanos		ultramontano	33
+ultranacionalismos		ultranacionalismo	0
+ultranacionalistas		ultranacionalista	0
+ultranzas		ultranza	0
+ultraortodoxa		ultraortodoxo	15
+ultraortodoxas		ultraortodoxo	35
+ultraortodoxos		ultraortodoxo	33
+ultraperiferica	ultraperiférica	ultraperiférico	15
+ultraperifericas	ultraperiféricas	ultraperiférico	35
+ultraperifericos	ultraperiféricos	ultraperiférico	33
+ultrapirenaica		ultrapirenaico	15
+ultrapirenaicas		ultrapirenaico	35
+ultrapirenaicos		ultrapirenaico	33
+ultrapolitica	ultrapolítica	ultrapolítico	15
+ultrapoliticas	ultrapolíticas	ultrapolítico	35
+ultrapoliticos	ultrapolíticos	ultrapolítico	33
+ultraportatiles	ultraportátiles	ultraportátil	0
+ultrapotasica	ultrapotásica	ultrapotásico	15
+ultrapotasicas	ultrapotásicas	ultrapotásico	35
+ultrapotasicos	ultrapotásicos	ultrapotásico	33
+ultraprocesada		ultraprocesado	15
+ultraprocesadas		ultraprocesado	35
+ultraprocesados		ultraprocesado	33
+ultraprominentes		ultraprominente	0
+ultrarradicales		ultrarradical	0
+ultrarrapida	ultrarrápida	ultrarrápido	15
+ultrarrapidas	ultrarrápidas	ultrarrápido	35
+ultrarrapidos	ultrarrápidos	ultrarrápido	33
+ultrarrealistas		ultrarrealista	0
+ultrarreducida		ultrarreducido	15
+ultrarreducidas		ultrarreducido	35
+ultrarreducidos		ultrarreducido	33
+ultrarreligiosa		ultrarreligioso	15
+ultrarreligiosas		ultrarreligioso	35
+ultrarreligiosos		ultrarreligioso	33
+ultrarroja		ultrarrojo	15
+ultrarrojas		ultrarrojo	35
+ultrarrojos		ultrarrojo	33
+ultras		ultra	0
+ultrasecreta		ultrasecreto	15
+ultrasecretas		ultrasecreto	35
+ultrasecretos		ultrasecreto	33
+ultrasensibles		ultrasensible	0
+ultrasimples		ultrasimple	0
+ultrasofisticada		ultrasofisticado	15
+ultrasofisticadas		ultrasofisticado	35
+ultrasofisticados		ultrasofisticado	33
+ultrasonica	ultrasónica	ultrasónico	15
+ultrasonicas	ultrasónicas	ultrasónico	35
+ultrasonicos	ultrasónicos	ultrasónico	33
+ultrasonidos		ultrasonido	0
+ultrasonografias	ultrasonografías	ultrasonografía	0
+ultraterrena		ultraterreno	15
+ultraterrenales		ultraterrenal	0
+ultraterrenas		ultraterreno	35
+ultraterrenos		ultraterreno	33
+ultraterrestres		ultraterrestre	0
+ultratrails		ultratrail	0
+ultratumbas		ultratumba	0
+ultravidas		ultravida	0
+ultraviolencias		ultraviolencia	0
+ultravioletas		ultravioleta	0
+ulula		ulular	5,6
+ulula	ululá	ulular	7
+ululaba		ulular	26
+ululabais		ulular	65
+ululabamos	ululábamos	ulular	66
+ululaban		ulular	38
+ululabas		ulular	64
+ululad		ulular	24
+ululada		ululado	15
+ululadas		ululado	35
+ululado		ulular	22
+ululados		ululado	33
+ululais	ululáis	ulular	40
+ululamos		ulular	50
+ululan		ulular	9
+ululando		ulular	46
+ululara		ulular	23
+ululara	ululará	ulular	52
+ulularais		ulular	61
+ulularamos	ululáramos	ulular	56
+ulularan		ulular	60
+ulularan	ulularán	ulular	57
+ulularas		ulular	45
+ulularas	ulularás	ulular	62
+ululare	ulularé	ulular	54
+ululareis	ulularéis	ulular	67
+ulularemos		ulular	63
+ulularia	ulularía	ulular	53
+ululariais	ulularíais	ulular	69
+ululariamos	ulularíamos	ulular	55
+ulularian	ulularían	ulular	70
+ulularias	ulularías	ulular	68
+ulularon		ulular	51
+ululas		ulular	20
+ululas	ululás	ulular	28
+ululase		ulular	23
+ululaseis		ulular	61
+ululasemos	ululásemos	ulular	56
+ululasen		ulular	60
+ululases		ulular	45
+ululaste		ulular	36
+ululasteis		ulular	59
+ululate		ulular	8
+ululatos		ululato	0
+ulule		ulular	3,4
+ulule	ululé	ulular	2
+ululeis	ululéis	ulular	48
+ululemos		ulular	49,47
+ululen		ulular	18,19
+ulules		ulular	12
+ulules	ululés	ulular	1
+ululo		ulular	13
+ululo	ululó	ulular	30
+umbandistas		umbandista	0
+umbelada		umbelado	15
+umbeladas		umbelado	35
+umbelas		umbela	0
+umbelifera	umbelífera	umbelífero	15
+umbeliferas	umbelíferas	umbelífero	35
+umbeliferos	umbelíferos	umbelífero	33
+umbelulas	umbélulas	umbélula	0
+umbilicada		umbilicado	15
+umbilicadas		umbilicado	35
+umbilicados		umbilicado	33
+umbilicales		umbilical	0
+umbra		umbro	15
+umbrala		umbralar	5,6
+umbrala	umbralá	umbralar	7
+umbralaba		umbralar	26
+umbralabais		umbralar	65
+umbralabamos	umbralábamos	umbralar	66
+umbralaban		umbralar	38
+umbralabas		umbralar	64
+umbralad		umbralar	24
+umbralada		umbralado	15
+umbraladas		umbralado	35
+umbralado		umbralar	22
+umbralados		umbralado	33
+umbralais	umbraláis	umbralar	40
+umbralamos		umbralar	50
+umbralan		umbralar	9
+umbralando		umbralar	46
+umbralara		umbralar	23
+umbralara	umbralará	umbralar	52
+umbralarais		umbralar	61
+umbralaramos	umbraláramos	umbralar	56
+umbralaran		umbralar	60
+umbralaran	umbralarán	umbralar	57
+umbralaras		umbralar	45
+umbralaras	umbralarás	umbralar	62
+umbralare	umbralaré	umbralar	54
+umbralareis	umbralaréis	umbralar	67
+umbralaremos		umbralar	63
+umbralaria	umbralaría	umbralar	53
+umbralariais	umbralaríais	umbralar	69
+umbralariamos	umbralaríamos	umbralar	55
+umbralarian	umbralarían	umbralar	70
+umbralarias	umbralarías	umbralar	68
+umbralaron		umbralar	51
+umbralas		umbralar	20
+umbralas	umbralás	umbralar	28
+umbralase		umbralar	23
+umbralaseis		umbralar	61
+umbralasemos	umbralásemos	umbralar	56
+umbralasen		umbralar	60
+umbralases		umbralar	45
+umbralaste		umbralar	36
+umbralasteis		umbralar	59
+umbrale		umbralar	3,4
+umbrale	umbralé	umbralar	2
+umbraleis	umbraléis	umbralar	48
+umbralemos		umbralar	49,47
+umbralen		umbralar	18,19
+umbrales		umbral	0	umbralar	12
+umbrales	umbralés	umbralar	1
+umbralo		umbralar	13
+umbralo	umbraló	umbralar	30
+umbras		umbro	35	umbra	0
+umbria	umbría	umbrío	15
+umbrias	umbrías	umbrío	35	umbría	0
+umbrios	umbríos	umbrío	33
+umbros		umbro	33,0
+umbrosa		umbroso	15
+umbrosas		umbroso	35
+umbrosos		umbroso	33
+umpires		umpire	0
+una		uno	37	unir	3,4
+unais	unáis	unir	48
+unalos	únalos	unir	140
+unamonos	unámonos	unir	81
+unamos		unir	49,47
+unamuniana		unamuniano	15
+unamunianas		unamuniano	35
+unamunianos		unamuniano	33
+unan		unir	18,19
+unanimes	unánimes	unánime	0
+unanimidades		unanimidad	0
+unanse	únanse	unir	41
+unaria		unario	15
+unarias		unario	35
+unarios		unario	33
+unas		una	0	unir	12
+unas	unás	unir	1
+unase	únase	unir	79
+unboxings		unboxing	0
+unce		uncir	5,6
+uncen		uncir	9
+unces		uncir	20
+unci	uncí	uncir	2,7
+uncia	uncía	uncir	26
+unciais	uncíais	uncir	65
+unciales		uncial	0
+unciamos	uncíamos	uncir	66
+uncian	uncían	uncir	38
+uncias	uncías	uncir	64
+uncid		uncir	24
+uncida		uncido	15
+uncidas		uncido	35
+uncido		uncir	22
+uncidos		uncido	33
+unciendo		uncir	46
+unciendola	unciéndola	uncir	141
+unciendolas	unciéndolas	uncir	158
+unciendole	unciéndole	uncir	117
+unciendoles	unciéndoles	uncir	136
+unciendolo	unciéndolo	uncir	103
+unciendolos	unciéndolos	uncir	165
+unciendome	unciéndome	uncir	127
+unciendonos	unciéndonos	uncir	131
+unciendoos	unciéndoos	uncir	174
+unciendose	unciéndose	uncir	120
+unciendote	unciéndote	uncir	119
+unciera		uncir	23
+uncierais		uncir	61
+uncieramos	unciéramos	uncir	56
+uncieran		uncir	60
+uncieras		uncir	45
+uncieron		uncir	51
+unciese		uncir	23
+uncieseis		uncir	61
+unciesemos	unciésemos	uncir	56
+unciesen		uncir	60
+uncieses		uncir	45
+uncimos		uncir	50
+uncinados		uncinado	33
+uncinos		uncir	42
+uncio	unció	uncir	30
+unciones		unción	0
+uncira	uncirá	uncir	52
+unciran	uncirán	uncir	57
+unciras	uncirás	uncir	62
+uncire	unciré	uncir	54
+uncireis	unciréis	uncir	67
+unciremos		uncir	63
+unciria	unciría	uncir	53
+unciriais	unciríais	uncir	69
+unciriamos	unciríamos	uncir	55
+uncirian	uncirían	uncir	70
+uncirias	uncirías	uncir	68
+uncirla		uncir	89
+uncirlas		uncir	113
+uncirle		uncir	91
+uncirles		uncir	99
+uncirlo		uncir	90
+uncirlos		uncir	101
+uncirme		uncir	31
+uncirnos		uncir	97
+unciros		uncir	87
+uncirse		uncir	32
+uncirte		uncir	80
+uncis	uncís	uncir	28,40
+unciste		uncir	36
+uncisteis		uncir	59
+undecagonos	undecágonos	undecágono	0
+undecima	undécima	undécimo	15
+undecimas	undécimas	undécimo	35
+undecimos	undécimos	undécimo	33,0
+undecupla	undécupla	undécuplo	15
+undecuplas	undécuplas	undécuplo	35
+undecuplos	undécuplos	undécuplo	33
+undergrounds		underground	0
+undosa		undoso	15
+undosas		undoso	35
+undosos		undoso	33
+une		unir	5,6
+unela	únela	unir	16
+unen		unir	9
+unes		unir	20
+unete	únete	unir	14
+unetes		unete	0
+unge		ungir	5,6
+ungen		ungir	9
+unges		ungir	20
+ungi	ungí	ungir	2,7
+ungia	ungía	ungir	26
+ungiais	ungíais	ungir	65
+ungiamos	ungíamos	ungir	66
+ungian	ungían	ungir	38
+ungias	ungías	ungir	64
+ungid		ungir	24
+ungida		ungido	15
+ungidas		ungido	35
+ungido		ungir	22
+ungidos		ungido	33
+ungiendo		ungir	46
+ungiendola	ungiéndola	ungir	141
+ungiendolas	ungiéndolas	ungir	158
+ungiendole	ungiéndole	ungir	117
+ungiendoles	ungiéndoles	ungir	136
+ungiendolo	ungiéndolo	ungir	103
+ungiendolos	ungiéndolos	ungir	165
+ungiendome	ungiéndome	ungir	127
+ungiendonos	ungiéndonos	ungir	131
+ungiendoos	ungiéndoos	ungir	174
+ungiendose	ungiéndose	ungir	120
+ungiendote	ungiéndote	ungir	119
+ungiera		ungir	23
+ungierais		ungir	61
+ungieramos	ungiéramos	ungir	56
+ungieran		ungir	60
+ungieras		ungir	45
+ungieron		ungir	51
+ungiese		ungir	23
+ungieseis		ungir	61
+ungiesemos	ungiésemos	ungir	56
+ungiesen		ungir	60
+ungieses		ungir	45
+ungimos		ungir	50
+ungio	ungió	ungir	30
+ungira	ungirá	ungir	52
+ungiran	ungirán	ungir	57
+ungiras	ungirás	ungir	62
+ungire	ungiré	ungir	54
+ungireis	ungiréis	ungir	67
+ungiremos		ungir	63
+ungiria	ungiría	ungir	53
+ungiriais	ungiríais	ungir	69
+ungiriamos	ungiríamos	ungir	55
+ungirian	ungirían	ungir	70
+ungirias	ungirías	ungir	68
+ungirla		ungir	89
+ungirlas		ungir	113
+ungirle		ungir	91
+ungirles		ungir	99
+ungirlo		ungir	90
+ungirlos		ungir	101
+ungirme		ungir	31
+ungirnos		ungir	97
+ungiros		ungir	87
+ungirse		ungir	32
+ungirte		ungir	80
+ungis	ungís	ungir	28,40
+ungiste		ungir	36
+ungisteis		ungir	59
+ungite		ungir	8
+unguales		ungual	0
+ungueales		ungueal	0
+unguentos	ungüentos	ungüento	0
+unguiculada		unguiculado	15
+unguiculadas		unguiculado	35
+unguiculados		unguiculado	33
+ungulada		ungulado	15
+unguladas		ungulado	35
+ungulados		ungulado	33,0
+uni	uní	unir	2,7
+unia	unía	unir	26
+uniais	uníais	unir	65
+uniamos	uníamos	unir	66
+unian	unían	unir	38
+unias	unías	unir	64
+uniata		uniato	15
+uniatas		uniato	35
+uniatos		uniato	33
+unica	única	único	15
+unica y detergente	única y detergente	único y detergente	15
+unicamerales		unicameral	0
+unicameralidades		unicameralidad	0
+unicas	únicas	único	35
+unicas y detergentes	únicas y detergentes	único y detergente	35
+unicejas		uniceja	0
+uniceles		unicel	0
+unicelulares		unicelular	0
+unicitaria		unicitario	15
+unicitarias		unicitario	35
+unicitarios		unicitario	33
+unicolores		unicolor	0
+unicornios		unicornio	0
+unicos	únicos	único	33
+unicos y detergentes	únicos y detergentes	único y detergente	33
+unid		unir	24
+unida		unido	15
+unidades		unidad	0
+unidades astronomicas	unidades astronómicas	unidad astronómica	0
+unidas		unido	35
+unidimensionales		unidimensional	0
+unidireccionales		unidireccional	0
+unidireccionalidades		unidireccionalidad	0
+unidle		unir	44
+unido		unir	22
+unidocentes		unidocente	0
+unidos		unido	33
+uniendo		unir	46
+uniendola	uniéndola	unir	141
+uniendolas	uniéndolas	unir	158
+uniendole	uniéndole	unir	117
+uniendoles	uniéndoles	unir	136
+uniendolo	uniéndolo	unir	103
+uniendolos	uniéndolos	unir	165
+uniendome	uniéndome	unir	127
+uniendonos	uniéndonos	unir	131
+uniendoos	uniéndoos	unir	174
+uniendose	uniéndose	unir	120
+uniendosele	uniéndosele	unir	183
+uniendoseles	uniéndoseles	unir	185
+uniendote	uniéndote	unir	119
+uniera		unir	23
+unierais		unir	61
+unieramos	uniéramos	unir	56
+unieran		unir	60
+unieras		unir	45
+unieron		unir	51
+uniese		unir	23
+unieseis		unir	61
+uniesemos	uniésemos	unir	56
+uniesen		unir	60
+unieses		unir	45
+uniestamentales		uniestamental	0
+unifaciales		unifacial	0
+unifamiliares		unifamiliar	0
+unifica		unificar	5,6
+unifica	unificá	unificar	7
+unificaba		unificar	26
+unificabais		unificar	65
+unificabamos	unificábamos	unificar	66
+unificaban		unificar	38
+unificabas		unificar	64
+unificaciones		unificación	0
+unificad		unificar	24
+unificada		unificado	15
+unificadas		unificado	35
+unificado		unificar	22
+unificadora		unificador	15
+unificadoras		unificador	35
+unificadores		unificador	33
+unificados		unificado	33
+unificais	unificáis	unificar	40
+unificamos		unificar	50
+unifican		unificar	9
+unificando		unificar	46
+unificandola	unificándola	unificar	141
+unificandolas	unificándolas	unificar	158
+unificandole	unificándole	unificar	117
+unificandoles	unificándoles	unificar	136
+unificandolo	unificándolo	unificar	103
+unificandolos	unificándolos	unificar	165
+unificandome	unificándome	unificar	127
+unificandonos	unificándonos	unificar	131
+unificandoos	unificándoos	unificar	174
+unificandose	unificándose	unificar	120
+unificandote	unificándote	unificar	119
+unificantes		unificante	0
+unificara		unificar	23
+unificara	unificará	unificar	52
+unificarais		unificar	61
+unificaramos	unificáramos	unificar	56
+unificaran		unificar	60
+unificaran	unificarán	unificar	57
+unificaras		unificar	45
+unificaras	unificarás	unificar	62
+unificare	unificaré	unificar	54
+unificareis	unificaréis	unificar	67
+unificaremos		unificar	63
+unificaria	unificaría	unificar	53
+unificariais	unificaríais	unificar	69
+unificariamos	unificaríamos	unificar	55
+unificarian	unificarían	unificar	70
+unificarias	unificarías	unificar	68
+unificarla		unificar	89
+unificarlas		unificar	113
+unificarle		unificar	91
+unificarles		unificar	99
+unificarlo		unificar	90
+unificarlos		unificar	101
+unificarme		unificar	31
+unificarnos		unificar	97
+unificaron		unificar	51
+unificaros		unificar	87
+unificarse		unificar	32
+unificarte		unificar	80
+unificas		unificar	20
+unificas	unificás	unificar	28
+unificase		unificar	23
+unificaseis		unificar	61
+unificasemos	unificásemos	unificar	56
+unificasen		unificar	60
+unificases		unificar	45
+unificaste		unificar	36
+unificasteis		unificar	59
+unificate		unificar	8
+unifico		unificar	13
+unifico	unificó	unificar	30
+unifique		unificar	3,4
+unifique	unifiqué	unificar	2
+unifiqueis	unifiquéis	unificar	48
+unifiquemos		unificar	49,47
+unifiquen		unificar	18,19
+unifiques		unificar	12
+unifiques	unifiqués	unificar	1
+uniflagelados		uniflagelado	33
+unifoliada		unifoliado	15
+unifoliadas		unifoliado	35
+unifoliados		unifoliado	33
+uniforma		uniformar	5,6
+uniforma	uniformá	uniformar	7
+uniformaba		uniformar	26
+uniformabais		uniformar	65
+uniformabamos	uniformábamos	uniformar	66
+uniformaban		uniformar	38
+uniformabas		uniformar	64
+uniformad		uniformar	24
+uniformada		uniformado	15
+uniformadas		uniformado	35	uniformada	0
+uniformado		uniformar	22
+uniformados		uniformado	33,0
+uniformais	uniformáis	uniformar	40
+uniformamos		uniformar	50
+uniforman		uniformar	9
+uniformando		uniformar	46
+uniformandola	uniformándola	uniformar	141
+uniformandolas	uniformándolas	uniformar	158
+uniformandole	uniformándole	uniformar	117
+uniformandoles	uniformándoles	uniformar	136
+uniformandolo	uniformándolo	uniformar	103
+uniformandolos	uniformándolos	uniformar	165
+uniformandome	uniformándome	uniformar	127
+uniformandonos	uniformándonos	uniformar	131
+uniformandoos	uniformándoos	uniformar	174
+uniformandose	uniformándose	uniformar	120
+uniformandote	uniformándote	uniformar	119
+uniformara		uniformar	23
+uniformara	uniformará	uniformar	52
+uniformarais		uniformar	61
+uniformaramos	uniformáramos	uniformar	56
+uniformaran		uniformar	60
+uniformaran	uniformarán	uniformar	57
+uniformaras		uniformar	45
+uniformaras	uniformarás	uniformar	62
+uniformare	uniformaré	uniformar	54
+uniformareis	uniformaréis	uniformar	67
+uniformaremos		uniformar	63
+uniformaria	uniformaría	uniformar	53
+uniformariais	uniformaríais	uniformar	69
+uniformariamos	uniformaríamos	uniformar	55
+uniformarian	uniformarían	uniformar	70
+uniformarias	uniformarías	uniformar	68
+uniformarla		uniformar	89
+uniformarlas		uniformar	113
+uniformarle		uniformar	91
+uniformarles		uniformar	99
+uniformarlo		uniformar	90
+uniformarlos		uniformar	101
+uniformarme		uniformar	31
+uniformarnos		uniformar	97
+uniformaron		uniformar	51
+uniformaros		uniformar	87
+uniformarse		uniformar	32
+uniformarte		uniformar	80
+uniformas		uniformar	20
+uniformas	uniformás	uniformar	28
+uniformase		uniformar	23
+uniformaseis		uniformar	61
+uniformasemos	uniformásemos	uniformar	56
+uniformasen		uniformar	60
+uniformases		uniformar	45
+uniformaste		uniformar	36
+uniformasteis		uniformar	59
+uniformate		uniformar	8
+uniforme		uniformar	3,4
+uniforme	uniformé	uniformar	2
+uniformeis	uniforméis	uniformar	48
+uniformemos		uniformar	49,47
+uniformen		uniformar	18,19
+uniformes		uniforme	0	uniformar	12
+uniformes	uniformés	uniformar	1
+uniformice		uniformizar	3,4
+uniformice	uniformicé	uniformizar	2
+uniformiceis	uniformicéis	uniformizar	48
+uniformicemos		uniformizar	49,47
+uniformicen		uniformizar	18,19
+uniformices		uniformizar	12
+uniformices	uniformicés	uniformizar	1
+uniformidades		uniformidad	0
+uniformismos		uniformismo	0
+uniformistas		uniformista	0
+uniformiza		uniformizar	5,6
+uniformiza	uniformizá	uniformizar	7
+uniformizaba		uniformizar	26
+uniformizabais		uniformizar	65
+uniformizabamos	uniformizábamos	uniformizar	66
+uniformizaban		uniformizar	38
+uniformizabas		uniformizar	64
+uniformizaciones		uniformización	0
+uniformizad		uniformizar	24
+uniformizada		uniformizado	15
+uniformizadas		uniformizado	35
+uniformizado		uniformizar	22
+uniformizadores		uniformizador	0
+uniformizados		uniformizado	33
+uniformizais	uniformizáis	uniformizar	40
+uniformizamos		uniformizar	50
+uniformizan		uniformizar	9
+uniformizando		uniformizar	46
+uniformizandola	uniformizándola	uniformizar	141
+uniformizandolas	uniformizándolas	uniformizar	158
+uniformizandole	uniformizándole	uniformizar	117
+uniformizandoles	uniformizándoles	uniformizar	136
+uniformizandolo	uniformizándolo	uniformizar	103
+uniformizandolos	uniformizándolos	uniformizar	165
+uniformizandome	uniformizándome	uniformizar	127
+uniformizandonos	uniformizándonos	uniformizar	131
+uniformizandoos	uniformizándoos	uniformizar	174
+uniformizandose	uniformizándose	uniformizar	120
+uniformizandote	uniformizándote	uniformizar	119
+uniformizara		uniformizar	23
+uniformizara	uniformizará	uniformizar	52
+uniformizarais		uniformizar	61
+uniformizaramos	uniformizáramos	uniformizar	56
+uniformizaran		uniformizar	60
+uniformizaran	uniformizarán	uniformizar	57
+uniformizaras		uniformizar	45
+uniformizaras	uniformizarás	uniformizar	62
+uniformizare	uniformizaré	uniformizar	54
+uniformizareis	uniformizaréis	uniformizar	67
+uniformizaremos		uniformizar	63
+uniformizaria	uniformizaría	uniformizar	53
+uniformizariais	uniformizaríais	uniformizar	69
+uniformizariamos	uniformizaríamos	uniformizar	55
+uniformizarian	uniformizarían	uniformizar	70
+uniformizarias	uniformizarías	uniformizar	68
+uniformizarla		uniformizar	89
+uniformizarlas		uniformizar	113
+uniformizarle		uniformizar	91
+uniformizarles		uniformizar	99
+uniformizarlo		uniformizar	90
+uniformizarlos		uniformizar	101
+uniformizarme		uniformizar	31
+uniformizarnos		uniformizar	97
+uniformizaron		uniformizar	51
+uniformizaros		uniformizar	87
+uniformizarse		uniformizar	32
+uniformizarte		uniformizar	80
+uniformizas		uniformizar	20
+uniformizas	uniformizás	uniformizar	28
+uniformizase		uniformizar	23
+uniformizaseis		uniformizar	61
+uniformizasemos	uniformizásemos	uniformizar	56
+uniformizasen		uniformizar	60
+uniformizases		uniformizar	45
+uniformizaste		uniformizar	36
+uniformizasteis		uniformizar	59
+uniformizo		uniformizar	13
+uniformizo	uniformizó	uniformizar	30
+uniformo		uniformar	13
+uniformo	uniformó	uniformar	30
+unigenita	unigénita	unigénito	15
+unigenitas	unigénitas	unigénito	35
+unigenitos	unigénitos	unigénito	33
+unilaterales		unilateral	0
+unilateralidades		unilateralidad	0
+unilateralismos		unilateralismo	0
+unilateralistas		unilateralista	0
+unilingues	unilingües	unilingüe	0
+uniloculares		unilocular	0
+unime		unir	11
+unimocs		unimoc	0
+unimos		unir	50
+uninacionales		uninacional	0
+unineuronales		unineuronal	0
+uninominales		uninominal	0
+uninucleada		uninucleado	15
+uninucleadas		uninucleado	35
+uninucleados		uninucleado	33
+unio	unió	unir	30
+unionenses		unionense	0
+uniones		unión	0
+uniones americanas		unión americana	0
+uniones civiles		unión civil	0
+uniones de hecho		unión de hecho	0
+uniones libres		unión libre	0
+unionismos		unionismo	0
+unionistas		unionista	0
+unios	uníos	unir	78
+uniparametrica	uniparamétrica	uniparamétrico	15
+uniparametricas	uniparamétricas	uniparamétrico	35
+uniparametricos	uniparamétricos	uniparamétrico	33
+unipartidistas		unipartidista	0
+unipersonales		unipersonal	0
+unipersonalistas		unipersonalista	0
+unipolares		unipolar	0
+uniprovinciales		uniprovincial	0
+unira	unirá	unir	52
+uniran	unirán	unir	57
+uniras	unirás	unir	62
+unire	uniré	unir	54
+unireis	uniréis	unir	67
+uniremos		unir	63
+uniria	uniría	unir	53
+uniriais	uniríais	unir	69
+uniriamos	uniríamos	unir	55
+unirian	unirían	unir	70
+unirias	unirías	unir	68
+unirla		unir	89
+unirlas		unir	113
+unirle		unir	91
+unirles		unir	99
+unirlo		unir	90
+unirlos		unir	101
+unirme		unir	31
+unirnos		unir	97
+uniros		unir	87
+unirse		unir	32
+unirsele	unírsele	unir	162
+unirseles	unírseles	unir	166
+unirte		unir	80
+unis		uni	0
+unis	unís	unir	28,40
+uniseptadas		uniseptado	35
+uniseriada		uniseriado	15
+uniseriadas		uniseriado	35
+uniseriados		uniseriado	33
+unisexuales		unisexual	0
+unisona	unísona	unísono	15
+unisonas	unísonas	unísono	35
+unisonos	unísonos	unísono	33,0
+unistas		unista	0
+uniste		unir	36
+unisteis		unir	59
+unitaria		unitario	15
+unitarias		unitario	35	unitaria	0
+unitarios		unitario	33,0
+unitarismos		unitarismo	0
+unitaristas		unitarista	0
+unite		unir	8
+unitiva		unitivo	15
+univalentes		univalente	0
+universales		universal	0
+universalice		universalizar	3,4
+universalice	universalicé	universalizar	2
+universaliceis	universalicéis	universalizar	48
+universalicemos		universalizar	49,47
+universalicen		universalizar	18,19
+universalices		universalizar	12
+universalices	universalicés	universalizar	1
+universalidades		universalidad	0
+universalismos		universalismo	0
+universalistas		universalista	0
+universaliza		universalizar	5,6
+universaliza	universalizá	universalizar	7
+universalizaba		universalizar	26
+universalizabais		universalizar	65
+universalizabamos	universalizábamos	universalizar	66
+universalizaban		universalizar	38
+universalizabas		universalizar	64
+universalizaciones		universalización	0
+universalizad		universalizar	24
+universalizada		universalizado	15
+universalizadas		universalizado	35
+universalizado		universalizar	22
+universalizados		universalizado	33
+universalizais	universalizáis	universalizar	40
+universalizamos		universalizar	50
+universalizan		universalizar	9
+universalizando		universalizar	46
+universalizandola	universalizándola	universalizar	141
+universalizandolas	universalizándolas	universalizar	158
+universalizandole	universalizándole	universalizar	117
+universalizandoles	universalizándoles	universalizar	136
+universalizandolo	universalizándolo	universalizar	103
+universalizandolos	universalizándolos	universalizar	165
+universalizandome	universalizándome	universalizar	127
+universalizandonos	universalizándonos	universalizar	131
+universalizandoos	universalizándoos	universalizar	174
+universalizandose	universalizándose	universalizar	120
+universalizandote	universalizándote	universalizar	119
+universalizara		universalizar	23
+universalizara	universalizará	universalizar	52
+universalizarais		universalizar	61
+universalizaramos	universalizáramos	universalizar	56
+universalizaran		universalizar	60
+universalizaran	universalizarán	universalizar	57
+universalizaras		universalizar	45
+universalizaras	universalizarás	universalizar	62
+universalizare	universalizaré	universalizar	54
+universalizareis	universalizaréis	universalizar	67
+universalizaremos		universalizar	63
+universalizaria	universalizaría	universalizar	53
+universalizariais	universalizaríais	universalizar	69
+universalizariamos	universalizaríamos	universalizar	55
+universalizarian	universalizarían	universalizar	70
+universalizarias	universalizarías	universalizar	68
+universalizarla		universalizar	89
+universalizarlas		universalizar	113
+universalizarle		universalizar	91
+universalizarles		universalizar	99
+universalizarlo		universalizar	90
+universalizarlos		universalizar	101
+universalizarme		universalizar	31
+universalizarnos		universalizar	97
+universalizaron		universalizar	51
+universalizaros		universalizar	87
+universalizarse		universalizar	32
+universalizarte		universalizar	80
+universalizas		universalizar	20
+universalizas	universalizás	universalizar	28
+universalizase		universalizar	23
+universalizaseis		universalizar	61
+universalizasemos	universalizásemos	universalizar	56
+universalizasen		universalizar	60
+universalizases		universalizar	45
+universalizaste		universalizar	36
+universalizasteis		universalizar	59
+universalizo		universalizar	13
+universalizo	universalizó	universalizar	30
+universiadas		universiada	0
+universidades		universidad	0
+universitaria		universitario	15
+universitarias		universitario	35	universitaria	0
+universitarios		universitario	33,0
+universos		universo	0
+universos paralelos		universo paralelo	0
+univoca	unívoca	unívoco	15
+univocas	unívocas	unívoco	35
+univocos	unívocos	unívoco	33
+unja		ungir	3,4
+unjais	unjáis	ungir	48
+unjamos		ungir	49,47
+unjan		ungir	18,19
+unjas		ungir	12
+unjas	unjás	ungir	1
+unjo		ungir	13
+uno		unir	13
+unta		untar	5,6
+unta	untá	untar	7
+untaba		untar	26
+untabais		untar	65
+untabamos	untábamos	untar	66
+untaban		untar	38
+untabas		untar	64
+untables		untable	0
+untad		untar	24
+untada		untado	15
+untadas		untado	35
+untado		untar	22
+untados		untado	33
+untais	untáis	untar	40
+untame		untar	11
+untamos		untar	50
+untan		untar	9
+untando		untar	46
+untandola	untándola	untar	141
+untandolas	untándolas	untar	158
+untandole	untándole	untar	117
+untandoles	untándoles	untar	136
+untandolo	untándolo	untar	103
+untandolos	untándolos	untar	165
+untandome	untándome	untar	127
+untandonos	untándonos	untar	131
+untandoos	untándoos	untar	174
+untandose	untándose	untar	120
+untandote	untándote	untar	119
+untara		untar	23
+untara	untará	untar	52
+untarais		untar	61
+untaramos	untáramos	untar	56
+untaran		untar	60
+untaran	untarán	untar	57
+untaras		untar	45
+untaras	untarás	untar	62
+untare	untaré	untar	54
+untareis	untaréis	untar	67
+untaremos		untar	63
+untaria	untaría	untar	53
+untariais	untaríais	untar	69
+untariamos	untaríamos	untar	55
+untarian	untarían	untar	70
+untarias	untarías	untar	68
+untarla		untar	89
+untarlas		untar	113
+untarle		untar	91
+untarles		untar	99
+untarlo		untar	90
+untarlos		untar	101
+untarme		untar	31
+untarnos		untar	97
+untaron		untar	51
+untaros		untar	87
+untarse		untar	32
+untarselo	untárselo	untar	104
+untarte		untar	80
+untas		untar	20
+untas	untás	untar	28
+untase		untar	23
+untaseis		untar	61
+untasemos	untásemos	untar	56
+untasen		untar	60
+untases		untar	45
+untaste		untar	36
+untasteis		untar	59
+untate		untar	8
+unte		untar	3,4
+unte	unté	untar	2
+unteis	untéis	untar	48
+untemos		untar	49,47
+unten		untar	18,19
+untes		untar	12
+untes	untés	untar	1
+untese	úntese	untar	79
+unto		untar	13
+unto	untó	untar	30
+untos		unto	0
+untuosa		untuoso	15
+untuosas		untuoso	35
+untuosidades		untuosidad	0
+untuosos		untuoso	33
+unturas		untura	0
+ununoctios		ununoctio	0
+unza		uncir	3,4
+unzais	unzáis	uncir	48
+unzamos		uncir	49,47
+unzan		uncir	18,19
+unzas		uncir	12
+unzas	unzás	uncir	1
+unzo		uncir	13
+upa		upar	5,6
+upa	upá	upar	7
+upaba		upar	26
+upabais		upar	65
+upabamos	upábamos	upar	66
+upaban		upar	38
+upabas		upar	64
+upad		upar	24
+upada		upado	15
+upadas		upado	35
+upado		upar	22
+upados		upado	33
+upais	upáis	upar	40
+upala		upar	17
+upale		upar	21
+upalo		upar	27
+upamos		upar	50
+upan		upar	9
+upando		upar	46
+upanishadas		upanishada	0
+upara		upar	23
+upara	upará	upar	52
+uparais		upar	61
+uparamos	upáramos	upar	56
+uparan		upar	60
+uparan	uparán	upar	57
+uparas		upar	45
+uparas	uparás	upar	62
+upare	uparé	upar	54
+upareis	uparéis	upar	67
+uparemos		upar	63
+uparia	uparía	upar	53
+upariais	uparíais	upar	69
+upariamos	uparíamos	upar	55
+uparian	uparían	upar	70
+uparias	uparías	upar	68
+uparon		upar	51
+uparte		upar	80
+upas		upar	20
+upas	upás	upar	28
+upase		upar	23
+upaseis		upar	61
+upasemos	upásemos	upar	56
+upasen		upar	60
+upases		upar	45
+upaste		upar	36
+upasteis		upar	59
+upe		upar	3,4
+upe	upé	upar	2
+upeis	upéis	upar	48
+upemos		upar	49,47
+upen		upar	18,19
+upes		upar	12
+upes	upés	upar	1
+upo		upar	13
+upo	upó	upar	30
+uracilos		uracilo	0
+uralica	urálica	urálico	15
+uralicas	urálicas	urálico	35
+uralicos	urálicos	urálico	33
+uralitas		uralita	0
+uraniana		uraniano	15
+uranianas		uraniano	35
+uranianos		uraniano	33
+uranilos		uranilo	0
+uraninitas		uraninita	0
+uranistas		uranista	0
+urartiana		urartiano	15
+urartianas		urartiano	35	urartiana	0
+urartianos		urartiano	33,0
+uratos		urato	0
+urbana		urbano	15
+urbanas		urbano	35
+urbanatos		urbanato	0
+urbanice		urbanizar	3,4
+urbanice	urbanicé	urbanizar	2
+urbaniceis	urbanicéis	urbanizar	48
+urbanicemos		urbanizar	49,47
+urbanicen		urbanizar	18,19
+urbanices		urbanizar	12
+urbanices	urbanicés	urbanizar	1
+urbanidades		urbanidad	0
+urbanismos		urbanismo	0
+urbanistas		urbanista	0
+urbanistica	urbanística	urbanístico	15
+urbanisticas	urbanísticas	urbanístico	35
+urbanisticos	urbanísticos	urbanístico	33
+urbanitas		urbanita	0
+urbaniza		urbanizar	5,6
+urbaniza	urbanizá	urbanizar	7
+urbanizaba		urbanizar	26
+urbanizabais		urbanizar	65
+urbanizabamos	urbanizábamos	urbanizar	66
+urbanizaban		urbanizar	38
+urbanizabas		urbanizar	64
+urbanizables		urbanizable	0
+urbanizaciones		urbanización	0
+urbanizad		urbanizar	24
+urbanizada		urbanizado	15
+urbanizadas		urbanizado	35
+urbanizado		urbanizar	22
+urbanizadora		urbanizador	15
+urbanizadoras		urbanizador	35	urbanizadora	0
+urbanizadores		urbanizador	33,0
+urbanizados		urbanizado	33
+urbanizais	urbanizáis	urbanizar	40
+urbanizamos		urbanizar	50
+urbanizan		urbanizar	9
+urbanizando		urbanizar	46
+urbanizandola	urbanizándola	urbanizar	141
+urbanizandolas	urbanizándolas	urbanizar	158
+urbanizandole	urbanizándole	urbanizar	117
+urbanizandoles	urbanizándoles	urbanizar	136
+urbanizandolo	urbanizándolo	urbanizar	103
+urbanizandolos	urbanizándolos	urbanizar	165
+urbanizandome	urbanizándome	urbanizar	127
+urbanizandonos	urbanizándonos	urbanizar	131
+urbanizandoos	urbanizándoos	urbanizar	174
+urbanizandose	urbanizándose	urbanizar	120
+urbanizandote	urbanizándote	urbanizar	119
+urbanizara		urbanizar	23
+urbanizara	urbanizará	urbanizar	52
+urbanizarais		urbanizar	61
+urbanizaramos	urbanizáramos	urbanizar	56
+urbanizaran		urbanizar	60
+urbanizaran	urbanizarán	urbanizar	57
+urbanizaras		urbanizar	45
+urbanizaras	urbanizarás	urbanizar	62
+urbanizare	urbanizaré	urbanizar	54
+urbanizareis	urbanizaréis	urbanizar	67
+urbanizaremos		urbanizar	63
+urbanizaria	urbanizaría	urbanizar	53
+urbanizariais	urbanizaríais	urbanizar	69
+urbanizariamos	urbanizaríamos	urbanizar	55
+urbanizarian	urbanizarían	urbanizar	70
+urbanizarias	urbanizarías	urbanizar	68
+urbanizarla		urbanizar	89
+urbanizarlas		urbanizar	113
+urbanizarle		urbanizar	91
+urbanizarles		urbanizar	99
+urbanizarlo		urbanizar	90
+urbanizarlos		urbanizar	101
+urbanizarme		urbanizar	31
+urbanizarnos		urbanizar	97
+urbanizaron		urbanizar	51
+urbanizaros		urbanizar	87
+urbanizarse		urbanizar	32
+urbanizarte		urbanizar	80
+urbanizas		urbanizar	20
+urbanizas	urbanizás	urbanizar	28
+urbanizase		urbanizar	23
+urbanizaseis		urbanizar	61
+urbanizasemos	urbanizásemos	urbanizar	56
+urbanizasen		urbanizar	60
+urbanizases		urbanizar	45
+urbanizaste		urbanizar	36
+urbanizasteis		urbanizar	59
+urbanizo		urbanizar	13
+urbanizo	urbanizó	urbanizar	30
+urbanos		urbano	33
+urbes		urbe	0
+urcas		urca	0
+urceolada		urceolado	15
+urceoladas		urceolado	35
+urceolados		urceolado	33
+urces		urce	0
+urcitana		urcitano	15
+urcitanas		urcitano	35	urcitana	0
+urcitanos		urcitano	33,0
+urda		urdir	3,4
+urdais	urdáis	urdir	48
+urdamos		urdir	49,47
+urdan		urdir	18,19
+urdas		urdir	12
+urdas	urdás	urdir	1
+urde		urdir	5,6
+urden		urdir	9
+urdes		urdir	20
+urdi	urdí	urdir	2,7
+urdia	urdía	urdir	26
+urdiais	urdíais	urdir	65
+urdiamos	urdíamos	urdir	66
+urdian	urdían	urdir	38
+urdias	urdías	urdir	64
+urdid		urdir	24
+urdida		urdido	15
+urdidas		urdido	35
+urdido		urdir	22
+urdidoras		urdidora	0
+urdidores		urdidor	0
+urdidos		urdido	33
+urdiendo		urdir	46
+urdiendola	urdiéndola	urdir	141
+urdiendolas	urdiéndolas	urdir	158
+urdiendole	urdiéndole	urdir	117
+urdiendoles	urdiéndoles	urdir	136
+urdiendolo	urdiéndolo	urdir	103
+urdiendolos	urdiéndolos	urdir	165
+urdiendome	urdiéndome	urdir	127
+urdiendonos	urdiéndonos	urdir	131
+urdiendoos	urdiéndoos	urdir	174
+urdiendose	urdiéndose	urdir	120
+urdiendote	urdiéndote	urdir	119
+urdiera		urdir	23
+urdierais		urdir	61
+urdieramos	urdiéramos	urdir	56
+urdieran		urdir	60
+urdieras		urdir	45
+urdieron		urdir	51
+urdiese		urdir	23
+urdieseis		urdir	61
+urdiesemos	urdiésemos	urdir	56
+urdiesen		urdir	60
+urdieses		urdir	45
+urdimbres		urdimbre	0
+urdimos		urdir	50
+urdio	urdió	urdir	30
+urdira	urdirá	urdir	52
+urdiran	urdirán	urdir	57
+urdiras	urdirás	urdir	62
+urdire	urdiré	urdir	54
+urdireis	urdiréis	urdir	67
+urdiremos		urdir	63
+urdiria	urdiría	urdir	53
+urdiriais	urdiríais	urdir	69
+urdiriamos	urdiríamos	urdir	55
+urdirian	urdirían	urdir	70
+urdirias	urdirías	urdir	68
+urdirla		urdir	89
+urdirlas		urdir	113
+urdirle		urdir	91
+urdirles		urdir	99
+urdirlo		urdir	90
+urdirlos		urdir	101
+urdirme		urdir	31
+urdirnos		urdir	97
+urdiros		urdir	87
+urdirse		urdir	32
+urdirte		urdir	80
+urdis	urdís	urdir	28,40
+urdiste		urdir	36
+urdisteis		urdir	59
+urdo		urdir	13
+ureas		urea	0
+ureasas		ureasa	0
+ureica		ureico	15
+ureicas		ureico	35
+ureicos		ureico	33
+uremias		uremia	0
+uremica	urémica	urémico	15
+uremicas	urémicas	urémico	35
+uremicos	urémicos	urémico	33
+ureos		ureo	0
+uretanos		uretano	0
+ureterales		ureteral	0
+ureteres	uréteres	uréter	0
+uretrales		uretral	0
+uretras		uretra	0
+ureñenses		ureñense	0
+urgabonenses		urgabonense	0
+urge		urgir	5,6
+urgelistas		urgelista	0
+urgen		urgir	9
+urgencias		urgencia	0
+urgentes		urgente	0
+urgentisima	urgentísima	urgentísimo	15
+urgentisimas	urgentísimas	urgentísimo	35
+urgentisimos	urgentísimos	urgentísimo	33
+urges		urgir	20
+urgi	urgí	urgir	2,7
+urgia	urgía	urgir	26
+urgiais	urgíais	urgir	65
+urgiamos	urgíamos	urgir	66
+urgian	urgían	urgir	38
+urgias	urgías	urgir	64
+urgid		urgir	24
+urgida		urgido	15
+urgidas		urgido	35
+urgido		urgir	22
+urgidos		urgido	33
+urgiendo		urgir	46
+urgiendola	urgiéndola	urgir	141
+urgiendolas	urgiéndolas	urgir	158
+urgiendole	urgiéndole	urgir	117
+urgiendoles	urgiéndoles	urgir	136
+urgiendolo	urgiéndolo	urgir	103
+urgiendolos	urgiéndolos	urgir	165
+urgiendome	urgiéndome	urgir	127
+urgiendonos	urgiéndonos	urgir	131
+urgiendoos	urgiéndoos	urgir	174
+urgiendose	urgiéndose	urgir	120
+urgiendote	urgiéndote	urgir	119
+urgiera		urgir	23
+urgierais		urgir	61
+urgieramos	urgiéramos	urgir	56
+urgieran		urgir	60
+urgieras		urgir	45
+urgieron		urgir	51
+urgiese		urgir	23
+urgieseis		urgir	61
+urgiesemos	urgiésemos	urgir	56
+urgiesen		urgir	60
+urgieses		urgir	45
+urgimos		urgir	50
+urgio	urgió	urgir	30
+urgira	urgirá	urgir	52
+urgiran	urgirán	urgir	57
+urgiras	urgirás	urgir	62
+urgire	urgiré	urgir	54
+urgireis	urgiréis	urgir	67
+urgiremos		urgir	63
+urgiria	urgiría	urgir	53
+urgiriais	urgiríais	urgir	69
+urgiriamos	urgiríamos	urgir	55
+urgirian	urgirían	urgir	70
+urgirias	urgirías	urgir	68
+urgirla		urgir	89
+urgirlas		urgir	113
+urgirle		urgir	91
+urgirles		urgir	99
+urgirlo		urgir	90
+urgirlos		urgir	101
+urgirme		urgir	31
+urgirnos		urgir	97
+urgiros		urgir	87
+urgirse		urgir	32
+urgirte		urgir	80
+urgis	urgís	urgir	28,40
+urgiste		urgir	36
+urgisteis		urgir	59
+uribismos		uribismo	0
+uribistas		uribista	0
+urica	úrica	úrico	15
+uricas	úricas	úrico	35
+uricos	úricos	úrico	33
+uridililtransferasas		uridililtransferasa	0
+uridiltransferasas		uridiltransferasa	0
+uridinas		uridina	0
+urinaria		urinario	15
+urinarias		urinario	35
+urinarios		urinario	33,0
+urja		urgir	3,4
+urjais	urjáis	urgir	48
+urjamos		urgir	49,47
+urjan		urgir	18,19
+urjas		urgir	12
+urjas	urjás	urgir	1
+urjo		urgir	13
+urnas		urna	0
+urobilinogenos	urobilinógenos	urobilinógeno	0
+uroborica	urobórica	urobórico	15
+uroboricas	urobóricas	urobórico	35
+uroboricos	urobóricos	urobórico	33
+uroboros	uróboros	uróboro	0
+urocordados		urocordado	0
+urocultivos		urocultivo	0
+urodelos		urodelo	0
+urogallos		urogallo	0
+urogenitales		urogenital	0
+urografias	urografías	urografía	0
+urolitos		urolito	0
+urologas	urólogas	uróloga	0
+urologias	urologías	urología	0
+urologica	urológica	urológico	15
+urologicas	urológicas	urológico	35
+urologicos	urológicos	urológico	33
+urologos	urólogos	urólogo	0
+uropodos	urópodos	urópodo	0
+uros		uro	0
+urotelios		urotelio	0
+uroterapias		uroterapia	0
+urracas		urraca	0
+urracas de america	urracas de América	urraca de América	0
+ursidos	úrsidos	úrsido	0
+ursina		ursino	15
+ursinas		ursino	35
+ursinos		ursino	33
+ursulina		ursulino	15
+ursulinas		ursulino	35	ursulina	0
+ursulinos		ursulino	33,0
+urticantes		urticante	0
+urticarias		urticaria	0
+urtima	úrtima	úrtimo	15
+urtimas	úrtimas	úrtimo	35
+urtimos	úrtimos	úrtimo	33
+uruapenses		uruapense	0
+urubues	urubúes	urubú	0
+urubus	urubús	urubú	0
+uruguasha		uruguasho	15
+uruguashas		uruguasho	35
+uruguashos		uruguasho	33
+uruguaya		uruguayo	15
+uruguayas		uruguayo	35	uruguaya	0
+uruguayice		uruguayizar	3,4
+uruguayice	uruguayicé	uruguayizar	2
+uruguayiceis	uruguayicéis	uruguayizar	48
+uruguayicemos		uruguayizar	49,47
+uruguayicen		uruguayizar	18,19
+uruguayices		uruguayizar	12
+uruguayices	uruguayicés	uruguayizar	1
+uruguayiza		uruguayizar	5,6
+uruguayiza	uruguayizá	uruguayizar	7
+uruguayizaba		uruguayizar	26
+uruguayizabais		uruguayizar	65
+uruguayizabamos	uruguayizábamos	uruguayizar	66
+uruguayizaban		uruguayizar	38
+uruguayizabas		uruguayizar	64
+uruguayizad		uruguayizar	24
+uruguayizada		uruguayizado	15
+uruguayizadas		uruguayizado	35
+uruguayizado		uruguayizar	22
+uruguayizados		uruguayizado	33
+uruguayizais	uruguayizáis	uruguayizar	40
+uruguayizamos		uruguayizar	50
+uruguayizan		uruguayizar	9
+uruguayizando		uruguayizar	46
+uruguayizandola	uruguayizándola	uruguayizar	141
+uruguayizandolas	uruguayizándolas	uruguayizar	158
+uruguayizandole	uruguayizándole	uruguayizar	117
+uruguayizandoles	uruguayizándoles	uruguayizar	136
+uruguayizandolo	uruguayizándolo	uruguayizar	103
+uruguayizandolos	uruguayizándolos	uruguayizar	165
+uruguayizandome	uruguayizándome	uruguayizar	127
+uruguayizandonos	uruguayizándonos	uruguayizar	131
+uruguayizandoos	uruguayizándoos	uruguayizar	174
+uruguayizandose	uruguayizándose	uruguayizar	120
+uruguayizandote	uruguayizándote	uruguayizar	119
+uruguayizara		uruguayizar	23
+uruguayizara	uruguayizará	uruguayizar	52
+uruguayizarais		uruguayizar	61
+uruguayizaramos	uruguayizáramos	uruguayizar	56
+uruguayizaran		uruguayizar	60
+uruguayizaran	uruguayizarán	uruguayizar	57
+uruguayizaras		uruguayizar	45
+uruguayizaras	uruguayizarás	uruguayizar	62
+uruguayizare	uruguayizaré	uruguayizar	54
+uruguayizareis	uruguayizaréis	uruguayizar	67
+uruguayizaremos		uruguayizar	63
+uruguayizaria	uruguayizaría	uruguayizar	53
+uruguayizariais	uruguayizaríais	uruguayizar	69
+uruguayizariamos	uruguayizaríamos	uruguayizar	55
+uruguayizarian	uruguayizarían	uruguayizar	70
+uruguayizarias	uruguayizarías	uruguayizar	68
+uruguayizarla		uruguayizar	89
+uruguayizarlas		uruguayizar	113
+uruguayizarle		uruguayizar	91
+uruguayizarles		uruguayizar	99
+uruguayizarlo		uruguayizar	90
+uruguayizarlos		uruguayizar	101
+uruguayizarme		uruguayizar	31
+uruguayizarnos		uruguayizar	97
+uruguayizaron		uruguayizar	51
+uruguayizaros		uruguayizar	87
+uruguayizarse		uruguayizar	32
+uruguayizarte		uruguayizar	80
+uruguayizas		uruguayizar	20
+uruguayizas	uruguayizás	uruguayizar	28
+uruguayizase		uruguayizar	23
+uruguayizaseis		uruguayizar	61
+uruguayizasemos	uruguayizásemos	uruguayizar	56
+uruguayizasen		uruguayizar	60
+uruguayizases		uruguayizar	45
+uruguayizaste		uruguayizar	36
+uruguayizasteis		uruguayizar	59
+uruguayizo		uruguayizar	13
+uruguayizo	uruguayizó	uruguayizar	30
+uruguayos		uruguayo	33,0
+urundayes		urunday	0
+urushioles		urushiol	0
+usa		usar	5,6
+usa	usá	usar	7
+usaba		usar	26
+usabais		usar	65
+usabamos	usábamos	usar	66
+usaban		usar	38
+usabas		usar	64
+usabilidades		usabilidad	0
+usables		usable	0
+usad		usar	24
+usada		usado	15
+usadas		usado	35
+usadla		usar	152
+usadlas		usar	154
+usadle		usar	44
+usadles		usar	76
+usadlo		usar	93
+usadlos		usar	142
+usadme		usar	123
+usadnos		usar	153
+usado		usar	22
+usados		usado	33
+usais	usáis	usar	40
+usala		usar	17
+usala	úsala	usar	16
+usalas		usar	85
+usalas	úsalas	usar	86
+usale		usar	21
+usale	úsale	usar	34
+usales		usar	74
+usales	úsales	usar	77
+usalo		usar	27
+usalo	úsalo	usar	25
+usalos		usar	96
+usalos	úsalos	usar	114
+usame		usar	11
+usame	úsame	usar	10
+usamericana		usamericano	15
+usamericanas		usamericano	35
+usamericanos		usamericano	33
+usamos		usar	50
+usan		usar	9
+usando		usar	46
+usandola	usándola	usar	141
+usandolas	usándolas	usar	158
+usandole	usándole	usar	117
+usandoles	usándoles	usar	136
+usandolo	usándolo	usar	103
+usandolos	usándolos	usar	165
+usandome	usándome	usar	127
+usandonos	usándonos	usar	131
+usandoos	usándoos	usar	174
+usandose	usándose	usar	120
+usandote	usándote	usar	119
+usanos		usar	42
+usanos	úsanos	usar	92
+usanzas		usanza	0
+usaos		usar	78
+usara		usar	23
+usara	usará	usar	52
+usarais		usar	61
+usaramos	usáramos	usar	56
+usaran		usar	60
+usaran	usarán	usar	57
+usaras		usar	45
+usaras	usarás	usar	62
+usare	usaré	usar	54
+usareis	usaréis	usar	67
+usaremos		usar	63
+usaria	usaría	usar	53
+usariais	usaríais	usar	69
+usariamos	usaríamos	usar	55
+usarian	usarían	usar	70
+usarias	usarías	usar	68
+usarla		usar	89
+usarlas		usar	113
+usarle		usar	91
+usarles		usar	99
+usarlo		usar	90
+usarlos		usar	101
+usarme		usar	31
+usarnos		usar	97
+usaron		usar	51
+usaros		usar	87
+usarse		usar	32
+usarte		usar	80
+usas		usar	20
+usas	usás	usar	28
+usase		usar	23
+usaseis		usar	61
+usasemos	usásemos	usar	56
+usasen		usar	60
+usases		usar	45
+usaste		usar	36
+usasteis		usar	59
+usate		usar	8
+usate	úsate	usar	14
+use		usar	3,4
+use	usé	usar	2
+useis	uséis	usar	48
+usela	úsela	usar	82
+uselas	úselas	usar	95
+usele	úsele	usar	75
+useles	úseles	usar	94
+uselo	úselo	usar	73
+uselos	úselos	usar	140
+useme	úseme	usar	88
+usemonos	usémonos	usar	81
+usemoos	usémoos	usar	192
+usemos		usar	49,47
+usemosla	usémosla	usar	171
+usemoslas	usémoslas	usar	173
+usemosle	usémosle	usar	125
+usemosles	usémosles	usar	169
+usemoslo	usémoslo	usar	100
+usemoslos	usémoslos	usar	172
+usemoste	usémoste	usar	191
+usen		usar	18,19
+usenla	úsenla	usar	128
+usenlas	úsenlas	usar	147
+usenle	úsenle	usar	112
+usenles	úsenles	usar	148
+usenlo	úsenlo	usar	102
+usenlos	úsenlos	usar	115
+usenme	úsenme	usar	39
+usennos	úsennos	usar	129
+usenos	úsenos	usar	118
+usense	úsense	usar	41
+uses		usar	12
+uses	usés	usar	1
+usese	úsese	usar	79
+ushuaienses		ushuaiense	0
+usinas		usina	0
+usleros		uslero	0
+uso		usar	13
+uso	usó	usar	30
+usos		uso	0
+usos del suelo		uso del suelo	0
+uspanteca		uspanteco	15
+uspantecas		uspanteco	35	uspanteca	0
+uspantecos		uspanteco	33,0
+ustachas		ustacha	0
+ustedea		ustedear	5,6
+ustedea	ustedeá	ustedear	7
+ustedeaba		ustedear	26
+ustedeabais		ustedear	65
+ustedeabamos	ustedeábamos	ustedear	66
+ustedeaban		ustedear	38
+ustedeabas		ustedear	64
+ustedead		ustedear	24
+ustedeada		ustedeado	15
+ustedeadas		ustedeado	35
+ustedeado		ustedear	22
+ustedeados		ustedeado	33
+ustedeais	ustedeáis	ustedear	40
+ustedeamos		ustedear	50
+ustedean		ustedear	9
+ustedeando		ustedear	46
+ustedeara		ustedear	23
+ustedeara	ustedeará	ustedear	52
+ustedearais		ustedear	61
+ustedearamos	ustedeáramos	ustedear	56
+ustedearan		ustedear	60
+ustedearan	ustedearán	ustedear	57
+ustedearas		ustedear	45
+ustedearas	ustedearás	ustedear	62
+ustedeare	ustedearé	ustedear	54
+ustedeareis	ustedearéis	ustedear	67
+ustedearemos		ustedear	63
+ustedearia	ustedearía	ustedear	53
+ustedeariais	ustedearíais	ustedear	69
+ustedeariamos	ustedearíamos	ustedear	55
+ustedearian	ustedearían	ustedear	70
+ustedearias	ustedearías	ustedear	68
+ustedearon		ustedear	51
+ustedeas		ustedear	20
+ustedeas	ustedeás	ustedear	28
+ustedease		ustedear	23
+ustedeaseis		ustedear	61
+ustedeasemos	ustedeásemos	ustedear	56
+ustedeasen		ustedear	60
+ustedeases		ustedear	45
+ustedeaste		ustedear	36
+ustedeasteis		ustedear	59
+ustedee		ustedear	3,4
+ustedee	ustedeé	ustedear	2
+ustedeeis	ustedeéis	ustedear	48
+ustedeemos		ustedear	49,47
+ustedeen		ustedear	18,19
+ustedees		ustedear	12
+ustedees	ustedeés	ustedear	1
+ustedeo		ustedear	13
+ustedeo	ustedeó	ustedear	30
+usuales		usual	0
+usuarias		usuaria	0
+usuarios		usuario	0
+usuarios finales		usuario final	0
+usucapida		usucapir	22
+usucapidas		usucapir	22
+usucapido		usucapir	22
+usucapidos		usucapir	22
+usucapiones		usucapión	0
+usucapirla		usucapir	89
+usucapirlas		usucapir	113
+usucapirle		usucapir	91
+usucapirles		usucapir	99
+usucapirlo		usucapir	90
+usucapirlos		usucapir	101
+usucapirme		usucapir	31
+usucapirnos		usucapir	97
+usucapiros		usucapir	87
+usucapirse		usucapir	32
+usucapirte		usucapir	80
+usufructos		usufructo	0
+usufructua	usufructuá	usufructuar	7
+usufructua	usufructúa	usufructuar	5,6
+usufructuaba		usufructuar	26
+usufructuabais		usufructuar	65
+usufructuabamos	usufructuábamos	usufructuar	66
+usufructuaban		usufructuar	38
+usufructuabas		usufructuar	64
+usufructuad		usufructuar	24
+usufructuada		usufructuado	15
+usufructuadas		usufructuado	35
+usufructuado		usufructuar	22
+usufructuados		usufructuado	33
+usufructuais	usufructuáis	usufructuar	40
+usufructuamos		usufructuar	50
+usufructuan	usufructúan	usufructuar	9
+usufructuando		usufructuar	46
+usufructuandola	usufructuándola	usufructuar	141
+usufructuandolas	usufructuándolas	usufructuar	158
+usufructuandole	usufructuándole	usufructuar	117
+usufructuandoles	usufructuándoles	usufructuar	136
+usufructuandolo	usufructuándolo	usufructuar	103
+usufructuandolos	usufructuándolos	usufructuar	165
+usufructuandome	usufructuándome	usufructuar	127
+usufructuandonos	usufructuándonos	usufructuar	131
+usufructuandoos	usufructuándoos	usufructuar	174
+usufructuandose	usufructuándose	usufructuar	120
+usufructuandote	usufructuándote	usufructuar	119
+usufructuara		usufructuar	23
+usufructuara	usufructuará	usufructuar	52
+usufructuarais		usufructuar	61
+usufructuaramos	usufructuáramos	usufructuar	56
+usufructuaran		usufructuar	60
+usufructuaran	usufructuarán	usufructuar	57
+usufructuaras		usufructuar	45
+usufructuaras	usufructuarás	usufructuar	62
+usufructuare	usufructuaré	usufructuar	54
+usufructuareis	usufructuaréis	usufructuar	67
+usufructuaremos		usufructuar	63
+usufructuaria	usufructuaría	usufructuar	53
+usufructuariais	usufructuaríais	usufructuar	69
+usufructuariamos	usufructuaríamos	usufructuar	55
+usufructuarian	usufructuarían	usufructuar	70
+usufructuarias		usufructuaria	0
+usufructuarias	usufructuarías	usufructuar	68
+usufructuarios		usufructuario	0
+usufructuarla		usufructuar	89
+usufructuarlas		usufructuar	113
+usufructuarle		usufructuar	91
+usufructuarles		usufructuar	99
+usufructuarlo		usufructuar	90
+usufructuarlos		usufructuar	101
+usufructuarme		usufructuar	31
+usufructuarnos		usufructuar	97
+usufructuaron		usufructuar	51
+usufructuaros		usufructuar	87
+usufructuarse		usufructuar	32
+usufructuarte		usufructuar	80
+usufructuas	usufructuás	usufructuar	28
+usufructuas	usufructúas	usufructuar	20
+usufructuase		usufructuar	23
+usufructuaseis		usufructuar	61
+usufructuasemos	usufructuásemos	usufructuar	56
+usufructuasen		usufructuar	60
+usufructuases		usufructuar	45
+usufructuaste		usufructuar	36
+usufructuasteis		usufructuar	59
+usufructue	usufructué	usufructuar	2
+usufructue	usufructúe	usufructuar	3,4
+usufructueis	usufructuéis	usufructuar	48
+usufructuemos		usufructuar	49,47
+usufructuen	usufructúen	usufructuar	18,19
+usufructues	usufructués	usufructuar	1
+usufructues	usufructúes	usufructuar	12
+usufructuo	usufructuó	usufructuar	30
+usufructuo	usufructúo	usufructuar	13
+usuluteca		usuluteco	15
+usulutecas		usuluteco	35	usuluteca	0
+usulutecos		usuluteco	33,0
+usuraria		usurario	15
+usurarias		usurario	35
+usurarios		usurario	33
+usuras		usura	0
+usureras		usurera	0
+usureros		usurero	0
+usurpa		usurpar	5,6
+usurpa	usurpá	usurpar	7
+usurpaba		usurpar	26
+usurpabais		usurpar	65
+usurpabamos	usurpábamos	usurpar	66
+usurpaban		usurpar	38
+usurpabas		usurpar	64
+usurpaciones		usurpación	0
+usurpad		usurpar	24
+usurpada		usurpado	15
+usurpadas		usurpado	35
+usurpado		usurpar	22
+usurpadoras		usurpadora	0
+usurpadores		usurpador	0
+usurpados		usurpado	33
+usurpais	usurpáis	usurpar	40
+usurpamos		usurpar	50
+usurpan		usurpar	9
+usurpando		usurpar	46
+usurpandola	usurpándola	usurpar	141
+usurpandolas	usurpándolas	usurpar	158
+usurpandole	usurpándole	usurpar	117
+usurpandoles	usurpándoles	usurpar	136
+usurpandolo	usurpándolo	usurpar	103
+usurpandolos	usurpándolos	usurpar	165
+usurpandome	usurpándome	usurpar	127
+usurpandonos	usurpándonos	usurpar	131
+usurpandoos	usurpándoos	usurpar	174
+usurpandose	usurpándose	usurpar	120
+usurpandote	usurpándote	usurpar	119
+usurpara		usurpar	23
+usurpara	usurpará	usurpar	52
+usurparais		usurpar	61
+usurparamos	usurpáramos	usurpar	56
+usurparan		usurpar	60
+usurparan	usurparán	usurpar	57
+usurparas		usurpar	45
+usurparas	usurparás	usurpar	62
+usurpare	usurparé	usurpar	54
+usurpareis	usurparéis	usurpar	67
+usurparemos		usurpar	63
+usurparia	usurparía	usurpar	53
+usurpariais	usurparíais	usurpar	69
+usurpariamos	usurparíamos	usurpar	55
+usurparian	usurparían	usurpar	70
+usurparias	usurparías	usurpar	68
+usurparla		usurpar	89
+usurparlas		usurpar	113
+usurparle		usurpar	91
+usurparles		usurpar	99
+usurparlo		usurpar	90
+usurparlos		usurpar	101
+usurparme		usurpar	31
+usurparnos		usurpar	97
+usurparon		usurpar	51
+usurparos		usurpar	87
+usurparse		usurpar	32
+usurparte		usurpar	80
+usurpas		usurpar	20
+usurpas	usurpás	usurpar	28
+usurpase		usurpar	23
+usurpaseis		usurpar	61
+usurpasemos	usurpásemos	usurpar	56
+usurpasen		usurpar	60
+usurpases		usurpar	45
+usurpaste		usurpar	36
+usurpasteis		usurpar	59
+usurpate		usurpar	8
+usurpe		usurpar	3,4
+usurpe	usurpé	usurpar	2
+usurpeis	usurpéis	usurpar	48
+usurpemos		usurpar	49,47
+usurpen		usurpar	18,19
+usurpes		usurpar	12
+usurpes	usurpés	usurpar	1
+usurpo		usurpar	13
+usurpo	usurpó	usurpar	30
+utaheña		utaheño	15
+utaheñas		utaheño	35	utaheña	0
+utaheños		utaheño	33,0
+utensilios		utensilio	0
+uterina		uterino	15
+uterinas		uterino	35
+uterinos		uterino	33
+uteros	úteros	útero	0
+uterotonicos	uterotónicos	uterotónico	33
+uterovaginales		uterovaginal	0
+uterovesicales		uterovesical	0
+utiguros		utiguro	0
+utileras		utilera	0
+utilerias	utilerías	utilería	0
+utileros		utilero	0
+utiles	útiles	útil	0
+utilice		utilizar	3,4
+utilice	utilicé	utilizar	2
+utiliceis	utilicéis	utilizar	48
+utilicela	utilícela	utilizar	82
+utilicelas	utilícelas	utilizar	95
+utilicelo	utilícelo	utilizar	73
+utilicelos	utilícelos	utilizar	140
+utiliceme	utilíceme	utilizar	88
+utilicemonos	utilicémonos	utilizar	81
+utilicemos		utilizar	49,47
+utilicemosla	utilicémosla	utilizar	171
+utilicemoslas	utilicémoslas	utilizar	173
+utilicemoslo	utilicémoslo	utilizar	100
+utilicemoslos	utilicémoslos	utilizar	172
+utilicen		utilizar	18,19
+utilicenla	utilícenla	utilizar	128
+utilicenlas	utilícenlas	utilizar	147
+utilicenlo	utilícenlo	utilizar	102
+utilicenlos	utilícenlos	utilizar	115
+utilicenme	utilícenme	utilizar	39
+utilicense	utilícense	utilizar	41
+utilices		utilizar	12
+utilices	utilicés	utilizar	1
+utilicese	utilícese	utilizar	79
+utilidades		utilidad	0
+utilisima	utilísima	utilísimo	15
+utilisimas	utilísimas	utilísimo	35
+utilisimos	utilísimos	utilísimo	33
+utilitaria		utilitario	15
+utilitarias		utilitario	35
+utilitarios		utilitario	33,0
+utilitaristas		utilitarista	0
+utilitaristica	utilitarística	utilitarístico	15
+utilitaristicas	utilitarísticas	utilitarístico	35
+utilitaristicos	utilitarísticos	utilitarístico	33
+utilitys		utility	0
+utiliza		utilizar	5,6
+utiliza	utilizá	utilizar	7
+utilizaba		utilizar	26
+utilizabais		utilizar	65
+utilizabamos	utilizábamos	utilizar	66
+utilizaban		utilizar	38
+utilizabas		utilizar	64
+utilizables		utilizable	0
+utilizaciones		utilización	0
+utilizad		utilizar	24
+utilizada		utilizado	15
+utilizadas		utilizado	35
+utilizadla		utilizar	152
+utilizadlas		utilizar	154
+utilizadlo		utilizar	93
+utilizadlos		utilizar	142
+utilizadme		utilizar	123
+utilizado		utilizar	22
+utilizadoras		utilizadora	0
+utilizadores		utilizador	0
+utilizados		utilizado	33
+utilizais	utilizáis	utilizar	40
+utilizala		utilizar	17
+utilizala	utilízala	utilizar	16
+utilizalas		utilizar	85
+utilizalas	utilízalas	utilizar	86
+utilizale	utilízale	utilizar	34
+utilizales	utilízales	utilizar	77
+utilizalo		utilizar	27
+utilizalo	utilízalo	utilizar	25
+utilizalos		utilizar	96
+utilizalos	utilízalos	utilizar	114
+utilizame	utilízame	utilizar	10
+utilizamos		utilizar	50
+utilizan		utilizar	9
+utilizando		utilizar	46
+utilizandola	utilizándola	utilizar	141
+utilizandolas	utilizándolas	utilizar	158
+utilizandole	utilizándole	utilizar	117
+utilizandoles	utilizándoles	utilizar	136
+utilizandolo	utilizándolo	utilizar	103
+utilizandolos	utilizándolos	utilizar	165
+utilizandome	utilizándome	utilizar	127
+utilizandonos	utilizándonos	utilizar	131
+utilizandoos	utilizándoos	utilizar	174
+utilizandose	utilizándose	utilizar	120
+utilizandote	utilizándote	utilizar	119
+utilizanos	utilízanos	utilizar	92
+utilizaos		utilizar	78
+utilizara		utilizar	23
+utilizara	utilizará	utilizar	52
+utilizarais		utilizar	61
+utilizaramos	utilizáramos	utilizar	56
+utilizaran		utilizar	60
+utilizaran	utilizarán	utilizar	57
+utilizaras		utilizar	45
+utilizaras	utilizarás	utilizar	62
+utilizare	utilizaré	utilizar	54
+utilizareis	utilizaréis	utilizar	67
+utilizaremos		utilizar	63
+utilizaria	utilizaría	utilizar	53
+utilizariais	utilizaríais	utilizar	69
+utilizariamos	utilizaríamos	utilizar	55
+utilizarian	utilizarían	utilizar	70
+utilizarias	utilizarías	utilizar	68
+utilizarla		utilizar	89
+utilizarlas		utilizar	113
+utilizarle		utilizar	91
+utilizarles		utilizar	99
+utilizarlo		utilizar	90
+utilizarlos		utilizar	101
+utilizarme		utilizar	31
+utilizarnos		utilizar	97
+utilizaron		utilizar	51
+utilizaros		utilizar	87
+utilizarse		utilizar	32
+utilizarselo	utilizárselo	utilizar	104
+utilizarte		utilizar	80
+utilizas		utilizar	20
+utilizas	utilizás	utilizar	28
+utilizase		utilizar	23
+utilizaseis		utilizar	61
+utilizasemos	utilizásemos	utilizar	56
+utilizasen		utilizar	60
+utilizases		utilizar	45
+utilizaste		utilizar	36
+utilizasteis		utilizar	59
+utilizate	utilízate	utilizar	14
+utilizo		utilizar	13
+utilizo	utilizó	utilizar	30
+utillajes		utillaje	0
+utilleros		utillero	0
+utoaztecas		utoazteca	0
+utopias	utopías	utopía	0
+utopica	utópica	utópico	15
+utopicas	utópicas	utópico	35
+utopicos	utópicos	utópico	33
+utopismos		utopismo	0
+utopistas		utopista	0
+utraquistas		utraquista	0
+utrerana		utrerano	15
+utreranas		utrerano	35	utrerana	0
+utreranos		utrerano	33,0
+utreras		utrera	0
+utreros		utrero	0
+utriculos	utrículos	utrículo	0
+uvas		uva	0
+uveas	úveas	úvea	0
+uves		uve	0
+uves dobles		uve doble	0
+uvitas		uvita	0
+uvulares		uvular	0
+uvulas	úvulas	úvula	0
+uzbeca		uzbeco	15
+uzbecas		uzbeco	35	uzbeca	0
+uzbecos		uzbeco	33,0
+uzbeka		uzbeko	15
+uzbekas		uzbeko	35	uzbeka	0
+uzbekos		uzbeko	33,0
+uzos		uzo	0
+uñada		uñado	15
+uñadas		uñado	35
+uñados		uñado	33
+uñas		uña	0
+uñas de caballo		uña de caballo	0
+uñas de gato		uña de gato	0
+uñeros		uñero	0
+uñetas		uñeta	0
+uñosa		uñoso	15
+uñosas		uñoso	35
+uñosos		uñoso	33

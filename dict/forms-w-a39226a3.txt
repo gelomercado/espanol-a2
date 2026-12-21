@@ -1,0 +1,401 @@
+
+wachas		wacha	0
+wachimanes		wachimán	0
+wachitas		wachita	0
+wachitos		wachito	0
+wachos		wacho	0
+wadis		wadi	0
+waffles		waffle	0
+wafleras		waflera	0
+wafles		wafle	0
+wagneriana		wagneriano	15
+wagnerianas		wagneriano	35	wagneriana	0
+wagnerianos		wagneriano	33,0
+wagoga		wagogo	15
+wagogas		wagogo	35
+wagogos		wagogo	33,0
+wagyus		wagyu	0
+wahabies	wahabíes	wahabí	0
+wahabis	wahabís	wahabí	0
+wahabitas		wahabita	0
+waifus		waifu	0
+waivers		waiver	0
+walabies	walabíes	walabí	0
+walabis	walabís	walabí	0
+waliatos		waliato	0
+walichos		walicho	0
+walies	walíes	walí	0
+walis	walís	walí	0
+walkeristas		walkerista	0
+walkie talkies		walkie talkie	0
+walkie talkies	walkie-talkies	walkie-talkie	0
+walusas		walusa	0
+wampanoags		wampanoag	0
+wanderinas		wanderina	0
+wanderinos		wanderino	0
+wangiris		wangiri	0
+wantanes		wantán	0
+wapa		wapo	15
+wapas		wapo	35
+wapities	wapitíes	wapití	0
+wapitis	wapitís	wapití	0
+wapos		wapo	33
+waraos		warao	0
+warfarinas		warfarina	0
+waripolas		waripola	0
+waris		wari	0
+warneña		warneño	15
+warneñas		warneño	35	warneña	0
+warneños		warneño	33,0
+wasapea		wasapear	5,6
+wasapea	wasapeá	wasapear	7
+wasapeaba		wasapear	26
+wasapeabais		wasapear	65
+wasapeabamos	wasapeábamos	wasapear	66
+wasapeaban		wasapear	38
+wasapeabas		wasapear	64
+wasapead		wasapear	24
+wasapeada		wasapeado	15
+wasapeadas		wasapeado	35
+wasapeado		wasapear	22
+wasapeados		wasapeado	33
+wasapeais	wasapeáis	wasapear	40
+wasapeamos		wasapear	50
+wasapean		wasapear	9
+wasapeando		wasapear	46
+wasapeara		wasapear	23
+wasapeara	wasapeará	wasapear	52
+wasapearais		wasapear	61
+wasapearamos	wasapeáramos	wasapear	56
+wasapearan		wasapear	60
+wasapearan	wasapearán	wasapear	57
+wasapearas		wasapear	45
+wasapearas	wasapearás	wasapear	62
+wasapeare	wasapearé	wasapear	54
+wasapeareis	wasapearéis	wasapear	67
+wasapearemos		wasapear	63
+wasapearia	wasapearía	wasapear	53
+wasapeariais	wasapearíais	wasapear	69
+wasapeariamos	wasapearíamos	wasapear	55
+wasapearian	wasapearían	wasapear	70
+wasapearias	wasapearías	wasapear	68
+wasapearon		wasapear	51
+wasapeas		wasapear	20
+wasapeas	wasapeás	wasapear	28
+wasapease		wasapear	23
+wasapeaseis		wasapear	61
+wasapeasemos	wasapeásemos	wasapear	56
+wasapeasen		wasapear	60
+wasapeases		wasapear	45
+wasapeaste		wasapear	36
+wasapeasteis		wasapear	59
+wasapee		wasapear	3,4
+wasapee	wasapeé	wasapear	2
+wasapeeis	wasapeéis	wasapear	48
+wasapeemos		wasapear	49,47
+wasapeen		wasapear	18,19
+wasapees		wasapear	12
+wasapees	wasapeés	wasapear	1
+wasapeo		wasapear	13
+wasapeo	wasapeó	wasapear	30
+wasaps		wasap	0
+washingtoniana		washingtoniano	15
+washingtonianas		washingtoniano	35	washingtoniana	0
+washingtonianos		washingtoniano	33,0
+wateres	wáteres	wáter	0
+waterpolistas		waterpolista	0
+watts		watt	0
+waus		wau	0
+wawarones		wawarón	0
+wawas		wawa	0
+wawis		wawi	0
+wayues	wayúes	wayú	0
+wayus	wayús	wayú	0
+wayuus	wayúus	wayúu	0
+wazaris		wazari	0
+wearables		wearable	0
+weas		wea	0
+weas	weás	weá	0
+webcamers		webcamer	0
+webcams		webcam	0
+webcasts		webcast	0
+webcomics	webcómics	webcómic	0
+webdramas		webdrama	0
+webea		webear	5,6
+webea	webeá	webear	7
+webeaba		webear	26
+webeabais		webear	65
+webeabamos	webeábamos	webear	66
+webeaban		webear	38
+webeabas		webear	64
+webead		webear	24
+webeada		webeado	15
+webeadas		webeado	35
+webeado		webear	22
+webeados		webeado	33
+webeais	webeáis	webear	40
+webeamos		webear	50
+webean		webear	9
+webeando		webear	46
+webeara		webear	23
+webeara	webeará	webear	52
+webearais		webear	61
+webearamos	webeáramos	webear	56
+webearan		webear	60
+webearan	webearán	webear	57
+webearas		webear	45
+webearas	webearás	webear	62
+webeare	webearé	webear	54
+webeareis	webearéis	webear	67
+webearemos		webear	63
+webearia	webearía	webear	53
+webeariais	webearíais	webear	69
+webeariamos	webearíamos	webear	55
+webearian	webearían	webear	70
+webearias	webearías	webear	68
+webearon		webear	51
+webeas		webear	20
+webeas	webeás	webear	28
+webease		webear	23
+webeaseis		webear	61
+webeasemos	webeásemos	webear	56
+webeasen		webear	60
+webeases		webear	45
+webeaste		webear	36
+webeasteis		webear	59
+webee		webear	3,4
+webee	webeé	webear	2
+webeeis	webeéis	webear	48
+webeemos		webear	49,47
+webeen		webear	18,19
+webees		webear	12
+webees	webeés	webear	1
+webeo		webear	13
+webeo	webeó	webear	30
+weberiana		weberiano	15
+weberianas		weberiano	35
+weberianos		weberiano	33
+webers		weber	0
+webinares		webinar	0
+webinarios		webinario	0
+webisodios		webisodio	0
+webloggers		weblogger	0
+weblogs		weblog	0
+webmasters		webmaster	0
+webnovelas		webnovela	0
+webometricas	webométricas	webométrica	0
+webs		web	0
+webseries		webserie	0
+webshows		webshow	0
+websites		website	0
+wees		we	0
+wekerekes		wekereke	0
+wellingtoniana		wellingtoniano	15
+wellingtonianas		wellingtoniano	35	wellingtoniana	0
+wellingtonianos		wellingtoniano	33,0
+wena		weno	15
+wenas		weno	35
+wendas		wenda	0
+wendica	wéndica	wéndico	15
+wendicas	wéndicas	wéndico	35
+wendicos	wéndicos	wéndico	33
+wendigos		wendigo	0
+wendos		wendo	0
+wenos		weno	33
+weonas		weona	0
+weones		weón	0
+wergilds		wergild	0
+wesleyana		wesleyano	15
+wesleyanas		wesleyano	35	wesleyana	0
+wesleyanos		wesleyano	33,0
+westerns	wésterns	wéstern	0
+westfaliana		westfaliano	15
+westfalianas		westfaliano	35	westfaliana	0
+westfalianos		westfaliano	33,0
+weyes		wey	0
+whatsappea		whatsappear	5,6
+whatsappea	whatsappeá	whatsappear	7
+whatsappeaba		whatsappear	26
+whatsappeabais		whatsappear	65
+whatsappeabamos	whatsappeábamos	whatsappear	66
+whatsappeaban		whatsappear	38
+whatsappeabas		whatsappear	64
+whatsappead		whatsappear	24
+whatsappeada		whatsappeado	15
+whatsappeadas		whatsappeado	35
+whatsappeado		whatsappear	22
+whatsappeados		whatsappeado	33
+whatsappeais	whatsappeáis	whatsappear	40
+whatsappeamos		whatsappear	50
+whatsappean		whatsappear	9
+whatsappeando		whatsappear	46
+whatsappeara		whatsappear	23
+whatsappeara	whatsappeará	whatsappear	52
+whatsappearais		whatsappear	61
+whatsappearamos	whatsappeáramos	whatsappear	56
+whatsappearan		whatsappear	60
+whatsappearan	whatsappearán	whatsappear	57
+whatsappearas		whatsappear	45
+whatsappearas	whatsappearás	whatsappear	62
+whatsappeare	whatsappearé	whatsappear	54
+whatsappeareis	whatsappearéis	whatsappear	67
+whatsappearemos		whatsappear	63
+whatsappearia	whatsappearía	whatsappear	53
+whatsappeariais	whatsappearíais	whatsappear	69
+whatsappeariamos	whatsappearíamos	whatsappear	55
+whatsappearian	whatsappearían	whatsappear	70
+whatsappearias	whatsappearías	whatsappear	68
+whatsappearon		whatsappear	51
+whatsappeas		whatsappear	20
+whatsappeas	whatsappeás	whatsappear	28
+whatsappease		whatsappear	23
+whatsappeaseis		whatsappear	61
+whatsappeasemos	whatsappeásemos	whatsappear	56
+whatsappeasen		whatsappear	60
+whatsappeases		whatsappear	45
+whatsappeaste		whatsappear	36
+whatsappeasteis		whatsappear	59
+whatsappee		whatsappear	3,4
+whatsappee	whatsappeé	whatsappear	2
+whatsappeeis	whatsappeéis	whatsappear	48
+whatsappeemos		whatsappear	49,47
+whatsappeen		whatsappear	18,19
+whatsappees		whatsappear	12
+whatsappees	whatsappeés	whatsappear	1
+whatsappeo		whatsappear	13
+whatsappeo	whatsappeó	whatsappear	30
+whatsapps		whatsapp	0
+whiskerias	whiskerías	whiskería	0
+whiskeys		whiskey	0
+whiskys		whisky	0
+whitexicans		whitexican	0
+wiccana		wiccano	15
+wiccanas		wiccano	35	wiccana	0
+wiccanos		wiccano	33,0
+wichies	wichíes	wichí	0
+wichis		wichi	0
+wichis	wichís	wichí	0
+widgets		widget	0
+wifis		wifi	0
+wikifica		wikificar	5,6
+wikifica	wikificá	wikificar	7
+wikificaba		wikificar	26
+wikificabais		wikificar	65
+wikificabamos	wikificábamos	wikificar	66
+wikificaban		wikificar	38
+wikificabas		wikificar	64
+wikificad		wikificar	24
+wikificada		wikificado	15
+wikificadas		wikificado	35
+wikificado		wikificar	22
+wikificados		wikificado	33
+wikificais	wikificáis	wikificar	40
+wikificamos		wikificar	50
+wikifican		wikificar	9
+wikificando		wikificar	46
+wikificandola	wikificándola	wikificar	141
+wikificandolas	wikificándolas	wikificar	158
+wikificandole	wikificándole	wikificar	117
+wikificandoles	wikificándoles	wikificar	136
+wikificandolo	wikificándolo	wikificar	103
+wikificandolos	wikificándolos	wikificar	165
+wikificandome	wikificándome	wikificar	127
+wikificandonos	wikificándonos	wikificar	131
+wikificandoos	wikificándoos	wikificar	174
+wikificandose	wikificándose	wikificar	120
+wikificandote	wikificándote	wikificar	119
+wikificara		wikificar	23
+wikificara	wikificará	wikificar	52
+wikificarais		wikificar	61
+wikificaramos	wikificáramos	wikificar	56
+wikificaran		wikificar	60
+wikificaran	wikificarán	wikificar	57
+wikificaras		wikificar	45
+wikificaras	wikificarás	wikificar	62
+wikificare	wikificaré	wikificar	54
+wikificareis	wikificaréis	wikificar	67
+wikificaremos		wikificar	63
+wikificaria	wikificaría	wikificar	53
+wikificariais	wikificaríais	wikificar	69
+wikificariamos	wikificaríamos	wikificar	55
+wikificarian	wikificarían	wikificar	70
+wikificarias	wikificarías	wikificar	68
+wikificarla		wikificar	89
+wikificarlas		wikificar	113
+wikificarle		wikificar	91
+wikificarles		wikificar	99
+wikificarlo		wikificar	90
+wikificarlos		wikificar	101
+wikificarme		wikificar	31
+wikificarnos		wikificar	97
+wikificaron		wikificar	51
+wikificaros		wikificar	87
+wikificarse		wikificar	32
+wikificarte		wikificar	80
+wikificas		wikificar	20
+wikificas	wikificás	wikificar	28
+wikificase		wikificar	23
+wikificaseis		wikificar	61
+wikificasemos	wikificásemos	wikificar	56
+wikificasen		wikificar	60
+wikificases		wikificar	45
+wikificaste		wikificar	36
+wikificasteis		wikificar	59
+wikificate		wikificar	8
+wikifico		wikificar	13
+wikifico	wikificó	wikificar	30
+wikifique		wikificar	3,4
+wikifique	wikifiqué	wikificar	2
+wikifiqueis	wikifiquéis	wikificar	48
+wikifiquemos		wikificar	49,47
+wikifiquen		wikificar	18,19
+wikifiques		wikificar	12
+wikifiques	wikifiqués	wikificar	1
+wikipedica	wikipédica	wikipédico	15
+wikipedicas	wikipédicas	wikipédico	35
+wikipedicos	wikipédicos	wikipédico	33
+wikipedistas		wikipedista	0
+wikis		wiki	0
+wilas		wila	0
+wilayas		wilaya	0
+wilchenses		wilchense	0
+wildcards		wildcard	0
+wincheras		winchera	0
+wincheros		winchero	0
+winches		winche	0
+winchesteres		winchester	0
+windsurfera		windsurfero	15
+windsurferas		windsurfero	35	windsurfera	0
+windsurferos		windsurfero	33,0
+windsurfistas		windsurfista	0
+wingsuits		wingsuit	0
+wiphalas		wiphala	0
+wisconsinitas		wisconsinita	0
+wiskis		wiski	0
+wispies		wispie	0
+wisterias		wisteria	0
+witizanas		witizana	0
+witizanos		witizano	0
+wna		wn	15
+wnas		wn	35
+wnes		wn	33
+woks		wok	0
+wolframitas		wolframita	0
+wolofs		wolof	0
+wolofs	wólofs	wólof	0
+wones		won	0
+woodyalleniana		woodyalleniano	15
+woodyallenianas		woodyalleniano	35
+woodyallenianos		woodyalleniano	33
+wookies		wookie	0
+wordles	Wordles	Wordle	0
+workshops		workshop	0
+wraps		wrap	0
+wuhanesa		wuhanés	15
+wuhanesas		wuhanés	35	wuhanesa	0
+wuhaneses		wuhanés	33,0
+wulfenitas		wulfenita	0
+wurtzitas		wurtzita	0
+wustitas		wustita	0
+wustitas	wüstitas	wüstita	0
+wyominguitas		wyominguita	0

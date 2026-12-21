@@ -58,7 +58,7 @@
       "test": "listening", "task": "Tarea 2",
       "instructions": "Va a escuchar tres anuncios de radio. Cada audio se repite dos veces. Seleccione la opción correcta (A, B o C).",
       "instructionsEn": "Listen to three radio announcements. Play each one twice, like in the exam, then choose the correct option.",
-      "note": "The real task has 6 announcements. Read each question before you press play: in the exam you get 10 seconds for that.",
+      "note": "The real task has 6 announcements. Read each question before you press play: in the exam you get a few seconds for that.",
       "tracks": [
         { "label": "Audio 1", "lines": [{ "who": "F", "text": "¿Tienes entre dieciocho y treinta años? ¿Hablas inglés? La escuela Luna tiene un curso de español para ti. Solo veinte euros." }] },
         { "label": "Audio 2", "lines": [{ "who": "M", "text": "Buenos días. El restaurante Casa Pepe tiene un menú especial: quince euros. Nuestro teléfono es el seis, cero, cero, uno, dos, tres, uno, dos, tres." }] },

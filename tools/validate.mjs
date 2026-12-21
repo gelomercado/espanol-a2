@@ -89,5 +89,23 @@ short.forEach((f, i) => {
   l.quiz.forEach((q, k) => options(q, `${w} quiz question ${k + 1}`, 3));
 });
 
+/* ---------- dictionary ---------- */
+const dict = read('dict/index.json'), text = f => { try { return readFileSync(join(root, 'dict', f), 'utf8'); } catch (e) { bad(`dict/${f}`, 'missing file'); return ''; } };
+if (dict) {
+  const known = new Set(), listed = [...dict.entries, dict.verbs, ...Object.values(dict.forms)]; let lines = 0;
+  for (const f of dict.entries) for (const l of text(f).split('\n')) {
+    const [word, rank, main, blocks, more] = l.split('\t'); lines++; known.add(word);
+    try { if (!word || more !== undefined || !/^\d*$/.test(rank) || !(main || JSON.parse(blocks).some(b => b[2].length && b[2].every(s => s[0])))) throw new Error('no meaning'); JSON.parse(blocks); } catch (e) { bad(`dict/${f}`, `'${word}': ${e.message}`); }
+  }
+  if (lines !== dict.count) bad('dict/index.json', `count is ${dict.count} but there are ${lines} entries`);
+  for (const f of Object.values(dict.forms)) for (const l of text(f).split('\n').filter(Boolean)) {
+    const c = l.split('\t');
+    if (c.length < 4 || c.length % 2 || c.some((x, i) => i > 1 && i % 2 && x.split(',').some(n => !dict.labels[n]))) bad(`dict/${f}`, `broken line: ${l.slice(0, 60)}`);
+  }
+  for (const l of text(dict.verbs).split('\n').filter(Boolean)) if (l.split('\t')[1].split('|').length !== 42) bad(`dict/${dict.verbs}`, `broken line: ${l.slice(0, 60)}`);
+  for (const f of readdirSync(join(root, 'dict')).filter(f => f.endsWith('.txt'))) if (!listed.includes(f)) bad(`dict/${f}`, 'not used by dict/index.json');
+  for (const w of Object.keys(read('tools/dictionary/main-meanings.json') || {})) if (!known.has(w)) bad('main-meanings.json', `'${w}' is not in dict/: run build.py again`);
+}
+
 if (problems.length) { problems.forEach(p => console.log('X ' + p)); console.log(`${problems.length} problem(s)`); process.exit(1); }
 console.log(`OK: ${full.length} full days, ${short.length} short lessons and ${plan.days.length} planned days are valid.`);

@@ -73,7 +73,7 @@
     }
   ],
   "quiz": [
-    { "q": "Nosotros ___ a las dos.", "options": ["comemos", "comimos", "coméis"], "answer": 0, "why": "-er verbs: nosotros -emos." },
+    { "q": "Nosotros ___ a las dos.", "options": ["comemos", "comen", "coméis"], "answer": 0, "why": "-er verbs: nosotros -emos." },
     { "q": "Mis amigos ___ en Madrid.", "options": ["viven", "viviven", "vivan"], "answer": 0, "why": "They = -en." },
     { "q": "¿Vosotros ___ en un piso?", "options": ["vivís", "vivéis", "viven"], "answer": 0, "why": "-ir verbs: vosotros -ís." },
     { "q": "In Spain, juice is…", "options": ["zumo", "agua", "leche"], "answer": 0, "why": "Un zumo de naranja = an orange juice." },
