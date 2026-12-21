@@ -17,7 +17,7 @@ let config, plan, curriculum, openedOn;
             t = texts, p = ticked points, m = self-marks 0-3, done = date finished
    mine = words added from the dictionary, looked = last words looked up */
 const KEY = 'dele-a2-progress';
-const VERSION = 3; // the same number as "version" in config.json: see newVersion()
+const VERSION = 4; // the same number as "version" in config.json: see newVersion()
 let state = { done: {}, scores: {}, texts: {}, theme: 'dark', days: {}, srs: {}, miss: {}, active: {}, best: {}, mine: {}, looked: [], name: '', city: '', slow: false };
 try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* start fresh */ }
 function save() {
@@ -720,7 +720,7 @@ function brief(e) {
 const byWord = (d, q) => {
   const typedWord = q.trim().toLowerCase().normalize('NFC'), marks = /[^a-z ]/.test(typedWord), common = e => e.rank < 99999 || e.main;
   // "adios" without its accent means adiós, and "si" is not the abbreviation SI.
-  const score = e => (e.word === q.trim() && (marks || common(e)) ? -2 : e.word.toLowerCase() === typedWord && (marks || (common(e) && e.word === e.word.toLowerCase())) ? -1 : e.word !== e.word.toLowerCase() && e.word !== q.trim() ? 1 : 0);
+  const score = e => (e.word === q.trim() && (marks || common(e)) ? -2 : e.word.toLowerCase() === typedWord && (marks || (common(e) && e.word === e.word.toLowerCase())) ? -1 : e.word !== e.word.toLowerCase() && e.word !== q.trim() && !common(e) ? 1 : 0);
   return (d.at.get(keyOf(q)) || []).map(i => entry(d, i)).sort((a, b) => score(a) - score(b) || a.rank - b.rank);
 };
 // The words this is a form of: soy → ser, enfermeras → enfermera, dámelo → dar.
@@ -753,7 +753,7 @@ const fromEnglish = (d, q) => {
       const p = pieces(x[0].replace(/^female equivalent of .+? \(“(.*)”\)$/, '$1')).indexOf(want);
       if (p >= 0) s = Math.min(s, 150 + n * 150 + p * 60 + (REGION.test(x[1]) ? 3000 : 0) + (e.main ? 100 : 0));
     });
-    if (s < Infinity) { out.push({ e, s: s + Math.min(e.rank, 9000) / 6 }); hits++; }
+    if (s < Infinity) { out.push({ e, s: s + Math.min(e.rank, 9000) / 6 + (e.main.includes('in Spain, ') ? 900 : 0) }); hits++; }
   }
   return out.sort((a, b) => a.s - b.s).map(x => x.e);
 };

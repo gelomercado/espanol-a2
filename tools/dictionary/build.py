@@ -173,6 +173,8 @@ def main():
     for i, w in enumerate(json.load(open(freq))):
         rank.setdefault(w, i + 1)
     mains = json.load(open(os.path.join(HERE, 'main-meanings.json')))
+    # Names, abbreviations and foreign words that are only common because of films and news.
+    hidden = set(json.load(open(os.path.join(HERE, 'not-everyday.json'))))
     entries, forms, verbs = {}, collections.defaultdict(list), {}
     for line in gzip.open(src, 'rt', encoding='utf-8'):
         e = json.loads(line)
@@ -249,10 +251,10 @@ def main():
 
     lines = []
     for w, blocks in entries.items():
-        r = rank.get(w) or (rank.get(w.lower()) if w.lower() not in entries else None) or 99999  # Filipinas
-        lines.append((min(r, 1500 if w in mains else 99999), w, blocks))
+        r = 99999 if w in hidden else rank.get(w) or (rank.get(w.lower()) if w.lower() not in entries or w.lower() in hidden else None) or 99999  # Filipinas
+        lines.append((1500 if w in mains and r > 6000 else r, w, blocks))  # checked words are everyday words
     # Fixed phrases and "se" verbs that have no page of their own: only the checked meaning.
-    lines += [(min(rank.get(w, 1500), 1500), w, []) for w in mains if w not in entries]
+    lines += [(rank[w] if rank.get(w, 9999) <= 6000 else 1500, w, []) for w in mains if w not in entries]
     lines.sort(key=lambda x: (x[0], ' ' in x[1], len(x[1]), x[1]))
 
     os.makedirs(OUT, exist_ok=True)
