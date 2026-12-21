@@ -55,8 +55,8 @@ Source: [Instituto Cervantes, DELE](https://cervantes.org/es/examenes/dele)
 | Written exam | Registration closes |
 |---|---|
 | 5 March | 20 January |
-| 2 April | 10 February |
-| **22 May (this plan)** | **7 April** |
+| **2 April (this plan)** | **10 February** |
+| 22 May | 7 April |
 | 9 July | 12 May |
 | 10 September | 14 July |
 | 15 October | 1 September |

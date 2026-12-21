@@ -1,0 +1,838 @@
+'use strict';
+/* Español A2. One file, no build step.
+   Full days live in days/, short lessons in lessons/. Both are plain JSON, see CLAUDE.md. */
+const CACHE = 'dele-a2'; // sw.js uses the same name
+const $ = id => document.getElementById(id);
+const app = $('app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many || one + 's'}`;
+const SKILLS = { reading: 'Reading', writing: 'Writing', listening: 'Listening', speaking: 'Speaking' };
+const PASS = 0.6;
+
+let config, plan, curriculum, openedOn;
+
+/* ---------- saved progress (stays on this phone) ----------
+   done, scores, texts: the short lessons (the first version of the app used only these).
+   days[n]: a = answers, o = "mine was right too", c = checked tasks, s = finished steps,
+            t = texts, p = ticked points, m = self-marks 0-3, done = date finished */
+const KEY = 'dele-a2-progress';
+let state = { done: {}, scores: {}, texts: {}, theme: 'dark', days: {}, srs: {}, miss: {}, active: {}, best: {}, name: '', city: '', slow: false };
+try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* start fresh */ }
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { toast('Could not save on this phone.'); }
+}
+function studied() { state.active[dubaiDate()] = 1; save(); }
+const record = n => (state.days[n] = Object.assign({ a: {}, o: {}, c: {}, s: {}, t: {}, p: {}, m: {} }, state.days[n]));
+const peek = n => state.days[n] || { a: {}, o: {}, c: {}, s: {}, t: {}, p: {}, m: {} };
+
+/* ---------- dates: everything uses Dubai time (UTC+4, no clock changes) ---------- */
+const dubaiDate = (t = Date.now()) => new Date(t + 4 * 3600e3).toISOString().slice(0, 10);
+const dubaiHour = () => new Date(Date.now() + 4 * 3600e3).getUTCHours();
+const dayDiff = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
+const addDays = (d, n) => new Date(Date.parse(d) + n * 864e5).toISOString().slice(0, 10);
+const niceDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+const studyDates = () => new Set([...Object.keys(state.active), ...Object.values(state.done), ...Object.values(state.days).map(d => d.done).filter(Boolean)]);
+function streak() {
+  const dates = studyDates();
+  let d = dubaiDate(), n = 0;
+  if (!dates.has(d)) d = addDays(d, -1);
+  while (dates.has(d)) { n++; d = addDays(d, -1); }
+  return n;
+}
+
+/* ---------- loading ---------- */
+async function getText(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(url + ' ' + r.status);
+  return r.text();
+}
+const getJson = async url => JSON.parse(await getText(url));
+const pad = n => String(n).padStart(3, '0');
+const lessonUrl = n => `lessons/day-${pad(n)}.json`;
+const dayUrl = n => `days/day-${pad(n)}.json`;
+const lessons = new Map(), days = new Map();
+async function getLesson(n) {
+  if (!lessons.has(n)) lessons.set(n, await getJson(lessonUrl(n)));
+  return lessons.get(n);
+}
+// {name} and {city} in a day are filled in from this phone, so no personal details are published.
+const personal = s => {
+  const put = v => JSON.stringify(v).slice(1, -1);
+  return s.replace(/\{name\}/g, () => put(state.name || 'Alex')).replace(/\{city\}/g, () => put(state.city || 'Dubái'));
+};
+async function getDay(n) {
+  if (!days.has(n)) days.set(n, JSON.parse(personal(await getText(dayUrl(n)))));
+  return days.get(n);
+}
+
+/* ---------- Spanish voice ---------- */
+const synth = window.speechSynthesis;
+let voices = [], speaking = [], playing = null;
+function loadVoices() {
+  if (synth) voices = synth.getVoices().filter(v => v.lang.replace('_', '-').toLowerCase() === 'es-es');
+}
+loadVoices();
+if (synth && 'onvoiceschanged' in synth) synth.onvoiceschanged = loadVoices;
+function voiceFor(who) {
+  const female = /m[oó]nica|marisol|elvira|helena|laura|luc[ií]a|female/i, male = /jorge|pablo|[aá]lvaro|\bmale/i;
+  const want = who === 'M' ? male : female;
+  return voices.find(v => want.test(v.name)) || voices[0];
+}
+function hush() {
+  if (synth) synth.cancel();
+  if (playing) playing.classList.remove('on');
+  playing = null; speaking = [];
+}
+// Plays lines. Tapping the same button again stops. Returns true if playback started.
+function say(lines, rate, btn) {
+  if (!synth) { toast('This browser has no built-in voice.'); return false; }
+  const same = btn && btn === playing;
+  hush();
+  if (same) return false;
+  loadVoices();
+  // Keep references: iOS Safari can drop utterances that are garbage collected.
+  const batch = speaking = lines.map(l => {
+    const u = new SpeechSynthesisUtterance(l.text.replace(/ [/·] /g, ', ').replace(/…/g, '')); // do not read "/" aloud
+    const v = voiceFor(l.who);
+    u.lang = 'es-ES'; u.rate = rate;
+    if (v) u.voice = v;
+    if (l.who === 'M' && (!v || v === voiceFor('F'))) u.pitch = 0.7;
+    return u;
+  });
+  if (btn) { playing = btn; btn.classList.add('on'); }
+  const end = () => { if (speaking === batch) hush(); };
+  batch[batch.length - 1].onend = end;
+  batch.forEach(u => { u.onerror = end; synth.speak(u); });
+  if (synth.getVoices().length && !voices.length) toast('No Spain Spanish voice found. Add "Spanish (Spain)" in iPhone Settings > Accessibility, in the spoken voices section.');
+  return true;
+}
+const rate = () => (state.slow ? 0.65 : 0.85);
+
+let toastTimer;
+function toast(msg) {
+  const t = $('toast'); t.textContent = msg; t.hidden = false;
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, 5000);
+}
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+
+/* ---------- small formatter for lesson text: bold, italic, strike, lists, tables ---------- */
+const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>').replace(/~~(.+?)~~/g, '<s>$1</s>');
+const tableHtml = (head, rows) => `<div class="scroll"><table><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+function md(s) {
+  return s.trim().split(/\n\s*\n/).map(p => {
+    const lines = p.split('\n');
+    if (lines[0][0] === '|') {
+      const cells = l => l.trim().slice(1, -1).split('|').map(c => inline(c.trim()));
+      return tableHtml(cells(lines[0]), lines.slice(2).map(cells));
+    }
+    const list = /^(- |\d+\. )/;
+    if (lines.every(l => list.test(l))) {
+      const tag = lines[0][0] === '-' ? 'ul' : 'ol';
+      return `<${tag}>${lines.map(l => `<li>${inline(l.replace(list, ''))}</li>`).join('')}</${tag}>`;
+    }
+    const only = p.match(/^\*\*([^*]+)\*\*$/);
+    return only ? `<h3>${esc(only[1])}</h3>` : `<p>${lines.map(inline).join('<br>')}</p>`;
+  }).join('');
+}
+
+/* ---------- icons ---------- */
+const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const ICON = {
+  today: svg('<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>'),
+  days: svg('<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'),
+  words: svg('<rect x="3" y="7" width="13" height="13" rx="2"/><path d="M8 7V4h13v13h-5"/>'),
+  progress: svg('<path d="M5 20v-7M12 20V4M19 20v-11"/>'),
+  sound: svg('<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 010 7M19 6a9 9 0 010 12"/>'),
+  tick: svg('<path d="M5 12.5l4.5 4.5L19 7.5"/>'),
+};
+const sayBtn = (text, label) => `<button type="button" class="say" data-do="say" data-x="${esc(text)}" aria-label="Hear ${esc(label || text)}">${ICON.sound}</button>`;
+
+/* ---------- typed answers ---------- */
+const plain = s => s.toLowerCase().replace(/[¿?¡!.,;:«»"“”()]/g, ' ').replace(/\s+/g, ' ').trim();
+const bare = s => plain(s).normalize('NFD').replace(/([aeiou])[\u0301\u0308]/g, '$1').normalize('NFC'); // drops á and ü marks, keeps ñ
+const exact = s => { const t = s.trim().replace(/\s+/g, ' ').replace(/[.]$/, '').normalize('NFC'); return t.charAt(0).toLowerCase() + t.slice(1); };
+// 'yes', 'accent' (right word, wrong accent) or 'no'
+function typed(item, value) {
+  const v = value.normalize('NFC');
+  if (item.strict) return item.accept.some(a => exact(a) === exact(v)) ? 'yes' : 'no';
+  if (item.accept.some(a => plain(a) === plain(v))) return 'yes';
+  return item.accept.some(a => bare(a) === bare(v)) ? 'accent' : 'no';
+}
+const isRight = (item, rec, key) => {
+  const v = rec.a[key];
+  if (v === undefined) return false;
+  return item.options ? v === item.answer : !!rec.o[key] || typed(item, v) !== 'no';
+};
+
+/* ---------- one question ----------
+   rec holds the answers. shown = the result is visible. exam = choose now, check later. */
+const ACCENTS = `<div class="keys" aria-label="Spanish letters">${[...'áéíóúüñ¿¡'].map(c => `<button type="button" data-do="key" data-x="${c}">${c}</button>`).join('')}</div>`;
+function itemHtml(item, key, rec, shown, exam) {
+  const v = rec.a[key], right = shown && isRight(item, rec, key);
+  let h = `<div class="q" data-k="${key}" tabindex="-1">`;
+  if (item.text) h += passage(item.text);
+  h += `<p class="ask">${inline(item.q)}</p>`;
+  if (item.say) h += `<button type="button" data-do="say" data-x="${esc(item.say)}" class="wide">${ICON.sound} Listen</button>`;
+  if (item.options) {
+    h += item.options.map((o, i) => {
+      const cls = shown ? (i === item.answer ? ' right' : i === v ? ' wrong' : '') : i === v ? ' chosen' : '';
+      const pic = item.pics && item.pics[i] ? `<span class="pic" aria-hidden="true">${item.pics[i]}</span>` : '';
+      return `<button type="button" class="opt${cls}${item.pics ? ' card-opt' : ''}" data-do="pick" data-x="${i}" ${shown ? 'disabled' : ''} ${exam ? `aria-pressed="${i === v}"` : ''}><span class="abc">${item.options.length > 2 ? 'abc'[i] || 'defghijk'[i - 3] : ''}</span>${pic}<span>${esc(o)}</span></button>`;
+    }).join('');
+  } else if (!shown) {
+    h += `<form class="typed" data-do="type"><div class="line"><input type="text" lang="es" aria-label="Your answer" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="done"><button class="primary">Check</button></div>${ACCENTS}</form>`;
+  } else h += `<p class="given ${right ? 'yes' : 'no'}" lang="es">${esc(v || '(blank)')}</p>`;
+  if (shown) {
+    const near = right && item.accept && !rec.o[key] && typed(item, v) === 'accent';
+    const good = item.accept && (item.accept.find(a => bare(a) === bare(v || '')) || item.accept[0]);
+    h += `<div class="why ${right ? 'good' : 'bad'}"><b>${right ? (near ? '¡Casi perfecto! Watch the accent: ' + esc(good) : '¡Correcto!') : v === undefined ? 'Left blank.' : 'Not quite.'}</b>
+      ${!right && item.accept ? `<span lang="es"> Answer: <b>${esc(good)}</b></span>` : ''}<p>${inline(item.why)}</p>
+      ${!right && item.loose && v ? '<button type="button" data-do="mine">My answer means the same: count it</button>' : ''}</div>`;
+  }
+  return h + '</div>';
+}
+const passage = t => `<div class="text" lang="es">${t.title ? `<b class="title">${esc(t.title)}</b>` : ''}${esc(t.text)}
+  <button type="button" class="mini" data-do="say" data-x="${esc(t.text)}">${ICON.sound} Hear it</button></div>${gloss(t.gloss)}`;
+const gloss = g => (g ? `<p class="gloss">${inline(g)}</p>` : '');
+
+/* ---------- blocks of a day ---------- */
+const head = b => (b.title ? `<h3 class="big">${inline(b.title)}</h3>` : '');
+const intro = b => `${b.exam ? '<p class="tag">Exam task</p>' : ''}${head(b)}${b.instructions ? `<p lang="es" class="instr">${esc(b.instructions)}</p>` : ''}${b.instructionsEn ? `<p class="soft small">${esc(b.instructionsEn)}</p>` : ''}${b.note ? `<p class="soft small">${esc(b.note)}</p>` : ''}`;
+const pairRow = ([es, en]) => `<div class="word"><div><div class="es" lang="es">${esc(es)}</div><div class="soft">${esc(en)}</div></div>${sayBtn(es.replace(/[()]/g, ''))}</div>`;
+const reveal = (label, html) => `<details class="reveal"><summary>${label}</summary><div>${html}</div></details>`;
+const bankHtml = b => (b.bank ? reveal('Useful phrases', b.bank.map(pairRow).join('')) : '');
+const RECORD = '<div class="rec"><button type="button" data-do="record">● Record yourself</button><div class="tape"></div></div>';
+const MARKS = ["I couldn't do it yet", 'Parts are missing or hard to follow', 'All points covered, with basic mistakes (A2 level)', 'All points covered, clear, with few mistakes'];
+const markHtml = (b, k, rec) => (b.exam ? `<div class="marks"><p><b>Mark yourself like an examiner</b></p>${MARKS.map((m, i) => `<button type="button" class="opt${rec.m[k] === i ? ' chosen' : ''}" data-do="mark" data-x="${i}" aria-pressed="${rec.m[k] === i}"><span class="abc">${i}</span><span>${m}</span></button>`).join('')}</div>` : '');
+
+const BLOCK = {
+  text: b => head(b) + md(b.md),
+  tip: b => `<div class="tip"><p class="tag">Exam tip</p>${md(b.md)}</div>`,
+  words: b => (b.compact
+    ? reveal(esc(b.title), b.items.map(w => pairRow([w.es, w.en])).join(''))
+    : head(b) + b.items.map(w => `<div class="word"><div><div class="es" lang="es">${esc(w.es)}</div><div>${esc(w.en)}</div>
+      ${w.note ? `<div class="small soft">${inline(w.note)}</div>` : ''}${w.tl ? `<div class="tl">🇵🇭 ${esc(w.tl)}</div>` : ''}</div>${sayBtn(w.say || w.es, w.es)}</div>`).join('')),
+  grid: b => head(b) + `<div class="grid${b.items.length < 27 ? ' wide' : ''}">${b.items.map(([k, w]) => `<button type="button" data-do="say" data-x="${esc(w)}"><b>${esc(k)}</b><span lang="es">${esc(w)}</span></button>`).join('')}</div>`,
+  table: b => head(b) + tableHtml(b.head.map(esc), b.rows.map(r => r.map((c, i) => (i === b.say ? `<button type="button" class="hear" lang="es" data-do="say" data-x="${esc(c)}">${ICON.sound}<span>${esc(c)}</span></button>` : esc(c))))),
+  examples: b => '<h3>Examples</h3>' + b.items.map(pairRow).join(''),
+  repeat: b => `<h3 class="big">Listen and repeat</h3><p class="soft small">Play each line, then say it aloud three times.</p>` + b.items.map(x => `<div class="word"><div><div class="es" lang="es">${esc(x.es)}</div>${x.tip ? `<div class="small soft">${esc(x.tip)}</div>` : ''}</div>
+      <button type="button" class="say slow" data-do="slow" data-x="${esc(x.es)}" aria-label="Hear slowly: ${esc(x.es)}">slow</button>${sayBtn(x.es)}</div>`).join('') + RECORD,
+  dialogue: (b, k) => head(b) + `<button type="button" class="wide" data-do="lines" data-k="${k}">${ICON.sound} Hear the conversation</button><div class="chat">` +
+    b.lines.map(l => `<div class="bubble${l.who === 'M' ? ' m' : ''}">${l.name ? `<b>${esc(l.name)}</b>` : ''}<span lang="es">${esc(l.text)}</span></div>`).join('') + `</div>${gloss(b.gloss)}`,
+  quiz: (b, k, rec) => intro(b) + (b.texts || []).map(passage).join('') + items(b, k, rec) + checkRow(b, k, rec),
+  listen: (b, k, rec) => {
+    const paired = b.tracks.length === b.items.length && b.tracks.length > 1, shown = !!rec.c[k];
+    const track = (t, i) => {
+      const n = plays[k + i] || 0;
+      return `<div class="track"><b>${esc(t.label)}</b><div class="row"><button type="button" class="primary" data-do="play" data-x="${i}">▶ <span>${n < 2 ? `Listen (${n + 1} of 2)` : 'Listen again'}</span></button><button type="button" data-do="play" data-x="${i},slow">Slow</button></div>
+      ${shown || !synth ? reveal('Transcript', `<div lang="es">${t.lines.map(l => `<p>—${esc(l.text)}</p>`).join('')}</div>${gloss(t.gloss)}`) : ''}</div>`;
+    };
+    return intro(b) + (paired ? b.items.map((it, i) => track(b.tracks[i], i) + itemHtml(it, `${k}.${i}`, rec, shown, true)).join('')
+      : b.tracks.map(track).join('') + items(b, k, rec)) + checkRow(b, k, rec);
+  },
+  write: (b, k, rec) => `${intro(b)}${b.source ? passage(b.source) : ''}<p><b>Cover every point</b>${b.words ? ` in ${b.words[0]}–${b.words[1]} words` : ''}</p>
+    ${b.points.map((p, i) => `<label class="point"><input type="checkbox" data-do="point" data-x="${i}" ${rec.p[k + '.' + i] ? 'checked' : ''}><span>${inline(p)}</span></label>`).join('')}
+    ${bankHtml(b)}${b.template ? reveal('Fill-in template', `<p lang="es">${esc(b.template)}</p>`) : ''}
+    <div class="typed on"><textarea lang="es" aria-label="Your text" placeholder="Escribe aquí…" data-do="write" autocorrect="off" spellcheck="false">${esc(rec.t[k] || '')}</textarea>${ACCENTS}</div><p class="soft small count">${counted(rec.t[k], b.words)}</p>
+    ${reveal('Compare with a model answer', b.models.map(m => `<p class="tag">${m.level ? `Level ${m.level}${m.level === 2 ? ' · pass' : ' · top'} · ` : ''}${plural(wordCount(m.text), 'word')}</p><div class="text" lang="es">${esc(m.text)}<button type="button" class="mini" data-do="say" data-x="${esc(m.text)}">${ICON.sound} Hear it</button></div>${gloss(m.note)}`).join('') +
+      (b.mistakes ? '<h3>Common mistakes</h3>' + b.mistakes.map(m => `<p><s class="no">${esc(m[0])}</s><br><span class="yes">${esc(m[1])}</span><br><span class="small soft">${esc(m[2])}</span></p>`).join('') : ''))}
+    <button type="button" class="wide" data-do="copyText">Copy my text for marking</button>${markHtml(b, k, rec)}`,
+  speak: (b, k, rec) => `${intro(b)}${b.image ? `<img class="photo" src="${esc(b.image.src)}" alt="${esc(b.image.alt)}">` : ''}
+    ${b.points ? `<ul>${b.points.map(p => `<li>${inline(p)}</li>`).join('')}</ul>` : ''}${bankHtml(b)}
+    ${b.prep ? `<div class="row"><button type="button" data-do="timer" data-x="${b.prep}">Prepare: ${clock(b.prep)}</button><button type="button" data-do="timer" data-x="${b.talk}">Speak: ${clock(b.talk)}</button></div>` : ''}${b.prep ? RECORD : ''}
+    ${b.examiner ? `<h3>${b.prep ? "Then answer the examiner's questions" : 'The questions'}</h3>` + b.examiner.map(pairRow).join('') : ''}${b.prep ? '' : RECORD}
+    ${b.cards ? reveal('Example note card', `<ol>${b.cards.map(c => `<li lang="es">${esc(c)}</li>`).join('')}</ol>`) : ''}
+    ${b.model ? reveal('Compare with a model answer', `<div class="text" lang="es">${esc(b.model)}<button type="button" class="mini" data-do="say" data-x="${esc(b.model)}">${ICON.sound} Hear it</button></div>${gloss(b.gloss)}`) : ''}${markHtml(b, k, rec)}`,
+};
+const plays = {}; // how often each recording was played since the app opened
+const isExam = b => !!b.exam || b.type === 'listen';
+const items = (b, k, rec) => b.items.map((it, i) => itemHtml(it, `${k}.${i}`, rec, isExam(b) ? !!rec.c[k] : rec.a[`${k}.${i}`] !== undefined, isExam(b))).join('');
+function blockScore(b, k, rec) {
+  if (!b.items || (b.type !== 'quiz' && b.type !== 'listen')) return null;
+  const ks = b.items.map((_, i) => `${k}.${i}`), seen = isExam(b) ? (rec.c[k] ? ks.length : 0) : ks.filter(x => rec.a[x] !== undefined).length;
+  return { total: ks.length, seen, got: seen ? ks.filter((x, i) => isRight(b.items[i], rec, x)).length : 0 };
+}
+function checkRow(b, k, rec) {
+  const s = blockScore(b, k, rec);
+  if (isExam(b) && !rec.c[k]) return '<button type="button" class="primary wide" data-do="check">Check my answers</button>';
+  if (s.seen < s.total) return '';
+  return `<div class="result"><b>${s.got} / ${s.total}</b> ${s.got === s.total ? '¡Perfecto!' : s.got / s.total >= PASS ? '¡Muy bien!' : 'Read the explanations, then try again.'}
+    <button type="button" data-do="again">Try again</button></div>${b.lesson ? `<div class="tip"><p class="tag">Exam lesson</p>${md(b.lesson)}</div>` : ''}`;
+}
+const wordCount = s => ((s || '').replace(/\d[\d ]*\d/g, '0').match(/[\p{L}\p{N}@][^\s]*/gu) || []).length;
+function counted(s, want) {
+  const n = wordCount(s);
+  return plural(n, 'word') + (want && n ? (n < want[0] ? ` · ${want[0] - n} more to go` : n > want[1] ? ` · ${n - want[1]} over the limit` : ' · right length') : '');
+}
+const clock = s => (s % 60 ? (s < 60 ? `${s} seconds` : `${Math.floor(s / 60)}:${pad(s % 60).slice(1)}`) : plural(s / 60, 'minute'));
+
+/* ---------- day helpers ---------- */
+const eachBlock = (day, fn) => day.sections.forEach(s => s.blocks.forEach((b, i) => fn(b, `${s.id}.${i}`, s)));
+function dayScore(day) {
+  const rec = peek(day.day), t = { got: 0, seen: 0, total: 0, parts: [] };
+  eachBlock(day, (b, k, s) => {
+    const x = blockScore(b, k, rec); if (!x) return;
+    t.got += x.got; t.seen += x.seen; t.total += x.total;
+    const name = b.exam ? b.title : s.title.split(':')[0], last = t.parts[t.parts.length - 1];
+    if (last && last.name === name) { last.got += x.got; last.seen += x.seen; last.total += x.total; } else t.parts.push(Object.assign({ name }, x));
+  });
+  return t;
+}
+const nextDay = () => { let n = 1; while (n <= plan.days.length && peek(n).done) n++; return n; };
+const stepsDone = day => day.sections.filter(s => peek(day.day).s[s.id]).length;
+
+/* ---------- screens ---------- */
+const go = h => { if (location.hash === '#/' + h) render(); else location.hash = '#/' + h; };
+const link = (h, html, cls) => `<a href="#/${h}" class="${cls || ''}">${html}</a>`;
+let renderId = 0, here = [], day, sectionNow, session;
+
+async function render() {
+  const id = ++renderId;
+  stopAll();
+  here = decodeURIComponent(location.hash.slice(2)).split('/').filter(Boolean);
+  const [a, b, c] = here;
+  session = null;
+  let html;
+  try {
+    html = await (a === 'days' ? daysPage() : a === 'day' && c === 'finish' ? finishPage(+b) : a === 'day' && c ? stepPage(+b, c) : a === 'day' ? dayPage(+b)
+      : a === 'words' && b ? practicePage(b, c) : a === 'words' ? wordsPage() : a === 'progress' ? progressPage() : a === 'short' ? shortPage(+b) : homePage());
+  } catch (e) {
+    console.error(e);
+    html = '<div class="notice"><p>This page is not saved on your phone yet. Connect to the internet once and try again.</p><button type="button" class="primary" data-do="retry">Try again</button></div>';
+  }
+  if (id !== renderId) return;
+  app.innerHTML = `<div class="screen">${html}</div>`;
+  const tab = a === 'days' || a === 'day' || a === 'short' ? 'days' : a === 'words' || a === 'progress' ? a : 'today';
+  $('bar').innerHTML = [['today', 'Today', ''], ['days', 'Days', 'days'], ['words', 'Words', 'words'], ['progress', 'Progress', 'progress']]
+    .map(([t, name, h]) => `<a href="#/${h}" ${t === tab ? 'aria-current="page"' : ''}>${ICON[t]}<span>${name}</span></a>`).join('');
+  scrollTo(0, 0);
+  if (session) drawSession();
+  const open = app.querySelector('.scroll-here'); if (open) open.scrollIntoView({ block: 'center' });
+}
+
+const ring = (part, label) => `<div class="ring" style="--p:${Math.round(part * 100)}" role="img" aria-label="${esc(label)}"><span>${Math.round(part * 100)}%</span></div>`;
+
+async function homePage() {
+  openedOn = dubaiDate();
+  const n = nextDay(), left = dayDiff(openedOn, config.examDate), s = streak(), h = dubaiHour();
+  const hi = h < 5 || h >= 20 ? '¡Buenas noches' : h < 14 ? '¡Buenos días' : '¡Buenas tardes';
+  let main;
+  if (left === 0) main = `<section class="hero"><h2>¡Mucha suerte!</h2><p>Today is your exam day. Take your passport or ID, your registration receipt, a number 2 pencil and a pen, and arrive at least 15 minutes early.</p></section>`;
+  else if (n > plan.days.length) main = '<section class="hero"><h2>¡Enhorabuena!</h2><p>You finished all 105 days. Keep your words and mistakes fresh until the exam.</p></section>';
+  else if (n <= config.daysReady) {
+    const d = await getDay(n), done = stepsDone(d), next = d.sections.find(x => !peek(n).s[x.id]);
+    main = `<section class="hero"><div class="split"><div><p class="tag">Día ${n} of ${plan.days.length}</p><h2>${esc(d.topicEn)}</h2><p class="soft" lang="es">${esc(d.topic)}</p></div>${done ? ring(done / d.sections.length, `${done} of ${d.sections.length} steps done`) : ''}</div>
+      ${link(`day/${n}${done ? '/' + (next ? next.id : 'finish') : ''}`, done ? (next ? `Continue: ${esc(next.title.split(':')[0])}` : 'See your results') : `Start Día ${n}`, 'btn primary')}
+      <p class="soft small">About ${hours(d.minutes)} in ${d.sections.length} steps. Stop any time, your place is saved.</p></section>`;
+  } else main = `<section class="hero"><p class="tag">You're up to date</p><h2>Next: ${esc(plan.days[n - 1].topic)}</h2><p>Día ${n} is not in the app yet. Ask for your next reviewer in your DELE A2 project, and keep your words fresh here until it arrives.</p></section>`;
+  const words = await pool(), due = words.filter(isDue).length, miss = Object.keys(state.miss).length;
+  const practice = words.length || miss ? `<section class="panel"><h2>Quick practice</h2>
+    ${words.length ? link('words/cards', `<span><b>Word cards</b><small>${due ? plural(due, 'word') + ' to review today' : 'All reviewed for today'}</small></span>`, 'tile') : ''}
+    ${words.length ? link('words/match', '<span><b>Match the pairs</b><small>Six pairs against the clock</small></span>', 'tile') : ''}
+    ${miss ? link('words/fix', `<span><b>Fix my mistakes</b><small>${plural(miss, 'question')} to get right</small></span>`, 'tile') : ''}</section>` : '';
+  const dates = studyDates(), week = Array.from({ length: 7 }, (_, i) => addDays(openedOn, i - 6));
+  const behind = plan.days.length - (n - 1) - left, reg = dayDiff(openedOn, config.registrationCloses);
+  return `<div class="split"><h1>${hi}${state.name ? ', ' + esc(state.name) : ''}!</h1><button type="button" class="round" data-do="theme" aria-label="Switch light or dark mode">◐</button></div>
+    ${state.name || state.skipName ? '' : `<form class="panel" data-do="who"><h2>What's your name?</h2><p class="soft small">The app uses it in emails and model answers. It is saved only on this phone.</p>
+      <label>First name<input name="name" type="text" autocomplete="given-name" required></label><label>City where you live<input name="city" type="text" placeholder="Dubái" autocomplete="off"></label><div class="row"><button class="primary">Save</button><button type="button" data-do="skipName">Not now</button></div></form>`}
+    ${main}
+    <section class="panel"><div class="split"><h2>${s ? plural(s, 'day') + ' in a row' : 'Start your streak today'}</h2></div><div class="week">${week.map(d => `<div class="${dates.has(d) ? 'hit' : ''}${d === openedOn ? ' now' : ''}"><span>${'SMTWTFS'[new Date(d).getUTCDay()]}</span><i>${dates.has(d) ? ICON.tick : ''}</i></div>`).join('')}</div></section>
+    ${practice}
+    ${left > 0 ? `<section class="panel"><h2>${plural(left, 'day')} to the exam</h2><p class="soft">DELE A2, ${niceDate(config.examDate)}. ${reg >= 0 ? `Registration closes on ${niceDate(config.registrationCloses)}, in ${plural(reg, 'day')}.` : ''}</p>
+      ${n > 1 && n <= plan.days.length && behind > 0 ? `<p class="soft">You have ${plural(105 - n + 1, 'plan day')} left, so you need ${behind === 1 ? 'one extra day' : behind + ' extra days'} of study to finish in time. A Friday is a good moment for two.</p>` : ''}</section>` : ''}`;
+}
+const hours = m => (m < 90 ? `${m} minutes` : `${(Math.round(m / 15) / 4).toString().replace('.25', '¼').replace('.5', '½').replace('.75', '¾')} hours`);
+
+function daysPage() {
+  const n = nextDay(), now = Math.min(Math.ceil(n / 7), 15);
+  return `<h1>Days</h1><p class="soft">105 days, from zero to the exam.</p>` + plan.weeks.map((w, i) => {
+    const list = plan.days.slice(i * 7, i * 7 + 7), done = list.filter(d => peek(d.day).done).length;
+    return `<details class="card"${i + 1 === now ? ' open' : ''}><summary><span><h2>${esc(w)}</h2><span class="soft small">Week ${i + 1}${done ? ` · ${done} of 7 done` : ''}</span></span></summary><div class="body">${list.map(d => {
+      const ready = d.day <= config.daysReady, p = peek(d.day), inner = `<span class="num${p.done ? ' ok' : ''}">${p.done ? ICON.tick : d.day}</span><span><b>${esc(d.topic)}</b><small>${esc(d.focus || '')}${d.type === 'long' ? (d.focus ? ' · ' : '') + 'long day' : ''}</small></span>`;
+      return ready ? link(`day/${d.day}`, inner, 'dayrow' + (d.day === n ? ' next' : '')) : `<div class="dayrow off">${inner}<small>soon</small></div>`;
+    }).join('')}</div></details>`;
+  }).join('') + `<details class="card"><summary><span><h2>Short lessons</h2><span class="soft small">${config.lessonsReady} extra lessons of 10–20 minutes</span></span></summary><div class="body"><p class="soft small">These are the app's first lessons, with your saved scores. Their topics overlap with the full days, so use them as extra practice.</p>${curriculum.days.slice(0, config.lessonsReady).map(d => {
+    const sc = state.scores[d.day];
+    return link(`short/${d.day}`, `<span class="num${state.done[d.day] ? ' ok' : ''}">${state.done[d.day] ? ICON.tick : d.day}</span><span><b>${esc(d.theme)}</b><small>${sc ? `Quiz ${sc.got}/${sc.total}` : esc(d.grammar)}</small></span>`, 'dayrow');
+  }).join('')}</div></details>`;
+}
+
+async function dayPage(n) {
+  day = await getDay(n);
+  const rec = peek(n), done = stepsDone(day), next = day.sections.find(s => !rec.s[s.id]), sc = dayScore(day);
+  return `${link('days', '‹ Days', 'back')}<div class="split"><div><p class="tag">Día ${n} · ${hours(day.minutes)}</p><h1>${esc(day.topicEn)}</h1><p class="soft" lang="es">${esc(day.topic)}</p></div>${ring(done / day.sections.length, `${done} of ${day.sections.length} steps done`)}</div>
+    <section class="panel"><h2>By the end you can…</h2><ul>${day.goals.map(g => `<li>${inline(g)}</li>`).join('')}</ul></section>
+    ${link(`day/${n}/${next ? next.id : 'finish'}`, next ? (done ? `Continue: ${esc(next.title.split(':')[0])}` : 'Start') : 'See your results', 'btn primary')}
+    <div class="steps">${day.sections.map((s, i) => link(`day/${n}/${s.id}`, `<span class="num${rec.s[s.id] ? ' ok' : ''}">${rec.s[s.id] ? ICON.tick : i + 1}</span><span><b>${esc(s.title)}</b><small>${s.minutes} min</small></span>`, 'dayrow')).join('')}
+    ${link(`day/${n}/finish`, `<span class="num${rec.done ? ' ok' : ''}">${rec.done ? ICON.tick : '★'}</span><span><b>Results</b><small>${sc.seen ? `${sc.got} right so far` : 'Your score and mistakes'}</small></span>`, 'dayrow')}</div>`;
+}
+
+async function stepPage(n, id) {
+  day = await getDay(n);
+  const i = day.sections.findIndex(s => s.id === id), rec = peek(n);
+  if (i < 0) return dayPage(n);
+  sectionNow = day.sections[i];
+  const next = day.sections[i + 1];
+  return `<div class="split">${link(`day/${n}`, `‹ Día ${n}`, 'back')}<span class="soft small">Step ${i + 1} of ${day.sections.length} · ${sectionNow.minutes} min</span></div>
+    <div class="track-bar" aria-hidden="true">${day.sections.map((s, j) => `<i class="${j === i ? 'now' : rec.s[s.id] ? 'ok' : ''}"></i>`).join('')}</div><h1>${esc(sectionNow.title)}</h1>
+    ${sectionNow.blocks.map((b, j) => blockHtml(b, `${id}.${j}`, rec)).join('')}
+    ${id === 'words' ? link(`words/match/${n}`, "Play: match today's words", 'btn') : ''}
+    <button type="button" class="primary wide next" data-do="step" data-x="${next ? next.id : 'finish'}">${next ? 'Next: ' + esc(next.title.split(':')[0]) : 'Finish and see my results'}</button>`;
+}
+const blockHtml = (b, k, rec) => `<section class="block b-${b.type}" data-b="${k}">${BLOCK[b.type](b, k, rec)}</section>`;
+
+async function finishPage(n) {
+  day = await getDay(n);
+  const rec = peek(n), t = dayScore(day), part = t.total ? t.got / t.total : 0, need = Math.ceil(t.total * PASS), wrong = [];
+  eachBlock(day, (b, k, s) => (b.items && (b.type === 'quiz' || b.type === 'listen') ? b.items : []).forEach((it, i) => {
+    const key = `${k}.${i}`, shown = isExam(b) ? rec.c[k] : rec.a[key] !== undefined;
+    if (shown && !isRight(it, rec, key)) wrong.push([it, s]);
+  }));
+  const open = t.total - t.seen;
+  return `${link(`day/${n}`, `‹ Día ${n}`, 'back')}<h1>${rec.done ? '¡Buen trabajo!' : 'Your results'}</h1>
+    <section class="hero"><div class="split"><div><p class="tag">Día ${n}</p><h2>${t.got} / ${t.total} right</h2><p class="soft">${open ? `${plural(open, 'question')} still to answer.` : t.got >= need ? `Above the 60% target (${need}).` : `The target is 60%, or ${need}. Fix your mistakes and it will come.`}</p></div>${ring(part, `${Math.round(part * 100)} percent right`)}</div>
+      ${t.parts.map(p => `<div class="bar-row"><span>${esc(p.name)}</span><span class="soft">${p.seen ? `${p.got} / ${p.total}` : 'not done'}</span><div class="meter"><i style="width:${p.got / p.total * 100}%"></i></div></div>`).join('')}</section>
+    <button type="button" class="${rec.done ? '' : 'primary '}wide" data-do="finish">${rec.done ? `Finished on ${niceDate(rec.done)} (tap to undo)` : `Mark Día ${n} as finished`}</button>
+    <section class="panel"><h2>Get your work marked</h2><p>Copy your results and texts, then paste them in your DELE A2 project. Claude marks them like an examiner and brings your mistakes back in later days.</p><button type="button" class="wide" data-do="copyDay">Copy my results</button></section>
+    ${wrong.length ? `<section class="panel"><h2>${plural(wrong.length, 'mistake')} to fix</h2>${wrong.slice(0, 8).map(([it, s]) => `<p><span lang="es">${inline(it.q)}</span><br><b class="yes" lang="es">${esc(it.options ? it.options[it.answer] : it.accept[0])}</b> <span class="soft small">${esc(s.title.split(':')[0])}</span></p>`).join('')}${wrong.length > 8 ? `<p class="soft">And ${wrong.length - 8} more.</p>` : ''}${link('words/fix', 'Fix my mistakes', 'btn')}</section>` : ''}`;
+}
+function resultsText() {
+  const n = day.day, rec = peek(n), t = dayScore(day), out = [`Día ${n} · my results`, `Score: ${t.got}/${t.total}${t.seen < t.total ? ` (${t.total - t.seen} not answered)` : ''}`];
+  out.push(t.parts.filter(p => p.seen).map(p => `${p.name} ${p.got}/${p.total}`).join(' · '));
+  const wrong = [], texts = [], marks = [];
+  eachBlock(day, (b, k) => {
+    if (blockScore(b, k, rec)) b.items.forEach((it, i) => {
+      const key = `${k}.${i}`, v = rec.a[key];
+      if ((isExam(b) ? rec.c[k] : v !== undefined) && !isRight(it, rec, key)) wrong.push(`- ${it.q} | my answer: ${v === undefined ? '(blank)' : it.options ? it.options[v] : v} | right: ${it.options ? it.options[it.answer] : it.accept[0]}`);
+    });
+    if (b.type === 'write' && rec.t[k]) texts.push(`\n${b.title} (${plural(wordCount(rec.t[k]), 'word')}):\n${rec.t[k]}`);
+    if (rec.m[k] !== undefined) marks.push(`${b.title}: ${rec.m[k]}/3`);
+  });
+  if (wrong.length) out.push('\nMistakes:', ...wrong);
+  if (marks.length) out.push('\nMy own marks: ' + marks.join(' · '));
+  return out.concat(texts, texts.length ? '\nPlease mark my writing like a DELE examiner.' : []).join('\n');
+}
+
+/* ---------- words and practice ---------- */
+const STEPS = [0, 1, 3, 7, 14, 30]; // days until a word comes back
+const isDue = w => { const r = state.srs[w.es]; return !r || r.d <= dubaiDate(); };
+const dayWords = d => { const out = []; eachBlock(d, b => { if (b.type === 'words' && !b.compact) out.push(...b.items); if (b.type === 'grid' && /^Num/.test(b.title)) out.push(...b.items.map(([en, es]) => ({ es, en }))); }); return out; };
+async function pool() {
+  const seen = new Map(), add = w => { if (!seen.has(w.es)) seen.set(w.es, w); };
+  for (let n = 1; n <= config.daysReady; n++) if (peek(n).done || peek(n).s.words) try { dayWords(await getDay(n)).forEach(add); } catch (e) { /* not saved offline yet */ }
+  for (let n = 1; n <= config.lessonsReady; n++) if (state.done[n]) try { (await getLesson(n)).vocab.forEach(add); } catch (e) { /* not saved offline yet */ }
+  return [...seen.values()];
+}
+async function wordsPage() {
+  const ws = await pool(), due = ws.filter(isDue).length, strong = ws.filter(w => (state.srs[w.es] || {}).b >= 3).length, miss = Object.keys(state.miss).length;
+  if (!ws.length) return `<h1>Words</h1><section class="panel"><h2>Your words will appear here</h2><p>Finish the Words step of a day and its words join your cards and games.</p>${link(`day/${Math.min(nextDay(), config.daysReady)}/words`, 'Go to the words', 'btn primary')}</section>${miss ? link('words/fix', `<span><b>Fix my mistakes</b><small>${plural(miss, 'question')} to get right</small></span>`, 'tile') : ''}`;
+  const best = state.best.match;
+  return `<h1>Words</h1><section class="hero"><div class="split"><div><h2>${due ? plural(due, 'word') + ' to review' : 'All reviewed for today'}</h2><p class="soft">${strong} of ${ws.length} words are strong. Words you know come back after 1, 3, 7, 14 and 30 days.</p></div>${ring(strong / ws.length, `${strong} of ${ws.length} words are strong`)}</div>
+    ${link('words/cards', due ? 'Review word cards' : 'Practise anyway', due ? 'btn primary' : 'btn')}</section>
+    <section class="panel"><h2>Games</h2>${link('words/match', `<span><b>Match the pairs</b><small>${best ? `Your best time: ${best} seconds` : 'Six pairs against the clock'}</small></span>`, 'tile')}
+    ${link('words/listen', '<span><b>What did you hear?</b><small>Listen and choose the meaning</small></span>', 'tile')}
+    ${miss ? link('words/fix', `<span><b>Fix my mistakes</b><small>${plural(miss, 'question')} to get right</small></span>`, 'tile') : ''}</section>
+    <section class="panel"><h2>Word book</h2><input type="search" data-do="find" aria-label="Search your words" placeholder="Search Spanish or English" autocapitalize="off" autocorrect="off"><div id="book">${bookHtml(ws, '')}</div></section>`;
+}
+const bookHtml = (ws, find) => {
+  const f = bare(find), hit = ws.filter(w => !f || bare(w.es + ' ' + w.en).includes(f));
+  return hit.slice(0, f ? 40 : 12).map(w => pairRow([w.es, w.en])).join('') + (hit.length ? (!f && hit.length > 12 ? `<p class="soft small">Search to see the other ${hit.length - 12}.</p>` : '') : '<p class="soft">No word found.</p>');
+};
+
+async function practicePage(kind, arg) {
+  let ws = arg && +arg <= config.daysReady ? dayWords(await getDay(+arg)) : await pool();
+  if (kind !== 'fix' && ws.length < 6) ws = dayWords(await getDay(1));
+  const back = arg ? `day/${arg}/words` : 'words';
+  const close = link(back, '‹ Back', 'back');
+  if (kind === 'cards') {
+    const due = ws.filter(isDue);
+    session = { kind, list: shuffle(due.length ? due : ws.slice()).slice(0, 15), i: 0, known: 0, open: false };
+    session.total = session.list.length;
+  } else if (kind === 'match') session = newMatch(ws, back);
+  else if (kind === 'listen') {
+    session = { kind: 'ask', title: 'What did you hear?', rec: { a: {}, o: {} }, i: 0, list: shuffle(ws.slice()).slice(0, 8).map(w => {
+      const options = shuffle([w.en, ...shuffle([...new Set(ws.map(x => x.en))].filter(e => e !== w.en)).slice(0, 2)]);
+      return { item: { q: 'What does it mean?', say: w.say || w.es, options, answer: options.indexOf(w.en), why: `${w.es} = ${w.en}` } };
+    }) };
+  } else {
+    const list = [];
+    for (const m of shuffle(Object.keys(state.miss)).slice(0, 10)) {
+      const [n, key] = m.split('|'), [sid, bi, ii] = key.split('.');
+      let d; try { d = await getDay(+n); } catch (e) { continue; }
+      const b = ((d.sections.find(s => s.id === sid) || {}).blocks || [])[bi], it = b && b.items && b.items[ii];
+      if (!it) { delete state.miss[m]; continue; }
+      const texts = b.texts || [], track = b.tracks && (b.tracks.length === b.items.length ? b.tracks[ii] : b.tracks[0]);
+      list.push({ miss: m, item: it, texts, track, from: `Día ${n} · ${b.title || ''}` });
+    }
+    save();
+    if (!list.length) return `${close}<h1>Fix my mistakes</h1><section class="panel"><h2>No mistakes waiting</h2><p>Questions you miss in the daily exercises come here until you get them right.</p></section>`;
+    session = { kind: 'ask', title: 'Fix my mistakes', rec: { a: {}, o: {} }, i: 0, list };
+  }
+  session.back = back;
+  return `${close}<div id="session"></div>`;
+}
+function newMatch(ws, back) {
+  const pick = [], used = new Set();
+  for (const w of shuffle(ws.slice())) if (!used.has(w.en) && !used.has(w.es) && pick.length < 6) { pick.push(w); used.add(w.en); used.add(w.es); }
+  return { kind: 'match', ws, back, left: shuffle(pick.slice()), right: shuffle(pick.slice()), got: new Set(), sel: null, start: 0, slips: 0 };
+}
+const endCard = (title, body) => `<section class="hero center"><h2>${title}</h2><p>${body}</p><button type="button" class="primary wide" data-do="retry">Play again</button>${link(session.back, 'Done', 'btn')}</section>`;
+function drawSession() {
+  const box = $('session'), s = session; if (!box) return;
+  const bar = (i, n) => `<div class="meter tall"><i style="width:${i / n * 100}%"></i></div>`;
+  if (s.kind === 'cards') {
+    const w = s.list[s.i];
+    if (!w) { box.innerHTML = endCard('¡Muy bien!', `You knew ${s.known} of ${s.total} words the first time. The others come back tomorrow.`); return; }
+    const back = ((state.srs[w.es] || {}).b || 0) % 2 === 1; // English first every second time
+    const front = back ? w.en : w.es;
+    box.innerHTML = `${bar(s.i, s.list.length)}<button type="button" class="flash" data-do="flip" ${s.open ? 'disabled' : ''}><span class="front" lang="${back ? 'en' : 'es'}">${esc(front)}</span>
+      ${s.open ? `<span class="rear">${esc(back ? w.es : w.en)}</span>${w.ex ? `<small lang="es">${esc(w.ex)}</small>` : ''}` : `<small>${back ? 'Say it in Spanish, then tap to check' : 'Say the meaning, then tap to check'}</small>`}</button>
+      ${!back || s.open ? `<button type="button" class="wide" data-do="say" data-x="${esc(w.say || w.es)}">${ICON.sound} Hear it</button>` : ''}
+      ${s.open ? '<div class="two"><button type="button" data-do="grade" data-x="0">Not yet</button><button type="button" class="primary" data-do="grade" data-x="1">I knew it</button></div>' : ''}`;
+  } else if (s.kind === 'match') {
+    const col = (list, side) => `<div>${list.map((w, i) => `<button type="button" lang="${side === 'l' ? 'es' : 'en'}" data-do="pair" data-x="${side}${i}" class="${s.got.has(w) ? 'gone' : s.sel === side + i ? 'chosen' : ''}" ${s.got.has(w) ? 'disabled' : ''}>${esc(side === 'l' ? w.es : w.en)}</button>`).join('')}</div>`;
+    box.innerHTML = `<h1>Match the pairs</h1><p class="soft">Tap a Spanish word, then its meaning.</p><div class="match">${col(s.left, 'l')}${col(s.right, 'r')}</div>`;
+  } else {
+    const x = s.list[s.i], key = 'q' + s.i;
+    if (!x) {
+      const got = s.list.filter((y, i) => isRight(y.item, s.rec, 'q' + i)).length;
+      box.innerHTML = endCard(got === s.list.length ? '¡Perfecto!' : '¡Buen trabajo!', `${got} of ${s.list.length} right.`); return;
+    }
+    const shown = s.rec.a[key] !== undefined;
+    box.innerHTML = `${bar(s.i, s.list.length)}<h1>${s.title}</h1>${x.from ? `<p class="soft small">${esc(x.from)}</p>` : ''}${(x.texts || []).map(passage).join('')}
+      ${x.track ? `<button type="button" class="wide" data-do="trackOf">${ICON.sound} Listen</button>` : ''}${itemHtml(x.item, key, s.rec, shown, false)}${shown ? '<button type="button" class="primary wide" data-do="nextQ">Next</button>' : ''}`;
+  }
+}
+
+/* ---------- progress ---------- */
+async function progressPage() {
+  const sum = { reading: [0, 0], listening: [0, 0], writing: [0, 0], speaking: [0, 0] }, rows = [];
+  for (let n = 1; n <= config.daysReady; n++) {
+    if (!state.days[n]) continue;
+    let d; try { d = await getDay(n); } catch (e) { continue; }
+    const rec = peek(n), sc = dayScore(d);
+    if (sc.seen) rows.push([n, d.topicEn, sc]);
+    eachBlock(d, (b, k) => {
+      const skill = b.type === 'listen' ? 'listening' : b.skill, x = blockScore(b, k, rec);
+      if (skill && x) { sum[skill][0] += x.got; sum[skill][1] += x.seen; }
+      if (b.exam && rec.m[k] !== undefined) { const m = b.type === 'write' ? 'writing' : 'speaking'; sum[m][0] += rec.m[k]; sum[m][1] += 3; }
+    });
+  }
+  const points = k => (sum[k][1] ? sum[k][0] / sum[k][1] * 25 : null);
+  const group = (name, a, b) => {
+    const x = points(a), y = points(b), both = x !== null && y !== null, total = (x || 0) + (y || 0);
+    const line = k => { const p = points(k); return `<div class="bar-row"><span>${SKILLS[k]}</span><span class="soft">${p === null ? 'no practice yet' : Math.round(p) + ' / 25'}</span><div class="meter"><i style="width:${(p || 0) * 4}%"></i></div></div>`; };
+    return `<section class="panel"><div class="split"><h2>${name}</h2><b class="${both ? (total >= 30 ? 'yes' : 'no plainline') : 'soft'}">${both ? Math.round(total) + ' / 50' : '–'}</b></div>${line(a)}${line(b)}<p class="soft small">${both ? (total >= 30 ? 'Above the 30 points you need.' : `You need 30. ${Math.ceil(30 - total)} more to go.`) : 'Do both parts to see this group.'}</p></section>`;
+  };
+  const doneDays = plan.days.filter(d => peek(d.day).done).length;
+  return `<h1>Progress</h1><div class="stats"><div><b>${doneDays}</b><span>of 105 days</span></div><div><b>${streak()}</b><span>in a row</span></div><div><b>${studyDates().size}</b><span>days studied</span></div></div>
+    <p class="soft">In the exam you need 30 of 50 points in each group. These figures come from your short practice tasks and your own marks for writing and speaking, so treat them as a guide.</p>
+    ${group('Reading + Writing', 'reading', 'writing')}${group('Listening + Speaking', 'listening', 'speaking')}
+    ${rows.length ? `<section class="panel"><h2>Your days</h2>${rows.map(([n, t, s]) => link(`day/${n}/finish`, `<span class="num${peek(n).done ? ' ok' : ''}">${n}</span><span><b>${esc(t)}</b><small>${s.got} of ${s.seen} right</small></span>`, 'dayrow')).join('')}</section>` : ''}
+    <form class="panel" data-do="who"><h2>Settings</h2><label>First name<input name="name" type="text" value="${esc(state.name)}" autocomplete="given-name"></label><label>City where you live<input name="city" type="text" value="${esc(state.city)}" placeholder="Dubái" autocomplete="off"></label>
+      <label class="point"><input type="checkbox" name="slow" ${state.slow ? 'checked' : ''}><span>Speak Spanish more slowly</span></label><button class="primary">Save</button><p class="soft small">Your name, city, answers and scores stay on this phone. Deleting the app deletes them.</p></form>`;
+}
+
+/* ---------- short lessons ---------- */
+let lesson, questions = [];
+function question(item, group, fixed) {
+  const order = item.options.map((_, i) => i);
+  if (!fixed) shuffle(order);
+  const id = questions.push({ item, group, order, picked: null }) - 1;
+  const big = item.options.every(o => [...o].length <= 3 && /\p{Extended_Pictographic}/u.test(o));
+  return `<div class="q" data-q="${id}"><p class="ask">${esc(item.q)}</p>` +
+    order.map((o, i) => `<button type="button" class="opt${big ? ' emoji' : ''}" data-do="answer" data-x="${o}"><span class="abc">${'abcdefghijk'[i]}</span><span>${esc(item.options[o])}</span></button>`).join('') + '<div class="why" hidden></div></div>';
+}
+function quizScore() {
+  const qs = questions.filter(q => q.group === 'quiz'), got = qs.filter(q => q.picked === q.item.answer).length, left = qs.filter(q => q.picked === null).length;
+  $('score').textContent = left ? `${got} correct, ${left} to go` : `Your score: ${got} / ${qs.length}`;
+  if (!left) { state.scores[lesson.day] = { got, total: qs.length }; save(); }
+}
+const card = (title, body, open) => `<details class="card"${open ? ' open' : ''}><summary><h2>${title}</h2></summary><div class="body">${body}</div></details>`;
+const vocabHtml = v => v.map(w => `<div class="word"><div><div class="es" lang="es">${esc(w.es)}</div><div>${esc(w.en)}</div><div class="small" lang="es">${esc(w.ex)}</div><div class="small soft">${esc(w.exEn)}</div>
+  ${w.tl ? `<div class="tl">🇵🇭 ${esc(w.tl)}</div>` : ''}</div>${sayBtn(w.es + '. ' + w.ex, w.es)}</div>`).join('');
+function grammarHtml(g) {
+  return `<h3>${esc(g.title)}</h3>` + g.explain.map(p => `<p>${esc(p)}</p>`).join('') + (g.table ? tableHtml(g.table.head.map(esc), g.table.rows.map(r => r.map(esc))) : '') +
+    '<h3>Examples</h3>' + g.examples.map(x => pairRow([x.es, x.en])).join('') +
+    '<h3>Common mistakes</h3>' + g.mistakes.map(m => `<p><s class="no">${esc(m.wrong)}</s> → <span class="yes">${esc(m.right)}</span><br><span class="small soft">${esc(m.why)}</span></p>`).join('');
+}
+function examHtml(t, i) {
+  let h = `<section class="task"><h3>${SKILLS[t.test]} · ${esc(t.task)}</h3><p lang="es">${esc(t.instructions)}</p><p class="small soft">${esc(t.instructionsEn)}</p>`;
+  if (t.note) h += `<p class="small soft">${esc(t.note)}</p>`;
+  if (t.test === 'reading') h += t.texts.map(passage).join('');
+  if (t.test === 'listening') h += t.tracks.map((x, n) => `<div class="track"><b>${esc(x.label)}</b><div class="row"><button type="button" class="primary" data-do="shortPlay" data-x="${i},${n}">▶ Play</button><button type="button" data-do="shortPlay" data-x="${i},${n},slow">Slow</button></div>
+    ${reveal('Show transcript', `<div class="pre" lang="es">${x.lines.map(l => esc((l.name ? l.name + ': ' : '') + l.text)).join('\n')}</div>`)}</div>`).join('');
+  if (t.items) return h + t.items.map(q => question(q, 'exam', t.fixed)).join('') + '</section>';
+  if (t.scene) h += `<div class="scene" role="img" aria-label="${esc(t.sceneEn)}">${esc(t.scene)}</div><p class="small soft">${esc(t.sceneEn)}</p>`;
+  h += `<ul>${t.bullets.map(b => `<li lang="es">${esc(b)}</li>`).join('')}</ul>`;
+  if (t.test === 'writing') h += `<p><b>${t.words[0]}–${t.words[1]} words</b></p><div class="typed on"><textarea data-do="shortWrite" data-x="${i}" aria-label="Your text" lang="es" placeholder="Escribe aquí…">${esc(state.texts[lesson.day + '-' + i] || '')}</textarea>${ACCENTS}</div><p class="small soft count">${counted(state.texts[lesson.day + '-' + i], t.words)}</p>
+    <h3>Check your text</h3><ul>${t.checklist.map(c => `<li>${esc(c)}</li>`).join('')}</ul>`;
+  else h += `<div class="row"><button type="button" data-do="timer" data-x="${t.prep * 60}">Prepare: ${t.prep} min</button><button type="button" data-do="timer" data-x="${t.talk * 60}">Speak: ${t.talk} min</button></div>${RECORD}`;
+  return h + reveal('Compare with a model answer', `${passage({ text: t.model })}<p class="small soft">${esc(t.modelEn)}</p>`) + '</section>';
+}
+async function reviewHtml(l) {
+  let h = '';
+  for (const back of l.review.daysBack) {
+    const n = l.day - back;
+    if (n < 1) continue;
+    let old; try { old = await getLesson(n); } catch (e) { continue; }
+    const v = old.vocab, start = (l.day * 3) % v.length;
+    h += `<h3>From lesson ${n}</h3>`;
+    for (let k = 0; k < 3; k++) {
+      const w = v[(start + k) % v.length], toEn = k % 2 === 0, f = toEn ? 'en' : 'es';
+      const others = shuffle(v.filter(x => x[f] !== w[f])).slice(0, 2).map(x => x[f]);
+      h += question({ q: toEn ? `What does “${w.es}” mean?` : `How do you say “${w.en}”?`, options: [w[f], ...others], answer: 0, why: `${w.es} = ${w.en}. ${w.ex}` }, 'review');
+    }
+  }
+  return h || '<p>Nothing to review yet. Words from this lesson come back in later ones.</p>';
+}
+async function shortPage(n) {
+  const l = lesson = await getLesson(n), sc = state.scores[n];
+  questions = [];
+  const review = await reviewHtml(l);
+  return `${link('days', '‹ Days', 'back')}<p class="tag">Short lesson ${n}</p><h1>${esc(l.theme)}</h1><p>${esc(l.goal)}</p>` +
+    card('1. Words', vocabHtml(l.vocab), true) + card('2. Grammar', grammarHtml(l.grammar)) +
+    card('3. Useful phrases', `<p>${esc(l.phrases.situation)}</p>` + l.phrases.items.map(x => pairRow([x.es, x.en])).join('')) +
+    card('4. Exam practice', l.exam.map(examHtml).join('')) +
+    card('5. Quick quiz', `<p id="score" class="soft">${sc ? `Last score: ${sc.got} / ${sc.total}` : `${l.quiz.length} questions`}</p>` + l.quiz.map(q => question(q, 'quiz')).join('')) +
+    card('6. Remember these?', review) +
+    `<button type="button" class="wide ${state.done[n] ? '' : 'primary'}" data-do="shortDone">${state.done[n] ? 'Done (tap to undo)' : 'Mark as done'}</button>`;
+}
+
+/* ---------- timer and recorder ---------- */
+let ticking, timerBtn, recorder;
+function stopTimer() {
+  clearInterval(ticking);
+  if (timerBtn) timerBtn.textContent = timerBtn.dataset.label;
+  timerBtn = null;
+}
+function stopRecorder() { if (recorder && recorder.state !== 'inactive') recorder.stop(); recorder = null; }
+function stopAll() { stopTimer(); stopRecorder(); hush(); }
+function timer(btn) {
+  const same = btn === timerBtn;
+  stopTimer();
+  if (same) return;
+  timerBtn = btn; btn.dataset.label = btn.textContent;
+  const end = Date.now() + btn.dataset.x * 1000;
+  const tick = () => {
+    const s = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+    btn.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')} · tap to stop`;
+    if (!s) { stopTimer(); toast('Time is up.'); }
+  };
+  tick(); ticking = setInterval(tick, 250);
+}
+async function recordVoice(btn) {
+  if (recorder) return stopRecorder();
+  hush();
+  if (!window.MediaRecorder || !navigator.mediaDevices) return toast('This phone cannot record here. Use the Voice Memos app instead.');
+  let stream;
+  try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { return toast('The microphone is off for this app. Allow it, or use the Voice Memos app.'); }
+  if (!btn.isConnected || recorder) return stream.getTracks().forEach(t => t.stop());
+  const bits = [], r = recorder = new MediaRecorder(stream);
+  r.ondataavailable = e => bits.push(e.data);
+  r.onstop = () => {
+    stream.getTracks().forEach(t => t.stop());
+    if (recorder === r) recorder = null;
+    if (!btn.isConnected) return;
+    btn.textContent = '● Record again'; btn.classList.remove('live');
+    const tape = btn.nextElementSibling, old = tape.querySelector('audio');
+    if (old) URL.revokeObjectURL(old.src);
+    tape.innerHTML = `<audio controls src="${URL.createObjectURL(new Blob(bits, { type: r.mimeType }))}"></audio><p class="soft small">Your recording is not saved. It goes when you leave this page.</p>`;
+  };
+  r.start(); btn.textContent = '■ Stop recording'; btn.classList.add('live');
+}
+
+async function copy(text, note) {
+  try { await navigator.clipboard.writeText(text); toast(note); } catch (e) {
+    const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select();
+    const ok = document.execCommand('copy'); t.remove(); toast(ok ? note : 'Could not copy on this phone.');
+  }
+}
+function confetti() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const box = document.createElement('div'); box.className = 'confetti';
+  box.innerHTML = Array.from({ length: 36 }, () => `<i style="left:${Math.random() * 100}%;animation-delay:${Math.random() * 0.5}s;background:var(--${['accent', 'good', 'text', 'bad'][Math.floor(Math.random() * 4)]})"></i>`).join('');
+  document.body.append(box); setTimeout(() => box.remove(), 3200);
+}
+function setTheme() {
+  document.documentElement.dataset.theme = state.theme;
+  document.querySelector('meta[name=theme-color]').content = state.theme === 'dark' ? '#14171c' : '#f5f4f0';
+}
+
+/* ---------- taps ---------- */
+const blockAt = el => { const s = el.closest('[data-b]'), k = s.dataset.b; return { el: s, k, b: sectionNow.blocks[+k.split('.')[1]] }; };
+function redraw({ el, k, b }, focusKey) {
+  // Keep opened hints open when a block is drawn again.
+  const open = [...el.querySelectorAll('details')].map(d => d.open);
+  const t = document.createElement('div'); t.innerHTML = blockHtml(b, k, record(day.day));
+  const fresh = t.firstElementChild;
+  if (fresh.querySelectorAll('details').length === open.length) fresh.querySelectorAll('details').forEach((d, i) => { d.open = open[i]; });
+  el.replaceWith(fresh);
+  if (focusKey) { const q = fresh.querySelector(`[data-k="${focusKey}"]`); if (q) q.focus({ preventScroll: true }); }
+  return fresh;
+}
+function judge(b, key, rec) { // remember wrong answers for "Fix my mistakes"
+  const id = `${day.day}|${key}`, it = b.items[+key.split('.')[2]];
+  if (isRight(it, rec, key)) delete state.miss[id]; else state.miss[id] = 1;
+}
+function give(el, value) {
+  const q = el.closest('.q'), key = q.dataset.k;
+  if (session) {
+    session.rec.a[key] = value;
+    const x = session.list[session.i];
+    if (x.miss && isRight(x.item, session.rec, key)) delete state.miss[x.miss];
+    studied(); drawSession(); return;
+  }
+  const at = blockAt(el), rec = record(day.day);
+  rec.a[key] = value;
+  if (!isExam(at.b)) judge(at.b, key, rec);
+  studied(); redraw(at, key);
+}
+const DO = {
+  say: (b, x) => say([{ text: x, who: 'F' }], rate(), b),
+  slow: (b, x) => say([{ text: x, who: 'F' }], 0.5, b),
+  lines: b => say(blockAt(b).b.lines, rate(), b),
+  play: (b, x) => {
+    const at = blockAt(b), [i, slow] = x.split(',');
+    if (!say(at.b.tracks[i].lines, slow ? 0.6 : 0.9, b) || slow) return;
+    const n = plays[at.k + i] = (plays[at.k + i] || 0) + 1;
+    b.querySelector('span').textContent = n < 2 ? 'Listen (2 of 2)' : 'Listen again';
+  },
+  trackOf: b => say(session.list[session.i].track.lines, 0.9, b),
+  pick: (b, x) => give(b, +x),
+  mine: b => {
+    const key = b.closest('.q').dataset.k;
+    if (session) { session.rec.o[key] = 1; const m = session.list[session.i].miss; if (m) delete state.miss[m]; save(); return drawSession(); }
+    const at = blockAt(b), rec = record(day.day); rec.o[key] = 1; judge(at.b, key, rec); save(); redraw(at, key);
+  },
+  check: b => {
+    const at = blockAt(b), rec = record(day.day), blank = at.b.items.filter((_, i) => rec.a[`${at.k}.${i}`] === undefined).length;
+    if (blank && !b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Check anyway'; return toast(`${plural(blank, 'question')} left blank. A wrong answer costs nothing in the exam, so guess.`); }
+    rec.c[at.k] = 1; at.b.items.forEach((_, i) => judge(at.b, `${at.k}.${i}`, rec));
+    studied(); redraw(at).scrollIntoView({ block: 'start' });
+  },
+  again: b => {
+    const at = blockAt(b), rec = record(day.day);
+    at.b.items.forEach((_, i) => { delete rec.a[`${at.k}.${i}`]; delete rec.o[`${at.k}.${i}`]; }); delete rec.c[at.k];
+    save(); redraw(at).scrollIntoView({ block: 'start' });
+  },
+  mark: (b, x) => { const at = blockAt(b); record(day.day).m[at.k] = +x; studied(); redraw(at); },
+  copyText: b => { const at = blockAt(b), t = peek(day.day).t[at.k]; if (!t) return toast('Write your text first.'); copy(`Día ${day.day} · ${at.b.title}\n\n${t}\n\nPlease mark it like a DELE examiner.`, 'Copied. Paste it in your DELE A2 project.'); },
+  copyDay: () => copy(resultsText(), 'Copied. Paste it in your DELE A2 project.'),
+  step: (b, x) => { record(day.day).s[sectionNow.id] = 1; studied(); go(`day/${day.day}/${x}`); },
+  finish: () => {
+    const r = record(day.day);
+    if (r.done) { delete r.done; save(); return render(); }
+    r.done = dubaiDate(); day.sections.forEach(s => { r.s[s.id] = 1; }); studied(); confetti(); render();
+    toast(`¡Muy bien! ${plural(streak(), 'day')} in a row.`);
+  },
+  flip: () => { session.open = true; drawSession(); },
+  grade: (b, x) => {
+    const s = session, w = s.list[s.i], r = state.srs[w.es] || { b: 0 }, again = s.list.indexOf(w) < s.i;
+    if (+x) { if (!again) { r.b = Math.min(r.b + 1, 5); s.known++; } r.d = addDays(dubaiDate(), Math.max(1, STEPS[r.b])); } else { r.b = 0; r.d = dubaiDate(); s.list.push(w); }
+    state.srs[w.es] = r; s.i++; s.open = false; studied(); drawSession();
+  },
+  pair: (b, x) => {
+    const s = session, at = c => (c[0] === 'l' ? s.left : s.right)[+c.slice(1)];
+    if (!s.start) s.start = Date.now();
+    if (x[0] === 'l') say([{ text: at(x).say || at(x).es, who: 'F' }], rate());
+    if (!s.sel || s.sel[0] === x[0]) { s.sel = x; return drawSession(); }
+    const ok = at(s.sel) === at(x), first = s.sel; s.sel = null;
+    if (ok) s.got.add(at(x)); else s.slips++;
+    studied(); drawSession();
+    if (!ok) [first, x].forEach(c => app.querySelector(`[data-x="${c}"]`).classList.add('shake'));
+    if (s.got.size === s.left.length) {
+      const sec = Math.round((Date.now() - s.start) / 1000), best = state.best.match, record = !best || sec < best;
+      if (record) { state.best.match = sec; save(); confetti(); }
+      $('session').innerHTML = endCard(record ? '¡Nuevo récord!' : '¡Muy bien!', `${sec} seconds, ${s.slips ? plural(s.slips, 'slip') : 'no slips'}. ${record ? '' : `Your best is ${best} seconds.`}`);
+    }
+  },
+  nextQ: () => { session.i++; hush(); drawSession(); scrollTo(0, 0); },
+  record: b => recordVoice(b),
+  timer: b => timer(b),
+  key: (b, x) => {
+    const el = b.closest('.typed').querySelector('input, textarea');
+    el.setRangeText(x, el.selectionStart, el.selectionEnd, 'end'); el.focus(); el.dispatchEvent(new Event('input', { bubbles: true }));
+  },
+  theme: () => { state.theme = state.theme === 'dark' ? 'light' : 'dark'; setTheme(); save(); },
+  skipName: () => { state.skipName = true; save(); render(); },
+  retry: () => (config ? render() : start()),
+  answer: (b, x) => {
+    const box = b.closest('.q'), q = questions[+box.dataset.q], o = +x, right = o === q.item.answer;
+    if (q.picked !== null) return;
+    q.picked = o;
+    box.querySelectorAll('.opt').forEach(e => { e.disabled = true; if (+e.dataset.x === q.item.answer) e.classList.add('right'); else if (e === b) e.classList.add('wrong'); });
+    const why = box.querySelector('.why'); why.hidden = false; why.classList.add(right ? 'good' : 'bad');
+    why.innerHTML = `<b>${right ? '¡Correcto!' : 'Not quite.'}</b><p>${esc(q.item.why || '')}</p>`;
+    studied(); if (q.group === 'quiz') quizScore();
+  },
+  shortPlay: (b, x) => { const [i, n, slow] = x.split(','); say(lesson.exam[i].tracks[n].lines, slow ? 0.6 : 0.9, b); },
+  shortDone: b => {
+    const n = lesson.day; if (state.done[n]) delete state.done[n]; else state.done[n] = dubaiDate();
+    save(); const on = !!state.done[n];
+    b.textContent = on ? 'Done (tap to undo)' : 'Mark as done'; b.classList.toggle('primary', !on);
+    if (on) toast(`¡Muy bien! ${plural(streak(), 'day')} in a row.`);
+  },
+};
+app.addEventListener('click', e => {
+  const b = e.target.closest('button[data-do]');
+  if (b && DO[b.dataset.do]) DO[b.dataset.do](b, b.dataset.x);
+});
+// Tapping an accent key must not take the keyboard away from the text box.
+app.addEventListener('pointerdown', e => { if (e.target.closest('.keys')) e.preventDefault(); });
+app.addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target;
+  if (f.dataset.do === 'type') {
+    const v = f.querySelector('input').value.trim(); if (!v) return toast('Type your answer first.');
+    const key = f.closest('.q').dataset.k; give(f, v);
+    const done = app.querySelector(`[data-k="${key}"]`), next = done && done.nextElementSibling && done.nextElementSibling.querySelector('input[type=text]');
+    if (next) next.focus({ preventScroll: true });
+  } else if (f.dataset.do === 'who') {
+    state.name = f.elements.name.value.trim();
+    state.city = f.elements.city.value.trim(); if (f.elements.slow) state.slow = f.elements.slow.checked;
+    save(); days.clear(); toast('Saved on this phone.'); render();
+  }
+});
+app.addEventListener('input', async e => {
+  const el = e.target, k = el.dataset.do;
+  if (k === 'write') { const at = blockAt(el); record(day.day).t[at.k] = el.value; studied(); at.el.querySelector('.count').textContent = counted(el.value, at.b.words); }
+  else if (k === 'point') { const at = blockAt(el), r = record(day.day); if (el.checked) r.p[at.k + '.' + el.dataset.x] = 1; else delete r.p[at.k + '.' + el.dataset.x]; save(); }
+  else if (k === 'shortWrite') { state.texts[lesson.day + '-' + el.dataset.x] = el.value; save(); el.closest('.task').querySelector('.count').textContent = counted(el.value, lesson.exam[el.dataset.x].words); }
+  else if (k === 'find') { const v = el.value, ws = await pool(); if ($('book')) $('book').innerHTML = bookHtml(ws, v); }
+});
+addEventListener('hashchange', () => config && render());
+// iPhones keep the app in memory: when it is reopened on a new day, refresh the Today screen.
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState !== 'visible') return hush();
+  if (config && !here.length && openedOn !== dubaiDate()) start();
+});
+
+/* ---------- start ---------- */
+async function saveOffline() {
+  if (!('caches' in window)) return;
+  const c = await caches.open(CACHE), keep = async url => { if (!(await c.match(url))) await c.add(url); };
+  for (let n = 1; n <= config.lessonsReady; n++) await keep(lessonUrl(n));
+  for (let n = 1; n <= config.daysReady; n++) {
+    await keep(dayUrl(n));
+    const pics = []; eachBlock(await getDay(n), b => { if (b.image) pics.push(b.image.src); });
+    for (const p of pics) await keep(p);
+  }
+}
+async function start() {
+  setTheme();
+  try {
+    [config, plan, curriculum] = await Promise.all(['config.json', 'plan.json', 'curriculum.json'].map(getJson));
+  } catch (e) {
+    app.innerHTML = '<div class="notice"><p>Could not load the lessons. Check your internet connection.</p><button type="button" class="primary" data-do="retry">Try again</button></div>';
+    return;
+  }
+  lessons.clear(); days.clear();
+  await render();
+  saveOffline().catch(() => {});
+}
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+start();

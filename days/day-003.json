@@ -1,0 +1,786 @@
+{
+ "day": 3,
+ "topic": "Países, nacionalidades e idiomas",
+ "topicEn": "Countries, nationalities and languages",
+ "minutes": 105,
+ "goals": [
+  "say your nationality and the languages you speak",
+  "make nationality words agree with the person: *filipino, filipina, filipinos*",
+  "find key facts in short notices, and describe people in a photo"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From Días 1 and 2",
+     "items": [
+      {
+       "q": "¿____ es tu dirección? — Calle Mayor, 21.",
+       "accept": [
+        "cuál"
+       ],
+       "why": "With ser + personal data, use ¿Cuál es…?"
+      },
+      {
+       "q": "Write 23 in Spanish words.",
+       "accept": [
+        "veintitrés"
+       ],
+       "why": "One word, with an accent."
+      },
+      {
+       "q": "Ellos ____ de Toledo.",
+       "accept": [
+        "son"
+       ],
+       "why": "ellos son"
+      },
+      {
+       "q": "How do you say @ aloud in Spanish?",
+       "accept": [
+        "arroba",
+        "la arroba"
+       ],
+       "why": "@ = arroba"
+      },
+      {
+       "q": "Correct this sentence: Soy treinta años.",
+       "accept": [
+        "tengo treinta años",
+        "yo tengo treinta años",
+        "tengo 30 años"
+       ],
+       "why": "Spanish uses tener (to have) for age: Tengo treinta años."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "items": [
+      {
+       "es": "el país",
+       "en": "country"
+      },
+      {
+       "es": "la ciudad",
+       "en": "city",
+       "tl": "siyudad"
+      },
+      {
+       "es": "la capital",
+       "en": "capital city",
+       "tl": "kapital"
+      },
+      {
+       "es": "el mundo",
+       "en": "the world",
+       "tl": "mundo"
+      },
+      {
+       "es": "el idioma",
+       "en": "language",
+       "note": "Masculine, even though it ends in -a. It does not mean “idiom”."
+      },
+      {
+       "es": "la lengua materna",
+       "en": "mother tongue",
+       "note": "Lengua means “language” and also “tongue”."
+      },
+      {
+       "es": "extranjero / extranjera",
+       "en": "foreign / foreigner",
+       "tl": "estranghero"
+      },
+      {
+       "es": "¿Cuál es tu nacionalidad?",
+       "en": "What's your nationality?"
+      },
+      {
+       "es": "¿Qué idiomas hablas?",
+       "en": "What languages do you speak?"
+      },
+      {
+       "es": "hablo",
+       "en": "I speak"
+      },
+      {
+       "es": "habla",
+       "en": "he / she speaks"
+      },
+      {
+       "es": "hablan",
+       "en": "they speak"
+      },
+      {
+       "es": "un poco de…",
+       "en": "a little…"
+      },
+      {
+       "es": "bilingüe",
+       "en": "bilingual",
+       "note": "Note the ü: say the u."
+      },
+      {
+       "es": "el árabe",
+       "en": "Arabic"
+      },
+      {
+       "es": "el tagalo",
+       "en": "Tagalog"
+      },
+      {
+       "es": "el inglés",
+       "en": "English"
+      }
+     ],
+     "title": "Languages and places"
+    },
+    {
+     "type": "text",
+     "md": "Nationalities and languages are written in **small letters**: *Soy filipino. Hablo inglés.* Only country and city names take a capital: *Filipinas, España*.\n\n**y → e** before a word starting with an *i* sound: *árabe **e** inglés*.\n\nEurope, Asia, the Americas and Africa are *Europa, Asia, América* and *África*."
+    },
+    {
+     "type": "table",
+     "title": "Countries, nationalities and languages",
+     "head": [
+      "País",
+      "Nacionalidad (m. / f.)",
+      "Idioma"
+     ],
+     "say": 1,
+     "rows": [
+      [
+       "España",
+       "español / española",
+       "español"
+      ],
+      [
+       "Filipinas",
+       "filipino / filipina",
+       "filipino (tagalo), inglés"
+      ],
+      [
+       "los Emiratos Árabes Unidos",
+       "emiratí / emiratí",
+       "árabe"
+      ],
+      [
+       "el Reino Unido",
+       "británico / británica",
+       "inglés"
+      ],
+      [
+       "Inglaterra",
+       "inglés / inglesa",
+       "inglés"
+      ],
+      [
+       "Estados Unidos",
+       "estadounidense / estadounidense",
+       "inglés"
+      ],
+      [
+       "México",
+       "mexicano / mexicana",
+       "español"
+      ],
+      [
+       "Francia",
+       "francés / francesa",
+       "francés"
+      ],
+      [
+       "Alemania",
+       "alemán / alemana",
+       "alemán"
+      ],
+      [
+       "Italia",
+       "italiano / italiana",
+       "italiano"
+      ],
+      [
+       "Portugal",
+       "portugués / portuguesa",
+       "portugués"
+      ],
+      [
+       "China",
+       "chino / china",
+       "chino"
+      ],
+      [
+       "Japón",
+       "japonés / japonesa",
+       "japonés"
+      ],
+      [
+       "la India",
+       "indio / india",
+       "hindi, inglés…"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "The language is usually the **masculine** nationality word: *francés, alemán, japonés*."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: adjectives agree",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Adjectives (describing words, like nationalities) **agree** with the person or thing: masculine or feminine, singular or plural. They usually go **after** the noun: *un chico filipino*, *una chica filipina*.\n\n**Group 1: ends in -o → change to -a**\n\n| | Singular | Plural |\n|---|---|---|\n| Masculine | filipin**o** | filipin**os** |\n| Feminine | filipin**a** | filipin**as** |\n\n**Group 2: nationality ending in a consonant → add -a**\n\n| | Singular | Plural |\n|---|---|---|\n| Masculine | español · inglés · alemán | español**es** · ingles**es** · aleman**es** |\n| Feminine | español**a** · ingles**a** · aleman**a** | español**as** · ingles**as** · aleman**as** |\n\nThe accent **disappears** when you add a letter: ingl**é**s → ingl**e**sa, ingl**e**ses; alem**á**n → alem**a**na. (Rule from Día 1: *in-GLE-sa* ends in a vowel, so the stress is already on the second-to-last syllable and needs no accent.)\n\n**Group 3: ends in -e or -í → same for both genders**\n\n| | Singular | Plural |\n|---|---|---|\n| Masc. and fem. | estadounidens**e** · emirat**í** | estadounidense**s** · emirat**íes** |\n\n**Plural rule:** vowel → add **-s** (filipino**s**). Consonant → add **-es** (español**es**). Words ending in stressed **-í** → **-íes** (emirat**íes**).\n\n**Mixed groups** (men and women together) use the **masculine plural**: *Ana y Pablo son español**es***."
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Rafael es filipino y María es filipina.",
+       "Rafael is Filipino and María is Filipino."
+      ],
+      [
+       "Lucía y Javier son españoles.",
+       "Lucía and Javier are Spanish."
+      ],
+      [
+       "Hans es alemán. Anna es alemana.",
+       "Hans is German. Anna is German."
+      ],
+      [
+       "Kate es inglesa. Sus amigos también son ingleses.",
+       "Kate is English. Her friends are English too."
+      ],
+      [
+       "Omar es emiratí. Leila y Omar son emiratíes.",
+       "Omar is Emirati. Leila and Omar are Emirati."
+      ],
+      [
+       "Las profesoras son estadounidenses.",
+       "The (female) teachers are American."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "Una clase muy internacional",
+     "items": [
+      {
+       "q": "¿De dónde es Rafael?",
+       "accept": [
+        "De Filipinas",
+        "es de filipinas",
+        "es filipino",
+        "filipino",
+        "filipinas"
+       ],
+       "why": "Es de Filipinas. / Es filipino.",
+       "loose": true
+      },
+      {
+       "q": "¿Qué idiomas habla Sara?",
+       "accept": [
+        "portugués y francés",
+        "habla portugués y francés",
+        "francés y portugués",
+        "portugués, francés"
+       ],
+       "why": "Portugués y francés.",
+       "loose": true
+      },
+      {
+       "q": "¿Cuál es la nacionalidad de Omar y Leila?",
+       "accept": [
+        "emiratíes",
+        "son emiratíes",
+        "emiratí"
+       ],
+       "why": "Son emiratíes. (plural, because they are two)",
+       "loose": true
+      },
+      {
+       "q": "¿Quién habla japonés?",
+       "accept": [
+        "Yuki",
+        "yuki habla japonés"
+       ],
+       "why": "Yuki."
+      },
+      {
+       "q": "¿Hans y Anna hablan italiano muy bien?",
+       "options": [
+        "Sí",
+        "No"
+       ],
+       "answer": 1,
+       "why": "They speak un poco de (a little) Italian."
+      },
+      {
+       "q": "¿Cuántos idiomas habla Carmen?",
+       "accept": [
+        "tres",
+        "3",
+        "habla tres idiomas",
+        "tres idiomas",
+        "habla tres"
+       ],
+       "why": "Tres: español, inglés y francés.",
+       "loose": true
+      }
+     ],
+     "skill": "reading",
+     "texts": [
+      {
+       "text": "Me llamo Carmen y soy profesora de español en Madrid. Soy española y hablo español, inglés y francés. Mis estudiantes son de muchos países. Rafael es filipino: habla tagalo, inglés y un poco de español. Sara es portuguesa y habla portugués y francés. Omar y Leila son emiratíes; hablan árabe e inglés. Yuki es japonesa y habla japonés. Hans y Anna son alemanes: hablan alemán, inglés y un poco de italiano. ¡Es una clase muy internacional!",
+       "gloss": "*mis estudiantes* = my students · *muchos* = many"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Soy de Filipinas. Hablo inglés, tagalo y un poco de español."
+      },
+      {
+       "es": "Español, española, españoles.",
+       "tip": "ñ = “ny”"
+      },
+      {
+       "es": "Inglés, inglesa, ingleses.",
+       "tip": "the stress stays on the same part: in-GLÉS, in-GLE-sa"
+      },
+      {
+       "es": "Alemán, alemana, alemanes."
+      },
+      {
+       "es": "Japón, japonés, japonesa.",
+       "tip": "j = a strong “h” from the throat"
+      },
+      {
+       "es": "Vivo en los Emiratos Árabes Unidos."
+      },
+      {
+       "es": "¿Qué idiomas hablas?"
+      },
+      {
+       "es": "Ella es estadounidense y él es emiratí."
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "You and your languages",
+     "instructionsEn": "Hear each question and answer aloud in a full sentence.",
+     "examiner": [
+      [
+       "¿Cuál es tu nacionalidad?",
+       "What is your nationality?"
+      ],
+      [
+       "¿Cuál es tu lengua materna?",
+       "What is your mother tongue?"
+      ],
+      [
+       "¿Qué idiomas hablas?",
+       "What languages do you speak?"
+      ],
+      [
+       "¿Hablas árabe?",
+       "Do you speak Arabic?"
+      ],
+      [
+       "¿De dónde son tus amigos en {city}?",
+       "Where are your friends in {city} from?"
+      ]
+     ],
+     "bank": [
+      [
+       "Soy filipino. / Soy filipina.",
+       "I'm Filipino. (man / woman)"
+      ],
+      [
+       "Mi lengua materna es el…",
+       "My mother tongue is…"
+      ],
+      [
+       "Hablo… y un poco de…",
+       "I speak… and a little…"
+      ],
+      [
+       "No hablo árabe.",
+       "I don't speak Arabic."
+      ],
+      [
+       "Mis amigos son de…",
+       "My friends are from…"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "You, a friend and your languages",
+     "instructionsEn": "Write 3 sentences.",
+     "points": [
+      "your nationality and where you live",
+      "the languages you speak, and how well",
+      "a friend's nationality and languages"
+     ],
+     "template": "Soy ____ y vivo en ____. Hablo ____, ____ y un poco de ____. Mi amigo / amiga ____ es ____ y habla ____.",
+     "bank": [
+      [
+       "muy bien",
+       "very well"
+      ],
+      [
+       "bien",
+       "well"
+      ],
+      [
+       "un poco de",
+       "a little"
+      ],
+      [
+       "mi amigo / mi amiga",
+       "my friend"
+      ]
+     ],
+     "models": [
+      {
+       "level": 0,
+       "text": "Soy filipino y vivo en {city}. Hablo inglés, tagalo y un poco de español. Mi amiga Priya es india y habla hindi e inglés.",
+       "note": "A woman writes *Soy filipina*. The friend's nationality must agree too: *mi amigo es indio*, *mi amiga es india*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "items": [
+      {
+       "es": "el anuncio",
+       "en": "advert / notice"
+      },
+      {
+       "es": "la pregunta",
+       "en": "question"
+      },
+      {
+       "es": "Observe la fotografía",
+       "en": "Look at the photo"
+      },
+      {
+       "es": "Describa",
+       "en": "Describe"
+      },
+      {
+       "es": "qué hay",
+       "en": "what there is"
+      },
+      {
+       "es": "qué hacen",
+       "en": "what they are doing"
+      }
+     ],
+     "title": "Exam instruction words",
+     "compact": true
+    },
+    {
+     "type": "tip",
+     "md": "**Reading 2: read the question first, then hunt for the matching part of the notice.** The answer often hides in one small word: *no*, *solo*, a number or a day."
+    },
+    {
+     "type": "quiz",
+     "exam": "R2",
+     "skill": "reading",
+     "title": "Reading · Tarea 2",
+     "instructions": "Usted va a leer cinco anuncios. Lea las preguntas y elija la opción correcta (a, b o c).",
+     "instructionsEn": "You are going to read five notices. Read the questions and choose the correct option.",
+     "note": "Short version. The real task has 8 texts of 50–80 words.",
+     "items": [
+      {
+       "q": "Pierre busca…",
+       "options": [
+        "un profesor de francés.",
+        "una persona española.",
+        "un compañero de París."
+       ],
+       "answer": 1,
+       "why": "“Busco un compañero español o una compañera española.” He wants to practise, not take lessons. París is where he is from.",
+       "text": {
+        "title": "Anuncio 1 · INTERCAMBIO DE IDIOMAS",
+        "text": "Soy Pierre, francés, de París. Hablo francés e inglés. Busco un compañero español o una compañera española para practicar. Mi correo: pierre.d@correo.fr",
+        "gloss": "*busco* = I'm looking for · *practicar* = to practise"
+       }
+      },
+      {
+       "q": "En la Escuela Alfa…",
+       "options": [
+        "los profesores son españoles.",
+        "los cursos son de francés.",
+        "los profesores son nativos."
+       ],
+       "answer": 2,
+       "why": "“Profesores nativos.” They are native speakers of German, Italian and Chinese, and French is not on the list.",
+       "text": {
+        "title": "Anuncio 2 · ESCUELA ALFA",
+        "text": "Cursos de alemán, italiano y chino. Profesores nativos. Grupos de 8 estudiantes. Información: 91 450 22 13.",
+        "gloss": "*cursos* = courses · *nativos* = native speakers"
+       }
+      },
+      {
+       "q": "En la fiesta…",
+       "options": [
+        "la comida es de veinte países.",
+        "la entrada es de veinte euros.",
+        "la música es mexicana."
+       ],
+       "answer": 0,
+       "why": "“Comida de 20 países.” 20 is the number of countries, and entry is free (gratis). The food is Mexican, not the music.",
+       "text": {
+        "title": "Anuncio 3 · FIESTA INTERNACIONAL",
+        "text": "Sábado, 19:00. Comida de 20 países: comida mexicana, india, filipina y marroquí. Música y baile. ¡Entrada gratis!",
+        "gloss": "*sábado* = Saturday · *comida* = food · *baile* = dancing · *entrada gratis* = free entry · *marroquí* = Moroccan"
+       }
+      },
+      {
+       "q": "La familia busca una persona…",
+       "options": [
+        "que habla solo español.",
+        "que habla inglés y español.",
+        "de Valencia."
+       ],
+       "answer": 1,
+       "why": "“Bilingüe (inglés-español).” Solo means “only”, and Valencia is where the family is from.",
+       "text": {
+        "title": "Anuncio 4 · SE BUSCA AU PAIR",
+        "text": "Familia española de Valencia busca chica o chico bilingüe (inglés-español) para dos niños de 5 y 7 años.",
+        "gloss": "*se busca* = wanted · *niños* = children · *que habla* = who speaks · *solo* = only"
+       }
+      },
+      {
+       "q": "El club de lectura…",
+       "options": [
+        "es para estudiantes principiantes.",
+        "es en portugués.",
+        "es los miércoles (Wednesdays)."
+       ],
+       "answer": 1,
+       "why": "“Club de lectura en portugués.” It says “No es para principiantes” and martes (Tuesday), not miércoles.",
+       "text": {
+        "title": "Anuncio 5 · BIBLIOTECA MUNICIPAL",
+        "text": "Club de lectura en portugués. Martes, de 18:00 a 19:30. Nivel intermedio. No es para principiantes.",
+        "gloss": "*biblioteca* = library · *club de lectura* = book club · *martes* = Tuesday · *nivel* = level · *principiantes* = beginners"
+       }
+      }
+     ],
+     "lesson": "The wrong options in Reading 2 often reuse a word or number from the notice (20, Valencia, París) in the wrong place. Check what each word refers to."
+    },
+    {
+     "type": "speak",
+     "exam": "S2",
+     "title": "Speaking · Tarea 2",
+     "instructions": "Observe la fotografía y descríbala durante 45 segundos. Hable de quiénes son las personas, de dónde son y qué idiomas hablan.",
+     "instructionsEn": "Look at the picture and describe it for 45 seconds. Say who the people are, where they are from and what languages they speak.",
+     "note": "Short version. In the real exam you describe a photo for 2–3 minutes.",
+     "prep": 180,
+     "talk": 45,
+     "image": {
+      "src": "images/day-003-class.svg",
+      "alt": "A language class. Four students sit at a table with small flags in front of them: a woman with the flag of Japan, a man with the flag of Italy, a man with the flag of the Philippines and a woman with the flag of Spain. A female teacher stands by a board that says ¡Hola! There is a world map on the wall."
+     },
+     "bank": [
+      [
+       "En la foto veo…",
+       "In the photo I see…"
+      ],
+      [
+       "Veo a cuatro estudiantes.",
+       "I see four students. (veo a + people)"
+      ],
+      [
+       "Por las banderas, creo que…",
+       "From the flags, I think that…"
+      ],
+      [
+       "una chica / un chico",
+       "a girl / a boy (young woman / man)"
+      ],
+      [
+       "la pizarra · el mapa",
+       "the board · the map"
+      ],
+      [
+       "Es una clase de…",
+       "It's a… class"
+      ]
+     ],
+     "examiner": [
+      [
+       "¿Usted habla otros idiomas?",
+       "Do you speak other languages?"
+      ],
+      [
+       "¿De dónde son sus compañeros de clase?",
+       "Where are your classmates from?"
+      ],
+      [
+       "¿Es internacional su clase de español?",
+       "Is your Spanish class international?"
+      ]
+     ],
+     "cards": [
+      "Veo: 4 estudiantes + 1 profesora → clase de idiomas",
+      "Banderas: chica japonesa, chica española",
+      "Chico italiano, chico filipino → muy internacional",
+      "Profesora: «¡Hola!», pizarra → clase de español",
+      "Idiomas: japonés, italiano, filipino, español"
+     ],
+     "model": "En la foto veo a cuatro estudiantes y a una profesora. Es una clase de idiomas. Por las banderas, creo que una chica es japonesa y la otra chica es española. Un chico es italiano y el otro chico es filipino. Son de países diferentes: es una clase muy internacional. La profesora escribe «¡Hola!» en la pizarra, y creo que es una clase de español. Los estudiantes hablan muchos idiomas: japonés, italiano, filipino y español.",
+     "gloss": "*la otra / el otro* = the other · *escribe* = writes · *diferentes* = different"
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Complete with the correct nationality",
+     "items": [
+      {
+       "q": "María es de Italia. Es ____.",
+       "accept": [
+        "italiana"
+       ],
+       "why": "María is a woman: italiana."
+      },
+      {
+       "q": "Hans y Klaus son de Alemania. Son ____.",
+       "accept": [
+        "alemanes"
+       ],
+       "why": "No accent in the plural."
+      },
+      {
+       "q": "Kate es de Inglaterra. Es ____.",
+       "accept": [
+        "inglesa"
+       ],
+       "why": "No accent in the feminine."
+      },
+      {
+       "q": "Ahmed es de los Emiratos Árabes Unidos. Es ____.",
+       "accept": [
+        "emiratí"
+       ],
+       "why": "The same for a man and a woman."
+      },
+      {
+       "q": "Ana y Luis son de España. Son ____.",
+       "accept": [
+        "españoles"
+       ],
+       "why": "A man and a woman together: masculine plural."
+      },
+      {
+       "q": "Mis amigas son de Japón. Son ____.",
+       "accept": [
+        "japonesas"
+       ],
+       "why": "Amigas is feminine plural."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Which language?",
+     "items": [
+      {
+       "q": "En Francia hablan ____.",
+       "accept": [
+        "francés"
+       ],
+       "why": "Hablan = they speak. En Francia hablan francés."
+      },
+      {
+       "q": "En Dubái hablan ____ e inglés.",
+       "accept": [
+        "árabe"
+       ],
+       "why": "Árabe, with an accent on the first a."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Each sentence has one mistake. Correct it.",
+     "items": [
+      {
+       "q": "Soy Española.",
+       "accept": [
+        "Soy española",
+        "Yo soy española"
+       ],
+       "why": "Nationalities are written in small letters.",
+       "strict": true
+      },
+      {
+       "q": "Ellas son inglésas.",
+       "accept": [
+        "Ellas son inglesas",
+        "Son inglesas"
+       ],
+       "why": "In-GLE-sas ends in -s, so the stress already falls on the second-to-last syllable and needs no accent.",
+       "strict": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,10 +1,10 @@
 // Online: always fetch the newest files. Offline or slow: use the saved copy.
-const CACHE = 'dele-a2';
-const SHELL = ['./', 'style.css', 'app.js', 'config.json', 'curriculum.json', 'manifest.json', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
+const CACHE = 'dele-a2'; // main.js uses the same name
+const SHELL = ['./', 'main.css', 'main.js', 'config.json', 'curriculum.json', 'plan.json', 'manifest.json', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))));
 });
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 

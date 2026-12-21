@@ -1,56 +1,69 @@
-# Daily DELE A2 reviewer
+# Español A2: daily DELE A2 study app
 
-A static web app (no build step, no dependencies) that opens on today's Spanish lesson. It is published with GitHub Pages and used from an iPhone home screen. This repository is public: never put personal details in it.
+A static web app (no build step, no dependencies) for studying one full day of the 105-day DELE A2 plan at a time. It is published with GitHub Pages and used from an iPhone home screen. This repository is public: never put personal details in it. In day files write `{name}` and `{city}`; the app fills them in from settings kept only on the phone.
 
 ## The learner
 
-- Started from zero on 18 December 2026. Exam: DELE A2, 22 May 2027. Moving to Spain.
+- Started from zero on 18 December 2026. Exam: DELE A2, 2 April 2027. Moving to Spain.
 - Native Tagalog speaker, fluent in English. Explain in simple English.
-- Studies after 7pm Dubai time: about 30 minutes, 60–75 on Fridays.
+- Studies after 7pm Dubai time. A normal day is 1.5–2 hours, a long day (1, 8, 15…) 2.5–3 hours.
+- Asks for each new day when ready, so days follow each other and are never tied to the calendar.
 
 ## Files
 
-- `config.json`: start date, exam date, `lessonsReady` (how many lessons exist)
-- `curriculum.json`: the plan for all 156 days. `theme`, `minutes`, `date` and `exam` must match each lesson
-- `lessons/day-NNN.json`: one lesson per day
+- `config.json`: start, exam and registration dates, `daysReady` (files in `days/`), `lessonsReady` (files in `lessons/`)
+- `plan.json`: the 105 days. `topic`, `focus`, `type` and the exam `tasks` of each day
+- `days/day-NNN.json`: the full daily reviewers. This is what the app is built around
+- `images/`: drawings used by the days
+- `lessons/day-NNN.json`, `curriculum.json`: the first 14 short lessons, kept as extra practice with their saved scores. Finished: add new content to `days/`. Only the first 14 entries of `curriculum.json` are used
 - `docs/exam-facts.md`: official exam format, scoring, dates, sources, and what is unconfirmed
-- `index.html`, `app.js`, `style.css`, `sw.js`, `manifest.json`, `icons/`: the app
-- `tools/validate.ps1`: lesson checker. `tools/serve.ps1`: local preview at http://localhost:8123
+- `index.html`, `main.js`, `main.css`, `sw.js`, `manifest.json`, `icons/`: the app
+- `tools/validate.mjs`: the checker (`node tools/validate.mjs`). `tools/serve.ps1`: local preview at http://localhost:8123
 
-## “Add the next 14 days”
+## “Add the next reviewer to the app”
 
-1. Read `docs/exam-facts.md`, the next 14 entries in `curriculum.json`, and the last 3 lessons for tone and level.
-2. Write the lessons in the same format. `day-008.json` shows all four tests, `day-009.json` a photo description, `day-011.json` a matching task.
-3. Raise `lessonsReady` in `config.json`.
-4. Run `powershell -ExecutionPolicy Bypass -File tools/validate.ps1` and fix everything it reports.
-5. Reread every lesson against the quality rules below. The script cannot judge Spanish.
-6. Preview a few lessons, then commit and push. GitHub Pages updates by itself in a few minutes.
+1. Take the next reviewer (the Markdown file, if there is one) and the last two files in `days/` for format, tone and level.
+2. Write `days/day-NNN.json` with everything in the reviewer. Rebuild exercises as real questions; never paste an answer key as text. Replace the learner's name and city with `{name}` and `{city}`.
+3. Raise `daysReady` in `config.json`.
+4. Run `node tools/validate.mjs` and fix everything it reports.
+5. Reread every sentence and solve every question again. The script cannot judge Spanish.
+6. Preview the day at iPhone size, then commit. GitHub Pages updates a few minutes after the change reaches `main`.
 
-If the learner reports weak points or quiz scores, give those more practice.
+Do not rename a section `id` or reorder blocks in a published day: saved answers are stored by section id, block position and question position.
 
-## Lesson format
+## Day format
 
-- `vocab`: 10–15 new entries, never repeated from an earlier day. `es`, `en`, `ex`, `exEn`, optional `tl` (Tagalog cognate).
-- `grammar`: one point. `title`, `explain[]`, optional `table`, `examples[]`, `mistakes[]`.
-- `phrases`: `situation` and `items[]` for real life in Spain.
-- `exam[]`: tasks in the order given by the curriculum codes (R1 = reading, Tarea 1).
-  - reading: `texts[]`, `items[]`
-  - listening: `tracks[]` with `lines[]` (`who` is M or F, optional `name`), `items[]`
-  - writing: `bullets`, `words` [min, max], `model`, `modelEn`, `checklist`
-  - speaking: `bullets`, `prep` and `talk` in minutes, `model`, `modelEn`. Tarea 2 also needs `scene` (emoji) and `sceneEn`
-- `quiz`: 8–10 questions. Review days mix in earlier topics.
-- `review.daysBack`: always `[1, 3, 7, 14]`. The app builds this section itself.
-- `answer` is the position of the correct option, starting at 0. The app shuffles options, so never mention letters in `why`. Set `"fixed": true` on a task to stop shuffling (matching tasks: reading 3, listening 3 and 4).
-- Days marked `exam` in the curriculum have no lesson.
+Top level: `day`, `topic` (Spanish), `topicEn`, `minutes`, `goals[]`, `sections[]`. A section has `id` (lower-case letters), `title`, `minutes` and `blocks[]`. The usual sections are `recall`, `words`, `grammar`, `read`, `listen`, `write`, `exam`, `practice`. Words from the `words` section join the learner's cards and games once that step is finished.
+
+Block types:
+
+- `text` (`md`), `tip` (`md`). Formatting: `**bold**`, `*italic*`, `~~wrong~~`, lists, tables, a line that is only `**bold**` becomes a heading
+- `words`: `items[]` with `es`, `en`, optional `tl` (Tagalog cognate), `note`, `say` (what the voice reads). `compact: true` folds the list and leaves it out of the cards
+- `grid`: `items[]` of `[big, Spanish]` to tap, for letters and numbers. Titles that start with “Num” join the cards
+- `table`: `head`, `rows`, `say` (the column that can be tapped to hear)
+- `examples`: `items[]` of `[Spanish, English]`. `repeat`: `items[]` of `es`, optional `tip`
+- `dialogue`: `lines[]` with `who` (M or F), `name`, `text`
+- `quiz`: `items[]`, optional `texts[]` and `skill` (`reading`). Each answer is checked at once
+- `listen`: `tracks[]` with `label`, `lines[]`, optional `gloss`; `items[]`. Transcripts stay hidden until the answers are checked. With one track per question, each question shows under its track
+- `write`: `points`, `models[]` (`level` 0, 2 or 3), optional `words` [min, max], `source`, `bank`, `template`, `mistakes`
+- `speak`: `examiner[]` of `[question, English]`, optional `points`, `bank`, `image`, `prep` and `talk` in seconds, `cards`, `model`
+
+Exam tasks add `exam` (R1, L1, W1, S1…), `instructions` in Spanish, `instructionsEn` and a `note` with the real size. An exam quiz shows its answers only after the whole task.
+
+Questions: `q`, `why`, and either `options` + `answer` (position from 0) or `accept[]` (typed; the first one is shown as the answer). Typed answers ignore capitals and punctuation, and a missing accent is accepted with a reminder. `strict: true` requires the right accents, capitals and marks. `loose: true` lets the learner count an answer that means the same. Options keep their order, so spread the right answers. Never mention option letters in `why`.
 
 ## Quality rules
 
 - Spain Spanish only: vosotros, móvil, ordenador, piso, zumo, coche, billete, conducir.
-- Nothing above A2. No subjunctive, no conditional except fixed polite forms (me gustaría, ¿podría…?), no pluperfect. “¡Que aproveche!” style set phrases are fine.
-- In texts and model answers, use only grammar already taught, or make the meaning clear from context.
+- Teach only what the plan has reached. Grammar from later days appears only as a fixed phrase with its meaning.
 - Only real Tagalog cognates. If unsure, leave `tl` out. Point out differences in meaning.
-- Every question has exactly one defensible answer, proved by the text. Wrong options should be tempting.
+- Every question has exactly one defensible answer, proved by the text. Wrong options should be tempting, and `why` explains the trap.
 - All exam practice is original. Never copy official exam texts.
-- Early tasks are shortened, with a `note` that states the real exam size. Grow to full length by about day 60: writing 60–70 and 70–80 words, speaking 2–3 minutes.
+- Early tasks are shortened. They grow to full length by weeks 9–12.
 - Check accents, gender, agreement and verb forms in every sentence, including the options.
 - Check official sources before changing exam facts. Say what could not be confirmed.
+
+## App rules
+
+- Saved progress lives in `localStorage` under `dele-a2-progress`. Never rename or drop a key the app already uses.
+- `sw.js` can pair files from two versions on a slow connection. If `index.html` and the script must change together, give the script a new file name.
