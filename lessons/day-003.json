@@ -59,7 +59,7 @@
       "test": "reading", "task": "Tarea 3", "fixed": true,
       "instructions": "Lea los tres textos y relacione las preguntas con los textos (A, B o C).",
       "instructionsEn": "Read three people's texts and match each question to the right person.",
-      "note": "This is the real task format: 3 texts and 6 questions. The exam texts are longer (about 100 words each).",
+      "note": "This is the real task format: 3 texts and 6 questions. The exam texts are longer (100–120 words each).",
       "texts": [
         { "title": "A. LIZA", "text": "Hola, me llamo Liza. Soy filipina, pero vivo en Madrid. Soy enfermera. Hablo tagalo, inglés y español." },
         { "title": "B. TOM", "text": "Soy Tom y soy inglés. Vivo en Valencia con dos amigos españoles. Soy profesor de inglés. Hablo un poco de español." },

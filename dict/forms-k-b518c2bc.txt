@@ -1,0 +1,314 @@
+
+kaas	kaás	kaá	0
+kabilas	kábilas	kábila	0
+kabukis		kabuki	0
+kabulies	kabulíes	kabulí	0
+kadaris		kadari	0
+kadies	kadíes	kadí	0
+kadis	kadís	kadí	0
+kafkiana		kafkiano	15
+kafkianas		kafkiano	35
+kafkianos		kafkiano	33
+kaganatos		kaganato	0
+kaibiles		kaibil	0
+kainica	kaínica	kaínico	15
+kainicas	kaínicas	kaínico	35
+kainicos	kaínicos	kaínico	33
+kaiseres	káiseres	káiser	0
+kakais		kakai	0
+kakchikeles		kakchikel	0
+kakchiqueles		kakchiquel	0
+kalashnikovs	kaláshnikovs	kaláshnikov	0
+kalbies	kalbíes	kalbí	0
+kaleidoscopica	kaleidoscópica	kaleidoscópico	15
+kaleidoscopicas	kaleidoscópicas	kaleidoscópico	35
+kaleidoscopicos	kaleidoscópicos	kaleidoscópico	33
+kaleidoscopios		kaleidoscopio	0
+kalimotxos		kalimotxo	0
+kamacitas		kamacita	0
+kamikazes		kamikaze	0
+kamlaris		kamlari	0
+kanamicinas		kanamicina	0
+kanatos		kanato	0
+kanes		kan	0
+kanjis		kanji	0
+kankanayes		kankanay	0
+kankanays		kankanay	0
+kankuama		kankuamo	15
+kankuamas		kankuamo	35
+kankuamos		kankuamo	33,0
+kanseña		kanseño	15
+kanseñas		kanseño	35	kanseña	0
+kanseños		kanseño	33,0
+kantiana		kantiano	15
+kantianas		kantiano	35
+kantianos		kantiano	33
+kaones		kaón	0
+kappas		kappa	0
+kaqchikeles		kaqchikel	0
+karais		karai	0
+karamanidas	karamánidas	karamánida	0
+karaokes		karaoke	0
+karapes		karape	0
+karatecas		karateca	0
+karatekas		karateka	0
+karchers		karcher	0
+karites	karités	karité	0
+karmas		karma	0
+karmica	kármica	kármico	15
+karmicas	kármicas	kármico	35
+karmicos	kármicos	kármico	33
+karstes		karst	0
+karstica	kárstica	kárstico	15
+karsticas	kársticas	kárstico	35
+karsticos	kársticos	kárstico	33
+kartodromos	kartódromos	kartódromo	0
+karts		kart	0
+kartveliana		kartveliano	15
+kartvelianas		kartveliano	35
+kartvelianos		kartveliano	33
+kas		ka	0
+katanas		katana	0
+katipuneros		katipunero	0
+katiuskas		katiuska	0
+katsuobushis		katsuobushi	0
+katxis		katxi	0
+kayacs		kayac	0
+kayakistas		kayakista	0
+kayaks		kayak	0
+kazaja		kazajo	15
+kazajas		kazajo	35	kazaja	0
+kazajos		kazajo	33,0
+kazakas		kazaka	0
+kazakos		kazako	0
+kbrona		kbron	15
+kbronas		kbron	35	kbrona	0
+kbrones		kbron	0
+kebabs		kebab	0
+kelps		kelp	0
+kelvins		kelvin	0
+kemalistas		kemalista	0
+kemetica	kemética	kemético	15
+kemeticas	keméticas	kemético	35
+kemeticos	keméticos	kemético	33
+keniana		keniano	15
+kenianas		keniano	35	keniana	0
+kenianos		keniano	33,0
+keniatas		keniata	0
+kennedyana		kennedyano	15
+kennedyanas		kennedyano	35
+kennedyanos		kennedyano	33
+kentuckiana		kentuckiano	15
+kentuckianas		kentuckiano	35	kentuckiana	0
+kentuckianos		kentuckiano	33,0
+kenyana		kenyano	15
+kenyanas		kenyano	35	kenyana	0
+kenyanos		kenyano	33,0
+keperis	keperís	keperí	0
+kepis		kepi	0
+keqchies	keqchíes	keqchí	0
+keqchis	keqchís	keqchí	0
+keratinas		keratina	0
+kerigmas		kerigma	0
+kermeses		kermés	0
+kerosenes		kerosene	0	kerosén	0
+kerosenos		keroseno	0
+kesteritas		kesterita	0
+ketchups		ketchup	0
+keynesiana		keynesiano	15
+keynesianas		keynesiano	35
+keynesianos		keynesiano	33
+khoikhois		khoikhoi	0
+kibis		kibi	0
+kiches	kichés	kiché	0
+kichwas		kichwa	0
+kieveña		kieveño	15
+kieveñas		kieveño	35	kieveña	0
+kieveños		kieveño	33,0
+kievitas		kievita	0
+kikimoras		kikimora	0
+kikos		kiko	0
+kikuyus		kikuyu	0
+kilatajes		kilataje	0
+kilates		kilate	0
+kilices	kílices	kílice	0
+kilillos		kilillo	0
+kilitos		kilito	0
+kills		kill	0
+kilocalorias	kilocalorías	kilocaloría	0
+kilociclos		kilociclo	0
+kilogrametros	kilográmetros	kilográmetro	0
+kilogramos		kilogramo	0
+kilohercios		kilohercio	0
+kilojulios		kilojulio	0
+kilolitros		kilolitro	0
+kilometra		kilometrar	5,6
+kilometra	kilometrá	kilometrar	7
+kilometraba		kilometrar	26
+kilometrabais		kilometrar	65
+kilometrabamos	kilometrábamos	kilometrar	66
+kilometraban		kilometrar	38
+kilometrabas		kilometrar	64
+kilometrad		kilometrar	24
+kilometrada		kilometrado	15
+kilometradas		kilometrado	35
+kilometrado		kilometrar	22
+kilometrados		kilometrado	33
+kilometrais	kilometráis	kilometrar	40
+kilometrajes		kilometraje	0
+kilometramos		kilometrar	50
+kilometran		kilometrar	9
+kilometrando		kilometrar	46
+kilometrara		kilometrar	23
+kilometrara	kilometrará	kilometrar	52
+kilometrarais		kilometrar	61
+kilometraramos	kilometráramos	kilometrar	56
+kilometraran		kilometrar	60
+kilometraran	kilometrarán	kilometrar	57
+kilometraras		kilometrar	45
+kilometraras	kilometrarás	kilometrar	62
+kilometrare	kilometraré	kilometrar	54
+kilometrareis	kilometraréis	kilometrar	67
+kilometraremos		kilometrar	63
+kilometraria	kilometraría	kilometrar	53
+kilometrariais	kilometraríais	kilometrar	69
+kilometrariamos	kilometraríamos	kilometrar	55
+kilometrarian	kilometrarían	kilometrar	70
+kilometrarias	kilometrarías	kilometrar	68
+kilometraron		kilometrar	51
+kilometras		kilometrar	20
+kilometras	kilometrás	kilometrar	28
+kilometrase		kilometrar	23
+kilometraseis		kilometrar	61
+kilometrasemos	kilometrásemos	kilometrar	56
+kilometrasen		kilometrar	60
+kilometrases		kilometrar	45
+kilometraste		kilometrar	36
+kilometrasteis		kilometrar	59
+kilometre		kilometrar	3,4
+kilometre	kilometré	kilometrar	2
+kilometreis	kilometréis	kilometrar	48
+kilometremos		kilometrar	49,47
+kilometren		kilometrar	18,19
+kilometres		kilometrar	12
+kilometres	kilometrés	kilometrar	1
+kilometrica	kilométrica	kilométrico	15
+kilometricas	kilométricas	kilométrico	35
+kilometricos	kilométricos	kilométrico	33
+kilometro		kilometrar	13
+kilometro	kilometró	kilometrar	30
+kilometros	kilómetros	kilómetro	0
+kilometros cuadrados	kilómetros cuadrados	kilómetro cuadrado	0
+kilopondios		kilopondio	0
+kilos		kilo	0
+kilotoneladas		kilotonelada	0
+kilotones		kilotón	0
+kilovatios		kilovatio	0
+kilovoltios		kilovoltio	0
+kilowatts		kilowatt	0
+kimberlitas		kimberlita	0
+kimchis		kimchi	0
+kimonos		kimono	0
+kinasas		kinasa	0
+kindergartens		kindergarten	0
+kinders	kínders	kínder	0
+kinditas		kindita	0
+kinesa		kinés	15
+kinesas		kinés	35	kinesa	0
+kinescopios		kinescopio	0
+kineses		kinés	33,0
+kinesica	kinésica	kinésico	15
+kinesicas	kinésicas	kinésico	35
+kinesicos	kinésicos	kinésico	33
+kinesinas		kinesina	0
+kinesiologas	kinesiólogas	kinesióloga	0
+kinesiologos	kinesiólogos	kinesiólogo	0
+kinesioterapias		kinesioterapia	0
+kinestesias		kinestesia	0
+kinestesica	kinestésica	kinestésico	15
+kinestesicas	kinestésicas	kinestésico	35
+kinestesicos	kinestésicos	kinestésico	33
+kinestetica	kinestética	kinestético	15
+kinesteticas	kinestéticas	kinestético	35
+kinesteticos	kinestéticos	kinestético	33
+kinetica	kinética	kinético	15
+kineticas	kinéticas	kinético	35
+kineticos	kinéticos	kinético	33
+kinetoscopios		kinetoscopio	0
+kinilaws		kinilaw	0
+kiones		kión	0	kion	0
+kioscos		kiosco	0
+kioskeras		kioskera	0
+kioskeros		kioskero	0
+kioskos		kiosko	0
+kiosqueras		kiosquera	0
+kiosqueros		kiosquero	0
+kiowas		kiowa	0
+kipas	kipás	kipá	0
+kirchneristas		kirchnerista	0
+kirguisa		kirguís	15	kirguiso	15
+kirguisas		kirguís	35	kirguiso	35	kirguisa	0
+kirguises		kirguís	33,0
+kirguisos		kirguiso	33,0
+kirguiza		kirguizo	15
+kirguizas		kirguizo	35	kirguiza	0
+kirguizos		kirguizo	33,0
+kiribatiana		kiribatiano	15
+kiribatianas		kiribatiano	35	kiribatiana	0
+kiribatianos		kiribatiano	33,0
+kiribaties	kiribatíes	kiribatí	0
+kirkificaciones		kirkificación	0
+kirkifico		kirkificar	13
+kisombas		kisomba	0
+kiteboards		kiteboard	0
+kitesurfistas		kitesurfista	0
+kits		kit	0
+kiwis		kiwi	0
+kizombas		kizomba	0
+klebsiellas		klebsiella	0
+kleiniana		kleiniano	15
+kleinianas		kleiniano	35
+kleinianos		kleiniano	33
+knanayas		knanaya	0
+koalas		koala	0
+kobmendenses		kobmendense	0
+koines	koinés	koiné	0
+kojica	kójica	kójico	15
+kojicas	kójicas	kójico	35
+kojicos	kójicos	kójico	33
+kokoros		kokoro	0
+kokotxas		kokotxa	0
+koljoses		koljós	0
+kombuchas		kombucha	0
+kopeks		kopek	0
+kopeks	kópeks	kópek	0
+kosheres		kosher	0
+kosovares		kosovar	0
+krausismos		krausismo	0
+krausistas		krausista	0
+kriptonitas		kriptonita	0
+krisnaistas	krisnaístas	krisnaísta	0
+kryptonitas		kryptonita	0
+kuchenes	kúchenes	kuchen	0
+kudues	kudúes	kudú	0
+kudus	kudús	kudú	0
+kufiyas		kufiya	0
+kufiyyas		kufiyya	0
+kukas		kuka	0
+kullawadas		kullawada	0
+kumquats		kumquat	0
+kunafas		kunafa	0
+kunas		kuna	0
+kundalinis		kundalini	0
+kurda		kurdo	15
+kurdas		kurdo	35	kurda	0
+kurdoarabes	kurdoárabes	kurdoárabe	0
+kurdoislamistas		kurdoislamista	0
+kurdos		kurdo	33,0
+kurganes		kurgán	0
+kushitas		kushita	0
+kuwaities	kuwaitíes	kuwaití	0
+kuwaitis	kuwaitís	kuwaití	0
+kuzus		kuzu	0
+kvases		kvas	0
+kwachas		kwacha	0

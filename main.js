@@ -14,9 +14,10 @@ let config, plan, curriculum, openedOn;
 /* ---------- saved progress (stays on this phone) ----------
    done, scores, texts: the short lessons (the first version of the app used only these).
    days[n]: a = answers, o = "mine was right too", c = checked tasks, s = finished steps,
-            t = texts, p = ticked points, m = self-marks 0-3, done = date finished */
+            t = texts, p = ticked points, m = self-marks 0-3, done = date finished
+   mine = words added from the dictionary, looked = last words looked up */
 const KEY = 'dele-a2-progress';
-let state = { done: {}, scores: {}, texts: {}, theme: 'dark', days: {}, srs: {}, miss: {}, active: {}, best: {}, name: '', city: '', slow: false };
+let state = { done: {}, scores: {}, texts: {}, theme: 'dark', days: {}, srs: {}, miss: {}, active: {}, best: {}, mine: {}, looked: [], name: '', city: '', slow: false };
 try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* start fresh */ }
 function save() {
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { toast('Could not save on this phone.'); }
@@ -144,6 +145,7 @@ const ICON = {
   today: svg('<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>'),
   days: svg('<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'),
   words: svg('<rect x="3" y="7" width="13" height="13" rx="2"/><path d="M8 7V4h13v13h-5"/>'),
+  dictionary: svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/>'),
   progress: svg('<path d="M5 20v-7M12 20V4M19 20v-11"/>'),
   sound: svg('<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 010 7M19 6a9 9 0 010 12"/>'),
   tick: svg('<path d="M5 12.5l4.5 4.5L19 7.5"/>'),
@@ -292,21 +294,22 @@ let renderId = 0, here = [], day, sectionNow, session;
 async function render() {
   const id = ++renderId;
   stopAll();
-  here = decodeURIComponent(location.hash.slice(2)).split('/').filter(Boolean);
+  closeSheet();
+  here = location.hash.slice(2).split('/').filter(Boolean).map(decodeURIComponent);
   const [a, b, c] = here;
   session = null;
   let html;
   try {
     html = await (a === 'days' ? daysPage() : a === 'day' && c === 'finish' ? finishPage(+b) : a === 'day' && c ? stepPage(+b, c) : a === 'day' ? dayPage(+b)
-      : a === 'words' && b ? practicePage(b, c) : a === 'words' ? wordsPage() : a === 'progress' ? progressPage() : a === 'short' ? shortPage(+b) : homePage());
+      : a === 'words' && b ? practicePage(b, c) : a === 'words' ? wordsPage() : a === 'dictionary' ? dictPage() : a === 'word' ? wordPage(b) : a === 'progress' ? progressPage() : a === 'short' ? shortPage(+b) : homePage());
   } catch (e) {
     console.error(e);
     html = '<div class="notice"><p>This page is not saved on your phone yet. Connect to the internet once and try again.</p><button type="button" class="primary" data-do="retry">Try again</button></div>';
   }
   if (id !== renderId) return;
   app.innerHTML = `<div class="screen">${html}</div>`;
-  const tab = a === 'days' || a === 'day' || a === 'short' ? 'days' : a === 'words' || a === 'progress' ? a : 'today';
-  $('bar').innerHTML = [['today', 'Today', ''], ['days', 'Days', 'days'], ['words', 'Words', 'words'], ['progress', 'Progress', 'progress']]
+  const tab = a === 'days' || a === 'day' || a === 'short' ? 'days' : a === 'word' || a === 'dictionary' ? 'dictionary' : a === 'words' || a === 'progress' ? a : 'today';
+  $('bar').innerHTML = [['today', 'Today', ''], ['days', 'Days', 'days'], ['words', 'Words', 'words'], ['dictionary', 'Dictionary', 'dictionary'], ['progress', 'Progress', 'progress']]
     .map(([t, name, h]) => `<a href="#/${h}" ${t === tab ? 'aria-current="page"' : ''}>${ICON[t]}<span>${name}</span></a>`).join('');
   scrollTo(0, 0);
   if (session) drawSession();
@@ -424,6 +427,7 @@ async function pool() {
   const seen = new Map(), add = w => { if (!seen.has(w.es)) seen.set(w.es, w); };
   for (let n = 1; n <= config.daysReady; n++) if (peek(n).done || peek(n).s.words) try { dayWords(await getDay(n)).forEach(add); } catch (e) { /* not saved offline yet */ }
   for (let n = 1; n <= config.lessonsReady; n++) if (state.done[n]) try { (await getLesson(n)).vocab.forEach(add); } catch (e) { /* not saved offline yet */ }
+  Object.entries(state.mine).forEach(([es, en]) => add({ es, en }));
   return [...seen.values()];
 }
 async function wordsPage() {
@@ -662,6 +666,268 @@ function setTheme() {
   document.querySelector('meta[name=theme-color]').content = state.theme === 'dark' ? '#14171c' : '#f5f4f0';
 }
 
+/* ---------- dictionary ----------
+   dict/ is built by tools/dictionary/build.py from Wiktionary. Every file name in dict/index.json contains
+   its version, so a saved file never changes. DICT_READY marks the version that is completely on this phone. */
+const DICT_READY = 'dict/ready.json';
+const savedCache = async () => ('caches' in window ? caches.open(CACHE).catch(() => null) : null);
+async function savedText(url) { // the saved copy first: these files never change
+  const c = await savedCache(), hit = c && await c.match(url);
+  return hit ? hit.text() : getText(url);
+}
+// Same as bare() in build.py: lower case, no accents (ñ stays), no punctuation.
+const keyOf = s => (/^[a-zñ]+(?: [a-zñ]+)*$/.test(s) ? s : s.toLowerCase().normalize('NFD').replace(/[\u0300-\u0302\u0304-\u036f]/g, '').replace(/([^n]|^)\u0303/g, '$1').normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, ' ').trim());
+let dictLoad = null, dictTexts = new Map(), asked = '';
+function openDict() {
+  dictLoad = dictLoad || (async () => {
+    const c = await savedCache(), ready = c && await c.match(DICT_READY), index = ready ? await ready.json() : await getJson('dict/index.json');
+    const rows = (await Promise.all(index.entries.map(f => savedText('dict/' + f)))).join('\n').split('\n'), at = new Map();
+    const keys = rows.map((r, i) => { const k = keyOf(r.slice(0, r.indexOf('\t'))), l = at.get(k); if (l) l.push(i); else at.set(k, [i]); return k; });
+    return { index, rows, keys, at, own: await lessonLines() };
+  })().catch(e => { dictLoad = null; throw e; });
+  return dictLoad;
+}
+const dictText = f => { if (!dictTexts.has(f)) dictTexts.set(f, savedText('dict/' + f).catch(e => { dictTexts.delete(f); throw e; })); return dictTexts.get(f); };
+// Everything the lessons already translate: words, examples and phrases.
+async function lessonLines() {
+  const seen = new Map(), add = (es, en, from) => { const k = keyOf(es); if (k && en && !seen.has(k)) seen.set(k, { es, en, from, k: ` ${k} ` }); };
+  for (let n = 1; n <= config.daysReady; n++) try {
+    eachBlock(await getDay(n), b => {
+      if (b.type === 'words') b.items.forEach(w => add(w.es, w.en, `Día ${n}`));
+      if (b.type === 'examples') b.items.forEach(([es, en]) => add(es, en, `Día ${n}`));
+      (b.bank || []).concat(b.examiner || []).forEach(([es, en]) => add(es, en, `Día ${n}`));
+    });
+  } catch (e) { /* not saved offline yet */ }
+  for (let n = 1; n <= config.lessonsReady; n++) try { (await getLesson(n)).vocab.forEach(w => add(w.es, w.en, `Short lesson ${n}`)); } catch (e) { /* not saved offline yet */ }
+  return [...seen.values()];
+}
+const REGION = /Mexico|Salvador|Chile|Latin America|Honduras|Venezuela|Colombia|Peru|Nicaragua|Rioplatense|Guatemala|Bolivia|Argentina|Cuba|Dominican|Ecuador|Rica|Rico|Paraguay|Panama|Central America|Philippines|South America|Uruguay|Caribbean|old-fashioned|no longer used|rare|vulgar|slang|gender-neutral/;
+function entry(d, i) {
+  const [word, rank, main, blocks] = d.rows[i].split('\t');
+  return { i, word, rank: +rank || 99999, main, blocks: JSON.parse(blocks) };
+}
+const tidyGloss = g => g.replace(/^female equivalent of ([^(]+) \(“/, 'female form of $1 (“').replace(/^female equivalent of ([^:,;(]+): /, '').replace(/^clipping of ([^:]+): /, 'short for $1: ');
+function brief(e) {
+  if (e.main) return e.main;
+  const s = e.blocks.flatMap(b => b[2]).filter(x => !x[4]), best = s.filter(x => !REGION.test(x[1])), list = (best.length ? best : s).slice(0, 2).map(x => tidyGloss(x[0]));
+  if (s[0] && /vulgar|slang|offensive/.test(s[0][1]) && best.length) list.splice(0, 2, `(${s[0][1]}) ${tidyGloss(s[0][0])}`, list[0]); // never hide that a word is rude
+  const t = [...new Set(list)].join('; ');
+  return (best.length ? '' : s[0][1] ? `(${s[0][1]}) ` : '') + (t.length > 110 ? t.slice(0, 108).replace(/\s+\S*$/, '') + '…' : t);
+}
+// Exact entries, best first. Someone who types "sí" with its accent gets "sí" before "si".
+const byWord = (d, q) => {
+  const typedWord = q.trim().toLowerCase().normalize('NFC'), marks = /[^a-z ]/.test(typedWord), common = e => e.rank < 99999 || e.main;
+  // "adios" without its accent means adiós, and "si" is not the abbreviation SI.
+  const score = e => (e.word === q.trim() && (marks || common(e)) ? -2 : e.word.toLowerCase() === typedWord && (marks || (common(e) && e.word === e.word.toLowerCase())) ? -1 : e.word !== e.word.toLowerCase() && e.word !== q.trim() ? 1 : 0);
+  return (d.at.get(keyOf(q)) || []).map(i => entry(d, i)).sort((a, b) => score(a) - score(b) || a.rank - b.rank);
+};
+// The words this is a form of: soy → ser, enfermeras → enfermera, dámelo → dar.
+async function formsOf(d, q) {
+  const k = keyOf(q), file = d.index.forms[/^[a-z]/.test(k) ? k[0] : '_'], out = [];
+  if (!k || !file) return out;
+  const t = await dictText(file);
+  let p = t.indexOf(`\n${k}\t`);
+  while (p >= 0 && t.startsWith(k + '\t', p + 1)) {
+    const end = t.indexOf('\n', p + 1), cells = t.slice(p + 1, end).split('\t');
+    for (let i = 2; i < cells.length; i += 2) out.push({ form: cells[1] || k, of: cells[i], how: cells[i + 1].split(',').map(n => d.index.labels[n]) });
+    p = end;
+  }
+  const typedWord = q.trim().toLowerCase().normalize('NFC'), common = f => { const e = (d.at.get(keyOf(f.of)) || []).map(i => entry(d, i)).find(x => x.word === f.of); return e ? e.rank : 99999; };
+  // A rare verb must not hide the everyday one, and forms used only with "vos" come last.
+  return out.map(f => ({ ...f, n: (f.form === typedWord ? 0 : 1e6) + (f.how.every(h => h.startsWith('vos ')) ? 5e5 : 0) + common(f) })).sort((a, b) => a.n - b.n);
+}
+const fromEnglish = (d, q) => {
+  const k = keyOf(q), out = [];
+  if (k.length < 2) return out;
+  const near = new RegExp(`(^|[^a-z])${k.replace(/ /g, '[^a-z]+')}([^a-z]|$)`, 'i');
+  const pieces = s => s.replace(/“[^”]*”|\([^)]*\)|\[[^\]]*\]/g, '').split(/[;,]/).map(x => keyOf(x).replace(/^(to|a|an|the) /, ''));
+  const want = k.replace(/^(to|a|an|the) (?=.)/, '');
+  let hits = 0;
+  for (let i = 0; i < d.rows.length && hits < 60; i++) {
+    if (!near.test(d.rows[i].slice(d.rows[i].indexOf('\t')))) continue;
+    const e = entry(d, i), m = pieces(e.main).indexOf(want);
+    let s = m >= 0 ? m * 50 : Infinity;
+    e.blocks.flatMap(b => b[2]).slice(0, 12).forEach((x, n) => {
+      const p = pieces(x[0].replace(/^female equivalent of .+? \(“(.*)”\)$/, '$1')).indexOf(want);
+      if (p >= 0) s = Math.min(s, 150 + n * 150 + p * 60 + (REGION.test(x[1]) ? 3000 : 0) + (e.main ? 100 : 0));
+    });
+    if (s < Infinity) { out.push({ e, s: s + Math.min(e.rank, 9000) / 6 }); hits++; }
+  }
+  return out.sort((a, b) => a.s - b.s).map(x => x.e);
+};
+// One wrong, missing or extra letter: "enfermra" → enfermera.
+function closeTo(d, k) {
+  const out = new Set(), abc = 'abcdefghijklmnñopqrstuvwxyz', add = w => { if (w !== k && d.at.has(w)) out.add(w); };
+  for (let i = 0; i <= k.length; i++) {
+    const a = k.slice(0, i), z = k.slice(i);
+    add(a + z.slice(1)); if (z.length > 1) add(a + z[1] + z[0] + z.slice(2));
+    for (const c of abc) { add(a + c + z); add(a + c + z.slice(1)); }
+  }
+  return [...out].map(w => entry(d, d.at.get(w)[0])).filter(e => e.rank < 99999).sort((a, b) => a.rank - b.rank).slice(0, 4);
+}
+const ACCENTED = { a: '[aá]', e: '[eé]', i: '[ií]', o: '[oó]', u: '[uúü]' };
+function sentences(d, k, max) { // translated example sentences that contain the phrase
+  const re = new RegExp(`(^|[^\\p{L}])${k.replace(/[aeiou]/g, c => ACCENTED[c]).replace(/ /g, '[^\\p{L}]+')}(?![\\p{L}])`, 'iu'), out = [];
+  for (let i = 0; i < d.rows.length && out.length < max; i++) {
+    if (!re.test(d.rows[i])) continue;
+    for (const x of entry(d, i).blocks.flatMap(b => b[2])) if (x[2] && re.test(x[2]) && !out.some(o => o[0] === x[2])) out.push([x[2], x[3]]);
+  }
+  return out.slice(0, max);
+}
+
+const wordLink = (w, html, cls) => `<a href="#/word/${encodeURIComponent(w)}" class="${cls || ''}">${html}</a>`;
+const wordRow = (w, en, extra) => `<div class="word">${wordLink(w, `<span class="es" lang="es">${esc(w)}</span>${extra ? `<span class="tl">${esc(extra)}</span>` : ''}<span>${esc(en)}</span>`, 'find')}${sayBtn(w)}</div>`;
+const PRONOUNS = { me: 'me', te: 'you', se: 'oneself', nos: 'us', os: 'you all', lo: 'it, him', la: 'it, her', los: 'them', las: 'them', le: 'him, her, you', les: 'them, you' };
+function howText(how) {
+  const parts = how.map(h => h.split(' + ')), plus = parts[0].slice(1);
+  return parts.map(p => p[0]).filter((x, i, a) => a.indexOf(x) === i).join(' · ') + plus.map((p, i) => ` + ${p} (${p === 'se' && plus[i + 1] ? 'him, her, them, you' : PRONOUNS[p]})`).join('');
+}
+function formRow(d, f) {
+  const e = byWord(d, f.of).find(x => x.word === f.of);
+  return wordRow(f.of, e ? brief(e) : 'see this word', `${f.form} · ${howText(f.how)}`);
+}
+async function searchHtml(d, q) {
+  const k = keyOf(q); let h = '';
+  if (!k) {
+    const looked = (state.looked || []).slice(0, 8).map(w => byWord(d, w).find(e => e.word === w)).filter(Boolean);
+    return looked.length ? `<h3>Looked up before</h3>${looked.map(e => wordRow(e.word, brief(e))).join('')}` : '';
+  }
+  const exact = byWord(d, q), forms = await formsOf(d, q), known = forms.filter(f => d.at.has(keyOf(f.of))), many = k.includes(' ');
+  const variant = many && !exact.length ? await phraseOf(d, k.split(' ')) : null; // "tengo hambre" → tener hambre
+  if (variant) exact.push(variant);
+  const low = q.trim().toLowerCase(), formFirst = known.length && known[0].form === low && !exact.some(e => e.word.toLowerCase() === low);
+  const exactHtml = exact.slice(0, 5).map(e => wordRow(e.word, brief(e))).join(''), formsHtml = known.slice(0, 4).map(f => formRow(d, f)).join('');
+  if (formFirst) h += formsHtml + (exactHtml ? '<h3>Similar spelling</h3>' + exactHtml : '');
+  else h += exactHtml + (formsHtml && exactHtml ? '<h3>Also a form of</h3>' : '') + formsHtml;
+  const own = d.own.filter(w => (many ? w.k.includes(` ${k} `) || bare(w.en).includes(k) : w.k.includes(` ${k} `) || ` ${keyOf(w.en)} `.includes(` ${k} `))).sort((a, b) => a.k.length - b.k.length).slice(0, 4);
+  const english = fromEnglish(d, q);
+  const engHtml = english.length ? `<h3>“${esc(q.trim())}” in Spanish</h3>${english.slice(0, 8).map(e => wordRow(e.word, brief(e))).join('')}` : '';
+  if (own.length) h += `<h3>In your lessons</h3>${own.map(w => pairRow([w.es, w.en])).join('')}`;
+  // An English word such as "car" can also be a very rare Spanish word: then the English side goes first.
+  const found = known.length || (exact.length && !(exact[0].rank === 99999 && !exact[0].main && english.length && english[0].rank < 99999));
+  if (!found) h = engHtml + h;
+  if (k.length > 1) {
+    const more = [];
+    for (let i = 0; i < d.keys.length && more.length < 8; i++) if (d.keys[i].startsWith(k) && d.keys[i] !== k) more.push(entry(d, i));
+    if (more.length) h += `<h3>Starts with “${esc(q.trim())}”</h3>${more.map(e => wordRow(e.word, brief(e))).join('')}`;
+  }
+  if (found) h += engHtml;
+  if (many && !exact.length) {
+    const seen = sentences(d, k, 3);
+    if (seen.length) h += `<h3>In translated sentences</h3>${seen.map(pairRow).join('')}`;
+    if (!own.some(w => w.k.trim() === k) && !english.length) h += await partsHtml(d, q);
+  }
+  if (!h) {
+    const near = closeTo(d, k);
+    h = `<div class="notice"><p><b>No reliable entry for “${esc(q.trim())}”.</b></p><p>The app does not guess. Check the spelling, or ask in your DELE A2 project.</p></div>${near.length ? `<h3>Did you mean…?</h3>${near.map(e => wordRow(e.word, brief(e))).join('')}` : ''}`;
+  }
+  return h;
+}
+async function phraseOf(d, ws) {
+  const whole = byWord(d, ws.join(' ')); if (whole.length) return whole[0];
+  if (ws.length < 2) return null;
+  for (const f of (await formsOf(d, ws[0])).slice(0, 6)) { const i = d.at.get(keyOf([f.of, ...ws.slice(1)].join(' '))); if (i) return entry(d, i[0]); }
+  return null;
+}
+async function partsHtml(d, q) { // a phrase without its own entry: longest known parts first
+  const ws = q.trim().split(/[^\p{L}\p{N}]+/u).filter(Boolean); let h = '', got = 0;
+  for (let i = 0; i < ws.length;) {
+    let n = Math.min(5, ws.length - i), row = '';
+    for (; n && !row; n--) {
+      const part = ws.slice(i, i + n).join(' '), e = n > 1 ? await phraseOf(d, ws.slice(i, i + n)) : byWord(d, part)[0], f = e && (e.rank < 99999 || e.main || n > 1) ? null : n === 1 && (await formsOf(d, part)).find(x => d.at.has(keyOf(x.of)));
+      row = f ? formRow(d, f) : e ? wordRow(e.word, brief(e)) : '';
+      if (row) { i += n; got++; break; }
+    }
+    if (!row) { h += `<p class="soft">“${esc(ws[i])}”: no reliable entry.</p>`; i++; } else h += row;
+  }
+  return got ? `<h3>Word by word</h3><p class="soft small">This whole phrase has no entry of its own. These are its parts. Together they can mean something different.</p>${h}` : '';
+}
+
+const SOURCE = 'Meanings: <a href="https://en.wiktionary.org/" target="_blank" rel="noopener">Wiktionary</a>, written and checked by people, under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> licence. Main meanings of everyday words were checked again for this app.';
+async function dictPage() {
+  let list;
+  try { const d = await openDict(); list = await searchHtml(d, asked); } catch (e) { list = '<div class="notice"><p>The dictionary is not saved on your phone yet. Connect to the internet and open this page once.</p><button type="button" class="primary" data-do="retry">Try again</button></div>'; }
+  return `<h1>Dictionary</h1><input type="search" id="ask" data-do="ask" value="${esc(asked)}" aria-label="Search the dictionary" placeholder="Any Spanish or English word" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="search">
+    <p class="soft small">Type it as you see it: <b lang="es">soy</b>, <b lang="es">enfermeras</b>, <b lang="es">echar de menos</b>. Accents are optional.</p>
+    <div id="found">${list}</div><p class="soft small" id="offline">${offlineText()}</p><p class="soft small">${SOURCE}</p>`;
+}
+const TENSES = [['Present', 'I speak, I am speaking'], ['Past: finished action', 'I spoke'], ['Past: habit or background', 'I used to speak, I was speaking'], ['Future', 'I will speak'], ['Conditional', 'I would speak'], ['Present subjunctive', 'used after “I want that…”, “I hope that…”']];
+async function verbHtml(d, word) {
+  const t = await dictText(d.index.verbs), p = t.indexOf(`\n${word}\t`);
+  if (p < 0) return '';
+  const c = t.slice(p + word.length + 2, t.indexOf('\n', p + 1)).split('|'), who = ['yo', 'tú', 'él, ella, usted', 'nosotros', 'vosotros', 'ellos, ellas, ustedes'];
+  const table = cells => tableHtml(['', ''], cells.filter(x => x[1]).map(([a, b]) => [`<span class="soft" lang="es">${a}</span>`, `<button type="button" class="hear" lang="es" data-do="say" data-x="${esc(b)}">${ICON.sound}<span>${esc(b)}</span></button>`])).replace(/<thead>.*?<\/thead>/, '');
+  return `<h3>Forms</h3>${TENSES.map(([name, hint], n) => (c.slice(2 + n * 6, 8 + n * 6).some(Boolean) ? reveal(`<span>${name}<br><small class="soft">${hint}</small></span>`, table(who.map((w, i) => [w, c[2 + n * 6 + i]]))) : '')).join('')}
+    ${c.slice(38).some(Boolean) ? reveal('<span>Commands<br><small class="soft">Speak!</small></span>', table(['tú', 'usted', 'vosotros', 'ustedes'].map((w, i) => [w, c[38 + i]]))) : ''}
+    ${reveal('<span>-ing and “done” forms<br><small class="soft">speaking, spoken</small></span>', table([['-ing', c[0]], ['done', c[1]]]))}`;
+}
+const LINKED = /^(?:alternative (?:form|spelling|letter-case form)|synonym|clipping|ellipsis|misspelling|superseded spelling|obsolete spelling|apocopic form|female equivalent|male equivalent|diminutive|augmentative|superlative degree|comparative degree|initialism|abbreviation|acronym|contraction|feminine singular|feminine plural|masculine plural) of ([^:,;(“]+)/;
+function sensesHtml(d, [kind, h, list], es) {
+  const [g, forms] = h.split('|'), gender = { m: 'masculine', f: 'feminine', 'm pl': 'masculine plural', 'f pl': 'feminine plural', 'm sg': 'masculine', 'f sg': 'feminine' }[g] || (g ? 'masculine or feminine' : '');
+  const one = s => {
+    const ref = s[0].match(LINKED), to = ref && byWord(d, ref[1].trim())[0];
+    return `<li class="${s[4] ? 'sub' : ''}">${s[1] ? `<span class="label">${esc(s[1])}</span> ` : ''}${esc(tidyGloss(s[0]))}${to && to.word !== es ? ` ${wordLink(to.word, `See ${esc(to.word)}`, 'see')}` : ''}${s[2] ? `<span class="eg"><span lang="es">${esc(s[2])}</span><br>${esc(s[3])}</span>` : ''}</li>`;
+  };
+  return `<h3>${esc([kind[0].toUpperCase() + kind.slice(1), gender].filter(Boolean).join(', '))}</h3>${forms ? `<p class="soft small">${esc(forms)}</p>` : ''}<ol class="senses">${list.slice(0, 5).map(one).join('')}</ol>${list.length > 5 ? reveal(plural(list.length - 5, 'more meaning'), `<ol class="senses" start="6">${list.slice(5).map(one).join('')}</ol>`) : ''}`;
+}
+// "piso" → "el piso". Nouns go on a card with their article; el agua and el hambre are feminine but take "el".
+function cardWord(e) {
+  const b = e.blocks[0]; if (!b || b[0] !== 'noun') return e.word;
+  const g = b[1].split('|')[0], stressedA = /^h?á|^(agua|aula|alma|arma|hambre|área|águila|ala|ancla|hada|habla|hacha|asma|ave|arpa|alba|arca|ama|haba|aria|asa|ansia|ascua|aya|haya|alza)$/.test(e.word);
+  return ({ m: 'el ', f: stressedA ? 'el ' : 'la ', 'm pl': 'los ', 'f pl': 'las ' }[g] || '') + e.word;
+}
+async function wordPage(word) {
+  const d = await openDict(), all = byWord(d, word), e = all.find(x => x.word === word) || all[0], k = keyOf(word);
+  if (!e) { asked = word; return dictPage(); }
+  const forms = (await formsOf(d, word)).filter(f => f.form === e.word.toLowerCase() && f.of !== e.word && d.at.has(keyOf(f.of)));
+  state.looked = [e.word, ...(state.looked || []).filter(w => w !== e.word)].slice(0, 20); save();
+  const phrases = []; const has = ` ${k} `;
+  for (let i = 0; i < d.keys.length && phrases.length < 10; i++) if (d.keys[i].length > k.length && d.keys[i].includes(' ') && ` ${d.keys[i]} `.includes(has)) phrases.push(entry(d, i));
+  const own = d.own.filter(w => w.k.includes(has)).sort((a, b) => a.k.length - b.k.length).slice(0, 4), es = cardWord(e), kept = !!(state.mine || {})[es];
+  const others = all.filter(x => x !== e).slice(0, 4);
+  return `${link('dictionary', '‹ Dictionary', 'back')}<div class="split"><h1 lang="es">${esc(es)}</h1>${sayBtn(es)}</div><p class="big">${esc(brief(e))}</p>
+    <button type="button" class="wide${kept ? '' : ' primary'}" data-do="keep" data-x="${esc(JSON.stringify([es, brief(e)]))}">${kept ? 'In my word cards (tap to remove)' : 'Add to my word cards'}</button>
+    ${e.blocks.map(b => sensesHtml(d, b, e.word)).join('')}
+    ${forms.length ? `<h3>Also a form of</h3>${forms.slice(0, 4).map(f => formRow(d, f)).join('')}` : ''}
+    ${await verbHtml(d, e.word)}
+    ${own.length ? `<h3>In your lessons</h3>${own.map(w => pairRow([w.es, w.en])).join('')}` : ''}
+    ${phrases.length ? `<h3>Phrases</h3>${phrases.map(p => wordRow(p.word, brief(p))).join('')}` : ''}
+    ${others.length ? `<h3>Looks similar</h3>${others.map(p => wordRow(p.word, brief(p))).join('')}` : ''}<p class="soft small">${SOURCE}</p>`;
+}
+
+/* Tap a word in a Spanish text to see what it means. */
+const WORDCHAR = /[\p{L}\p{M}]/u;
+function wordAt(x, y) {
+  const r = document.caretRangeFromPoint ? document.caretRangeFromPoint(x, y) : null, n = r && r.startContainer;
+  if (!n || n.nodeType !== 3 || !n.parentElement.closest('[lang=es]')) return null;
+  const t = n.data; let a = r.startOffset, z = a;
+  while (a && WORDCHAR.test(t[a - 1])) a--;
+  while (z < t.length && WORDCHAR.test(t[z])) z++;
+  if (a === z) return null;
+  r.setStart(n, a); r.setEnd(n, z);
+  if (![...r.getClientRects()].some(b => x >= b.left - 6 && x <= b.right + 6 && y >= b.top - 6 && y <= b.bottom + 6)) return null;
+  const part = s => s.split(/[^\p{L}\p{M} ]/u), list = s => s.split(' ').filter(Boolean); // only words of the same sentence
+  return { word: t.slice(a, z), before: list(part(t.slice(0, a)).pop()).slice(-3), after: list(part(t.slice(z))[0]).slice(0, 3) };
+}
+// The longest phrase around the word that has its own entry: buenos → buenos días.
+async function phraseAround(d, { word, before, after }) {
+  const ws = [...before, word, ...after], at = before.length;
+  for (let n = Math.min(5, ws.length); n > 1; n--) for (let i = Math.max(0, at - n + 1); i <= at && i + n <= ws.length; i++) { const e = await phraseOf(d, ws.slice(i, i + n)); if (e && (e.main || /[^ ]{4}/.test(e.word))) return e; }
+  return null;
+}
+async function peekWord(at) {
+  const { word } = at; let h;
+  try {
+    const d = await openDict(), exact = byWord(d, word), forms = (await formsOf(d, word)).filter(f => d.at.has(keyOf(f.of))), low = word.toLowerCase();
+    const same = exact.filter(e => e.word.toLowerCase() === low), list = same.length ? same : forms.some(f => f.form === low) ? [] : exact;
+    const phrase = await phraseAround(d, at);
+    h = (phrase ? wordRow(phrase.word, brief(phrase), 'phrase') : '') + list.slice(0, 2).map(e => wordRow(e.word, brief(e))).join('') + forms.filter(f => f.form === low || !list.length).slice(0, 2).map(f => formRow(d, f)).join('') || '<p>No reliable entry for this word. It may be a name.</p>';
+  } catch (e) { h = '<p>The dictionary is not saved on your phone yet. Connect to the internet once.</p>'; }
+  $('sheet').innerHTML = `<div class="split"><h2 lang="es">${esc(word)}</h2><button type="button" class="round" data-do="closeSheet" aria-label="Close">✕</button></div>${h}`;
+  $('sheet').hidden = false;
+}
+const closeSheet = () => { const s = $('sheet'); if (s) s.hidden = true; };
+
 /* ---------- taps ---------- */
 const blockAt = el => { const s = el.closest('[data-b]'), k = s.dataset.b; return { el: s, k, b: sectionNow.blocks[+k.split('.')[1]] }; };
 function redraw({ el, k, b }, focusKey) {
@@ -729,6 +995,14 @@ const DO = {
     r.done = dubaiDate(); day.sections.forEach(s => { r.s[s.id] = 1; }); studied(); confetti(); render();
     toast(`¡Muy bien! ${plural(streak(), 'day')} in a row.`);
   },
+  keep: (b, x) => {
+    const [es, en] = JSON.parse(x);
+    if (state.mine[es]) delete state.mine[es]; else state.mine[es] = en;
+    save(); const on = !!state.mine[es];
+    b.textContent = on ? 'In my word cards (tap to remove)' : 'Add to my word cards'; b.classList.toggle('primary', !on);
+    if (on) toast('Added. You will find it in Words.');
+  },
+  closeSheet,
   flip: () => { session.open = true; drawSession(); },
   grade: (b, x) => {
     const s = session, w = s.list[s.i], r = state.srs[w.es] || { b: 0 }, again = s.list.indexOf(w) < s.i;
@@ -777,9 +1051,16 @@ const DO = {
     if (on) toast(`¡Muy bien! ${plural(streak(), 'day')} in a row.`);
   },
 };
-app.addEventListener('click', e => {
+document.addEventListener('click', e => {
   const b = e.target.closest('button[data-do]');
-  if (b && DO[b.dataset.do]) DO[b.dataset.do](b, b.dataset.x);
+  if (b) { if (DO[b.dataset.do]) DO[b.dataset.do](b, b.dataset.x); return; }
+  if (e.target.closest('#sheet, a, button, input, textarea, summary, label')) return;
+  closeSheet();
+  if (here[0] !== 'day' && here[0] !== 'short' && !session) return;
+  const tapped = wordAt(e.clientX, e.clientY); if (!tapped) return;
+  const s = e.target.closest('[data-b]'), at = s && blockAt(s);
+  if (at && at.b.exam && at.b.items && !peek(day.day).c[at.k]) return toast('This is exam practice. Check your answers first, then tap any word to see its meaning.');
+  peekWord(tapped);
 });
 // Tapping an accent key must not take the keyboard away from the text box.
 app.addEventListener('pointerdown', e => { if (e.target.closest('.keys')) e.preventDefault(); });
@@ -797,11 +1078,16 @@ app.addEventListener('submit', e => {
     save(); days.clear(); toast('Saved on this phone.'); render();
   }
 });
+let askTimer;
 app.addEventListener('input', async e => {
   const el = e.target, k = el.dataset.do;
   if (k === 'write') { const at = blockAt(el); record(day.day).t[at.k] = el.value; studied(); at.el.querySelector('.count').textContent = counted(el.value, at.b.words); }
   else if (k === 'point') { const at = blockAt(el), r = record(day.day); if (el.checked) r.p[at.k + '.' + el.dataset.x] = 1; else delete r.p[at.k + '.' + el.dataset.x]; save(); }
   else if (k === 'shortWrite') { state.texts[lesson.day + '-' + el.dataset.x] = el.value; save(); el.closest('.task').querySelector('.count').textContent = counted(el.value, lesson.exam[el.dataset.x].words); }
+  else if (k === 'ask') {
+    asked = el.value; clearTimeout(askTimer);
+    askTimer = setTimeout(async () => { const q = asked, d = await openDict(), h = await searchHtml(d, q); if (q === asked && $('found')) $('found').innerHTML = h; }, 150);
+  }
   else if (k === 'find') { const v = el.value, ws = await pool(); if ($('book')) $('book').innerHTML = bookHtml(ws, v); }
 });
 addEventListener('hashchange', () => config && render());
@@ -812,14 +1098,42 @@ document.addEventListener('visibilitychange', () => {
 });
 
 /* ---------- start ---------- */
+// Saves everything on this phone. Lessons are fetched again once a day, so a corrected lesson replaces the old copy.
+const offline = { have: 0, total: 0, failed: false };
+const offlineText = () => (offline.total && offline.have === offline.total ? '✓ Everything is saved on this phone. The app works without internet.'
+  : offline.failed ? 'Not everything is saved for offline use yet. Open the app with internet to finish.' : `Saving the app for offline use: ${offline.have} of ${offline.total || '…'} files. Keep it open for a moment.`);
+function tellOffline() { const p = $('offline'); if (p) p.textContent = offlineText(); }
 async function saveOffline() {
-  if (!('caches' in window)) return;
-  const c = await caches.open(CACHE), keep = async url => { if (!(await c.match(url))) await c.add(url); };
-  for (let n = 1; n <= config.lessonsReady; n++) await keep(lessonUrl(n));
-  for (let n = 1; n <= config.daysReady; n++) {
-    await keep(dayUrl(n));
-    const pics = []; eachBlock(await getDay(n), b => { if (b.image) pics.push(b.image.src); });
-    for (const p of pics) await keep(p);
+  const c = await savedCache(); if (!c) return;
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+  const stamp = `${dubaiDate()} ${config.daysReady}`, fresh = state.fresh !== stamp;
+  const files = ['./', 'main.css', 'main.js', 'config.json', 'curriculum.json', 'plan.json', 'manifest.json'];
+  for (let n = 1; n <= config.daysReady; n++) files.push(dayUrl(n));
+  for (let n = 1; n <= config.lessonsReady; n++) files.push(lessonUrl(n));
+  const ready = await c.match(DICT_READY); let index = ready && await ready.json(), newest = index;
+  try { newest = await getJson('dict/index.json'); } catch (e) { /* offline: keep what is saved */ }
+  const parts = newest ? [...newest.entries, newest.verbs, ...Object.values(newest.forms)].map(f => 'dict/' + f) : ['dict/index.json'];
+  Object.assign(offline, { have: 0, total: files.length + parts.length, failed: false });
+  const keep = async (url, again) => {
+    const hit = await c.match(url);
+    if (!hit || again) try { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(url); await c.put(url, r); } catch (e) { if (!hit) { offline.failed = true; return; } }
+    offline.have++; tellOffline();
+  };
+  for (const f of files) {
+    await keep(f, fresh && /^(days|lessons)/.test(f));
+    if (f.startsWith('days/')) try { // pictures of the day
+      const pics = []; eachBlock(await getDay(+f.slice(9, 12)), b => { if (b.image) pics.push(b.image.src); });
+      offline.total += pics.length; for (const p of pics) await keep(p);
+    } catch (e) { offline.failed = true; }
+  }
+  for (const f of parts) await keep(f);
+  tellOffline();
+  if (offline.have < offline.total) return;
+  if (navigator.onLine) { state.fresh = stamp; save(); }
+  const v = JSON.stringify(newest);
+  if (JSON.stringify(index) !== v) { // the new dictionary is complete: use it and drop the old one
+    await c.put(DICT_READY, new Response(v)); dictLoad = null; dictTexts.clear();
+    for (const r of await c.keys()) { const f = new URL(r.url).pathname.split('/dict/')[1]; if (f && f.endsWith('.txt') && !parts.includes('dict/' + f)) await c.delete(r); }
   }
 }
 async function start() {
@@ -831,8 +1145,14 @@ async function start() {
     return;
   }
   lessons.clear(); days.clear();
+  if (!$('sheet')) document.body.insertAdjacentHTML('beforeend', '<aside id="sheet" role="dialog" aria-label="Meaning" hidden></aside>');
   await render();
-  saveOffline().catch(() => {});
+  saveOffline().catch(() => { offline.failed = true; tellOffline(); });
 }
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator) {
+  // A new version arrived while the app was opening: show it now, unless the learner is already busy.
+  let busy = !navigator.serviceWorker.controller; addEventListener('pointerdown', () => { busy = true; }, { once: true });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!busy) { busy = true; location.reload(); } });
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
 start();

@@ -1,0 +1,5997 @@
+
+naams		naam	0
+nabajas		nabaja	0
+nabales		nabal	0
+nabares		nabar	0
+nabas		naba	0
+nabatea		nabateo	15
+nabateas		nabateo	35	nabatea	0
+nabateos		nabateo	33,0
+naboriana		naboriano	15
+naborianas		naboriano	35
+naborianos		naboriano	33
+nabos		nabo	0
+naca		naco	15
+nacarada		nacarado	15
+nacaradas		nacarado	35
+nacarados		nacarado	33
+nacaras	nácaras	nácara	0
+nacares	nácares	nácar	0
+nacas		naco	35	naca	0
+nacatamales		nacatamal	0
+nace		nacer	5,6
+nace	nacé	nacer	7
+naced		nacer	24
+nacederos		nacedero	0
+naceis	nacéis	nacer	40
+nacela		nacer	17
+nacelas		nacer	85
+nacele		nacer	21
+nacelo		nacer	27
+nacelos		nacer	96
+nacemos		nacer	43
+nacen		nacer	9
+nacera	nacerá	nacer	52
+naceran	nacerán	nacer	57
+naceras	nacerás	nacer	62
+nacere	naceré	nacer	54
+nacereis	naceréis	nacer	67
+naceremos		nacer	63
+naceria	nacería	nacer	53
+naceriais	naceríais	nacer	69
+naceriamos	naceríamos	nacer	55
+nacerian	nacerían	nacer	70
+nacerias	nacerías	nacer	68
+nacerla		nacer	89
+nacerlas		nacer	113
+nacerle		nacer	91
+nacerles		nacer	99
+nacerlo		nacer	90
+nacerlos		nacer	101
+nacerme		nacer	31
+nacernos		nacer	97
+naceros		nacer	87
+nacerse		nacer	32
+nacerte		nacer	80
+naces		nacer	20
+naces	nacés	nacer	28
+nacha		nacho	15
+nachas		nacho	35	nacha	0
+nachos		nacho	33,0
+naci	nací	nacer	2
+nacia	nacía	nacer	26
+naciais	nacíais	nacer	65
+naciamos	nacíamos	nacer	66
+nacian	nacían	nacer	38
+nacias	nacías	nacer	64
+nacida		nacido	15
+nacidas		nacido	35
+nacido		nacer	22
+nacidos		nacido	33,0
+naciencias		naciencia	0
+naciendo		nacer	46
+naciendola	naciéndola	nacer	141
+naciendolas	naciéndolas	nacer	158
+naciendole	naciéndole	nacer	117
+naciendoles	naciéndoles	nacer	136
+naciendolo	naciéndolo	nacer	103
+naciendolos	naciéndolos	nacer	165
+naciendome	naciéndome	nacer	127
+naciendonos	naciéndonos	nacer	131
+naciendoos	naciéndoos	nacer	174
+naciendose	naciéndose	nacer	120
+naciendote	naciéndote	nacer	119
+nacientes		naciente	0
+naciera		nacer	23
+nacierais		nacer	61
+nacieramos	naciéramos	nacer	56
+nacieran		nacer	60
+nacieras		nacer	45
+nacieron		nacer	51
+naciese		nacer	23
+nacieseis		nacer	61
+naciesemos	naciésemos	nacer	56
+naciesen		nacer	60
+nacieses		nacer	45
+nacimientos		nacimiento	0
+nacimos		nacer	58
+nacio	nació	nacer	30
+nacionalcatolica	nacionalcatólica	nacionalcatólico	15
+nacionalcatolicas	nacionalcatólicas	nacionalcatólico	35	nacionalcatólica	0
+nacionalcatolicismos		nacionalcatolicismo	0
+nacionalcatolicos	nacionalcatólicos	nacionalcatólico	33,0
+nacionales		nacional	0
+nacionalice		nacionalizar	3,4
+nacionalice	nacionalicé	nacionalizar	2
+nacionaliceis	nacionalicéis	nacionalizar	48
+nacionalicemos		nacionalizar	49,47
+nacionalicen		nacionalizar	18,19
+nacionalices		nacionalizar	12
+nacionalices	nacionalicés	nacionalizar	1
+nacionalidades		nacionalidad	0
+nacionalismos		nacionalismo	0
+nacionalistas		nacionalista	0
+nacionaliza		nacionalizar	5,6
+nacionaliza	nacionalizá	nacionalizar	7
+nacionalizaba		nacionalizar	26
+nacionalizabais		nacionalizar	65
+nacionalizabamos	nacionalizábamos	nacionalizar	66
+nacionalizaban		nacionalizar	38
+nacionalizabas		nacionalizar	64
+nacionalizaciones		nacionalización	0
+nacionalizad		nacionalizar	24
+nacionalizada		nacionalizado	15
+nacionalizadas		nacionalizado	35
+nacionalizado		nacionalizar	22
+nacionalizadora		nacionalizador	15
+nacionalizadoras		nacionalizador	35
+nacionalizadores		nacionalizador	33
+nacionalizados		nacionalizado	33
+nacionalizais	nacionalizáis	nacionalizar	40
+nacionalizamos		nacionalizar	50
+nacionalizan		nacionalizar	9
+nacionalizando		nacionalizar	46
+nacionalizandola	nacionalizándola	nacionalizar	141
+nacionalizandolas	nacionalizándolas	nacionalizar	158
+nacionalizandole	nacionalizándole	nacionalizar	117
+nacionalizandoles	nacionalizándoles	nacionalizar	136
+nacionalizandolo	nacionalizándolo	nacionalizar	103
+nacionalizandolos	nacionalizándolos	nacionalizar	165
+nacionalizandome	nacionalizándome	nacionalizar	127
+nacionalizandonos	nacionalizándonos	nacionalizar	131
+nacionalizandoos	nacionalizándoos	nacionalizar	174
+nacionalizandose	nacionalizándose	nacionalizar	120
+nacionalizandote	nacionalizándote	nacionalizar	119
+nacionalizara		nacionalizar	23
+nacionalizara	nacionalizará	nacionalizar	52
+nacionalizarais		nacionalizar	61
+nacionalizaramos	nacionalizáramos	nacionalizar	56
+nacionalizaran		nacionalizar	60
+nacionalizaran	nacionalizarán	nacionalizar	57
+nacionalizaras		nacionalizar	45
+nacionalizaras	nacionalizarás	nacionalizar	62
+nacionalizare	nacionalizaré	nacionalizar	54
+nacionalizareis	nacionalizaréis	nacionalizar	67
+nacionalizaremos		nacionalizar	63
+nacionalizaria	nacionalizaría	nacionalizar	53
+nacionalizariais	nacionalizaríais	nacionalizar	69
+nacionalizariamos	nacionalizaríamos	nacionalizar	55
+nacionalizarian	nacionalizarían	nacionalizar	70
+nacionalizarias	nacionalizarías	nacionalizar	68
+nacionalizarla		nacionalizar	89
+nacionalizarlas		nacionalizar	113
+nacionalizarle		nacionalizar	91
+nacionalizarles		nacionalizar	99
+nacionalizarlo		nacionalizar	90
+nacionalizarlos		nacionalizar	101
+nacionalizarme		nacionalizar	31
+nacionalizarnos		nacionalizar	97
+nacionalizaron		nacionalizar	51
+nacionalizaros		nacionalizar	87
+nacionalizarse		nacionalizar	32
+nacionalizarte		nacionalizar	80
+nacionalizas		nacionalizar	20
+nacionalizas	nacionalizás	nacionalizar	28
+nacionalizase		nacionalizar	23
+nacionalizaseis		nacionalizar	61
+nacionalizasemos	nacionalizásemos	nacionalizar	56
+nacionalizasen		nacionalizar	60
+nacionalizases		nacionalizar	45
+nacionalizaste		nacionalizar	36
+nacionalizasteis		nacionalizar	59
+nacionalizo		nacionalizar	13
+nacionalizo	nacionalizó	nacionalizar	30
+nacionalsindicalistas		nacionalsindicalista	0
+nacionalsocialistas		nacionalsocialista	0
+naciones		nación	0
+nacistas		nacista	0
+naciste		nacer	36
+nacisteis		nacer	59
+nacos		naco	33,0
+nada		nadar	5,6
+nada	nadá	nadar	7
+nadaba		nadar	26
+nadabais		nadar	65
+nadabamos	nadábamos	nadar	66
+nadaban		nadar	38
+nadabas		nadar	64
+nadad		nadar	24
+nadada		nadado	15
+nadadas		nadado	35
+nadaderas		nadadera	0
+nadado		nadar	22
+nadadoras		nadadora	0
+nadadores		nadador	0
+nadados		nadado	33
+nadais	nadáis	nadar	40
+nadaismos	nadaísmos	nadaísmo	0
+nadaistas	nadaístas	nadaísta	0
+nadala		nadar	17
+nadale		nadar	21
+nadales		nadal	0	nadar	74
+nadalo		nadar	27
+nadame		nadar	11
+nadamos		nadar	50
+nadan		nadar	9
+nadando		nadar	46
+nadandola	nadándola	nadar	141
+nadandolas	nadándolas	nadar	158
+nadandole	nadándole	nadar	117
+nadandoles	nadándoles	nadar	136
+nadandolo	nadándolo	nadar	103
+nadandolos	nadándolos	nadar	165
+nadandome	nadándome	nadar	127
+nadandonos	nadándonos	nadar	131
+nadandoos	nadándoos	nadar	174
+nadandos		nadando	0
+nadandose	nadándose	nadar	120
+nadandote	nadándote	nadar	119
+nadaos		nadar	78
+nadaqueverienta		nadaqueveriento	15
+nadaqueverientas		nadaqueveriento	35
+nadaqueverientos		nadaqueveriento	33
+nadara		nadar	23
+nadara	nadará	nadar	52
+nadarais		nadar	61
+nadaramos	nadáramos	nadar	56
+nadaran		nadar	60
+nadaran	nadarán	nadar	57
+nadaras		nadar	45
+nadaras	nadarás	nadar	62
+nadare	nadaré	nadar	54
+nadareis	nadaréis	nadar	67
+nadaremos		nadar	63
+nadaria	nadaría	nadar	53
+nadariais	nadaríais	nadar	69
+nadariamos	nadaríamos	nadar	55
+nadarian	nadarían	nadar	70
+nadarias	nadarías	nadar	68
+nadarla		nadar	89
+nadarlas		nadar	113
+nadarle		nadar	91
+nadarles		nadar	99
+nadarlo		nadar	90
+nadarlos		nadar	101
+nadarme		nadar	31
+nadarnos		nadar	97
+nadaron		nadar	51
+nadaros		nadar	87
+nadarse		nadar	32
+nadarte		nadar	80
+nadas		nadar	20
+nadas	nadás	nadar	28
+nadase		nadar	23
+nadaseis		nadar	61
+nadasemos	nadásemos	nadar	56
+nadasen		nadar	60
+nadases		nadar	45
+nadaste		nadar	36
+nadasteis		nadar	59
+nade		nadar	3,4
+nade	nadé	nadar	2
+nadeis	nadéis	nadar	48
+nademos		nadar	49,47
+naden		nadar	18,19
+naderias	naderías	nadería	0
+nades		nadar	12
+nades	nadés	nadar	1
+nadies		nadie	0
+nadires		nadir	0
+nado		nadar	13
+nado	nadó	nadar	30
+nados		nado	0
+nafas		nafa	0
+nafra		nafrar	5,6
+nafra	nafrá	nafrar	7
+nafraba		nafrar	26
+nafrabais		nafrar	65
+nafrabamos	nafrábamos	nafrar	66
+nafraban		nafrar	38
+nafrabas		nafrar	64
+nafrad		nafrar	24
+nafrada		nafrado	15
+nafradas		nafrado	35
+nafrado		nafrar	22
+nafrados		nafrado	33
+nafrais	nafráis	nafrar	40
+naframos		nafrar	50
+nafran		nafrar	9
+nafrando		nafrar	46
+nafrara		nafrar	23
+nafrara	nafrará	nafrar	52
+nafrarais		nafrar	61
+nafraramos	nafráramos	nafrar	56
+nafraran		nafrar	60
+nafraran	nafrarán	nafrar	57
+nafraras		nafrar	45
+nafraras	nafrarás	nafrar	62
+nafrare	nafraré	nafrar	54
+nafrareis	nafraréis	nafrar	67
+nafraremos		nafrar	63
+nafraria	nafraría	nafrar	53
+nafrariais	nafraríais	nafrar	69
+nafrariamos	nafraríamos	nafrar	55
+nafrarian	nafrarían	nafrar	70
+nafrarias	nafrarías	nafrar	68
+nafraron		nafrar	51
+nafras		nafra	0	nafrar	20
+nafras	nafrás	nafrar	28
+nafrase		nafrar	23
+nafraseis		nafrar	61
+nafrasemos	nafrásemos	nafrar	56
+nafrasen		nafrar	60
+nafrases		nafrar	45
+nafraste		nafrar	36
+nafrasteis		nafrar	59
+nafre		nafrar	3,4
+nafre	nafré	nafrar	2
+nafreis	nafréis	nafrar	48
+nafremos		nafrar	49,47
+nafren		nafrar	18,19
+nafres		nafrar	12
+nafres	nafrés	nafrar	1
+nafro		nafrar	13
+nafro	nafró	nafrar	30
+naftalatos		naftalato	0
+naftalenos		naftaleno	0
+naftalinas		naftalina	0
+naftas		nafta	0
+naftera		naftero	15
+nafteras		naftero	35
+nafteros		naftero	33
+naftilos		naftilo	0
+naguales		nagual	0
+naguas		nagua	0
+naguatatas		naguatata	0
+naguatatos		naguatato	0
+naguatlatas		naguatlata	0
+naguatlatos		naguatlato	0
+nahuales		nahual	0
+nahuaparlantes		nahuaparlante	0
+nahuas		nahua	0
+nahuatlatas		nahuatlata	0
+nahuatlatos		nahuatlato	0
+nahuatlismos		nahuatlismo	0
+nahuizalqueña		nahuizalqueño	15
+nahuizalqueñas		nahuizalqueño	35	nahuizalqueña	0
+nahuizalqueños		nahuizalqueño	33,0
+naifes	naífes	naíf	0
+naifs		naif	0
+naipes		naipe	0
+nairas		naira	0
+najas		naja	0
+nalcas		nalca	0
+nalgadas		nalgada	0
+nalgas		nalga	0
+nalgatorios		nalgatorio	0
+nalgona		nalgón	15
+nalgonas		nalgón	35
+nalgoncita		nalgoncito	15
+nalgoncitas		nalgoncito	35
+nalgoncitos		nalgoncito	33
+nalgones		nalgón	33
+nalgotas		nalgota	0
+nalgoticas	nalgóticas	nalgótica	0
+nalguda		nalgudo	15
+nalgudas		nalgudo	35
+nalgudos		nalgudo	33
+nalguea		nalguear	5,6
+nalguea	nalgueá	nalguear	7
+nalgueaba		nalguear	26
+nalgueabais		nalguear	65
+nalgueabamos	nalgueábamos	nalguear	66
+nalgueaban		nalguear	38
+nalgueabas		nalguear	64
+nalguead		nalguear	24
+nalgueada		nalgueado	15
+nalgueadas		nalgueado	35
+nalgueado		nalguear	22
+nalgueados		nalgueado	33
+nalgueais	nalgueáis	nalguear	40
+nalgueamos		nalguear	50
+nalguean		nalguear	9
+nalgueando		nalguear	46
+nalgueara		nalguear	23
+nalgueara	nalgueará	nalguear	52
+nalguearais		nalguear	61
+nalguearamos	nalgueáramos	nalguear	56
+nalguearan		nalguear	60
+nalguearan	nalguearán	nalguear	57
+nalguearas		nalguear	45
+nalguearas	nalguearás	nalguear	62
+nalgueare	nalguearé	nalguear	54
+nalgueareis	nalguearéis	nalguear	67
+nalguearemos		nalguear	63
+nalguearia	nalguearía	nalguear	53
+nalgueariais	nalguearíais	nalguear	69
+nalgueariamos	nalguearíamos	nalguear	55
+nalguearian	nalguearían	nalguear	70
+nalguearias	nalguearías	nalguear	68
+nalguearon		nalguear	51
+nalgueas		nalguear	20
+nalgueas	nalgueás	nalguear	28
+nalguease		nalguear	23
+nalgueaseis		nalguear	61
+nalgueasemos	nalgueásemos	nalguear	56
+nalgueasen		nalguear	60
+nalgueases		nalguear	45
+nalgueaste		nalguear	36
+nalgueasteis		nalguear	59
+nalguee		nalguear	3,4
+nalguee	nalgueé	nalguear	2
+nalgueeis	nalgueéis	nalguear	48
+nalgueemos		nalguear	49,47
+nalgueen		nalguear	18,19
+nalguees		nalguear	12
+nalguees	nalgueés	nalguear	1
+nalgueo		nalguear	13
+nalgueo	nalgueó	nalguear	30
+nalguitas		nalguita	0
+naloxonas		naloxona	0
+naltrexonas		naltrexona	0
+namibia		namibio	15
+namibias		namibio	35	namibia	0
+namibios		namibio	33,0
+nanacates		nanacate	0
+nanais		nanai	0
+nanas		nana	0
+nancaguina	nancagüina	nancagüino	15
+nancaguinas	nancagüinas	nancagüino	35
+nancaguinos	nancagüinos	nancagüino	33
+nances		nance	0
+nandaimeña		nandaimeño	15
+nandaimeñas		nandaimeño	35	nandaimeña	0
+nandaimeños		nandaimeño	33,0
+nandrolonas		nandrolona	0
+nanictidopidos	nanictidópidos	nanictidópido	0
+nanitos		nanito	0
+nanobacterias		nanobacteria	0
+nanobarras		nanobarra	0
+nanobios		nanobio	0
+nanocables		nanocable	0
+nanocapsulas	nanocápsulas	nanocápsula	0
+nanociencias		nanociencia	0
+nanocompuestos		nanocompuesto	0
+nanocristales		nanocristal	0
+nanoculombios		nanoculombio	0
+nanodiamantes		nanodiamante	0
+nanodispositivos		nanodispositivo	0
+nanoemulsiones		nanoemulsión	0
+nanoescalas		nanoescala	0
+nanoestructurada		nanoestructurado	15
+nanoestructuradas		nanoestructurado	35
+nanoestructurados		nanoestructurado	33
+nanoestructuras		nanoestructura	0
+nanofaradios		nanofaradio	0
+nanofibras		nanofibra	0
+nanofluidicos	nanofluídicos	nanofluídico	33
+nanofosiles	nanofósiles	nanofósil	0
+nanogramos		nanogramo	0
+nanoherramientas		nanoherramienta	0
+nanomaquinas	nanomáquinas	nanomáquina	0
+nanomateriales		nanomaterial	0
+nanometrica	nanométrica	nanométrico	15
+nanometricas	nanométricas	nanométrico	35
+nanometricos	nanométricos	nanométrico	33
+nanometros	nanómetros	nanómetro	0
+nanoparticulas	nanopartículas	nanopartícula	0
+nanoporos		nanoporo	0
+nanorrobots		nanorrobot	0
+nanos		nano	0
+nanosatelites	nanosatélites	nanosatélite	0
+nanoscopica	nanoscópica	nanoscópico	15
+nanoscopicas	nanoscópicas	nanoscópico	35
+nanoscopicos	nanoscópicos	nanoscópico	33
+nanosegundos		nanosegundo	0
+nanosistemas		nanosistema	0
+nanotecnologias	nanotecnologías	nanotecnología	0
+nanotecnologica	nanotecnológica	nanotecnológico	15
+nanotecnologicos	nanotecnológicos	nanotecnológico	33
+nanotransportadores		nanotransportador	0
+nanotubos		nanotubo	0
+naos		nao	0
+napas		napa	0
+napeanos		napeano	33,0
+napenses		napense	0
+napeña		napeño	15
+napeñas		napeño	35	napeña	0
+napeños		napeño	33,0
+napias		napia	0
+napoleones		napoleón	0
+napoleonica	napoleónica	napoleónico	15
+napoleonicas	napoleónicas	napoleónico	35
+napoleonicos	napoleónicos	napoleónico	33
+napolitana		napolitano	15
+napolitanas		napolitano	35	napolitana	0
+napolitanos		napolitano	33,0
+napos		napo	0
+naproxenos		naproxeno	0
+naranjadas		naranjada	0
+naranjales		naranjal	0
+naranjas		naranja	0
+naranjas sanguinas		naranja sanguina	0
+naranjera		naranjero	15
+naranjeras		naranjero	35	naranjera	0
+naranjeros		naranjero	33,0
+naranjillas		naranjilla	0
+naranjitas		naranjita	0
+naranjiteña		naranjiteño	15
+naranjiteñas		naranjiteño	35	naranjiteña	0
+naranjiteños		naranjiteño	33,0
+naranjos		naranjo	0
+naranjos chinos		naranjo chino	0
+naranjos enanos		naranjo enano	0
+narcas		narca	0
+narcicismos		narcicismo	0
+narcisismos		narcisismo	0
+narcisistas		narcisista	0
+narcisos		narciso	0
+narcoactividades		narcoactividad	0
+narcoavionetas		narcoavioneta	0
+narcobarones		narcobarón	0
+narcobloqueos		narcobloqueo	0
+narcocorridos		narcocorrido	0
+narcocriminales		narcocriminal	0
+narcocultivos		narcocultivo	0
+narcocumbres		narcocumbre	0
+narcodelictiva		narcodelictivo	15
+narcodelictivas		narcodelictivo	35
+narcodelictivos		narcodelictivo	33
+narcodictaduras		narcodictadura	0
+narcodineros		narcodinero	0
+narcodolares	narcodólares	narcodólar	0
+narcoeconomias	narcoeconomías	narcoeconomía	0
+narcoejecuciones		narcoejecución	0
+narcoestados		narcoestado	0
+narcofiestas		narcofiesta	0
+narcofosas		narcofosa	0
+narcogenerales		narcogeneral	0
+narcogobiernos		narcogobierno	0
+narcoguerrillas		narcoguerrilla	0
+narcoindultos		narcoindulto	0
+narcoinvernaderos		narcoinvernadero	0
+narcolaboratorios		narcolaboratorio	0
+narcolanchas		narcolancha	0
+narcolombianas		narcolombiana	0
+narcolombianos		narcolombiano	0
+narcomana	narcómana	narcómano	15
+narcomanas	narcómanas	narcómano	35	narcómana	0
+narcomanos	narcómanos	narcómano	33,0
+narcomansiones		narcomansión	0
+narcomantas		narcomanta	0
+narcomensajes		narcomensaje	0
+narcomenudistas		narcomenudista	0
+narconovelas		narconovela	0
+narcoparamilitares		narcoparamilitar	0
+narcopartidos		narcopartido	0
+narcoperiodismos		narcoperiodismo	0
+narcopisos		narcopiso	0
+narcopolicias	narcopolicías	narcopolicía	0
+narcopolitica	narcopolítica	narcopolítico	15
+narcopoliticas	narcopolíticas	narcopolítico	35	narcopolítica	0
+narcopoliticos	narcopolíticos	narcopolítico	33,0
+narcorregimenes	narcorregímenes	narcorrégimen	0
+narcos		narco	0
+narcosalas		narcosala	0
+narcosantas		narcosanta	0
+narcosantos		narcosanto	0
+narcoseries		narcoserie	0
+narcosobrinos		narcosobrino	0
+narcoterrorismos		narcoterrorismo	0
+narcoterroristas		narcoterrorista	0
+narcotica	narcótica	narcótico	15
+narcoticas	narcóticas	narcótico	35
+narcotice		narcotizar	3,4
+narcotice	narcoticé	narcotizar	2
+narcoticeis	narcoticéis	narcotizar	48
+narcoticemos		narcotizar	49,47
+narcoticen		narcotizar	18,19
+narcotices		narcotizar	12
+narcotices	narcoticés	narcotizar	1
+narcoticos	narcóticos	narcótico	33,0
+narcotienditas		narcotiendita	0
+narcotiranias	narcotiranías	narcotiranía	0
+narcotiza		narcotizar	5,6
+narcotiza	narcotizá	narcotizar	7
+narcotizaba		narcotizar	26
+narcotizabais		narcotizar	65
+narcotizabamos	narcotizábamos	narcotizar	66
+narcotizaban		narcotizar	38
+narcotizabas		narcotizar	64
+narcotizaciones		narcotización	0
+narcotizad		narcotizar	24
+narcotizada		narcotizado	15
+narcotizadas		narcotizado	35
+narcotizado		narcotizar	22
+narcotizados		narcotizado	33
+narcotizais	narcotizáis	narcotizar	40
+narcotizamos		narcotizar	50
+narcotizan		narcotizar	9
+narcotizando		narcotizar	46
+narcotizandola	narcotizándola	narcotizar	141
+narcotizandolas	narcotizándolas	narcotizar	158
+narcotizandole	narcotizándole	narcotizar	117
+narcotizandoles	narcotizándoles	narcotizar	136
+narcotizandolo	narcotizándolo	narcotizar	103
+narcotizandolos	narcotizándolos	narcotizar	165
+narcotizandome	narcotizándome	narcotizar	127
+narcotizandonos	narcotizándonos	narcotizar	131
+narcotizandoos	narcotizándoos	narcotizar	174
+narcotizandose	narcotizándose	narcotizar	120
+narcotizandote	narcotizándote	narcotizar	119
+narcotizara		narcotizar	23
+narcotizara	narcotizará	narcotizar	52
+narcotizarais		narcotizar	61
+narcotizaramos	narcotizáramos	narcotizar	56
+narcotizaran		narcotizar	60
+narcotizaran	narcotizarán	narcotizar	57
+narcotizaras		narcotizar	45
+narcotizaras	narcotizarás	narcotizar	62
+narcotizare	narcotizaré	narcotizar	54
+narcotizareis	narcotizaréis	narcotizar	67
+narcotizaremos		narcotizar	63
+narcotizaria	narcotizaría	narcotizar	53
+narcotizariais	narcotizaríais	narcotizar	69
+narcotizariamos	narcotizaríamos	narcotizar	55
+narcotizarian	narcotizarían	narcotizar	70
+narcotizarias	narcotizarías	narcotizar	68
+narcotizarla		narcotizar	89
+narcotizarlas		narcotizar	113
+narcotizarle		narcotizar	91
+narcotizarles		narcotizar	99
+narcotizarlo		narcotizar	90
+narcotizarlos		narcotizar	101
+narcotizarme		narcotizar	31
+narcotizarnos		narcotizar	97
+narcotizaron		narcotizar	51
+narcotizaros		narcotizar	87
+narcotizarse		narcotizar	32
+narcotizarte		narcotizar	80
+narcotizas		narcotizar	20
+narcotizas	narcotizás	narcotizar	28
+narcotizase		narcotizar	23
+narcotizaseis		narcotizar	61
+narcotizasemos	narcotizásemos	narcotizar	56
+narcotizasen		narcotizar	60
+narcotizases		narcotizar	45
+narcotizaste		narcotizar	36
+narcotizasteis		narcotizar	59
+narcotizo		narcotizar	13
+narcotizo	narcotizó	narcotizar	30
+narcotraficantes		narcotraficante	0
+narcotuneles	narcotúneles	narcotúnel	0
+narcovideos		narcovideo	0
+narcozoologicos	narcozoológicos	narcozoológico	0
+nardos		nardo	0
+narghiles		narghile	0
+narguiles		narguile	0
+narices		nariz	0
+naricillas		naricilla	0
+naricitas		naricita	0
+nariguda		narigudo	15
+narigudas		narigudo	35
+narigudos		narigudo	33
+narigueras		nariguera	0
+narinas		narina	0
+narizona		narizón	15
+narizonas		narizón	35
+narizones		narizón	33
+nariñenses		nariñense	0
+narniana		narniano	15
+narnianas		narniano	35	narniana	0
+narnianos		narniano	33,0
+narra		narrar	5,6
+narra	narrá	narrar	7
+narraba		narrar	26
+narrabais		narrar	65
+narrabamos	narrábamos	narrar	66
+narraban		narrar	38
+narrabas		narrar	64
+narraciones		narración	0
+narrad		narrar	24
+narrada		narrado	15
+narradas		narrado	35
+narrado		narrar	22
+narradoras		narradora	0
+narradores		narrador	0
+narrados		narrado	33
+narrais	narráis	narrar	40
+narramos		narrar	50
+narran		narrar	9
+narrando		narrar	46
+narrandola	narrándola	narrar	141
+narrandolas	narrándolas	narrar	158
+narrandole	narrándole	narrar	117
+narrandoles	narrándoles	narrar	136
+narrandolo	narrándolo	narrar	103
+narrandolos	narrándolos	narrar	165
+narrandome	narrándome	narrar	127
+narrandonos	narrándonos	narrar	131
+narrandoos	narrándoos	narrar	174
+narrandose	narrándose	narrar	120
+narrandote	narrándote	narrar	119
+narrara		narrar	23
+narrara	narrará	narrar	52
+narrarais		narrar	61
+narraramos	narráramos	narrar	56
+narraran		narrar	60
+narraran	narrarán	narrar	57
+narraras		narrar	45
+narraras	narrarás	narrar	62
+narrare	narraré	narrar	54
+narrareis	narraréis	narrar	67
+narraremos		narrar	63
+narraria	narraría	narrar	53
+narrariais	narraríais	narrar	69
+narrariamos	narraríamos	narrar	55
+narrarian	narrarían	narrar	70
+narrarias	narrarías	narrar	68
+narrarla		narrar	89
+narrarlas		narrar	113
+narrarle		narrar	91
+narrarles		narrar	99
+narrarlo		narrar	90
+narrarlos		narrar	101
+narrarme		narrar	31
+narrarnos		narrar	97
+narraron		narrar	51
+narraros		narrar	87
+narrarse		narrar	32
+narrarte		narrar	80
+narras		narrar	20
+narras	narrás	narrar	28
+narrase		narrar	23
+narraseis		narrar	61
+narrasemos	narrásemos	narrar	56
+narrasen		narrar	60
+narrases		narrar	45
+narraste		narrar	36
+narrasteis		narrar	59
+narrate		narrar	8
+narrativa		narrativo	15
+narrativas		narrativo	35	narrativa	0
+narratividades		narratividad	0
+narrativos		narrativo	33
+narre		narrar	3,4
+narre	narré	narrar	2
+narreis	narréis	narrar	48
+narremos		narrar	49,47
+narren		narrar	18,19
+narres		narrar	12
+narres	narrés	narrar	1
+narro		narrar	13
+narro	narró	narrar	30
+narvales		narval	0
+nasales		nasal	0
+nasalice		nasalizar	3,4
+nasalice	nasalicé	nasalizar	2
+nasaliceis	nasalicéis	nasalizar	48
+nasalicemos		nasalizar	49,47
+nasalicen		nasalizar	18,19
+nasalices		nasalizar	12
+nasalices	nasalicés	nasalizar	1
+nasalidades		nasalidad	0
+nasaliza		nasalizar	5,6
+nasaliza	nasalizá	nasalizar	7
+nasalizaba		nasalizar	26
+nasalizabais		nasalizar	65
+nasalizabamos	nasalizábamos	nasalizar	66
+nasalizaban		nasalizar	38
+nasalizabas		nasalizar	64
+nasalizaciones		nasalización	0
+nasalizad		nasalizar	24
+nasalizada		nasalizado	15
+nasalizadas		nasalizado	35
+nasalizado		nasalizar	22
+nasalizados		nasalizado	33
+nasalizais	nasalizáis	nasalizar	40
+nasalizamos		nasalizar	50
+nasalizan		nasalizar	9
+nasalizando		nasalizar	46
+nasalizara		nasalizar	23
+nasalizara	nasalizará	nasalizar	52
+nasalizarais		nasalizar	61
+nasalizaramos	nasalizáramos	nasalizar	56
+nasalizaran		nasalizar	60
+nasalizaran	nasalizarán	nasalizar	57
+nasalizaras		nasalizar	45
+nasalizaras	nasalizarás	nasalizar	62
+nasalizare	nasalizaré	nasalizar	54
+nasalizareis	nasalizaréis	nasalizar	67
+nasalizaremos		nasalizar	63
+nasalizaria	nasalizaría	nasalizar	53
+nasalizariais	nasalizaríais	nasalizar	69
+nasalizariamos	nasalizaríamos	nasalizar	55
+nasalizarian	nasalizarían	nasalizar	70
+nasalizarias	nasalizarías	nasalizar	68
+nasalizaron		nasalizar	51
+nasalizas		nasalizar	20
+nasalizas	nasalizás	nasalizar	28
+nasalizase		nasalizar	23
+nasalizaseis		nasalizar	61
+nasalizasemos	nasalizásemos	nasalizar	56
+nasalizasen		nasalizar	60
+nasalizases		nasalizar	45
+nasalizaste		nasalizar	36
+nasalizasteis		nasalizar	59
+nasalizo		nasalizar	13
+nasalizo	nasalizó	nasalizar	30
+nasas		nasa	0
+nashviliana		nashviliano	15
+nashvilianas		nashviliano	35	nashviliana	0
+nashvilianos		nashviliano	33,0
+nasicos	násicos	násico	0
+nasobucos		nasobuco	0
+nasociliares		nasociliar	0
+nasofaringea	nasofaríngea	nasofaríngeo	15
+nasofaringeas	nasofaríngeas	nasofaríngeo	35
+nasofaringeos	nasofaríngeos	nasofaríngeo	33
+nasofaringes		nasofaringe	0
+nasofrontales		nasofrontal	0
+nasogastrica	nasogástrica	nasogástrico	15
+nasogastricas	nasogástricas	nasogástrico	35
+nasogastricos	nasogástricos	nasogástrico	33
+nasogeniana		nasogeniano	15
+nasogenianas		nasogeniano	35
+nasogenianos		nasogeniano	33
+nasos		naso	0
+nasosinusales		nasosinusal	0
+nastuerzos		nastuerzo	0
+nasturcios		nasturcio	0
+nata		nato	15
+natales		natal	0
+natalicia		natalicio	15
+natalicias		natalicio	35
+natalicios		natalicio	33,0
+natalidades		natalidad	0
+natalismos		natalismo	0
+natalistas		natalista	0
+natangianos		natangiano	33,0
+natas		nato	35	nata	0
+natas montadas		nata montada	0
+natatoria		natatorio	15
+natatorias		natatorio	35
+natatorios		natatorio	33
+natia	natía	natío	15
+natias	natías	natío	35
+natios	natíos	natío	33,0
+nativa		nativo	15
+nativas		nativo	35	nativa	0
+nativas americanas		nativa americana	0
+natividades		natividad	0
+nativismos		nativismo	0
+nativistas		nativista	0
+nativoamericana		nativoamericano	15
+nativoamericanas		nativoamericano	35	nativoamericana	0
+nativoamericanos		nativoamericano	33,0
+nativos		nativo	33,0
+nativos americanos		nativo americano	0
+natos		nato	33
+natres		natre	0
+natriuretica	natriurética	natriurético	15
+natriureticas	natriuréticas	natriurético	35
+natriureticos	natriuréticos	natriurético	33
+natrolitas		natrolita	0
+natrones		natrón	0
+natufienses		natufiense	0
+natura		naturar	5,6
+naturabas		naturar	64
+naturada		naturado	15
+naturadas		naturado	35
+naturado		naturar	22
+naturados		naturado	33
+naturala		naturar	17
+naturale		naturar	21
+naturales		natural	0	naturar	74
+naturalezas		naturaleza	0
+naturalezas muertas		naturaleza muerta	0
+naturalice		naturalizar	3,4
+naturalice	naturalicé	naturalizar	2
+naturaliceis	naturalicéis	naturalizar	48
+naturalicemos		naturalizar	49,47
+naturalicen		naturalizar	18,19
+naturalices		naturalizar	12
+naturalices	naturalicés	naturalizar	1
+naturalidades		naturalidad	0
+naturalisima	naturalísima	naturalísimo	15
+naturalisimas	naturalísimas	naturalísimo	35
+naturalisimos	naturalísimos	naturalísimo	33
+naturalistas		naturalista	0
+naturalistica	naturalística	naturalístico	15
+naturalisticas	naturalísticas	naturalístico	35
+naturalisticos	naturalísticos	naturalístico	33
+naturaliza		naturalizar	5,6
+naturaliza	naturalizá	naturalizar	7
+naturalizaba		naturalizar	26
+naturalizabais		naturalizar	65
+naturalizabamos	naturalizábamos	naturalizar	66
+naturalizaban		naturalizar	38
+naturalizabas		naturalizar	64
+naturalizaciones		naturalización	0
+naturalizad		naturalizar	24
+naturalizada		naturalizado	15
+naturalizadas		naturalizado	35
+naturalizado		naturalizar	22
+naturalizados		naturalizado	33
+naturalizais	naturalizáis	naturalizar	40
+naturalizamos		naturalizar	50
+naturalizan		naturalizar	9
+naturalizando		naturalizar	46
+naturalizandola	naturalizándola	naturalizar	141
+naturalizandolas	naturalizándolas	naturalizar	158
+naturalizandole	naturalizándole	naturalizar	117
+naturalizandoles	naturalizándoles	naturalizar	136
+naturalizandolo	naturalizándolo	naturalizar	103
+naturalizandolos	naturalizándolos	naturalizar	165
+naturalizandome	naturalizándome	naturalizar	127
+naturalizandonos	naturalizándonos	naturalizar	131
+naturalizandoos	naturalizándoos	naturalizar	174
+naturalizandose	naturalizándose	naturalizar	120
+naturalizandote	naturalizándote	naturalizar	119
+naturalizara		naturalizar	23
+naturalizara	naturalizará	naturalizar	52
+naturalizarais		naturalizar	61
+naturalizaramos	naturalizáramos	naturalizar	56
+naturalizaran		naturalizar	60
+naturalizaran	naturalizarán	naturalizar	57
+naturalizaras		naturalizar	45
+naturalizaras	naturalizarás	naturalizar	62
+naturalizare	naturalizaré	naturalizar	54
+naturalizareis	naturalizaréis	naturalizar	67
+naturalizaremos		naturalizar	63
+naturalizaria	naturalizaría	naturalizar	53
+naturalizariais	naturalizaríais	naturalizar	69
+naturalizariamos	naturalizaríamos	naturalizar	55
+naturalizarian	naturalizarían	naturalizar	70
+naturalizarias	naturalizarías	naturalizar	68
+naturalizarla		naturalizar	89
+naturalizarlas		naturalizar	113
+naturalizarle		naturalizar	91
+naturalizarles		naturalizar	99
+naturalizarlo		naturalizar	90
+naturalizarlos		naturalizar	101
+naturalizarme		naturalizar	31
+naturalizarnos		naturalizar	97
+naturalizaron		naturalizar	51
+naturalizaros		naturalizar	87
+naturalizarse		naturalizar	32
+naturalizarte		naturalizar	80
+naturalizas		naturalizar	20
+naturalizas	naturalizás	naturalizar	28
+naturalizase		naturalizar	23
+naturalizaseis		naturalizar	61
+naturalizasemos	naturalizásemos	naturalizar	56
+naturalizasen		naturalizar	60
+naturalizases		naturalizar	45
+naturalizaste		naturalizar	36
+naturalizasteis		naturalizar	59
+naturalizo		naturalizar	13
+naturalizo	naturalizó	naturalizar	30
+naturan		naturar	9
+naturando		naturar	46
+naturas		natura	0	naturar	20
+naturate		naturar	8
+nature		naturar	3,4
+nature	naturé	naturar	2
+naturen		naturar	18,19
+natures		naturar	12
+naturistas		naturista	0
+naturo		naturar	13
+naturopatas	naturópatas	naturópata	0
+naturopatica	naturopática	naturopático	15
+naturopaticas	naturopáticas	naturopático	35
+naturopaticos	naturopáticos	naturopático	33
+naucleros		nauclero	0
+naufraga		naufragar	5,6
+naufraga	naufragá	naufragar	7
+naufraga	naúfraga	naúfrago	15
+naufraga	náufraga	náufrago	15
+naufragaba		naufragar	26
+naufragabais		naufragar	65
+naufragabamos	naufragábamos	naufragar	66
+naufragaban		naufragar	38
+naufragabas		naufragar	64
+naufragad		naufragar	24
+naufragada		naufragado	15
+naufragadas		naufragado	35
+naufragado		naufragar	22
+naufragados		naufragado	33
+naufragais	naufragáis	naufragar	40
+naufragale		naufragar	21
+naufragales		naufragar	74
+naufragamos		naufragar	50
+naufragan		naufragar	9
+naufragando		naufragar	46
+naufragara		naufragar	23
+naufragara	naufragará	naufragar	52
+naufragarais		naufragar	61
+naufragaramos	naufragáramos	naufragar	56
+naufragaran		naufragar	60
+naufragaran	naufragarán	naufragar	57
+naufragaras		naufragar	45
+naufragaras	naufragarás	naufragar	62
+naufragare	naufragaré	naufragar	54
+naufragareis	naufragaréis	naufragar	67
+naufragaremos		naufragar	63
+naufragaria	naufragaría	naufragar	53
+naufragariais	naufragaríais	naufragar	69
+naufragariamos	naufragaríamos	naufragar	55
+naufragarian	naufragarían	naufragar	70
+naufragarias	naufragarías	naufragar	68
+naufragaron		naufragar	51
+naufragas		naufragar	20
+naufragas	naufragás	naufragar	28
+naufragas	naúfragas	naúfrago	35	naúfraga	0
+naufragas	náufragas	náufrago	35	náufraga	0
+naufragase		naufragar	23
+naufragaseis		naufragar	61
+naufragasemos	naufragásemos	naufragar	56
+naufragasen		naufragar	60
+naufragases		naufragar	45
+naufragaste		naufragar	36
+naufragasteis		naufragar	59
+naufragate		naufragar	8
+naufragios		naufragio	0
+naufrago		naufragar	13
+naufrago	naufragó	naufragar	30
+naufragos	naúfragos	naúfrago	33,0
+naufragos	náufragos	náufrago	33,0
+naufrague		naufragar	3,4
+naufrague	naufragué	naufragar	2
+naufragueis	naufraguéis	naufragar	48
+naufraguemos		naufragar	49,47
+naufraguen		naufragar	18,19
+naufragues		naufragar	12
+naufragues	naufragués	naufragar	1
+naumaquias		naumaquia	0
+nauplios		nauplio	0
+nauruana		nauruano	15
+nauruanas		nauruano	35	nauruana	0
+nauruanos		nauruano	33,0
+nauseabunda		nauseabundo	15
+nauseabundas		nauseabundo	35
+nauseabundos		nauseabundo	33
+nauseas	náuseas	náusea	0
+nautas		nauta	0
+nautica	náutica	náutico	15
+nauticas	náuticas	náutico	35	náutica	0
+nauticos	náuticos	náutico	33
+nautilos		nautilo	0
+navaja		navajo	15
+navajas		navajo	35	navaja	0
+navajas de afeitar		navaja de afeitar	0
+navajazos		navajazo	0
+navajinas		navajina	0
+navajos		navajo	33
+navales		naval	0
+navalice		navalizar	3,4
+navalice	navalicé	navalizar	2
+navaliceis	navalicéis	navalizar	48
+navalicemos		navalizar	49,47
+navalicen		navalizar	18,19
+navalices		navalizar	12
+navalices	navalicés	navalizar	1
+navaliza		navalizar	5,6
+navaliza	navalizá	navalizar	7
+navalizaba		navalizar	26
+navalizabais		navalizar	65
+navalizabamos	navalizábamos	navalizar	66
+navalizaban		navalizar	38
+navalizabas		navalizar	64
+navalizad		navalizar	24
+navalizada		navalizado	15
+navalizadas		navalizado	35
+navalizado		navalizar	22
+navalizados		navalizado	33
+navalizais	navalizáis	navalizar	40
+navalizamos		navalizar	50
+navalizan		navalizar	9
+navalizando		navalizar	46
+navalizandola	navalizándola	navalizar	141
+navalizandolas	navalizándolas	navalizar	158
+navalizandole	navalizándole	navalizar	117
+navalizandoles	navalizándoles	navalizar	136
+navalizandolo	navalizándolo	navalizar	103
+navalizandolos	navalizándolos	navalizar	165
+navalizandome	navalizándome	navalizar	127
+navalizandonos	navalizándonos	navalizar	131
+navalizandoos	navalizándoos	navalizar	174
+navalizandose	navalizándose	navalizar	120
+navalizandote	navalizándote	navalizar	119
+navalizara		navalizar	23
+navalizara	navalizará	navalizar	52
+navalizarais		navalizar	61
+navalizaramos	navalizáramos	navalizar	56
+navalizaran		navalizar	60
+navalizaran	navalizarán	navalizar	57
+navalizaras		navalizar	45
+navalizaras	navalizarás	navalizar	62
+navalizare	navalizaré	navalizar	54
+navalizareis	navalizaréis	navalizar	67
+navalizaremos		navalizar	63
+navalizaria	navalizaría	navalizar	53
+navalizariais	navalizaríais	navalizar	69
+navalizariamos	navalizaríamos	navalizar	55
+navalizarian	navalizarían	navalizar	70
+navalizarias	navalizarías	navalizar	68
+navalizarla		navalizar	89
+navalizarlas		navalizar	113
+navalizarle		navalizar	91
+navalizarles		navalizar	99
+navalizarlo		navalizar	90
+navalizarlos		navalizar	101
+navalizarme		navalizar	31
+navalizarnos		navalizar	97
+navalizaron		navalizar	51
+navalizaros		navalizar	87
+navalizarse		navalizar	32
+navalizarte		navalizar	80
+navalizas		navalizar	20
+navalizas	navalizás	navalizar	28
+navalizase		navalizar	23
+navalizaseis		navalizar	61
+navalizasemos	navalizásemos	navalizar	56
+navalizasen		navalizar	60
+navalizases		navalizar	45
+navalizaste		navalizar	36
+navalizasteis		navalizar	59
+navalizo		navalizar	13
+navalizo	navalizó	navalizar	30
+navarra		navarro	15
+navarras		navarro	35	navarra	0
+navarrismos		navarrismo	0
+navarristas		navarrista	0
+navarros		navarro	33,0
+navecillas		navecilla	0
+navecitas		navecita	0
+navega		navegar	5,6
+navega	navegá	navegar	7
+navegaba		navegar	26
+navegabais		navegar	65
+navegabamos	navegábamos	navegar	66
+navegaban		navegar	38
+navegabas		navegar	64
+navegabilidades		navegabilidad	0
+navegables		navegable	0
+navegaciones		navegación	0
+navegad		navegar	24
+navegada		navegado	15
+navegadas		navegado	35
+navegado		navegar	22
+navegadora		navegador	15
+navegadoras		navegador	35	navegadora	0
+navegadores		navegador	33,0
+navegadores gps	navegadores GPS	navegador GPS	0
+navegadores web		navegador web	0
+navegados		navegado	33
+navegais	navegáis	navegar	40
+navegamos		navegar	50
+navegan		navegar	9
+navegando		navegar	46
+navegandola	navegándola	navegar	141
+navegandolas	navegándolas	navegar	158
+navegandole	navegándole	navegar	117
+navegandoles	navegándoles	navegar	136
+navegandolo	navegándolo	navegar	103
+navegandolos	navegándolos	navegar	165
+navegandome	navegándome	navegar	127
+navegandonos	navegándonos	navegar	131
+navegandoos	navegándoos	navegar	174
+navegandose	navegándose	navegar	120
+navegandote	navegándote	navegar	119
+navegantes		navegante	0
+navegaos		navegar	78
+navegara		navegar	23
+navegara	navegará	navegar	52
+navegarais		navegar	61
+navegaramos	navegáramos	navegar	56
+navegaran		navegar	60
+navegaran	navegarán	navegar	57
+navegaras		navegar	45
+navegaras	navegarás	navegar	62
+navegare	navegaré	navegar	54
+navegareis	navegaréis	navegar	67
+navegaremos		navegar	63
+navegaria	navegaría	navegar	53
+navegariais	navegaríais	navegar	69
+navegariamos	navegaríamos	navegar	55
+navegarian	navegarían	navegar	70
+navegarias	navegarías	navegar	68
+navegarla		navegar	89
+navegarlas		navegar	113
+navegarle		navegar	91
+navegarles		navegar	99
+navegarlo		navegar	90
+navegarlos		navegar	101
+navegarme		navegar	31
+navegarnos		navegar	97
+navegaron		navegar	51
+navegaros		navegar	87
+navegarse		navegar	32
+navegarte		navegar	80
+navegas		navegar	20
+navegas	navegás	navegar	28
+navegase		navegar	23
+navegaseis		navegar	61
+navegasemos	navegásemos	navegar	56
+navegasen		navegar	60
+navegases		navegar	45
+navegaste		navegar	36
+navegasteis		navegar	59
+navego		navegar	13
+navego	navegó	navegar	30
+navegue		navegar	3,4
+navegue	navegué	navegar	2
+navegueis	naveguéis	navegar	48
+naveguemos		navegar	49,47
+naveguen		navegar	18,19
+navegues		navegar	12
+navegues	navegués	navegar	1
+naves		nave	0
+naves espaciales		nave espacial	0
+naves estelares		nave estelar	0
+navetiformes		navetiforme	0
+naviculares		navicular	0
+navidades		navidad	0
+navidades	Navidades	Navidad	0
+navidaina	navidaína	navidaíno	15
+navidainas	navidaínas	navidaíno	35
+navidainos	navidaínos	navidaíno	33
+navideña		navideño	15
+navideñas		navideño	35	navideña	0
+navideños		navideño	33,0
+naviera		naviero	15
+navieras		naviero	35	naviera	0
+navieros		naviero	33,0
+navios	navíos	navío	0
+naxalitas		naxalita	0
+naxios		naxio	33,0
+nayades	náyades	náyade	0
+nayaritas		nayarita	0
+naypes		naype	0
+nazarena		nazareno	15
+nazarenas		nazareno	35	nazarena	0
+nazarenos		nazareno	33,0
+nazaries	nazaríes	nazarí	0
+nazaris	nazarís	nazarí	0
+nazaritas		nazarita	0
+nazca		nacer	3,4
+nazcais	nazcáis	nacer	48
+nazcamos		nacer	49,47
+nazcan		nacer	18,19
+nazcas		nacer	12
+nazcas	nazcás	nacer	1
+nazco		nacer	13
+nazifascistas		nazifascista	0
+nazificaciones		nazificación	0
+nazionalistas		nazionalista	0
+nazis		nazi	0
+nazistas		nazista	0
+nazqueña		nazqueño	15
+nazqueñas		nazqueño	35	nazqueña	0
+nazqueños		nazqueño	33,0
+ndebeles		ndebele	0
+ndeble		ndebele	0
+ndebles		ndebele	0
+neandertales		neandertal	0
+neartica	neártica	neártico	15
+nebedas	nébedas	nébeda	0
+neblies	neblíes	neblí	0
+neblinas		neblina	0
+neblinosa		neblinoso	15
+neblinosas		neblinoso	35
+neblinosos		neblinoso	33
+neblis	neblís	neblí	0
+nebliselvas		nebliselva	0
+nebrasqueña		nebrasqueño	15
+nebrasqueñas		nebrasqueño	35	nebrasqueña	0
+nebrasqueños		nebrasqueño	33,0
+nebrediana		nebrediano	15
+nebredianas		nebrediano	35
+nebredianos		nebrediano	33
+nebrinas		nebrina	0
+nebulares		nebular	0
+nebulice		nebulizar	3,4
+nebulice	nebulicé	nebulizar	2
+nebuliceis	nebulicéis	nebulizar	48
+nebulicemos		nebulizar	49,47
+nebulicen		nebulizar	18,19
+nebulices		nebulizar	12
+nebulices	nebulicés	nebulizar	1
+nebuliza		nebulizar	5,6
+nebuliza	nebulizá	nebulizar	7
+nebulizaba		nebulizar	26
+nebulizabais		nebulizar	65
+nebulizabamos	nebulizábamos	nebulizar	66
+nebulizaban		nebulizar	38
+nebulizabas		nebulizar	64
+nebulizaciones		nebulización	0
+nebulizad		nebulizar	24
+nebulizada		nebulizado	15
+nebulizadas		nebulizado	35
+nebulizado		nebulizar	22
+nebulizadores		nebulizador	0
+nebulizados		nebulizado	33
+nebulizais	nebulizáis	nebulizar	40
+nebulizamos		nebulizar	50
+nebulizan		nebulizar	9
+nebulizando		nebulizar	46
+nebulizandola	nebulizándola	nebulizar	141
+nebulizandolas	nebulizándolas	nebulizar	158
+nebulizandole	nebulizándole	nebulizar	117
+nebulizandoles	nebulizándoles	nebulizar	136
+nebulizandolo	nebulizándolo	nebulizar	103
+nebulizandolos	nebulizándolos	nebulizar	165
+nebulizandome	nebulizándome	nebulizar	127
+nebulizandonos	nebulizándonos	nebulizar	131
+nebulizandoos	nebulizándoos	nebulizar	174
+nebulizandose	nebulizándose	nebulizar	120
+nebulizandote	nebulizándote	nebulizar	119
+nebulizara		nebulizar	23
+nebulizara	nebulizará	nebulizar	52
+nebulizarais		nebulizar	61
+nebulizaramos	nebulizáramos	nebulizar	56
+nebulizaran		nebulizar	60
+nebulizaran	nebulizarán	nebulizar	57
+nebulizaras		nebulizar	45
+nebulizaras	nebulizarás	nebulizar	62
+nebulizare	nebulizaré	nebulizar	54
+nebulizareis	nebulizaréis	nebulizar	67
+nebulizaremos		nebulizar	63
+nebulizaria	nebulizaría	nebulizar	53
+nebulizariais	nebulizaríais	nebulizar	69
+nebulizariamos	nebulizaríamos	nebulizar	55
+nebulizarian	nebulizarían	nebulizar	70
+nebulizarias	nebulizarías	nebulizar	68
+nebulizarla		nebulizar	89
+nebulizarlas		nebulizar	113
+nebulizarle		nebulizar	91
+nebulizarles		nebulizar	99
+nebulizarlo		nebulizar	90
+nebulizarlos		nebulizar	101
+nebulizarme		nebulizar	31
+nebulizarnos		nebulizar	97
+nebulizaron		nebulizar	51
+nebulizaros		nebulizar	87
+nebulizarse		nebulizar	32
+nebulizarte		nebulizar	80
+nebulizas		nebulizar	20
+nebulizas	nebulizás	nebulizar	28
+nebulizase		nebulizar	23
+nebulizaseis		nebulizar	61
+nebulizasemos	nebulizásemos	nebulizar	56
+nebulizasen		nebulizar	60
+nebulizases		nebulizar	45
+nebulizaste		nebulizar	36
+nebulizasteis		nebulizar	59
+nebulizo		nebulizar	13
+nebulizo	nebulizó	nebulizar	30
+nebulosa		nebuloso	15
+nebulosas		nebuloso	35	nebulosa	0
+nebulosas planetarias		nebulosa planetaria	0
+nebulosidades		nebulosidad	0
+nebulosos		nebuloso	33
+necaxistas		necaxista	0
+necea		necear	5,6
+necea	neceá	necear	7
+neceaba		necear	26
+neceabais		necear	65
+neceabamos	neceábamos	necear	66
+neceaban		necear	38
+neceabas		necear	64
+necead		necear	24
+neceada		neceado	15
+neceadas		neceado	35
+neceado		necear	22
+neceados		neceado	33
+neceais	neceáis	necear	40
+neceamos		necear	50
+necean		necear	9
+neceando		necear	46
+neceara		necear	23
+neceara	neceará	necear	52
+necearais		necear	61
+necearamos	neceáramos	necear	56
+necearan		necear	60
+necearan	necearán	necear	57
+necearas		necear	45
+necearas	necearás	necear	62
+neceare	necearé	necear	54
+neceareis	necearéis	necear	67
+necearemos		necear	63
+necearia	necearía	necear	53
+neceariais	necearíais	necear	69
+neceariamos	necearíamos	necear	55
+necearian	necearían	necear	70
+necearias	necearías	necear	68
+necearon		necear	51
+neceas		necear	20
+neceas	neceás	necear	28
+necease		necear	23
+neceaseis		necear	61
+neceasemos	neceásemos	necear	56
+neceasen		necear	60
+neceases		necear	45
+neceaste		necear	36
+neceasteis		necear	59
+necedades		necedad	0
+necee		necear	3,4
+necee	neceé	necear	2
+neceeis	neceéis	necear	48
+neceemos		necear	49,47
+neceen		necear	18,19
+necees		necear	12
+necees	neceés	necear	1
+neceo		necear	13
+neceo	neceó	necear	30
+necesaria		necesario	15
+necesarias		necesario	35
+necesarios		necesario	33
+neceseres		neceser	0
+necesidades		necesidad	0
+necesita		necesitar	5,6
+necesita	necesitá	necesitar	7
+necesitaba		necesitar	26
+necesitabais		necesitar	65
+necesitabamos	necesitábamos	necesitar	66
+necesitaban		necesitar	38
+necesitabas		necesitar	64
+necesitad		necesitar	24
+necesitada		necesitado	15
+necesitadas		necesitado	35
+necesitado		necesitar	22
+necesitados		necesitado	33
+necesitais	necesitáis	necesitar	40
+necesitamos		necesitar	50
+necesitan		necesitar	9
+necesitando		necesitar	46
+necesitandola	necesitándola	necesitar	141
+necesitandolas	necesitándolas	necesitar	158
+necesitandole	necesitándole	necesitar	117
+necesitandoles	necesitándoles	necesitar	136
+necesitandolo	necesitándolo	necesitar	103
+necesitandolos	necesitándolos	necesitar	165
+necesitandome	necesitándome	necesitar	127
+necesitandonos	necesitándonos	necesitar	131
+necesitandoos	necesitándoos	necesitar	174
+necesitandose	necesitándose	necesitar	120
+necesitandote	necesitándote	necesitar	119
+necesitantes		necesitante	0
+necesitara		necesitar	23
+necesitara	necesitará	necesitar	52
+necesitarais		necesitar	61
+necesitaramos	necesitáramos	necesitar	56
+necesitaran		necesitar	60
+necesitaran	necesitarán	necesitar	57
+necesitaras		necesitar	45
+necesitaras	necesitarás	necesitar	62
+necesitare	necesitaré	necesitar	54
+necesitareis	necesitaréis	necesitar	67
+necesitaremos		necesitar	63
+necesitaria	necesitaría	necesitar	53
+necesitariais	necesitaríais	necesitar	69
+necesitariamos	necesitaríamos	necesitar	55
+necesitarian	necesitarían	necesitar	70
+necesitarias	necesitarías	necesitar	68
+necesitarla		necesitar	89
+necesitarlas		necesitar	113
+necesitarle		necesitar	91
+necesitarles		necesitar	99
+necesitarlo		necesitar	90
+necesitarlos		necesitar	101
+necesitarme		necesitar	31
+necesitarnos		necesitar	97
+necesitaron		necesitar	51
+necesitaros		necesitar	87
+necesitarse		necesitar	32
+necesitarte		necesitar	80
+necesitas		necesitar	20
+necesitas	necesitás	necesitar	28
+necesitase		necesitar	23
+necesitaseis		necesitar	61
+necesitasemos	necesitásemos	necesitar	56
+necesitasen		necesitar	60
+necesitases		necesitar	45
+necesitaste		necesitar	36
+necesitasteis		necesitar	59
+necesitate		necesitar	8
+necesite		necesitar	3,4
+necesite	necesité	necesitar	2
+necesiteis	necesitéis	necesitar	48
+necesitemos		necesitar	49,47
+necesiten		necesitar	18,19
+necesites		necesitar	12
+necesites	necesités	necesitar	1
+necesito		necesitar	13
+necesito	necesitó	necesitar	30
+necessaria		necessario	15
+necessarias		necessario	35
+necessarios		necessario	33
+necessidades		necessidad	0
+necia		necio	15
+necias		necio	35
+necios		necio	33,0
+necisima	necísima	necísimo	15
+necisimas	necísimas	necísimo	35
+necisimos	necísimos	necísimo	33
+necoras	nécoras	nécora	0
+necrodactilias		necrodactilia	0
+necrofaga	necrófaga	necrófago	15
+necrofagas	necrófagas	necrófago	35	necrófaga	0
+necrofagos	necrófagos	necrófago	33,0
+necrofilas	necrófilas	necrófila	0
+necrofilias		necrofilia	0
+necrofilica	necrofílica	necrofílico	15
+necrofilicas	necrofílicas	necrofílico	35	necrofílica	0
+necrofilicos	necrofílicos	necrofílico	33,0
+necrofilos	necrófilos	necrófilo	0
+necrofobias		necrofobia	0
+necrologias	necrologías	necrología	0
+necrologica	necrológica	necrológico	15
+necrologicas	necrológicas	necrológico	35
+necrologicos	necrológicos	necrológico	33
+necropsias		necropsia	0
+necrotica	necrótica	necrótico	15
+necroticas	necróticas	necrótico	35
+necroticos	necróticos	necrótico	33
+necrotizantes		necrotizante	0
+nectarea	nectárea	nectáreo	15
+nectareas	nectáreas	nectáreo	35
+nectareos	nectáreos	nectáreo	33
+nectares	néctares	néctar	0
+nectarifera	nectarífera	nectarífero	15
+nectariferas	nectaríferas	nectarífero	35
+nectariferos	nectaríferos	nectarífero	33
+nectarinas		nectarina	0
+nectarios		nectario	0
+nectarivoros	nectarívoros	nectarívoro	0
+necuazales		necuazal	0
+neerlandesa		neerlandés	15
+neerlandesas		neerlandés	35	neerlandesa	0
+neerlandeses		neerlandés	33,0
+neerlandofonas	neerlandófonas	neerlandófona	0
+neerlandofonos	neerlandófonos	neerlandófono	0
+nefanda		nefando	15
+nefandas		nefando	35
+nefandos		nefando	33
+nefaria		nefario	15
+nefarias		nefario	35
+nefarios		nefario	33
+nefasta		nefasto	15
+nefastas		nefasto	35
+nefastos		nefasto	33
+nefelibatas		nefelibata	0
+nefelinas		nefelina	0
+nefitas		nefita	0
+nefologias	nefologías	nefología	0
+nefrectomias	nefrectomías	nefrectomía	0
+nefridios		nefridio	0
+nefritas		nefrita	0
+nefritica	nefrítica	nefrítico	15
+nefriticas	nefríticas	nefrítico	35
+nefriticos	nefríticos	nefrítico	33
+nefrocitos		nefrocito	0
+nefroesclerotica	nefroesclerótica	nefroesclerótico	15
+nefroescleroticas	nefroescleróticas	nefroesclerótico	35
+nefroescleroticos	nefroescleróticos	nefroesclerótico	33
+nefrogenica	nefrogénica	nefrogénico	15
+nefroides		nefroide	0
+nefrologas	nefrólogas	nefróloga	0
+nefrologica	nefrológica	nefrológico	15
+nefrologicas	nefrológicas	nefrológico	35
+nefrologicos	nefrológicos	nefrológico	33
+nefrologos	nefrólogos	nefrólogo	0
+nefronas		nefrona	0
+nefrones		nefrón	0
+nefropatias	nefropatías	nefropatía	0
+nefrotica	nefrótica	nefrótico	15
+nefroticas	nefróticas	nefrótico	35
+nefroticos	nefróticos	nefrótico	33
+nefrotoxica	nefrotóxica	nefrotóxico	15
+nefrotoxicas	nefrotóxicas	nefrotóxico	35
+nefrotoxicidades		nefrotoxicidad	0
+nefrotoxicos	nefrotóxicos	nefrotóxico	33
+nega	negá	negar	7
+negaba		negar	26
+negabais		negar	65
+negabamos	negábamos	negar	66
+negaban		negar	38
+negabas		negar	64
+negables		negable	0
+negaciones		negación	0
+negacionistas		negacionista	0
+negad		negar	24
+negada		negado	15
+negadas		negado	35
+negadisima	negadísima	negadísimo	15
+negadisimas	negadísimas	negadísimo	35
+negadisimos	negadísimos	negadísimo	33
+negado		negar	22
+negadora		negador	15
+negadoras		negador	35
+negadores		negador	33
+negados		negado	33
+negais	negáis	negar	40
+negamos		negar	50
+negando		negar	46
+negandola	negándola	negar	141
+negandolas	negándolas	negar	158
+negandole	negándole	negar	117
+negandoles	negándoles	negar	136
+negandolo	negándolo	negar	103
+negandolos	negándolos	negar	165
+negandome	negándome	negar	127
+negandonos	negándonos	negar	131
+negandoos	negándoos	negar	174
+negandose	negándose	negar	120
+negandosela	negándosela	negar	179
+negandosele	negándosele	negar	183
+negandoseles	negándoseles	negar	185
+negandoselo	negándoselo	negar	176
+negandote	negándote	negar	119
+negara		negar	23
+negara	negará	negar	52
+negarais		negar	61
+negaramos	negáramos	negar	56
+negaran		negar	60
+negaran	negarán	negar	57
+negaras		negar	45
+negaras	negarás	negar	62
+negare	negaré	negar	54
+negareis	negaréis	negar	67
+negaremos		negar	63
+negaria	negaría	negar	53
+negariais	negaríais	negar	69
+negariamos	negaríamos	negar	55
+negarian	negarían	negar	70
+negarias	negarías	negar	68
+negarla		negar	89
+negarlas		negar	113
+negarle		negar	91
+negarles		negar	99
+negarlo		negar	90
+negarlos		negar	101
+negarme		negar	31
+negarmelo	negármelo	negar	109
+negarnos		negar	97
+negaron		negar	51
+negaros		negar	87
+negarse		negar	32
+negarsela	negársela	negar	164
+negarsele	negársele	negar	162
+negarseles	negárseles	negar	166
+negarselo	negárselo	negar	104
+negarselos	negárselos	negar	161
+negarte		negar	80
+negas	negás	negar	28
+negase		negar	23
+negaseis		negar	61
+negasemos	negásemos	negar	56
+negasen		negar	60
+negases		negar	45
+negaste		negar	36
+negasteis		negar	59
+negate		negar	8
+negativa		negativo	15
+negativas		negativo	35	negativa	0
+negatividades		negatividad	0
+negativisima	negativísima	negativísimo	15
+negativisimas	negativísimas	negativísimo	35
+negativisimos	negativísimos	negativísimo	33
+negativismos		negativismo	0
+negativistas		negativista	0
+negativos		negativo	33,0
+negibacteriales		negibacterial	0
+neglige		negligir	5,6
+negligen		negligir	9
+negligencias		negligencia	0
+negligentes		negligente	0
+negliges		negligir	20
+negligi	negligí	negligir	2,7
+negligia	negligía	negligir	26
+negligiais	negligíais	negligir	65
+negligiamos	negligíamos	negligir	66
+negligian	negligían	negligir	38
+negligias	negligías	negligir	64
+negligid		negligir	24
+negligida		negligido	15
+negligidas		negligido	35
+negligido		negligir	22
+negligidos		negligido	33
+negligiendo		negligir	46
+negligiera		negligir	23
+negligierais		negligir	61
+negligieramos	negligiéramos	negligir	56
+negligieran		negligir	60
+negligieras		negligir	45
+negligieron		negligir	51
+negligiese		negligir	23
+negligieseis		negligir	61
+negligiesemos	negligiésemos	negligir	56
+negligiesen		negligir	60
+negligieses		negligir	45
+negligimos		negligir	50
+negligio	negligió	negligir	30
+negligira	negligirá	negligir	52
+negligiran	negligirán	negligir	57
+negligiras	negligirás	negligir	62
+negligire	negligiré	negligir	54
+negligireis	negligiréis	negligir	67
+negligiremos		negligir	63
+negligiria	negligiría	negligir	53
+negligiriais	negligiríais	negligir	69
+negligiriamos	negligiríamos	negligir	55
+negligirian	negligirían	negligir	70
+negligirias	negligirías	negligir	68
+negligis	negligís	negligir	28,40
+negligiste		negligir	36
+negligisteis		negligir	59
+negligite		negligir	8
+neglija		negligir	3,4
+neglijais	neglijáis	negligir	48
+neglijamos		negligir	49,47
+neglijan		negligir	18,19
+neglijas		negligir	12
+neglijas	neglijás	negligir	1
+neglijo		negligir	13
+nego	negó	negar	30
+negocia		negociar	5,6
+negocia	negociá	negociar	7
+negociaba		negociar	26
+negociabais		negociar	65
+negociabamos	negociábamos	negociar	66
+negociaban		negociar	38
+negociabas		negociar	64
+negociabilidades		negociabilidad	0
+negociables		negociable	0
+negociaciones		negociación	0
+negociad		negociar	24
+negociada		negociado	15
+negociadas		negociado	35
+negociado		negociar	22
+negociadora		negociador	15
+negociadoras		negociador	35	negociadora	0
+negociadores		negociador	33,0
+negociados		negociado	33
+negociais	negociáis	negociar	40
+negociales		negocial	0	negociar	74
+negociamos		negociar	50
+negocian		negociar	9
+negociando		negociar	46
+negociandola	negociándola	negociar	141
+negociandolas	negociándolas	negociar	158
+negociandole	negociándole	negociar	117
+negociandoles	negociándoles	negociar	136
+negociandolo	negociándolo	negociar	103
+negociandolos	negociándolos	negociar	165
+negociandome	negociándome	negociar	127
+negociandonos	negociándonos	negociar	131
+negociandoos	negociándoos	negociar	174
+negociandose	negociándose	negociar	120
+negociandote	negociándote	negociar	119
+negociantes		negociante	0
+negociara		negociar	23
+negociara	negociará	negociar	52
+negociarais		negociar	61
+negociaramos	negociáramos	negociar	56
+negociaran		negociar	60
+negociaran	negociarán	negociar	57
+negociaras		negociar	45
+negociaras	negociarás	negociar	62
+negociare	negociaré	negociar	54
+negociareis	negociaréis	negociar	67
+negociaremos		negociar	63
+negociaria	negociaría	negociar	53
+negociariais	negociaríais	negociar	69
+negociariamos	negociaríamos	negociar	55
+negociarian	negociarían	negociar	70
+negociarias	negociarías	negociar	68
+negociarla		negociar	89
+negociarlas		negociar	113
+negociarle		negociar	91
+negociarles		negociar	99
+negociarlo		negociar	90
+negociarlos		negociar	101
+negociarme		negociar	31
+negociarnos		negociar	97
+negociaron		negociar	51
+negociaros		negociar	87
+negociarse		negociar	32
+negociarte		negociar	80
+negocias		negociar	20
+negocias	negociás	negociar	28
+negociase		negociar	23
+negociaseis		negociar	61
+negociasemos	negociásemos	negociar	56
+negociasen		negociar	60
+negociases		negociar	45
+negociaste		negociar	36
+negociasteis		negociar	59
+negociate		negociar	8
+negociazos		negociazo	0
+negocie		negociar	3,4
+negocie	negocié	negociar	2
+negocieis	negociéis	negociar	48
+negociemos		negociar	49,47
+negocien		negociar	18,19
+negocies		negociar	12
+negocies	negociés	negociar	1
+negocio		negociar	13
+negocio	negoció	negociar	30
+negocios		negocio	0
+negocitos		negocito	0
+negra		negro	15
+negradas		negrada	0
+negrales		negral	0
+negras		negro	35	negra	0
+negrea		negrear	5,6
+negrea	negreá	negrear	7
+negreaba		negrear	26
+negreabais		negrear	65
+negreabamos	negreábamos	negrear	66
+negreaban		negrear	38
+negreabas		negrear	64
+negread		negrear	24
+negreada		negreado	15
+negreadas		negreado	35
+negreado		negrear	22
+negreados		negreado	33
+negreais	negreáis	negrear	40
+negreamos		negrear	50
+negrean		negrear	9
+negreando		negrear	46
+negreandola	negreándola	negrear	141
+negreandolas	negreándolas	negrear	158
+negreandole	negreándole	negrear	117
+negreandoles	negreándoles	negrear	136
+negreandolo	negreándolo	negrear	103
+negreandolos	negreándolos	negrear	165
+negreandome	negreándome	negrear	127
+negreandonos	negreándonos	negrear	131
+negreandoos	negreándoos	negrear	174
+negreandose	negreándose	negrear	120
+negreandote	negreándote	negrear	119
+negreara		negrear	23
+negreara	negreará	negrear	52
+negrearais		negrear	61
+negrearamos	negreáramos	negrear	56
+negrearan		negrear	60
+negrearan	negrearán	negrear	57
+negrearas		negrear	45
+negrearas	negrearás	negrear	62
+negreare	negrearé	negrear	54
+negreareis	negrearéis	negrear	67
+negrearemos		negrear	63
+negrearia	negrearía	negrear	53
+negreariais	negrearíais	negrear	69
+negreariamos	negrearíamos	negrear	55
+negrearian	negrearían	negrear	70
+negrearias	negrearías	negrear	68
+negrearla		negrear	89
+negrearlas		negrear	113
+negrearle		negrear	91
+negrearles		negrear	99
+negrearlo		negrear	90
+negrearlos		negrear	101
+negrearme		negrear	31
+negrearnos		negrear	97
+negrearon		negrear	51
+negrearos		negrear	87
+negrearse		negrear	32
+negrearte		negrear	80
+negreas		negrear	20
+negreas	negreás	negrear	28
+negrease		negrear	23
+negreaseis		negrear	61
+negreasemos	negreásemos	negrear	56
+negreasen		negrear	60
+negreases		negrear	45
+negreaste		negrear	36
+negreasteis		negrear	59
+negrece		negrecer	5,6
+negrece	negrecé	negrecer	7
+negreced		negrecer	24
+negreceis	negrecéis	negrecer	40
+negrecemos		negrecer	43
+negrecen		negrecer	9
+negrecera	negrecerá	negrecer	52
+negreceran	negrecerán	negrecer	57
+negreceras	negrecerás	negrecer	62
+negrecere	negreceré	negrecer	54
+negrecereis	negreceréis	negrecer	67
+negreceremos		negrecer	63
+negreceria	negrecería	negrecer	53
+negreceriais	negreceríais	negrecer	69
+negreceriamos	negreceríamos	negrecer	55
+negrecerian	negrecerían	negrecer	70
+negrecerias	negrecerías	negrecer	68
+negreces		negrecer	20
+negreces	negrecés	negrecer	28
+negreci	negrecí	negrecer	2
+negrecia	negrecía	negrecer	26
+negreciais	negrecíais	negrecer	65
+negreciamos	negrecíamos	negrecer	66
+negrecian	negrecían	negrecer	38
+negrecias	negrecías	negrecer	64
+negrecida		negrecido	15
+negrecidas		negrecido	35
+negrecido		negrecer	22
+negrecidos		negrecido	33
+negreciendo		negrecer	46
+negreciera		negrecer	23
+negrecierais		negrecer	61
+negrecieramos	negreciéramos	negrecer	56
+negrecieran		negrecer	60
+negrecieras		negrecer	45
+negrecieron		negrecer	51
+negreciese		negrecer	23
+negrecieseis		negrecer	61
+negreciesemos	negreciésemos	negrecer	56
+negreciesen		negrecer	60
+negrecieses		negrecer	45
+negrecimos		negrecer	58
+negrecio	negreció	negrecer	30
+negreciste		negrecer	36
+negrecisteis		negrecer	59
+negree		negrear	3,4
+negree	negreé	negrear	2
+negreeis	negreéis	negrear	48
+negreemos		negrear	49,47
+negreen		negrear	18,19
+negrees		negrear	12
+negrees	negreés	negrear	1
+negreo		negrear	13
+negreo	negreó	negrear	30
+negrera		negrero	15
+negreras		negrero	35	negrera	0
+negreros		negrero	33,0
+negrezca		negrecer	3,4
+negrezcais	negrezcáis	negrecer	48
+negrezcamos		negrecer	49,47
+negrezcan		negrecer	18,19
+negrezcas		negrecer	12
+negrezcas	negrezcás	negrecer	1
+negrezco		negrecer	13
+negriazules		negriazul	0
+negrifica		negrificar	5,6
+negrifica	negrificá	negrificar	7
+negrificaba		negrificar	26
+negrificabais		negrificar	65
+negrificabamos	negrificábamos	negrificar	66
+negrificaban		negrificar	38
+negrificabas		negrificar	64
+negrificad		negrificar	24
+negrificada		negrificado	15
+negrificadas		negrificado	35
+negrificado		negrificar	22
+negrificados		negrificado	33
+negrificais	negrificáis	negrificar	40
+negrificamos		negrificar	50
+negrifican		negrificar	9
+negrificando		negrificar	46
+negrificara		negrificar	23
+negrificara	negrificará	negrificar	52
+negrificarais		negrificar	61
+negrificaramos	negrificáramos	negrificar	56
+negrificaran		negrificar	60
+negrificaran	negrificarán	negrificar	57
+negrificaras		negrificar	45
+negrificaras	negrificarás	negrificar	62
+negrificare	negrificaré	negrificar	54
+negrificareis	negrificaréis	negrificar	67
+negrificaremos		negrificar	63
+negrificaria	negrificaría	negrificar	53
+negrificariais	negrificaríais	negrificar	69
+negrificariamos	negrificaríamos	negrificar	55
+negrificarian	negrificarían	negrificar	70
+negrificarias	negrificarías	negrificar	68
+negrificaron		negrificar	51
+negrificas		negrificar	20
+negrificas	negrificás	negrificar	28
+negrificase		negrificar	23
+negrificaseis		negrificar	61
+negrificasemos	negrificásemos	negrificar	56
+negrificasen		negrificar	60
+negrificases		negrificar	45
+negrificaste		negrificar	36
+negrificasteis		negrificar	59
+negrifico		negrificar	13
+negrifico	negrificó	negrificar	30
+negrifique		negrificar	3,4
+negrifique	negrifiqué	negrificar	2
+negrifiqueis	negrifiquéis	negrificar	48
+negrifiquemos		negrificar	49,47
+negrifiquen		negrificar	18,19
+negrifiques		negrificar	12
+negrifiques	negrifiqués	negrificar	1
+negrillas		negrilla	0
+negrillos		negrillo	0
+negrinistas		negrinista	0
+negrisima	negrísima	negrísimo	15
+negrisimas	negrísimas	negrísimo	35
+negrisimos	negrísimos	negrísimo	33
+negrita		negrito	15
+negritas		negrito	35	negrita	0
+negritos		negrito	33,0
+negritudes		negritud	0
+negroafricana		negroafricano	15
+negroafricanas		negroafricano	35
+negroafricanos		negroafricano	33
+negrofobias		negrofobia	0
+negroides		negroide	0
+negrolombianas		negrolombiana	0
+negrolombianos		negrolombiano	0
+negrores		negror	0
+negros		negro	33,0
+negruras		negrura	0
+negruzca		negruzco	15
+negruzcas		negruzco	35
+negruzcos		negruzco	33
+negue	negué	negar	2
+negueis	neguéis	negar	48
+neguemos		negar	49,47
+negues	negués	negar	1
+neguses		negus	0
+neja		nejo	15
+nejapenses		nejapense	0
+nejas		nejo	35	neja	0
+nejayotes		nejayote	0
+nejos		nejo	33
+nekos		neko	0
+nelores		nelore	0
+nemas		nema	0
+nematelmintos		nematelminto	0
+nematica	nemática	nemático	15
+nematicidas		nematicida	0
+nematoceros	nematóceros	nematócero	0
+nematocistos		nematocisto	0
+nematodos		nematodo	0
+nematodos	nemátodos	nemátodo	0
+nematomorfos		nematomorfo	0
+nemertinos		nemertino	0
+nemorales		nemoral	0
+nemorosa		nemoroso	15
+nemorosas		nemoroso	35
+nemorosos		nemoroso	33
+nemotecnias		nemotecnia	0
+nemotecnica	nemotécnica	nemotécnico	15
+nemotecnicas	nemotécnicas	nemotécnico	35
+nemotecnicos	nemotécnicos	nemotécnico	33
+nenas		nena	0
+nenazas		nenaza	0
+nenes		nene	0
+nenes	nenés	nené	0
+nenitas		nenita	0
+nenitos		nenito	0
+nenucas		nenuca	0
+nenufares	nenúfares	nenúfar	0
+neo imperiales	neo-imperiales	neo-imperial	0
+neoadyuvantes		neoadyuvante	0
+neoandina		neoandino	15
+neoandinas		neoandino	35
+neoandinos		neoandino	33
+neoarabes	neoárabes	neoárabe	0
+neoasiria		neoasirio	15
+neoasirias		neoasirio	35
+neoasirios		neoasirio	33
+neoautoritaria		neoautoritario	15
+neoautoritarias		neoautoritario	35
+neoautoritarios		neoautoritario	33
+neobabilonica	neobabilónica	neobabilónico	15
+neobabilonicas	neobabilónicas	neobabilónico	35
+neobabilonicos	neobabilónicos	neobabilónico	33
+neobarroca		neobarroco	15
+neobarrocas		neobarroco	35
+neobarrocos		neobarroco	33
+neobizantina		neobizantino	15
+neobizantinas		neobizantino	35
+neobizantinos		neobizantino	33
+neoblastos		neoblasto	0
+neobrunswiquesas		neobrunswiqués	35
+neobrunswiqueses		neobrunswiqués	33,0
+neocaledonia		neocaledonio	15
+neocaledonias		neocaledonio	35	neocaledonia	0
+neocaledonios		neocaledonio	33,0
+neocatecumenales		neocatecumenal	0
+neocelandesa		neocelandés	15
+neocelandesas		neocelandés	35	neocelandesa	0
+neocelandeses		neocelandés	33,0
+neocentralistas		neocentralista	0
+neoclasica	neoclásica	neoclásico	15
+neoclasicas	neoclásicas	neoclásico	35	neoclásica	0
+neoclasicistas		neoclasicista	0
+neoclasicos	neoclásicos	neoclásico	33,0
+neococinas		neococina	0
+neocoloniales		neocolonial	0
+neocolonialismos		neocolonialismo	0
+neocolonialistas		neocolonialista	0
+neocolonias		neocolonia	0
+neocolonice		neocolonizar	3,4
+neocolonice	neocolonicé	neocolonizar	2
+neocoloniceis	neocolonicéis	neocolonizar	48
+neocolonicemos		neocolonizar	49,47
+neocolonicen		neocolonizar	18,19
+neocolonices		neocolonizar	12
+neocolonices	neocolonicés	neocolonizar	1
+neocoloniza		neocolonizar	5,6
+neocoloniza	neocolonizá	neocolonizar	7
+neocolonizaba		neocolonizar	26
+neocolonizabais		neocolonizar	65
+neocolonizabamos	neocolonizábamos	neocolonizar	66
+neocolonizaban		neocolonizar	38
+neocolonizabas		neocolonizar	64
+neocolonizad		neocolonizar	24
+neocolonizada		neocolonizado	15
+neocolonizadas		neocolonizado	35
+neocolonizado		neocolonizar	22
+neocolonizadora		neocolonizador	15
+neocolonizadoras		neocolonizador	35	neocolonizadora	0
+neocolonizadores		neocolonizador	33,0
+neocolonizados		neocolonizado	33
+neocolonizais	neocolonizáis	neocolonizar	40
+neocolonizamos		neocolonizar	50
+neocolonizan		neocolonizar	9
+neocolonizando		neocolonizar	46
+neocolonizandola	neocolonizándola	neocolonizar	141
+neocolonizandolas	neocolonizándolas	neocolonizar	158
+neocolonizandole	neocolonizándole	neocolonizar	117
+neocolonizandoles	neocolonizándoles	neocolonizar	136
+neocolonizandolo	neocolonizándolo	neocolonizar	103
+neocolonizandolos	neocolonizándolos	neocolonizar	165
+neocolonizandome	neocolonizándome	neocolonizar	127
+neocolonizandonos	neocolonizándonos	neocolonizar	131
+neocolonizandoos	neocolonizándoos	neocolonizar	174
+neocolonizandose	neocolonizándose	neocolonizar	120
+neocolonizandote	neocolonizándote	neocolonizar	119
+neocolonizara		neocolonizar	23
+neocolonizara	neocolonizará	neocolonizar	52
+neocolonizarais		neocolonizar	61
+neocolonizaramos	neocolonizáramos	neocolonizar	56
+neocolonizaran		neocolonizar	60
+neocolonizaran	neocolonizarán	neocolonizar	57
+neocolonizaras		neocolonizar	45
+neocolonizaras	neocolonizarás	neocolonizar	62
+neocolonizare	neocolonizaré	neocolonizar	54
+neocolonizareis	neocolonizaréis	neocolonizar	67
+neocolonizaremos		neocolonizar	63
+neocolonizaria	neocolonizaría	neocolonizar	53
+neocolonizariais	neocolonizaríais	neocolonizar	69
+neocolonizariamos	neocolonizaríamos	neocolonizar	55
+neocolonizarian	neocolonizarían	neocolonizar	70
+neocolonizarias	neocolonizarías	neocolonizar	68
+neocolonizarla		neocolonizar	89
+neocolonizarlas		neocolonizar	113
+neocolonizarle		neocolonizar	91
+neocolonizarles		neocolonizar	99
+neocolonizarlo		neocolonizar	90
+neocolonizarlos		neocolonizar	101
+neocolonizarme		neocolonizar	31
+neocolonizarnos		neocolonizar	97
+neocolonizaron		neocolonizar	51
+neocolonizaros		neocolonizar	87
+neocolonizarse		neocolonizar	32
+neocolonizarte		neocolonizar	80
+neocolonizas		neocolonizar	20
+neocolonizas	neocolonizás	neocolonizar	28
+neocolonizase		neocolonizar	23
+neocolonizaseis		neocolonizar	61
+neocolonizasemos	neocolonizásemos	neocolonizar	56
+neocolonizasen		neocolonizar	60
+neocolonizases		neocolonizar	45
+neocolonizaste		neocolonizar	36
+neocolonizasteis		neocolonizar	59
+neocolonizo		neocolonizar	13
+neocolonizo	neocolonizó	neocolonizar	30
+neocomunistas		neocomunista	0
+neoconcretismos		neoconcretismo	0
+neoconfucianos		neoconfuciano	0
+neoconservadora		neoconservador	15
+neoconservadoras		neoconservador	35
+neoconservadores		neoconservador	33
+neoconstitucionalistas		neoconstitucionalista	0
+neocortezas		neocorteza	0
+neocreacionistas		neocreacionista	0
+neodelhienses		neodelhiense	0
+neodictaduras		neodictadura	0
+neodictatoriales		neodictatorial	0
+neoescocesa		neoescocés	15
+neoescocesas		neoescocés	35	neoescocesa	0
+neoescoceses		neoescocés	33,0
+neoescolasticas	neoescolásticas	neoescolástica	0
+neoespartana		neoespartano	15
+neoespartanas		neoespartano	35	neoespartana	0
+neoespartanos		neoespartano	33,0
+neoexpresionistas		neoexpresionista	0
+neofascismos		neofascismo	0
+neofascistas		neofascista	0
+neofila	neófila	neófilo	37
+neofilas	neófilas	neófila	0
+neofilos	neófilos	neófilo	0
+neofitas	neófitas	neófita	0
+neofitos	neófitos	neófito	0
+neoflavonoides		neoflavonoide	0
+neofobias		neofobia	0
+neoformaciones		neoformación	0
+neofranquistas		neofranquista	0
+neogena	neógena	neógeno	15
+neogenas	neógenas	neógeno	35
+neogenica	neogénica	neogénico	15
+neogenicas	neogénicas	neogénico	35
+neogenicos	neogénicos	neogénico	33
+neogenos	neógenos	neógeno	33
+neognatos		neognato	0
+neogotica	neogótica	neogótico	15
+neogoticas	neogóticas	neogótico	35
+neogoticos	neogóticos	neogótico	33
+neogranadina		neogranadino	15
+neogranadinas		neogranadino	35	neogranadina	0
+neogranadinos		neogranadino	33,0
+neogriega		neogriego	15
+neogriegas		neogriego	35
+neogriegos		neogriego	33
+neohablantes		neohablante	0
+neohampshireña		neohampshireño	15
+neohampshireñas		neohampshireño	35	neohampshireña	0
+neohampshireños		neohampshireño	33,0
+neohistoricistas		neohistoricista	0
+neohititas		neohitita	0
+neohumanismos		neohumanismo	0
+neohumanistica	neohumanística	neohumanístico	15
+neohumanisticas	neohumanísticas	neohumanístico	35
+neohumanisticos	neohumanísticos	neohumanístico	33
+neoimperiales		neoimperial	0
+neoimperialistas		neoimperialista	0
+neoimpresionistas		neoimpresionista	0
+neojerseitas	neojerseítas	neojerseíta	0
+neokeynesiana		neokeynesiano	15
+neokeynesianas		neokeynesiano	35
+neokeynesianos		neokeynesiano	33
+neolatina		neolatino	15
+neolatinas		neolatino	35
+neolatinos		neolatino	33
+neolenguajes		neolenguaje	0
+neolenguas		neolengua	0
+neoleonesa		neoleonés	15
+neoleonesas		neoleonés	35	neoleonesa	0
+neoleoneses		neoleonés	33,0
+neoliberales		neoliberal	0
+neolitica	neolítica	neolítico	15
+neoliticas	neolíticas	neolítico	35
+neoliticos	neolíticos	neolítico	33
+neolitizaciones		neolitización	0
+neologismos		neologismo	0
+neomachismos		neomachismo	0
+neomalthusiana		neomalthusiano	15
+neomalthusianas		neomalthusiano	35	neomalthusiana	0
+neomalthusianismos		neomalthusianismo	0
+neomalthusianos		neomalthusiano	33,0
+neomarxistas		neomarxista	0
+neomedievales		neomedieval	0
+neomercantilistas		neomercantilista	0
+neomexicana		neomexicano	15
+neomexicanas		neomexicano	35	neomexicana	0
+neomexicanos		neomexicano	33,0
+neomodernismos		neomodernismo	0
+neomonjas		neomonja	0
+neomudejares	neomudéjares	neomudéjar	0
+neonacionalismos		neonacionalismo	0
+neonacionalistas		neonacionalista	0
+neonatales		neonatal	0
+neonatas		neonata	0
+neonativos		neonativo	33
+neonatologas	neonatólogas	neonatóloga	0
+neonatologias	neonatologías	neonatología	0
+neonatologos	neonatólogos	neonatólogo	0
+neonatos		neonato	0
+neonazis		neonazi	0
+neonazistas		neonazista	0
+neones		neón	0
+neonicotinoides		neonicotinoide	0
+neopagana		neopagano	15
+neopaganas		neopagano	35	neopagana	0
+neopaganismos		neopaganismo	0
+neopaganos		neopagano	33,0
+neopalladiana		neopalladiano	15
+neopalladianas		neopalladiano	35
+neopalladianos		neopalladiano	33
+neopentecostales		neopentecostal	0
+neoperonistas		neoperonista	0
+neopitagorica	neopitagórica	neopitagórico	15
+neopitagoricas	neopitagóricas	neopitagórico	35
+neopitagoricos	neopitagóricos	neopitagórico	33
+neoplasias		neoplasia	0
+neoplasica	neoplásica	neoplásico	15
+neoplasicas	neoplásicas	neoplásico	35
+neoplasicos	neoplásicos	neoplásico	33
+neoplastica	neoplástica	neoplástico	15
+neoplasticas	neoplásticas	neoplástico	35
+neoplasticistas		neoplasticista	0
+neoplasticos	neoplásticos	neoplástico	33
+neoplateresca		neoplateresco	15
+neoplaterescas		neoplateresco	35
+neoplaterescos		neoplateresco	33
+neoplatonica	neoplatónica	neoplatónico	15
+neoplatonicas	neoplatónicas	neoplatónico	35
+neoplatonicos	neoplatónicos	neoplatónico	33
+neoplatonismos		neoplatonismo	0
+neopopulismos		neopopulismo	0
+neopositivismos		neopositivismo	0
+neopositivistas		neopositivista	0
+neoprenos		neopreno	0
+neoprofesionales		neoprofesional	0
+neoprogresistas		neoprogresista	0
+neopronombres		neopronombre	0
+neopunica	neopúnica	neopúnico	15
+neopunicas	neopúnicas	neopúnico	35
+neopunicos	neopúnicos	neopúnico	33
+neorrealismos		neorrealismo	0
+neorrealistas		neorrealista	0
+neorrenacentistas		neorrenacentista	0
+neorrenacimientos		neorrenacimiento	0
+neorromanica	neorrománica	neorrománico	15
+neorromanicas	neorrománicas	neorrománico	35
+neorromanicos	neorrománicos	neorrománico	33
+neorromantica	neorromántica	neorromántico	15
+neorromanticas	neorrománticas	neorromántico	35
+neorromanticismos		neorromanticismo	0
+neorromanticos	neorrománticos	neorromántico	33
+neos		neo	0
+neosocialistas		neosocialista	0
+neostigminas		neostigmina	0
+neotabernas		neotaberna	0
+neotectonica	neotectónica	neotectónico	15
+neoterica	neotérica	neotérico	15
+neotericas	neotéricas	neotérico	35
+neotericos	neotéricos	neotérico	33
+neotestamentaria		neotestamentario	15
+neotestamentarias		neotestamentario	35
+neotestamentarios		neotestamentario	33
+neotipos		neotipo	0
+neotropica	neotrópica	neotrópico	15
+neotropicales		neotropical	0
+neotropicas	neotrópicas	neotrópico	35
+neotropicos	neotrópicos	neotrópico	33
+neoumbilicoplastias		neoumbilicoplastia	0
+neovanguardistas		neovanguardista	0
+neovasca		neovasco	15
+neovascas		neovasco	35
+neovascos		neovasco	33
+neovascularizaciones		neovascularización	0
+neoyorkina		neoyorkino	15
+neoyorkinas		neoyorkino	35	neoyorkina	0
+neoyorkinos		neoyorkino	33,0
+neoyorquina		neoyorquino	15
+neoyorquinas		neoyorquino	35	neoyorquina	0
+neoyorquinos		neoyorquino	33,0
+neozelandesa		neozelandés	15
+neozelandesas		neozelandés	35	neozelandesa	0
+neozelandeses		neozelandés	33,0
+nepalesa		nepalés	15
+nepalesas		nepalés	35	nepalesa	0
+nepaleses		nepalés	33,0
+nepalies	nepalíes	nepalí	0
+nepalis	nepalís	nepalí	0
+nepotismos		nepotismo	0
+nepotistas		nepotista	0
+neptuniana		neptuniano	15
+neptunianas		neptuniano	35	neptuniana	0
+neptunianos		neptuniano	33,0
+nerazzurra		nerazzurro	15
+nerazzurras		nerazzurro	35	nerazzurra	0
+nerazzurros		nerazzurro	33,0
+nercas		nerca	0
+nerdacos		nerdaco	0
+nerdas		nerda	0
+nerdos		nerdo	0
+nerds		nerd	0
+nereidas		nereida	0
+neritica	nerítica	nerítico	15
+neriticas	neríticas	nerítico	35
+neriticos	neríticos	nerítico	33
+neroniana		neroniano	15
+neronianas		neroniano	35
+neronianos		neroniano	33
+nervaciones		nervación	0
+nervada		nervado	15
+nervadas		nervado	35
+nervados		nervado	33
+nervaduras		nervadura	0
+nervales		nerval	0
+nervaturas		nervatura	0
+nerviaciones		nerviación	0
+nervios		nervio	0
+nervios ciaticos	nervios ciáticos	nervio ciático	0
+nervios craneales		nervio craneal	0
+nervios faciales		nervio facial	0
+nervios opticos	nervios ópticos	nervio óptico	0
+nervios trigeminos	nervios trigéminos	nervio trigémino	0
+nervios vagos		nervio vago	0
+nerviosa		nervioso	15
+nerviosas		nervioso	35
+nerviosidades		nerviosidad	0
+nerviosisima	nerviosísima	nerviosísimo	15
+nerviosisimas	nerviosísimas	nerviosísimo	35
+nerviosisimos	nerviosísimos	nerviosísimo	33
+nerviosismos		nerviosismo	0
+nerviosos		nervioso	33
+nervosa		nervoso	15
+nervosas		nervoso	35
+nervosos		nervoso	33
+nervuda		nervudo	15
+nervudas		nervudo	35
+nervudos		nervudo	33
+nervulos	nérvulos	nérvulo	0
+nescia		nescio	15
+nescias		nescio	35
+nescios		nescio	33
+nesgas		nesga	0
+nesosilicatos		nesosilicato	0
+nestoriana		nestoriano	15
+nestorianas		nestoriano	35	nestoriana	0
+nestorianismos		nestorianismo	0
+nestorianos		nestoriano	33,0
+neta		neto	15
+netas		neto	35	neta	0
+netbooks		netbook	0
+netheritas		netherita	0
+netherites		netherite	0
+netos		neto	33
+neumas		neuma	0
+neumatica	neumática	neumático	15
+neumaticas	neumáticas	neumático	35	neumática	0
+neumatice		neumatizar	3,4
+neumatice	neumaticé	neumatizar	2
+neumaticeis	neumaticéis	neumatizar	48
+neumaticemos		neumatizar	49,47
+neumaticen		neumatizar	18,19
+neumatices		neumatizar	12
+neumatices	neumaticés	neumatizar	1
+neumaticos	neumáticos	neumático	33,0
+neumatiza		neumatizar	5,6
+neumatiza	neumatizá	neumatizar	7
+neumatizaba		neumatizar	26
+neumatizabais		neumatizar	65
+neumatizabamos	neumatizábamos	neumatizar	66
+neumatizaban		neumatizar	38
+neumatizabas		neumatizar	64
+neumatizaciones		neumatización	0
+neumatizad		neumatizar	24
+neumatizada		neumatizado	15
+neumatizadas		neumatizado	35
+neumatizado		neumatizar	22
+neumatizados		neumatizado	33
+neumatizais	neumatizáis	neumatizar	40
+neumatizamos		neumatizar	50
+neumatizan		neumatizar	9
+neumatizando		neumatizar	46
+neumatizara		neumatizar	23
+neumatizara	neumatizará	neumatizar	52
+neumatizarais		neumatizar	61
+neumatizaramos	neumatizáramos	neumatizar	56
+neumatizaran		neumatizar	60
+neumatizaran	neumatizarán	neumatizar	57
+neumatizaras		neumatizar	45
+neumatizaras	neumatizarás	neumatizar	62
+neumatizare	neumatizaré	neumatizar	54
+neumatizareis	neumatizaréis	neumatizar	67
+neumatizaremos		neumatizar	63
+neumatizaria	neumatizaría	neumatizar	53
+neumatizariais	neumatizaríais	neumatizar	69
+neumatizariamos	neumatizaríamos	neumatizar	55
+neumatizarian	neumatizarían	neumatizar	70
+neumatizarias	neumatizarías	neumatizar	68
+neumatizaron		neumatizar	51
+neumatizas		neumatizar	20
+neumatizas	neumatizás	neumatizar	28
+neumatizase		neumatizar	23
+neumatizaseis		neumatizar	61
+neumatizasemos	neumatizásemos	neumatizar	56
+neumatizasen		neumatizar	60
+neumatizases		neumatizar	45
+neumatizaste		neumatizar	36
+neumatizasteis		neumatizar	59
+neumatizo		neumatizar	13
+neumatizo	neumatizó	neumatizar	30
+neumatoforos	neumatóforos	neumatóforo	0
+neumocitos		neumocito	0
+neumococica	neumocócica	neumocócico	15
+neumococicas	neumocócicas	neumocócico	35
+neumococicos	neumocócicos	neumocócico	33
+neumococos		neumococo	0
+neumologas	neumólogas	neumóloga	0
+neumologias	neumologías	neumología	0
+neumologica	neumológica	neumológico	15
+neumologicas	neumológicas	neumológico	35
+neumologicos	neumológicos	neumológico	33
+neumologos	neumólogos	neumólogo	0
+neumomediastinos		neumomediastino	0
+neumonias	neumonías	neumonía	0
+neumonica	neumónica	neumónico	15
+neumonicas	neumónicas	neumónico	35
+neumonicos	neumónicos	neumónico	33
+neumopatas	neumópatas	neumópata	0
+neumopatias	neumopatías	neumopatía	0
+neumoperitoneos		neumoperitoneo	0
+neuquina		neuquino	15
+neuquinas		neuquino	35	neuquina	0
+neuquinos		neuquino	33,0
+neurales		neural	0
+neuralgias		neuralgia	0
+neuralgica	neurálgica	neurálgico	15
+neuralgicas	neurálgicas	neurálgico	35
+neuralgicos	neurálgicos	neurálgico	33
+neuraminatos		neuraminato	0
+neuraminica	neuramínica	neuramínico	15
+neuraminicas	neuramínicas	neuramínico	35
+neuraminicos	neuramínicos	neuramínico	33
+neuraminidasas		neuraminidasa	0
+neuras		neura	0
+neurastenias		neurastenia	0
+neurastenica	neurasténica	neurasténico	15
+neurastenicas	neurasténicas	neurasténico	35
+neurastenicos	neurasténicos	neurasténico	33
+neurilemomas		neurilemoma	0
+neurinomas		neurinoma	0
+neuritas		neurita	0
+neuroactiva		neuroactivo	15
+neuroactivas		neuroactivo	35
+neuroactivos		neuroactivo	33
+neuroanatomias	neuroanatomías	neuroanatomía	0
+neuroanatomica	neuroanatómica	neuroanatómico	15
+neuroanatomicas	neuroanatómicas	neuroanatómico	35
+neuroanatomicos	neuroanatómicos	neuroanatómico	33
+neuroanatomistas		neuroanatomista	0
+neuroatipica	neuroatípica	neuroatípico	15
+neuroatipicas	neuroatípicas	neuroatípico	35	neuroatípica	0
+neuroatipicos	neuroatípicos	neuroatípico	33,0
+neurobiologas	neurobiólogas	neurobióloga	0
+neurobiologias	neurobiologías	neurobiología	0
+neurobiologica	neurobiológica	neurobiológico	15
+neurobiologicas	neurobiológicas	neurobiológico	35
+neurobiologicos	neurobiológicos	neurobiológico	33
+neurobiologos	neurobiólogos	neurobiólogo	0
+neuroblastos		neuroblasto	0
+neurociencias		neurociencia	0
+neurocientifica	neurocientífica	neurocientífico	15
+neurocientificas	neurocientíficas	neurocientífico	35	neurocientífica	0
+neurocientificos	neurocientíficos	neurocientífico	33,0
+neurocirugias	neurocirugías	neurocirugía	0
+neurocirujanas		neurocirujana	0
+neurocirujanos		neurocirujano	0
+neurocognitiva		neurocognitivo	15
+neurocognitivas		neurocognitivo	35
+neurocognitivos		neurocognitivo	33
+neurocomportamientos		neurocomportamiento	0
+neuroconductuales		neuroconductual	0
+neurocraneos	neurocráneos	neurocráneo	0
+neurodegeneraciones		neurodegeneración	0
+neurodegenerativa		neurodegenerativo	15
+neurodegenerativas		neurodegenerativo	35
+neurodegenerativos		neurodegenerativo	33
+neurodivergentes		neurodivergente	0
+neurodiversidades		neurodiversidad	0
+neuroeconomias	neuroeconomías	neuroeconomía	0
+neuroendocrina		neuroendocrino	15
+neuroendocrinas		neuroendocrino	35
+neuroendocrinos		neuroendocrino	33
+neuroepiteliales		neuroepitelial	0
+neuroesferas		neuroesfera	0
+neuroesteticas	neuroestéticas	neuroestética	0
+neuroetologias	neuroetologías	neuroetología	0
+neurofibrilares		neurofibrilar	0
+neurofilamentos		neurofilamento	0
+neurofisiologas	neurofisiólogas	neurofisióloga	0
+neurofisiologica	neurofisiológica	neurofisiológico	15
+neurofisiologicas	neurofisiológicas	neurofisiológico	35
+neurofisiologicos	neurofisiológicos	neurofisiológico	33
+neurofisiologos	neurofisiólogos	neurofisiólogo	0
+neurogena	neurógena	neurógeno	15
+neurogenica	neurogénica	neurogénico	15
+neurogenicas	neurogénicas	neurogénico	35
+neurogenicos	neurogénicos	neurogénico	33
+neuroglias		neuroglia	0
+neuroides		neuroide	0
+neuroimagenes	neuroimágenes	neuroimagen	0
+neurolepticos	neurolépticos	neuroléptico	0
+neurolinguistica	neurolingüística	neurolingüístico	15
+neurologas	neurólogas	neuróloga	0
+neurologias	neurologías	neurología	0
+neurologica	neurológica	neurológico	15
+neurologicas	neurológicas	neurológico	35
+neurologicos	neurológicos	neurológico	33
+neurologos	neurólogos	neurólogo	0
+neuromas		neuroma	0
+neuromastos		neuromasto	0
+neuromercadotecnias		neuromercadotecnia	0
+neuromitos		neuromito	0
+neuromusculares		neuromuscular	0
+neuronales		neuronal	0
+neuronas		neurona	0
+neuropatias	neuropatías	neuropatía	0
+neuropatica	neuropática	neuropático	15
+neuropaticas	neuropáticas	neuropático	35
+neuropaticos	neuropáticos	neuropático	33
+neuropatologias	neuropatologías	neuropatología	0
+neuropatologicos	neuropatológicos	neuropatológico	33
+neuropeptidos	neuropéptidos	neuropéptido	0
+neuroprotecciones		neuroprotección	0
+neuroprotectora		neuroprotector	15
+neuroprotectoras		neuroprotector	35
+neuroprotectores		neuroprotector	33,0
+neuropsicologas	neuropsicólogas	neuropsicóloga	0
+neuropsicologias	neuropsicologías	neuropsicología	0
+neuropsicologica	neuropsicológica	neuropsicológico	15
+neuropsicologicas	neuropsicológicas	neuropsicológico	35
+neuropsicologicos	neuropsicológicos	neuropsicológico	33
+neuropsicologos	neuropsicólogos	neuropsicólogo	0
+neuropsiquiatras		neuropsiquiatra	0
+neuropsiquiatrias	neuropsiquiatrías	neuropsiquiatría	0
+neuropsiquiatrica	neuropsiquiátrica	neuropsiquiátrico	15
+neuropsiquiatricas	neuropsiquiátricas	neuropsiquiátrico	35
+neuropsiquiatricos	neuropsiquiátricos	neuropsiquiátrico	33
+neuropteros	neurópteros	neuróptero	0
+neuroquimica	neuroquímica	neuroquímico	15
+neuroquimicas	neuroquímicas	neuroquímico	35	neuroquímica	0
+neuroquimicos	neuroquímicos	neuroquímico	33,0
+neurosecretoras		neurosecretora	0
+neurosensoriales		neurosensorial	0
+neurosicologias	neurosicologías	neurosicología	0
+neurosporaxantinas		neurosporaxantina	0
+neurotica	neurótica	neurótico	15
+neuroticas	neuróticas	neurótico	35	neurótica	0
+neuroticismos		neuroticismo	0
+neuroticos	neuróticos	neurótico	33,0
+neurotipica	neurotípica	neurotípico	15
+neurotipicas	neurotípicas	neurotípico	35	neurotípica	0
+neurotipicos	neurotípicos	neurotípico	33,0
+neurotomos	neurótomos	neurótomo	0
+neurotoxica	neurotóxica	neurotóxico	15
+neurotoxicas	neurotóxicas	neurotóxico	35
+neurotoxicidades		neurotoxicidad	0
+neurotoxicologias	neurotoxicologías	neurotoxicología	0
+neurotoxicos	neurotóxicos	neurotóxico	33
+neurotoxinas		neurotoxina	0
+neurotransmisiones		neurotransmisión	0
+neurotransmisora		neurotransmisor	15
+neurotransmisoras		neurotransmisor	35
+neurotransmisores		neurotransmisor	33,0
+neurotrofica	neurotrófica	neurotrófico	15
+neurotroficas	neurotróficas	neurotrófico	35
+neurotroficos	neurotróficos	neurotrófico	33
+neurotrofinas		neurotrofina	0
+neurotropa	neurótropa	neurótropo	15
+neurotropas	neurótropas	neurótropo	35
+neurotropica	neurotrópica	neurotrópico	15
+neurotropicas	neurotrópicas	neurotrópico	35
+neurotropicos	neurotrópicos	neurotrópico	33
+neurotropos	neurótropos	neurótropo	33
+neurovasculares		neurovascular	0
+neurulaciones		neurulación	0
+neurulas	néurulas	néurula	0
+neustriana		neustriano	15
+neustrianas		neustriano	35	neustriana	0
+neustrianos		neustriano	33,0
+neutra		neutro	15
+neutrales		neutral	0
+neutralice		neutralizar	3,4
+neutralice	neutralicé	neutralizar	2
+neutraliceis	neutralicéis	neutralizar	48
+neutralicemos		neutralizar	49,47
+neutralicen		neutralizar	18,19
+neutralices		neutralizar	12
+neutralices	neutralicés	neutralizar	1
+neutralidades		neutralidad	0
+neutralismos		neutralismo	0
+neutralistas		neutralista	0
+neutraliza		neutralizar	5,6
+neutraliza	neutralizá	neutralizar	7
+neutralizaba		neutralizar	26
+neutralizabais		neutralizar	65
+neutralizabamos	neutralizábamos	neutralizar	66
+neutralizaban		neutralizar	38
+neutralizabas		neutralizar	64
+neutralizaciones		neutralización	0
+neutralizad		neutralizar	24
+neutralizada		neutralizado	15
+neutralizadas		neutralizado	35
+neutralizado		neutralizar	22
+neutralizadora		neutralizador	15
+neutralizadoras		neutralizador	35
+neutralizadores		neutralizador	33,0
+neutralizados		neutralizado	33
+neutralizais	neutralizáis	neutralizar	40
+neutralizamos		neutralizar	50
+neutralizan		neutralizar	9
+neutralizando		neutralizar	46
+neutralizandola	neutralizándola	neutralizar	141
+neutralizandolas	neutralizándolas	neutralizar	158
+neutralizandole	neutralizándole	neutralizar	117
+neutralizandoles	neutralizándoles	neutralizar	136
+neutralizandolo	neutralizándolo	neutralizar	103
+neutralizandolos	neutralizándolos	neutralizar	165
+neutralizandome	neutralizándome	neutralizar	127
+neutralizandonos	neutralizándonos	neutralizar	131
+neutralizandoos	neutralizándoos	neutralizar	174
+neutralizandose	neutralizándose	neutralizar	120
+neutralizandote	neutralizándote	neutralizar	119
+neutralizantes		neutralizante	0
+neutralizara		neutralizar	23
+neutralizara	neutralizará	neutralizar	52
+neutralizarais		neutralizar	61
+neutralizaramos	neutralizáramos	neutralizar	56
+neutralizaran		neutralizar	60
+neutralizaran	neutralizarán	neutralizar	57
+neutralizaras		neutralizar	45
+neutralizaras	neutralizarás	neutralizar	62
+neutralizare	neutralizaré	neutralizar	54
+neutralizareis	neutralizaréis	neutralizar	67
+neutralizaremos		neutralizar	63
+neutralizaria	neutralizaría	neutralizar	53
+neutralizariais	neutralizaríais	neutralizar	69
+neutralizariamos	neutralizaríamos	neutralizar	55
+neutralizarian	neutralizarían	neutralizar	70
+neutralizarias	neutralizarías	neutralizar	68
+neutralizarla		neutralizar	89
+neutralizarlas		neutralizar	113
+neutralizarle		neutralizar	91
+neutralizarles		neutralizar	99
+neutralizarlo		neutralizar	90
+neutralizarlos		neutralizar	101
+neutralizarme		neutralizar	31
+neutralizarnos		neutralizar	97
+neutralizaron		neutralizar	51
+neutralizaros		neutralizar	87
+neutralizarse		neutralizar	32
+neutralizarte		neutralizar	80
+neutralizas		neutralizar	20
+neutralizas	neutralizás	neutralizar	28
+neutralizase		neutralizar	23
+neutralizaseis		neutralizar	61
+neutralizasemos	neutralizásemos	neutralizar	56
+neutralizasen		neutralizar	60
+neutralizases		neutralizar	45
+neutralizaste		neutralizar	36
+neutralizasteis		neutralizar	59
+neutralizo		neutralizar	13
+neutralizo	neutralizó	neutralizar	30
+neutras		neutro	35
+neutrinos		neutrino	0
+neutrinos electronicos	neutrinos electrónicos	neutrino electrónico	0
+neutrinos muonicos	neutrinos muónicos	neutrino muónico	0
+neutrinos tauonicos	neutrinos tauónicos	neutrino tauónico	0
+neutrofila	neutrófila	neutrófilo	15
+neutrofilas	neutrófilas	neutrófilo	35
+neutrofilias		neutrofilia	0
+neutrofilica	neutrofílica	neutrofílico	15
+neutrofilicas	neutrofílicas	neutrofílico	35
+neutrofilicos	neutrofílicos	neutrofílico	33
+neutrofilos	neutrófilos	neutrófilo	33,0
+neutrones		neutrón	0
+neutronica	neutrónica	neutrónico	15
+neutronicas	neutrónicas	neutrónico	35
+neutronicos	neutrónicos	neutrónico	33
+neutronizaciones		neutronización	0
+neutropenias		neutropenia	0
+neutropenica	neutropénica	neutropénico	15,37
+neutropenicas	neutropénicas	neutropénico	35	neutropénica	0
+neutropenicos	neutropénicos	neutropénico	33,0
+neutros		neutro	33
+neva	nevá	nevar	7
+nevaba		nevar	26
+nevabais		nevar	65
+nevabamos	nevábamos	nevar	66
+nevaban		nevar	38
+nevabas		nevar	64
+nevad		nevar	24
+nevada		nevado	15
+nevadas		nevado	35	nevada	0
+nevadenses		nevadense	0
+nevado		nevar	22
+nevados		nevado	33,0
+nevais	neváis	nevar	40
+nevale		nevar	21
+nevamos		nevar	50
+nevando		nevar	46
+nevara		nevar	23
+nevara	nevará	nevar	52
+nevarais		nevar	61
+nevaramos	neváramos	nevar	56
+nevaran		nevar	60
+nevaran	nevarán	nevar	57
+nevaras		nevar	45
+nevaras	nevarás	nevar	62
+nevare	nevaré	nevar	54
+nevareis	nevaréis	nevar	67
+nevaremos		nevar	63
+nevaria	nevaría	nevar	53
+nevariais	nevaríais	nevar	69
+nevariamos	nevaríamos	nevar	55
+nevarian	nevarían	nevar	70
+nevarias	nevarías	nevar	68
+nevaron		nevar	51
+nevas	nevás	nevar	28
+nevascas		nevasca	0
+nevase		nevar	23
+nevaseis		nevar	61
+nevasemos	nevásemos	nevar	56
+nevasen		nevar	60
+nevases		nevar	45
+nevaste		nevar	36
+nevasteis		nevar	59
+nevate		nevar	8
+nevazones		nevazón	0
+neve	nevé	nevar	2
+neveis	nevéis	nevar	48
+nevemos		nevar	49,47
+neveras		nevera	0
+neverias	neverías	nevería	0
+neveros		nevero	0
+neves	nevés	nevar	1
+nevirapinas		nevirapina	0
+nevisca		neviscar	5
+neviscaba		neviscar	83
+neviscada		neviscar	22
+neviscadas		neviscar	22
+neviscado		neviscar	22
+neviscados		neviscar	22
+neviscando		neviscar	46
+neviscara		neviscar	71
+neviscara	neviscará	neviscar	52
+neviscaria	neviscaría	neviscar	84
+neviscase		neviscar	71
+nevisco	neviscó	neviscar	30
+nevisque		neviscar	29
+nevo	nevó	nevar	30
+nevoides		nevoide	0
+newtoniana		newtoniano	15
+newtonianas		newtoniano	35
+newtonianos		newtoniano	33
+nexos		nexo	0
+nganasana		nganasano	15
+nganasanas		nganasano	35	nganasana	0
+nganasanos		nganasano	33,0
+nguemistas		nguemista	0
+nibelungos		nibelungo	0
+nicaraguanidades		nicaraguanidad	0
+nicaraguenses	nicaragüenses	nicaragüense	0
+nicaragueña	nicaragüeña	nicaragüeño	15
+nicaragueñas	nicaragüeñas	nicaragüeño	35	nicaragüeña	0
+nicaragueños	nicaragüeños	nicaragüeño	33,0
+nicas		nica	0
+nicena		niceno	15
+nicenas		niceno	35
+nicenos		niceno	33
+niches		niche	0
+nichos		nicho	0
+nicles		nicle	0
+nicolaitas	nicolaítas	nicolaíta	0
+nicoleña		nicoleño	15
+nicoleñas		nicoleño	35	nicoleña	0
+nicoleños		nicoleño	33,0
+nicotianaminas		nicotianamina	0
+nicotinamidas		nicotinamida	0
+nicotinas		nicotina	0
+nicotinica	nicotínica	nicotínico	15
+nicotinicas	nicotínicas	nicotínico	35
+nicotinicos	nicotínicos	nicotínico	33
+nicoyana		nicoyano	15
+nicoyanas		nicoyano	35	nicoyana	0
+nicoyanos		nicoyano	33,0
+nicoyas		nicoya	0
+nictalopes	nictálopes	nictálope	0
+nictitantes		nictitante	0
+nictosauridos	nictosáuridos	nictosáurido	0
+nidadas		nidada	0
+nidales		nidal	0
+nidifica		nidificar	5,6
+nidifica	nidificá	nidificar	7
+nidificaba		nidificar	26
+nidificabais		nidificar	65
+nidificabamos	nidificábamos	nidificar	66
+nidificaban		nidificar	38
+nidificabas		nidificar	64
+nidificaciones		nidificación	0
+nidificad		nidificar	24
+nidificada		nidificado	15
+nidificadas		nidificado	35
+nidificado		nidificar	22
+nidificados		nidificado	33
+nidificais	nidificáis	nidificar	40
+nidificamos		nidificar	50
+nidifican		nidificar	9
+nidificando		nidificar	46
+nidificandola	nidificándola	nidificar	141
+nidificandolas	nidificándolas	nidificar	158
+nidificandole	nidificándole	nidificar	117
+nidificandoles	nidificándoles	nidificar	136
+nidificandolo	nidificándolo	nidificar	103
+nidificandolos	nidificándolos	nidificar	165
+nidificandome	nidificándome	nidificar	127
+nidificandonos	nidificándonos	nidificar	131
+nidificandoos	nidificándoos	nidificar	174
+nidificandose	nidificándose	nidificar	120
+nidificandote	nidificándote	nidificar	119
+nidificantes		nidificante	0
+nidificara		nidificar	23
+nidificara	nidificará	nidificar	52
+nidificarais		nidificar	61
+nidificaramos	nidificáramos	nidificar	56
+nidificaran		nidificar	60
+nidificaran	nidificarán	nidificar	57
+nidificaras		nidificar	45
+nidificaras	nidificarás	nidificar	62
+nidificare	nidificaré	nidificar	54
+nidificareis	nidificaréis	nidificar	67
+nidificaremos		nidificar	63
+nidificaria	nidificaría	nidificar	53
+nidificariais	nidificaríais	nidificar	69
+nidificariamos	nidificaríamos	nidificar	55
+nidificarian	nidificarían	nidificar	70
+nidificarias	nidificarías	nidificar	68
+nidificarla		nidificar	89
+nidificarlas		nidificar	113
+nidificarle		nidificar	91
+nidificarles		nidificar	99
+nidificarlo		nidificar	90
+nidificarlos		nidificar	101
+nidificarme		nidificar	31
+nidificarnos		nidificar	97
+nidificaron		nidificar	51
+nidificaros		nidificar	87
+nidificarse		nidificar	32
+nidificarte		nidificar	80
+nidificas		nidificar	20
+nidificas	nidificás	nidificar	28
+nidificase		nidificar	23
+nidificaseis		nidificar	61
+nidificasemos	nidificásemos	nidificar	56
+nidificasen		nidificar	60
+nidificases		nidificar	45
+nidificaste		nidificar	36
+nidificasteis		nidificar	59
+nidificate		nidificar	8
+nidifico		nidificar	13
+nidifico	nidificó	nidificar	30
+nidifique		nidificar	3,4
+nidifique	nidifiqué	nidificar	2
+nidifiqueis	nidifiquéis	nidificar	48
+nidifiquemos		nidificar	49,47
+nidifiquen		nidificar	18,19
+nidifiques		nidificar	12
+nidifiques	nidifiqués	nidificar	1
+niditos		nidito	0
+nidos		nido	0
+nieblas		niebla	0
+niega		negar	5,6
+niegan		negar	9
+niegas		negar	20
+niego		negar	13
+niegue		negar	3,4
+nieguen		negar	18,19
+niegues		negar	12
+nieguese	niéguese	negar	79
+nies	níes	ni	0
+nietas		nieta	0
+nietastros		nietastro	0
+nietecillos		nietecillo	0
+nietecitas		nietecita	0
+nietecitos		nietecito	0
+nietitos		nietito	0
+nietos		nieto	0
+nietzscheana		nietzscheano	15
+nietzscheanas		nietzscheano	35	nietzscheana	0
+nietzscheanos		nietzscheano	33,0
+nieva		nevar	5,6
+nievan		nevar	9
+nievas		nevar	20
+nieve		nevar	3,4
+nieven		nevar	18,19
+nieves		nieve	0	nevar	12
+nievo		nevar	13
+nigeriana		nigeriano	15
+nigerianas		nigeriano	35	nigeriana	0
+nigerianos		nigeriano	33,0
+nigerina		nigerino	15
+nigerinas		nigerino	35	nigerina	0
+nigerinos		nigerino	33,0
+nigerrima	nigérrima	nigérrimo	15
+nigerrimas	nigérrimas	nigérrimo	35
+nigerrimos	nigérrimos	nigérrimo	33
+nightclubes		nightclub	0
+nightclubs		nightclub	0
+nigiris		nigiri	0
+nigroestriada		nigroestriado	15
+nigroestriadas		nigroestriado	35
+nigroestriados		nigroestriado	33
+nigromancias		nigromancia	0
+nigromantes		nigromante	0
+nigromanticos	nigrománticos	nigromántico	33
+niguas		nigua	0
+nihilidades		nihilidad	0
+nihilistas		nihilista	0
+nikkeis		nikkei	0
+nilgos	nilgós	nilgó	0
+nilotica	nilótica	nilótico	15
+niloticas	nilóticas	nilótico	35
+niloticos	nilóticos	nilótico	33
+nilpotentes		nilpotente	0
+nimba		nimbar	5,6
+nimba	nimbá	nimbar	7
+nimbaba		nimbar	26
+nimbabais		nimbar	65
+nimbabamos	nimbábamos	nimbar	66
+nimbaban		nimbar	38
+nimbabas		nimbar	64
+nimbad		nimbar	24
+nimbada		nimbado	15
+nimbadas		nimbado	35
+nimbado		nimbar	22
+nimbados		nimbado	33
+nimbais	nimbáis	nimbar	40
+nimbamos		nimbar	50
+nimban		nimbar	9
+nimbando		nimbar	46
+nimbandola	nimbándola	nimbar	141
+nimbandolas	nimbándolas	nimbar	158
+nimbandole	nimbándole	nimbar	117
+nimbandoles	nimbándoles	nimbar	136
+nimbandolo	nimbándolo	nimbar	103
+nimbandolos	nimbándolos	nimbar	165
+nimbandome	nimbándome	nimbar	127
+nimbandonos	nimbándonos	nimbar	131
+nimbandoos	nimbándoos	nimbar	174
+nimbandose	nimbándose	nimbar	120
+nimbandote	nimbándote	nimbar	119
+nimbara		nimbar	23
+nimbara	nimbará	nimbar	52
+nimbarais		nimbar	61
+nimbaramos	nimbáramos	nimbar	56
+nimbaran		nimbar	60
+nimbaran	nimbarán	nimbar	57
+nimbaras		nimbar	45
+nimbaras	nimbarás	nimbar	62
+nimbare	nimbaré	nimbar	54
+nimbareis	nimbaréis	nimbar	67
+nimbaremos		nimbar	63
+nimbaria	nimbaría	nimbar	53
+nimbariais	nimbaríais	nimbar	69
+nimbariamos	nimbaríamos	nimbar	55
+nimbarian	nimbarían	nimbar	70
+nimbarias	nimbarías	nimbar	68
+nimbarla		nimbar	89
+nimbarlas		nimbar	113
+nimbarle		nimbar	91
+nimbarles		nimbar	99
+nimbarlo		nimbar	90
+nimbarlos		nimbar	101
+nimbarme		nimbar	31
+nimbarnos		nimbar	97
+nimbaron		nimbar	51
+nimbaros		nimbar	87
+nimbarse		nimbar	32
+nimbarte		nimbar	80
+nimbas		nimbar	20
+nimbas	nimbás	nimbar	28
+nimbase		nimbar	23
+nimbaseis		nimbar	61
+nimbasemos	nimbásemos	nimbar	56
+nimbasen		nimbar	60
+nimbases		nimbar	45
+nimbaste		nimbar	36
+nimbasteis		nimbar	59
+nimbate		nimbar	8
+nimbe		nimbar	3,4
+nimbe	nimbé	nimbar	2
+nimbeis	nimbéis	nimbar	48
+nimbemos		nimbar	49,47
+nimben		nimbar	18,19
+nimbes		nimbar	12
+nimbes	nimbés	nimbar	1
+nimbo		nimbar	13
+nimbo	nimbó	nimbar	30
+nimbos		nimbo	0
+nimia		nimio	15
+nimias		nimio	35
+nimiedades		nimiedad	0
+nimios		nimio	33
+nimravidos	nimrávidos	nimrávido	0
+ninfales		ninfal	0
+ninfas		ninfa	0
+ninfeas		ninfea	0
+ninfomanas	ninfómanas	ninfómana	0
+ninfomaniaca	ninfomaníaca	ninfomaníaco	15
+ninfomaniacas	ninfomaníacas	ninfomaníaco	35
+ninfomaniacos	ninfomaníacos	ninfomaníaco	33
+ninfomanias	ninfomanías	ninfomanía	0
+ninfomanos	ninfómanos	ninfómano	0
+ninfulas	nínfulas	nínfula	0
+ningunea		ningunear	5,6
+ningunea	ninguneá	ningunear	7
+ninguneaba		ningunear	26
+ninguneabais		ningunear	65
+ninguneabamos	ninguneábamos	ningunear	66
+ninguneaban		ningunear	38
+ninguneabas		ningunear	64
+ningunead		ningunear	24
+ninguneada		ninguneado	15
+ninguneadas		ninguneado	35
+ninguneado		ningunear	22
+ninguneados		ninguneado	33
+ninguneais	ninguneáis	ningunear	40
+ninguneamos		ningunear	50
+ningunean		ningunear	9
+ninguneando		ningunear	46
+ninguneandola	ninguneándola	ningunear	141
+ninguneandolas	ninguneándolas	ningunear	158
+ninguneandole	ninguneándole	ningunear	117
+ninguneandoles	ninguneándoles	ningunear	136
+ninguneandolo	ninguneándolo	ningunear	103
+ninguneandolos	ninguneándolos	ningunear	165
+ninguneandome	ninguneándome	ningunear	127
+ninguneandonos	ninguneándonos	ningunear	131
+ninguneandoos	ninguneándoos	ningunear	174
+ninguneandose	ninguneándose	ningunear	120
+ninguneandote	ninguneándote	ningunear	119
+ninguneara		ningunear	23
+ninguneara	ninguneará	ningunear	52
+ningunearais		ningunear	61
+ningunearamos	ninguneáramos	ningunear	56
+ningunearan		ningunear	60
+ningunearan	ningunearán	ningunear	57
+ningunearas		ningunear	45
+ningunearas	ningunearás	ningunear	62
+ninguneare	ningunearé	ningunear	54
+ninguneareis	ningunearéis	ningunear	67
+ningunearemos		ningunear	63
+ningunearia	ningunearía	ningunear	53
+ninguneariais	ningunearíais	ningunear	69
+ninguneariamos	ningunearíamos	ningunear	55
+ningunearian	ningunearían	ningunear	70
+ningunearias	ningunearías	ningunear	68
+ningunearla		ningunear	89
+ningunearlas		ningunear	113
+ningunearle		ningunear	91
+ningunearles		ningunear	99
+ningunearlo		ningunear	90
+ningunearlos		ningunear	101
+ningunearme		ningunear	31
+ningunearnos		ningunear	97
+ningunearon		ningunear	51
+ningunearos		ningunear	87
+ningunearse		ningunear	32
+ningunearte		ningunear	80
+ninguneas		ningunear	20
+ninguneas	ninguneás	ningunear	28
+ningunease		ningunear	23
+ninguneaseis		ningunear	61
+ninguneasemos	ninguneásemos	ningunear	56
+ninguneasen		ningunear	60
+ninguneases		ningunear	45
+ninguneaste		ningunear	36
+ninguneasteis		ningunear	59
+ningunee		ningunear	3,4
+ningunee	ninguneé	ningunear	2
+ninguneeis	ninguneéis	ningunear	48
+ninguneemos		ningunear	49,47
+ninguneen		ningunear	18,19
+ningunees		ningunear	12
+ningunees	ninguneés	ningunear	1
+ninguneo		ningunear	13
+ninguneo	ninguneó	ningunear	30
+ninis		nini	0
+ninjas		ninja	0
+nintendera		nintendero	15
+nintenderas		nintendero	35	nintendera	0
+nintenderos		nintendero	33,0
+nintendos		nintendo	0
+nintendos	Nintendos	Nintendo	0
+niobios		niobio	0
+nipofilias		nipofilia	0
+nipofilos		nipofilo	0
+nipona		nipón	15
+niponas		nipón	35	nipona	0
+nipones		nipón	33,0
+niponizaciones		niponización	0
+niqabs		niqab	0
+niquela		niquelar	5,6
+niquela	niquelá	niquelar	7
+niquelaba		niquelar	26
+niquelabais		niquelar	65
+niquelabamos	niquelábamos	niquelar	66
+niquelaban		niquelar	38
+niquelabas		niquelar	64
+niquelad		niquelar	24
+niquelada		niquelado	15
+niqueladas		niquelado	35
+niquelado		niquelar	22
+niquelados		niquelado	0,33
+niquelais	niqueláis	niquelar	40
+niquelamos		niquelar	50
+niquelan		niquelar	9
+niquelando		niquelar	46
+niquelandola	niquelándola	niquelar	141
+niquelandolas	niquelándolas	niquelar	158
+niquelandole	niquelándole	niquelar	117
+niquelandoles	niquelándoles	niquelar	136
+niquelandolo	niquelándolo	niquelar	103
+niquelandolos	niquelándolos	niquelar	165
+niquelandome	niquelándome	niquelar	127
+niquelandonos	niquelándonos	niquelar	131
+niquelandoos	niquelándoos	niquelar	174
+niquelandose	niquelándose	niquelar	120
+niquelandote	niquelándote	niquelar	119
+niquelara		niquelar	23
+niquelara	niquelará	niquelar	52
+niquelarais		niquelar	61
+niquelaramos	niqueláramos	niquelar	56
+niquelaran		niquelar	60
+niquelaran	niquelarán	niquelar	57
+niquelaras		niquelar	45
+niquelaras	niquelarás	niquelar	62
+niquelare	niquelaré	niquelar	54
+niquelareis	niquelaréis	niquelar	67
+niquelaremos		niquelar	63
+niquelaria	niquelaría	niquelar	53
+niquelariais	niquelaríais	niquelar	69
+niquelariamos	niquelaríamos	niquelar	55
+niquelarian	niquelarían	niquelar	70
+niquelarias	niquelarías	niquelar	68
+niquelarla		niquelar	89
+niquelarlas		niquelar	113
+niquelarle		niquelar	91
+niquelarles		niquelar	99
+niquelarlo		niquelar	90
+niquelarlos		niquelar	101
+niquelarme		niquelar	31
+niquelarnos		niquelar	97
+niquelaron		niquelar	51
+niquelaros		niquelar	87
+niquelarse		niquelar	32
+niquelarte		niquelar	80
+niquelas		niquelar	20
+niquelas	niquelás	niquelar	28
+niquelase		niquelar	23
+niquelaseis		niquelar	61
+niquelasemos	niquelásemos	niquelar	56
+niquelasen		niquelar	60
+niquelases		niquelar	45
+niquelaste		niquelar	36
+niquelasteis		niquelar	59
+niquele		niquelar	3,4
+niquele	niquelé	niquelar	2
+niqueleis	niqueléis	niquelar	48
+niquelemos		niquelar	49,47
+niquelen		niquelar	18,19
+niquelera		niquelero	15
+niqueleras		niquelero	35
+niqueleros		niquelero	33
+niqueles		niquelar	12
+niqueles	niquelés	niquelar	1
+niqueles	níqueles	níquel	0
+niquelifera	niquelífera	niquelífero	15
+niqueliferas	niquelíferas	niquelífero	35
+niqueliferos	niquelíferos	niquelífero	33
+niquelinas		niquelina	0
+niquelo		niquelar	13
+niquelo	niqueló	niquelar	30
+nirvanas		nirvana	0
+niscalos	níscalos	níscalo	0
+nisperos	nísperos	níspero	0
+nisperos europeos	nísperos europeos	níspero europeo	0
+nisperos japoneses	nísperos japoneses	níspero japonés	0
+nistagmos		nistagmo	0
+nitida	nítida	nítido	15
+nitidas	nítidas	nítido	35
+nitideces		nitidez	0
+nitidos	nítidos	nítido	33
+nitra		nitrar	5,6
+nitra	nitrá	nitrar	7
+nitraba		nitrar	26
+nitrabais		nitrar	65
+nitrabamos	nitrábamos	nitrar	66
+nitraban		nitrar	38
+nitrabas		nitrar	64
+nitraciones		nitración	0
+nitrad		nitrar	24
+nitrada		nitrado	15
+nitradas		nitrado	35
+nitrado		nitrar	22
+nitrados		nitrado	33
+nitrais	nitráis	nitrar	40
+nitramos		nitrar	50
+nitran		nitrar	9
+nitrando		nitrar	46
+nitrara		nitrar	23
+nitrara	nitrará	nitrar	52
+nitrarais		nitrar	61
+nitraramos	nitráramos	nitrar	56
+nitraran		nitrar	60
+nitraran	nitrarán	nitrar	57
+nitraras		nitrar	45
+nitraras	nitrarás	nitrar	62
+nitrare	nitraré	nitrar	54
+nitrareis	nitraréis	nitrar	67
+nitraremos		nitrar	63
+nitraria	nitraría	nitrar	53
+nitrariais	nitraríais	nitrar	69
+nitrariamos	nitraríamos	nitrar	55
+nitrarian	nitrarían	nitrar	70
+nitrarias	nitrarías	nitrar	68
+nitraron		nitrar	51
+nitras		nitrar	20
+nitras	nitrás	nitrar	28
+nitrase		nitrar	23
+nitraseis		nitrar	61
+nitrasemos	nitrásemos	nitrar	56
+nitrasen		nitrar	60
+nitrases		nitrar	45
+nitraste		nitrar	36
+nitrasteis		nitrar	59
+nitrate		nitrar	8
+nitratos		nitrato	0
+nitre		nitrar	3,4
+nitre	nitré	nitrar	2
+nitreis	nitréis	nitrar	48
+nitremos		nitrar	49,47
+nitren		nitrar	18,19
+nitrenos		nitreno	0
+nitrerias	nitrerías	nitrería	0
+nitres		nitrar	12
+nitres	nitrés	nitrar	1
+nitrica	nítrica	nítrico	15
+nitricas	nítricas	nítrico	35
+nitricos	nítricos	nítrico	33
+nitrifica		nitrificar	5,6
+nitrifica	nitrificá	nitrificar	7
+nitrificaba		nitrificar	26
+nitrificabais		nitrificar	65
+nitrificabamos	nitrificábamos	nitrificar	66
+nitrificaban		nitrificar	38
+nitrificabas		nitrificar	64
+nitrificaciones		nitrificación	0
+nitrificad		nitrificar	24
+nitrificada		nitrificado	15
+nitrificadas		nitrificado	35
+nitrificado		nitrificar	22
+nitrificadora		nitrificador	15
+nitrificadoras		nitrificador	35
+nitrificadores		nitrificador	33,0
+nitrificados		nitrificado	33
+nitrificais	nitrificáis	nitrificar	40
+nitrificamos		nitrificar	50
+nitrifican		nitrificar	9
+nitrificando		nitrificar	46
+nitrificantes		nitrificante	0
+nitrificara		nitrificar	23
+nitrificara	nitrificará	nitrificar	52
+nitrificarais		nitrificar	61
+nitrificaramos	nitrificáramos	nitrificar	56
+nitrificaran		nitrificar	60
+nitrificaran	nitrificarán	nitrificar	57
+nitrificaras		nitrificar	45
+nitrificaras	nitrificarás	nitrificar	62
+nitrificare	nitrificaré	nitrificar	54
+nitrificareis	nitrificaréis	nitrificar	67
+nitrificaremos		nitrificar	63
+nitrificaria	nitrificaría	nitrificar	53
+nitrificariais	nitrificaríais	nitrificar	69
+nitrificariamos	nitrificaríamos	nitrificar	55
+nitrificarian	nitrificarían	nitrificar	70
+nitrificarias	nitrificarías	nitrificar	68
+nitrificaron		nitrificar	51
+nitrificas		nitrificar	20
+nitrificas	nitrificás	nitrificar	28
+nitrificase		nitrificar	23
+nitrificaseis		nitrificar	61
+nitrificasemos	nitrificásemos	nitrificar	56
+nitrificasen		nitrificar	60
+nitrificases		nitrificar	45
+nitrificaste		nitrificar	36
+nitrificasteis		nitrificar	59
+nitrificate		nitrificar	8
+nitrifico		nitrificar	13
+nitrifico	nitrificó	nitrificar	30
+nitrifique		nitrificar	3,4
+nitrifique	nitrifiqué	nitrificar	2
+nitrifiqueis	nitrifiquéis	nitrificar	48
+nitrifiquemos		nitrificar	49,47
+nitrifiquen		nitrificar	18,19
+nitrifiques		nitrificar	12
+nitrifiques	nitrifiqués	nitrificar	1
+nitrilos		nitrilo	0
+nitritos		nitrito	0
+nitro		nitrar	13
+nitro	nitró	nitrar	30
+nitroarenos		nitroareno	0
+nitrobacterias		nitrobacteria	0
+nitrobencenos		nitrobenceno	0
+nitrocelulosas		nitrocelulosa	0
+nitrofila	nitrófila	nitrófilo	15
+nitrofilas	nitrófilas	nitrófilo	35
+nitrofilos	nitrófilos	nitrófilo	33
+nitrofuranos		nitrofurano	0
+nitrogenada		nitrogenado	15
+nitrogenadas		nitrogenado	35
+nitrogenados		nitrogenado	33
+nitrogenasas		nitrogenasa	0
+nitrogenos	nitrógenos	nitrógeno	0
+nitroglicerinas		nitroglicerina	0
+nitrometanos		nitrometano	0
+nitronios		nitronio	0
+nitros		nitro	0
+nitrosa		nitroso	15
+nitrosaciones		nitrosación	0
+nitrosaminas		nitrosamina	0
+nitrosas		nitroso	35
+nitrosos		nitroso	33
+nitroxidos	nitróxidos	nitróxido	0
+nitroxilos		nitroxilo	0
+nitruraciones		nitruración	0
+nitruros		nitruro	0
+nivales		nival	0
+nivarienses		nivariense	0
+nivea	nívea	níveo	15
+niveas	níveas	níveo	35
+nivela		nivelar	5,6
+nivela	nivelá	nivelar	7
+nivelaba		nivelar	26
+nivelabais		nivelar	65
+nivelabamos	nivelábamos	nivelar	66
+nivelaban		nivelar	38
+nivelabas		nivelar	64
+nivelaciones		nivelación	0
+nivelad		nivelar	24
+nivelada		nivelado	15
+niveladas		nivelado	35
+nivelado		nivelar	22
+niveladora		nivelador	15
+niveladoras		nivelador	35
+niveladores		nivelador	33,0
+nivelados		nivelado	33
+nivelais	niveláis	nivelar	40
+nivelamos		nivelar	50
+nivelan		nivelar	9
+nivelando		nivelar	46
+nivelandola	nivelándola	nivelar	141
+nivelandolas	nivelándolas	nivelar	158
+nivelandole	nivelándole	nivelar	117
+nivelandoles	nivelándoles	nivelar	136
+nivelandolo	nivelándolo	nivelar	103
+nivelandolos	nivelándolos	nivelar	165
+nivelandome	nivelándome	nivelar	127
+nivelandonos	nivelándonos	nivelar	131
+nivelandoos	nivelándoos	nivelar	174
+nivelandose	nivelándose	nivelar	120
+nivelandote	nivelándote	nivelar	119
+nivelara		nivelar	23
+nivelara	nivelará	nivelar	52
+nivelarais		nivelar	61
+nivelaramos	niveláramos	nivelar	56
+nivelaran		nivelar	60
+nivelaran	nivelarán	nivelar	57
+nivelaras		nivelar	45
+nivelaras	nivelarás	nivelar	62
+nivelare	nivelaré	nivelar	54
+nivelareis	nivelaréis	nivelar	67
+nivelaremos		nivelar	63
+nivelaria	nivelaría	nivelar	53
+nivelariais	nivelaríais	nivelar	69
+nivelariamos	nivelaríamos	nivelar	55
+nivelarian	nivelarían	nivelar	70
+nivelarias	nivelarías	nivelar	68
+nivelarla		nivelar	89
+nivelarlas		nivelar	113
+nivelarle		nivelar	91
+nivelarles		nivelar	99
+nivelarlo		nivelar	90
+nivelarlos		nivelar	101
+nivelarme		nivelar	31
+nivelarnos		nivelar	97
+nivelaron		nivelar	51
+nivelaros		nivelar	87
+nivelarse		nivelar	32
+nivelarte		nivelar	80
+nivelas		nivelar	20
+nivelas	nivelás	nivelar	28
+nivelase		nivelar	23
+nivelaseis		nivelar	61
+nivelasemos	nivelásemos	nivelar	56
+nivelasen		nivelar	60
+nivelases		nivelar	45
+nivelaste		nivelar	36
+nivelasteis		nivelar	59
+nivelate		nivelar	8
+nivele		nivelar	3,4
+nivele	nivelé	nivelar	2
+niveleis	niveléis	nivelar	48
+nivelemos		nivelar	49,47
+nivelen		nivelar	18,19
+niveles		nivel	0	nivelar	12
+niveles	nivelés	nivelar	1
+niveles de agua		nivel de agua	0
+niveles del agua		nivel del agua	0
+niveles del mar		nivel del mar	0
+niveles energeticos	niveles energéticos	nivel energético	0
+nivelo		nivelar	13
+nivelo	niveló	nivelar	30
+niveos	níveos	níveo	33
+nixtamalice		nixtamalizar	3,4
+nixtamalice	nixtamalicé	nixtamalizar	2
+nixtamaliceis	nixtamalicéis	nixtamalizar	48
+nixtamalicemos		nixtamalizar	49,47
+nixtamalicen		nixtamalizar	18,19
+nixtamalices		nixtamalizar	12
+nixtamalices	nixtamalicés	nixtamalizar	1
+nixtamaliza		nixtamalizar	5,6
+nixtamaliza	nixtamalizá	nixtamalizar	7
+nixtamalizaba		nixtamalizar	26
+nixtamalizabais		nixtamalizar	65
+nixtamalizabamos	nixtamalizábamos	nixtamalizar	66
+nixtamalizaban		nixtamalizar	38
+nixtamalizabas		nixtamalizar	64
+nixtamalizad		nixtamalizar	24
+nixtamalizada		nixtamalizado	15
+nixtamalizadas		nixtamalizado	35
+nixtamalizado		nixtamalizar	22
+nixtamalizados		nixtamalizado	33
+nixtamalizais	nixtamalizáis	nixtamalizar	40
+nixtamalizamos		nixtamalizar	50
+nixtamalizan		nixtamalizar	9
+nixtamalizando		nixtamalizar	46
+nixtamalizara		nixtamalizar	23
+nixtamalizara	nixtamalizará	nixtamalizar	52
+nixtamalizarais		nixtamalizar	61
+nixtamalizaramos	nixtamalizáramos	nixtamalizar	56
+nixtamalizaran		nixtamalizar	60
+nixtamalizaran	nixtamalizarán	nixtamalizar	57
+nixtamalizaras		nixtamalizar	45
+nixtamalizaras	nixtamalizarás	nixtamalizar	62
+nixtamalizare	nixtamalizaré	nixtamalizar	54
+nixtamalizareis	nixtamalizaréis	nixtamalizar	67
+nixtamalizaremos		nixtamalizar	63
+nixtamalizaria	nixtamalizaría	nixtamalizar	53
+nixtamalizariais	nixtamalizaríais	nixtamalizar	69
+nixtamalizariamos	nixtamalizaríamos	nixtamalizar	55
+nixtamalizarian	nixtamalizarían	nixtamalizar	70
+nixtamalizarias	nixtamalizarías	nixtamalizar	68
+nixtamalizaron		nixtamalizar	51
+nixtamalizas		nixtamalizar	20
+nixtamalizas	nixtamalizás	nixtamalizar	28
+nixtamalizase		nixtamalizar	23
+nixtamalizaseis		nixtamalizar	61
+nixtamalizasemos	nixtamalizásemos	nixtamalizar	56
+nixtamalizasen		nixtamalizar	60
+nixtamalizases		nixtamalizar	45
+nixtamalizaste		nixtamalizar	36
+nixtamalizasteis		nixtamalizar	59
+nixtamalizo		nixtamalizar	13
+nixtamalizo	nixtamalizó	nixtamalizar	30
+nizarda		nizardo	15
+nizardas		nizardo	35	nizarda	0
+nizardos		nizardo	33,0
+nizaries	nizaríes	nizarí	0
+nizaris	nizarís	nizarí	0
+nizatidinas		nizatidina	0
+niñas		niña	0
+niñas bonitas		niña bonita	0
+niñas cambiadas		niña cambiada	0
+niñas probeta		niña probeta	0
+niñata		niñato	15
+niñatas		niñato	35	niñata	0
+niñatos		niñato	33,0
+niñeces		niñez	0
+niñeras		niñera	0
+niñerias	niñerías	niñería	0
+niñeros		niñero	0
+niñes		niñe	0
+niñitas		niñita	0
+niñitos		niñito	0
+niños		niño	0
+niños cambiados		niño cambiado	0
+niños de pecho		niño de pecho	0
+niños probeta		niño probeta	0
+niños soldados		niño soldado	0
+no binaria		no binario	15
+no binarias		no binario	35
+no binaries		no binarie	0
+no binarios		no binario	33,0
+noajidas	noájidas	noájida	0
+nobiliaria		nobiliario	15
+nobiliarias		nobiliario	35
+nobiliarios		nobiliario	33
+nobilisima	nobilísima	nobilísimo	15
+nobilisimas	nobilísimas	nobilísimo	35
+nobilisimos	nobilísimos	nobilísimo	33
+nobles		noble	0
+noblezas		nobleza	0
+noblotes		noblote	0
+nocaos		nocao	0
+nocauts		nocaut	0
+nocharniega		nocharniego	15
+nocharniegas		nocharniego	35
+nocharniegos		nocharniego	33
+nochecitas		nochecita	0
+nochera		nochero	15
+nocheras		nochero	35	nochera	0
+nocheriega		nocheriego	15
+nocheriegas		nocheriego	35	nocheriega	0
+nocheriegos		nocheriego	33,0
+nocherniega		nocherniego	15
+nocherniegas		nocherniego	35	nocherniega	0
+nocherniegos		nocherniego	33,0
+nocheros		nochero	0
+noches		noche	0
+noches de perros		noche de perros	0
+noches de san juan	noches de San Juan	noche de San Juan	0
+noches oscuras del alma		noche oscura del alma	0
+nocicepciones		nocicepción	0
+nociceptiva		nociceptivo	15
+nociceptivas		nociceptivo	35
+nociceptivos		nociceptivo	33
+nociceptores		nociceptor	0
+nocionales		nocional	0
+nociones		noción	0
+nociva		nocivo	15
+nocivas		nocivo	35
+nocividades		nocividad	0
+nocivos		nocivo	33
+noctambula	noctámbula	noctámbulo	15
+noctambulas	noctámbulas	noctámbulo	35	noctámbula	0
+noctambulos	noctámbulos	noctámbulo	33,0
+noctivaga	noctívaga	noctívago	15
+noctivagas	noctívagas	noctívago	35
+noctivagos	noctívagos	noctívago	33,0
+nocturna		nocturno	15
+nocturnas		nocturno	35
+nocturnos		nocturno	33,0
+nodales		nodal	0
+nodos		nodo	0
+nodosa		nodoso	15
+nodosas		nodoso	35
+nodosauridos	nodosáuridos	nodosáurido	0
+nodosos		nodoso	33
+nodrizas		nodriza	0
+nodulaciones		nodulación	0
+nodulares		nodular	0
+nodulos	nódulos	nódulo	0
+nodulos linfaticos	nódulos linfáticos	nódulo linfático	0
+nodulosa		noduloso	15
+nodulosas		noduloso	35
+nodulosos		noduloso	33
+noes		no	0
+noetheriana		noetheriano	15
+noetherianas		noetheriano	35
+noetherianos		noetheriano	33
+noetica	noética	noético	15
+noeticas	noéticas	noético	35
+noeticos	noéticos	noético	33
+nogadas		nogada	0
+nogales		nogal	0
+nogaya		nogayo	15
+nogayas		nogayo	35	nogaya	0
+nogayos		nogayo	33,0
+nogueras		noguera	0
+noliciones		nolición	0
+nomadas	nómadas	nómada	0
+nomades	nómades	nómade	0
+nomarcas		nomarca	0
+nombra		nombrar	5,6
+nombra	nombrá	nombrar	7
+nombraba		nombrar	26
+nombrabais		nombrar	65
+nombrabamos	nombrábamos	nombrar	66
+nombraban		nombrar	38
+nombrabas		nombrar	64
+nombrad		nombrar	24
+nombrada		nombrado	15
+nombradas		nombrado	35
+nombradias	nombradías	nombradía	0
+nombradla		nombrar	152
+nombrado		nombrar	22
+nombrados		nombrado	33
+nombrais	nombráis	nombrar	40
+nombrala		nombrar	17
+nombramientos		nombramiento	0
+nombramos		nombrar	50
+nombran		nombrar	9
+nombrando		nombrar	46
+nombrandola	nombrándola	nombrar	141
+nombrandolas	nombrándolas	nombrar	158
+nombrandole	nombrándole	nombrar	117
+nombrandoles	nombrándoles	nombrar	136
+nombrandolo	nombrándolo	nombrar	103
+nombrandolos	nombrándolos	nombrar	165
+nombrandome	nombrándome	nombrar	127
+nombrandonos	nombrándonos	nombrar	131
+nombrandoos	nombrándoos	nombrar	174
+nombrandose	nombrándose	nombrar	120
+nombrandosela	nombrándosela	nombrar	179
+nombrandosele	nombrándosele	nombrar	183
+nombrandoselo	nombrándoselo	nombrar	176
+nombrandote	nombrándote	nombrar	119
+nombrantes		nombrante	0
+nombraos		nombrar	78
+nombrara		nombrar	23
+nombrara	nombrará	nombrar	52
+nombrarais		nombrar	61
+nombraramos	nombráramos	nombrar	56
+nombraran		nombrar	60
+nombraran	nombrarán	nombrar	57
+nombraras		nombrar	45
+nombraras	nombrarás	nombrar	62
+nombrare	nombraré	nombrar	54
+nombrareis	nombraréis	nombrar	67
+nombraremos		nombrar	63
+nombraria	nombraría	nombrar	53
+nombrariais	nombraríais	nombrar	69
+nombrariamos	nombraríamos	nombrar	55
+nombrarian	nombrarían	nombrar	70
+nombrarias	nombrarías	nombrar	68
+nombrarla		nombrar	89
+nombrarlas		nombrar	113
+nombrarle		nombrar	91
+nombrarles		nombrar	99
+nombrarlo		nombrar	90
+nombrarlos		nombrar	101
+nombrarme		nombrar	31
+nombrarnos		nombrar	97
+nombraron		nombrar	51
+nombraros		nombrar	87
+nombrarse		nombrar	32
+nombrarsele	nombrársele	nombrar	162
+nombrarseles	nombrárseles	nombrar	166
+nombrarte		nombrar	80
+nombras		nombrar	20
+nombras	nombrás	nombrar	28
+nombrase		nombrar	23
+nombraseis		nombrar	61
+nombrasemos	nombrásemos	nombrar	56
+nombrasen		nombrar	60
+nombrases		nombrar	45
+nombraste		nombrar	36
+nombrasteis		nombrar	59
+nombre		nombrar	3,4
+nombre	nombré	nombrar	2
+nombrecitos		nombrecito	0
+nombreis	nombréis	nombrar	48
+nombremos		nombrar	49,47
+nombren		nombrar	18,19
+nombres		nombre	0	nombrar	12
+nombres	nombrés	nombrar	1
+nombres abstractos		nombre abstracto	0
+nombres colectivos		nombre colectivo	0
+nombres completos		nombre completo	0
+nombres comunes		nombre común	0
+nombres contables		nombre contable	0
+nombres de agente		nombre de agente	0
+nombres de pila		nombre de pila	0
+nombres de soltera		nombre de soltera	0
+nombres incontables		nombre incontable	0
+nombres numerales		nombre numeral	0
+nombres propios		nombre propio	0
+nombro		nombrar	13
+nombro	nombró	nombrar	30
+nomencladores		nomenclador	33
+nomenclatores	nomenclátores	nomenclátor	0
+nomenclaturales		nomenclatural	0
+nomenclaturas		nomenclatura	0
+nomenclaturas binominales		nomenclatura binominal	0
+nomes		nome	0
+nomina		nominar	5,6
+nomina	nominá	nominar	7
+nominaba		nominar	26
+nominabais		nominar	65
+nominabamos	nominábamos	nominar	66
+nominaban		nominar	38
+nominabas		nominar	64
+nominaciones		nominación	0
+nominad		nominar	24
+nominada		nominado	15
+nominadas		nominado	35	nominada	0
+nominado		nominar	22
+nominadora		nominador	15
+nominadoras		nominador	35
+nominadores		nominador	33
+nominados		nominado	33,0
+nominais	nomináis	nominar	40
+nominala		nominar	17
+nominale		nominar	21
+nominale	nomínale	nominar	34
+nominales		nominal	0	nominar	74
+nominalice		nominalizar	3,4
+nominalice	nominalicé	nominalizar	2
+nominaliceis	nominalicéis	nominalizar	48
+nominalicemos		nominalizar	49,47
+nominalicen		nominalizar	18,19
+nominalices		nominalizar	12
+nominalices	nominalicés	nominalizar	1
+nominalismos		nominalismo	0
+nominalistas		nominalista	0
+nominaliza		nominalizar	5,6
+nominaliza	nominalizá	nominalizar	7
+nominalizaba		nominalizar	26
+nominalizabais		nominalizar	65
+nominalizabamos	nominalizábamos	nominalizar	66
+nominalizaban		nominalizar	38
+nominalizabas		nominalizar	64
+nominalizaciones		nominalización	0
+nominalizad		nominalizar	24
+nominalizada		nominalizado	15
+nominalizadas		nominalizado	35
+nominalizado		nominalizar	22
+nominalizados		nominalizado	33
+nominalizais	nominalizáis	nominalizar	40
+nominalizamos		nominalizar	50
+nominalizan		nominalizar	9
+nominalizando		nominalizar	46
+nominalizandola	nominalizándola	nominalizar	141
+nominalizandolas	nominalizándolas	nominalizar	158
+nominalizandole	nominalizándole	nominalizar	117
+nominalizandoles	nominalizándoles	nominalizar	136
+nominalizandolo	nominalizándolo	nominalizar	103
+nominalizandolos	nominalizándolos	nominalizar	165
+nominalizandome	nominalizándome	nominalizar	127
+nominalizandonos	nominalizándonos	nominalizar	131
+nominalizandoos	nominalizándoos	nominalizar	174
+nominalizandose	nominalizándose	nominalizar	120
+nominalizandote	nominalizándote	nominalizar	119
+nominalizara		nominalizar	23
+nominalizara	nominalizará	nominalizar	52
+nominalizarais		nominalizar	61
+nominalizaramos	nominalizáramos	nominalizar	56
+nominalizaran		nominalizar	60
+nominalizaran	nominalizarán	nominalizar	57
+nominalizaras		nominalizar	45
+nominalizaras	nominalizarás	nominalizar	62
+nominalizare	nominalizaré	nominalizar	54
+nominalizareis	nominalizaréis	nominalizar	67
+nominalizaremos		nominalizar	63
+nominalizaria	nominalizaría	nominalizar	53
+nominalizariais	nominalizaríais	nominalizar	69
+nominalizariamos	nominalizaríamos	nominalizar	55
+nominalizarian	nominalizarían	nominalizar	70
+nominalizarias	nominalizarías	nominalizar	68
+nominalizarla		nominalizar	89
+nominalizarlas		nominalizar	113
+nominalizarle		nominalizar	91
+nominalizarles		nominalizar	99
+nominalizarlo		nominalizar	90
+nominalizarlos		nominalizar	101
+nominalizarme		nominalizar	31
+nominalizarnos		nominalizar	97
+nominalizaron		nominalizar	51
+nominalizaros		nominalizar	87
+nominalizarse		nominalizar	32
+nominalizarte		nominalizar	80
+nominalizas		nominalizar	20
+nominalizas	nominalizás	nominalizar	28
+nominalizase		nominalizar	23
+nominalizaseis		nominalizar	61
+nominalizasemos	nominalizásemos	nominalizar	56
+nominalizasen		nominalizar	60
+nominalizases		nominalizar	45
+nominalizaste		nominalizar	36
+nominalizasteis		nominalizar	59
+nominalizo		nominalizar	13
+nominalizo	nominalizó	nominalizar	30
+nominamos		nominar	50
+nominan		nominar	9
+nominando		nominar	46
+nominandola	nominándola	nominar	141
+nominandolas	nominándolas	nominar	158
+nominandole	nominándole	nominar	117
+nominandoles	nominándoles	nominar	136
+nominandolo	nominándolo	nominar	103
+nominandolos	nominándolos	nominar	165
+nominandome	nominándome	nominar	127
+nominandonos	nominándonos	nominar	131
+nominandoos	nominándoos	nominar	174
+nominandose	nominándose	nominar	120
+nominandote	nominándote	nominar	119
+nominara		nominar	23
+nominara	nominará	nominar	52
+nominarais		nominar	61
+nominaramos	nomináramos	nominar	56
+nominaran		nominar	60
+nominaran	nominarán	nominar	57
+nominaras		nominar	45
+nominaras	nominarás	nominar	62
+nominare	nominaré	nominar	54
+nominareis	nominaréis	nominar	67
+nominaremos		nominar	63
+nominaria	nominaría	nominar	53
+nominariais	nominaríais	nominar	69
+nominariamos	nominaríamos	nominar	55
+nominarian	nominarían	nominar	70
+nominarias	nominarías	nominar	68
+nominarla		nominar	89
+nominarlas		nominar	113
+nominarle		nominar	91
+nominarles		nominar	99
+nominarlo		nominar	90
+nominarlos		nominar	101
+nominarme		nominar	31
+nominarnos		nominar	97
+nominaron		nominar	51
+nominaros		nominar	87
+nominarse		nominar	32
+nominarte		nominar	80
+nominas		nominar	20
+nominas	nominás	nominar	28
+nominas	nóminas	nómina	0
+nominase		nominar	23
+nominaseis		nominar	61
+nominasemos	nominásemos	nominar	56
+nominasen		nominar	60
+nominases		nominar	45
+nominaste		nominar	36
+nominasteis		nominar	59
+nominate		nominar	8
+nominativa		nominativo	15
+nominativas		nominativo	35
+nominativos		nominativo	33,0
+nomine		nominar	3,4
+nomine	nominé	nominar	2
+nomineis	nominéis	nominar	48
+nominemos		nominar	49,47
+nominen		nominar	18,19
+nomines		nominar	12
+nomines	nominés	nominar	1
+nomino		nominar	13
+nomino	nominó	nominar	30
+nomofobias		nomofobia	0
+nomogramas		nomograma	0
+nomologias	nomologías	nomología	0
+nomologica	nomológica	nomológico	15
+nomos		nomo	0
+non sancta		non sancto	15
+non sanctas		non sancto	35
+non sanctos		non sancto	33
+nona		nono	15
+nonadas		nonada	0
+nonadecagonos	nonadecágonos	nonadecágono	0
+nonaflatos		nonaflato	0
+nonagenaria		nonagenario	15
+nonagenarias		nonagenario	35	nonagenaria	0
+nonagenarios		nonagenario	33,0
+nonagesima	nonagésima	nonagésimo	15
+nonagesima cuarta	nonagésima cuarta	nonagésimo cuarto	15
+nonagesima novena	nonagésima novena	nonagésimo noveno	15
+nonagesima octava	nonagésima octava	nonagésimo octavo	15
+nonagesima primera	nonagésima primera	nonagésimo primero	15
+nonagesima quinta	nonagésima quinta	nonagésimo quinto	15
+nonagesima segunda	nonagésima segunda	nonagésimo segundo	15
+nonagesima septima	nonagésima séptima	nonagésimo séptimo	15
+nonagesima sexta	nonagésima sexta	nonagésimo sexto	15
+nonagesima tercera	nonagésima tercera	nonagésimo tercero	15
+nonagesimas	nonagésimas	nonagésimo	35	nonagésima	0
+nonagesimas cuartas	nonagésimas cuartas	nonagésimo cuarto	35
+nonagesimas novenas	nonagésimas novenas	nonagésimo noveno	35
+nonagesimas octavas	nonagésimas octavas	nonagésimo octavo	35
+nonagesimas primeras	nonagésimas primeras	nonagésimo primero	35
+nonagesimas quintas	nonagésimas quintas	nonagésimo quinto	35
+nonagesimas segundas	nonagésimas segundas	nonagésimo segundo	35
+nonagesimas septimas	nonagésimas séptimas	nonagésimo séptimo	35
+nonagesimas sextas	nonagésimas sextas	nonagésimo sexto	35
+nonagesimas terceras	nonagésimas terceras	nonagésimo tercero	35
+nonagesimos	nonagésimos	nonagésimo	33,0
+nonagesimos cuartos	nonagésimos cuartos	nonagésimo cuarto	33
+nonagesimos novenos	nonagésimos novenos	nonagésimo noveno	33
+nonagesimos octavos	nonagésimos octavos	nonagésimo octavo	33
+nonagesimos primeros	nonagésimos primeros	nonagésimo primero	33
+nonagesimos quintos	nonagésimos quintos	nonagésimo quinto	33
+nonagesimos segundos	nonagésimos segundos	nonagésimo segundo	33
+nonagesimos septimos	nonagésimos séptimos	nonagésimo séptimo	33
+nonagesimos sextos	nonagésimos sextos	nonagésimo sexto	33
+nonagesimos terceros	nonagésimos terceros	nonagésimo tercero	33
+nonagona	nonágona	nonágono	15
+nonagonales		nonagonal	0
+nonagonas	nonágonas	nonágono	35
+nonagonos	nonágonos	nonágono	33,0
+nonas		nono	35
+nonata		nonato	15
+nonatas		nonato	35
+nonatos		nonato	33
+nonbres		nonbre	0
+nonetos		noneto	0
+nonillizas		nonilliza	0
+nonillizos		nonillizo	0
+nonillones		nonillón	0
+noningentesima	noningentésima	noningentésimo	15
+noningentesimas	noningentésimas	noningentésimo	35
+noningentesimos	noningentésimos	noningentésimo	33,0
+nonios		nonio	0
+nonis		noni	0
+nonos		nono	33,0
+noodles		noodle	0
+noongares		noongar	0
+nootropica	nootrópica	nootrópico	15
+nootropicas	nootrópicas	nootrópico	35
+nootropicos	nootrópicos	nootrópico	33,0
+nopaledas		nopaleda	0
+nopaleras		nopalera	0
+nopales		nopal	0
+noquea		noquear	5,6
+noquea	noqueá	noquear	7
+noqueaba		noquear	26
+noqueabais		noquear	65
+noqueabamos	noqueábamos	noquear	66
+noqueaban		noquear	38
+noqueabas		noquear	64
+noquead		noquear	24
+noqueada		noqueado	15
+noqueadas		noqueado	35
+noqueado		noquear	22
+noqueados		noqueado	33
+noqueais	noqueáis	noquear	40
+noqueamos		noquear	50
+noquean		noquear	9
+noqueando		noquear	46
+noqueandola	noqueándola	noquear	141
+noqueandolas	noqueándolas	noquear	158
+noqueandole	noqueándole	noquear	117
+noqueandoles	noqueándoles	noquear	136
+noqueandolo	noqueándolo	noquear	103
+noqueandolos	noqueándolos	noquear	165
+noqueandome	noqueándome	noquear	127
+noqueandonos	noqueándonos	noquear	131
+noqueandoos	noqueándoos	noquear	174
+noqueandose	noqueándose	noquear	120
+noqueandote	noqueándote	noquear	119
+noqueara		noquear	23
+noqueara	noqueará	noquear	52
+noquearais		noquear	61
+noquearamos	noqueáramos	noquear	56
+noquearan		noquear	60
+noquearan	noquearán	noquear	57
+noquearas		noquear	45
+noquearas	noquearás	noquear	62
+noqueare	noquearé	noquear	54
+noqueareis	noquearéis	noquear	67
+noquearemos		noquear	63
+noquearia	noquearía	noquear	53
+noqueariais	noquearíais	noquear	69
+noqueariamos	noquearíamos	noquear	55
+noquearian	noquearían	noquear	70
+noquearias	noquearías	noquear	68
+noquearla		noquear	89
+noquearlas		noquear	113
+noquearle		noquear	91
+noquearles		noquear	99
+noquearlo		noquear	90
+noquearlos		noquear	101
+noquearme		noquear	31
+noquearnos		noquear	97
+noquearon		noquear	51
+noquearos		noquear	87
+noquearse		noquear	32
+noquearte		noquear	80
+noqueas		noquear	20
+noqueas	noqueás	noquear	28
+noquease		noquear	23
+noqueaseis		noquear	61
+noqueasemos	noqueásemos	noquear	56
+noqueasen		noquear	60
+noqueases		noquear	45
+noqueaste		noquear	36
+noqueasteis		noquear	59
+noquee		noquear	3,4
+noquee	noqueé	noquear	2
+noqueeis	noqueéis	noquear	48
+noqueemos		noquear	49,47
+noqueen		noquear	18,19
+noquees		noquear	12
+noquees	noqueés	noquear	1
+noqueo		noquear	13
+noqueo	noqueó	noquear	30
+nor coreana	nor-coreana	nor-coreano	15
+nor coreanas	nor-coreanas	nor-coreano	35	nor-coreana	0
+nor coreanos	nor-coreanos	nor-coreano	33,0
+noradrenalinas		noradrenalina	0
+noradrenergicas	noradrenérgicas	noradrenérgico	35
+noradrenergicos	noradrenérgicos	noradrenérgico	33
+norafricana		norafricano	15
+norafricanas		norafricano	35	norafricana	0
+norafricanos		norafricano	33,0
+norais	noráis	noray	0
+norayes		noray	0
+norbertina		norbertino	15
+norbornanos		norbornano	0
+norcarolina		norcarolino	15
+norcarolinas		norcarolino	35	norcarolina	0
+norcarolinos		norcarolino	33,0
+norcentrales		norcentral	0
+norcoreana		norcoreano	15
+norcoreanas		norcoreano	35	norcoreana	0
+norcoreanos		norcoreano	33,0
+nordakoteña		nordakoteño	15
+nordakoteñas		nordakoteño	35	nordakoteña	0
+nordakoteños		nordakoteño	33,0
+nordestina		nordestino	15
+nordestinas		nordestino	35
+nordestinos		nordestino	33
+nordica	nórdica	nórdico	15
+nordicas	nórdicas	nórdico	35	nórdica	0
+nordicos	nórdicos	nórdico	33
+nordistas		nordista	0
+norepinefrinas		norepinefrina	0
+noreuropea		noreuropeo	15
+noreuropeas		noreuropeo	35
+noreuropeos		noreuropeo	33
+norias		noria	0
+norirlandesa		norirlandés	15
+norirlandesas		norirlandés	35
+norirlandeses		norirlandés	33
+norma		normar	5,6
+norma	normá	normar	7
+normaba		normar	26
+normabais		normar	65
+normabamos	normábamos	normar	66
+normaban		normar	38
+normabas		normar	64
+normad		normar	24
+normada		normado	15
+normadas		normado	35
+normado		normar	22
+normados		normado	33
+normais	normáis	normar	40
+normala		normar	17
+normale		normar	21
+normales		normal	0	normar	74
+normales y corrientes		normal y corriente	0
+normalice		normalizar	3,4
+normalice	normalicé	normalizar	2
+normaliceis	normalicéis	normalizar	48
+normalicemos		normalizar	49,47
+normalicen		normalizar	18,19
+normalices		normalizar	12
+normalices	normalicés	normalizar	1
+normalidades		normalidad	0
+normalisima	normalísima	normalísimo	15
+normalisimas	normalísimas	normalísimo	35
+normalisimos	normalísimos	normalísimo	33
+normalistas		normalista	0
+normalita		normalito	15
+normalitas		normalito	35
+normalitos		normalito	33
+normaliza		normalizar	5,6
+normaliza	normalizá	normalizar	7
+normalizaba		normalizar	26
+normalizabais		normalizar	65
+normalizabamos	normalizábamos	normalizar	66
+normalizaban		normalizar	38
+normalizabas		normalizar	64
+normalizaciones		normalización	0
+normalizad		normalizar	24
+normalizada		normalizado	15
+normalizadas		normalizado	35
+normalizado		normalizar	22
+normalizadora		normalizador	15
+normalizadoras		normalizador	35
+normalizadores		normalizador	33,0
+normalizados		normalizado	33
+normalizais	normalizáis	normalizar	40
+normalizamos		normalizar	50
+normalizan		normalizar	9
+normalizando		normalizar	46
+normalizandola	normalizándola	normalizar	141
+normalizandolas	normalizándolas	normalizar	158
+normalizandole	normalizándole	normalizar	117
+normalizandoles	normalizándoles	normalizar	136
+normalizandolo	normalizándolo	normalizar	103
+normalizandolos	normalizándolos	normalizar	165
+normalizandome	normalizándome	normalizar	127
+normalizandonos	normalizándonos	normalizar	131
+normalizandoos	normalizándoos	normalizar	174
+normalizandose	normalizándose	normalizar	120
+normalizandote	normalizándote	normalizar	119
+normalizara		normalizar	23
+normalizara	normalizará	normalizar	52
+normalizarais		normalizar	61
+normalizaramos	normalizáramos	normalizar	56
+normalizaran		normalizar	60
+normalizaran	normalizarán	normalizar	57
+normalizaras		normalizar	45
+normalizaras	normalizarás	normalizar	62
+normalizare	normalizaré	normalizar	54
+normalizareis	normalizaréis	normalizar	67
+normalizaremos		normalizar	63
+normalizaria	normalizaría	normalizar	53
+normalizariais	normalizaríais	normalizar	69
+normalizariamos	normalizaríamos	normalizar	55
+normalizarian	normalizarían	normalizar	70
+normalizarias	normalizarías	normalizar	68
+normalizarla		normalizar	89
+normalizarlas		normalizar	113
+normalizarle		normalizar	91
+normalizarles		normalizar	99
+normalizarlo		normalizar	90
+normalizarlos		normalizar	101
+normalizarme		normalizar	31
+normalizarnos		normalizar	97
+normalizaron		normalizar	51
+normalizaros		normalizar	87
+normalizarse		normalizar	32
+normalizarte		normalizar	80
+normalizas		normalizar	20
+normalizas	normalizás	normalizar	28
+normalizase		normalizar	23
+normalizaseis		normalizar	61
+normalizasemos	normalizásemos	normalizar	56
+normalizasen		normalizar	60
+normalizases		normalizar	45
+normalizaste		normalizar	36
+normalizasteis		normalizar	59
+normalizo		normalizar	13
+normalizo	normalizó	normalizar	30
+normamos		normar	50
+norman		normar	9
+normanda		normando	15
+normandas		normando	35	normanda	0
+normando		normar	46
+normandola	normándola	normar	141
+normandolas	normándolas	normar	158
+normandole	normándole	normar	117
+normandoles	normándoles	normar	136
+normandolo	normándolo	normar	103
+normandolos	normándolos	normar	165
+normandome	normándome	normar	127
+normandonos	normándonos	normar	131
+normandoos	normándoos	normar	174
+normandos		normando	33,0
+normandose	normándose	normar	120
+normandote	normándote	normar	119
+normara		normar	23
+normara	normará	normar	52
+normarais		normar	61
+normaramos	normáramos	normar	56
+normaran		normar	60
+normaran	normarán	normar	57
+normaras		normar	45
+normaras	normarás	normar	62
+normare	normaré	normar	54
+normareis	normaréis	normar	67
+normaremos		normar	63
+normaria	normaría	normar	53
+normariais	normaríais	normar	69
+normariamos	normaríamos	normar	55
+normarian	normarían	normar	70
+normarias	normarías	normar	68
+normarla		normar	89
+normarlas		normar	113
+normarle		normar	91
+normarles		normar	99
+normarlo		normar	90
+normarlos		normar	101
+normarme		normar	31
+normarnos		normar	97
+normaron		normar	51
+normaros		normar	87
+normarse		normar	32
+normarte		normar	80
+normas		norma	0	normar	20
+normas	normás	normar	28
+normase		normar	23
+normaseis		normar	61
+normasemos	normásemos	normar	56
+normasen		normar	60
+normases		normar	45
+normaste		normar	36
+normasteis		normar	59
+normate		normar	8
+normativa		normativo	15
+normativas		normativo	35	normativa	0
+normativice		normativizar	3,4
+normativice	normativicé	normativizar	2
+normativiceis	normativicéis	normativizar	48
+normativicemos		normativizar	49,47
+normativicen		normativizar	18,19
+normativices		normativizar	12
+normativices	normativicés	normativizar	1
+normatividades		normatividad	0
+normativismos		normativismo	0
+normativiza		normativizar	5,6
+normativiza	normativizá	normativizar	7
+normativizaba		normativizar	26
+normativizabais		normativizar	65
+normativizabamos	normativizábamos	normativizar	66
+normativizaban		normativizar	38
+normativizabas		normativizar	64
+normativizaciones		normativización	0
+normativizad		normativizar	24
+normativizada		normativizado	15
+normativizadas		normativizado	35
+normativizado		normativizar	22
+normativizados		normativizado	33
+normativizais	normativizáis	normativizar	40
+normativizamos		normativizar	50
+normativizan		normativizar	9
+normativizando		normativizar	46
+normativizandola	normativizándola	normativizar	141
+normativizandolas	normativizándolas	normativizar	158
+normativizandole	normativizándole	normativizar	117
+normativizandoles	normativizándoles	normativizar	136
+normativizandolo	normativizándolo	normativizar	103
+normativizandolos	normativizándolos	normativizar	165
+normativizandome	normativizándome	normativizar	127
+normativizandonos	normativizándonos	normativizar	131
+normativizandoos	normativizándoos	normativizar	174
+normativizandose	normativizándose	normativizar	120
+normativizandote	normativizándote	normativizar	119
+normativizara		normativizar	23
+normativizara	normativizará	normativizar	52
+normativizarais		normativizar	61
+normativizaramos	normativizáramos	normativizar	56
+normativizaran		normativizar	60
+normativizaran	normativizarán	normativizar	57
+normativizaras		normativizar	45
+normativizaras	normativizarás	normativizar	62
+normativizare	normativizaré	normativizar	54
+normativizareis	normativizaréis	normativizar	67
+normativizaremos		normativizar	63
+normativizaria	normativizaría	normativizar	53
+normativizariais	normativizaríais	normativizar	69
+normativizariamos	normativizaríamos	normativizar	55
+normativizarian	normativizarían	normativizar	70
+normativizarias	normativizarías	normativizar	68
+normativizarla		normativizar	89
+normativizarlas		normativizar	113
+normativizarle		normativizar	91
+normativizarles		normativizar	99
+normativizarlo		normativizar	90
+normativizarlos		normativizar	101
+normativizarme		normativizar	31
+normativizarnos		normativizar	97
+normativizaron		normativizar	51
+normativizaros		normativizar	87
+normativizarse		normativizar	32
+normativizarte		normativizar	80
+normativizas		normativizar	20
+normativizas	normativizás	normativizar	28
+normativizase		normativizar	23
+normativizaseis		normativizar	61
+normativizasemos	normativizásemos	normativizar	56
+normativizasen		normativizar	60
+normativizases		normativizar	45
+normativizaste		normativizar	36
+normativizasteis		normativizar	59
+normativizo		normativizar	13
+normativizo	normativizó	normativizar	30
+normativos		normativo	33
+norme		normar	3,4
+norme	normé	normar	2
+normeis	norméis	normar	48
+normemos		normar	49,47
+normen		normar	18,19
+normes		normar	12
+normes	normés	normar	1
+normis		normi	0
+normo		normar	13
+normo	normó	normar	30
+normocitica	normocítica	normocítico	15
+normoevolutiva		normoevolutivo	15
+normoevolutivas		normoevolutivo	35
+normoevolutivos		normoevolutivo	33
+normolipemica	normolipémica	normolipémico	15
+normolipemicas	normolipémicas	normolipémico	35
+normolipemicos	normolipémicos	normolipémico	33
+normotensiva		normotensivo	15
+normovidentes		normovidente	0
+nornoroestes		nornoroeste	0
+noroccidentales		noroccidental	0
+noroccidentes		noroccidente	0
+nororientales		nororiental	0
+nororientes		nororiente	0
+norosetia		norosetio	15
+norosetias		norosetio	35	norosetia	0
+norosetios		norosetio	33,0
+norpatagonica	norpatagónica	norpatagónico	15
+norpatagonicas	norpatagónicas	norpatagónico	35
+norpatagonicos	norpatagónicos	norpatagónico	33
+norponientes		norponiente	0
+norsantandereana		norsantandereano	15
+norsantandereanas		norsantandereano	35	norsantandereana	0
+norsantandereanos		norsantandereano	33,0
+nortamericana		nortamericano	15
+nortamericanas		nortamericano	35	nortamericana	0
+nortamericanos		nortamericano	33,0
+nortea		nortear	5,6
+nortea	norteá	nortear	7
+norteaba		nortear	26
+norteabais		nortear	65
+norteabamos	norteábamos	nortear	66
+norteaban		nortear	38
+norteabas		nortear	64
+nortead		nortear	24
+norteada		norteado	15	nortear	22
+norteadas		norteado	35	nortear	22
+norteado		nortear	22
+norteados		norteado	33	nortear	22
+norteafricana		norteafricano	15
+norteafricanas		norteafricano	35
+norteafricanos		norteafricano	33
+norteais	norteáis	nortear	40
+norteamericana		norteamericano	15
+norteamericanas		norteamericano	35	norteamericana	0
+norteamericanos		norteamericano	33,0
+norteamos		nortear	50
+nortean		nortear	9
+norteando		nortear	46
+norteara		nortear	23
+norteara	norteará	nortear	52
+nortearais		nortear	61
+nortearamos	norteáramos	nortear	56
+nortearan		nortear	60
+nortearan	nortearán	nortear	57
+nortearas		nortear	45
+nortearas	nortearás	nortear	62
+norteare	nortearé	nortear	54
+norteareis	nortearéis	nortear	67
+nortearemos		nortear	63
+nortearia	nortearía	nortear	53
+norteariais	nortearíais	nortear	69
+norteariamos	nortearíamos	nortear	55
+nortearian	nortearían	nortear	70
+nortearias	nortearías	nortear	68
+nortearon		nortear	51
+norteas		nortear	20
+norteas	norteás	nortear	28
+nortease		nortear	23
+norteaseis		nortear	61
+norteasemos	norteásemos	nortear	56
+norteasen		nortear	60
+norteases		nortear	45
+norteaste		nortear	36
+norteasteis		nortear	59
+nortee		nortear	3,4
+nortee	norteé	nortear	2
+norteeis	norteéis	nortear	48
+norteemos		nortear	49,47
+norteen		nortear	18,19
+nortees		nortear	12
+nortees	norteés	nortear	1
+norteo		nortear	13
+norteo	norteó	nortear	30
+nortes		norte	0
+nortesantandereana		nortesantandereano	15
+nortesantandereanas		nortesantandereano	35	nortesantandereana	0
+nortesantandereanos		nortesantandereano	33,0
+norteña		norteño	15
+norteñas		norteño	35	norteña	0
+norteños		norteño	33,0
+northumbriana		northumbriano	15
+northumbrianas		northumbriano	35	northumbriana	0
+northumbrianos		northumbriano	33,0
+northumbrios		northumbrio	33,0
+nortina		nortino	15
+nortinas		nortino	35	nortina	0
+nortinos		nortino	33,0
+nortumbria		nortumbrio	15
+nortumbrias		nortumbrio	35	nortumbria	0
+nortumbrios		nortumbrio	33,0
+noruega		noruego	15
+noruegas		noruego	35	noruega	0
+noruegos		noruego	33,0
+norvietnamitas		norvietnamita	0
+nos		no	0
+nosocomiales		nosocomial	0
+nosocomios		nosocomio	0
+nosofobias		nosofobia	0
+nosologica	nosológica	nosológico	15
+nosologicas	nosológicas	nosológico	35
+nosologicos	nosológicos	nosológico	33
+nostalgias		nostalgia	0
+nostalgica	nostálgica	nostálgico	15
+nostalgicas	nostálgicas	nostálgico	35	nostálgica	0
+nostalgicos	nostálgicos	nostálgico	33,0
+nota		notar	5,6
+nota	notá	notar	7
+notaba		notar	26
+notabais		notar	65
+notabamos	notábamos	notar	66
+notaban		notar	38
+notabas		notar	64
+notabilidades		notabilidad	0
+notabilisima	notabilísima	notabilísimo	15
+notabilisimas	notabilísimas	notabilísimo	35
+notabilisimos	notabilísimos	notabilísimo	33
+notables		notable	0
+notaciones		notación	0
+notad		notar	24
+notada		notado	15
+notadas		notado	35
+notado		notar	22
+notados		notado	33
+notais	notáis	notar	40
+notamos		notar	50
+notan		notar	9
+notando		notar	46
+notandola	notándola	notar	141
+notandolas	notándolas	notar	158
+notandole	notándole	notar	117
+notandoles	notándoles	notar	136
+notandolo	notándolo	notar	103
+notandolos	notándolos	notar	165
+notandome	notándome	notar	127
+notandonos	notándonos	notar	131
+notandoos	notándoos	notar	174
+notandose	notándose	notar	120
+notandote	notándote	notar	119
+notara		notar	23
+notara	notará	notar	52
+notarais		notar	61
+notaramos	notáramos	notar	56
+notaran		notar	60
+notaran	notarán	notar	57
+notaras		notar	45
+notaras	notarás	notar	62
+notare	notaré	notar	54
+notareis	notaréis	notar	67
+notaremos		notar	63
+notaria		notariar	5,6
+notaria	notariá	notariar	7
+notaria	notaría	notar	53
+notariaba		notariar	26
+notariabais		notariar	65
+notariabamos	notariábamos	notariar	66
+notariaban		notariar	38
+notariabas		notariar	64
+notariad		notariar	24
+notariada		notariado	15
+notariadas		notariado	35
+notariado		notariar	22
+notariados		notariado	0,33
+notariais	notariáis	notariar	40
+notariais	notaríais	notar	69
+notariale		notariar	21
+notariales		notarial	0	notariar	74
+notariamos		notariar	50
+notariamos	notaríamos	notar	55
+notarian		notariar	9
+notarian	notarían	notar	70
+notariando		notariar	46
+notariandola	notariándola	notariar	141
+notariandolas	notariándolas	notariar	158
+notariandole	notariándole	notariar	117
+notariandoles	notariándoles	notariar	136
+notariandolo	notariándolo	notariar	103
+notariandolos	notariándolos	notariar	165
+notariandome	notariándome	notariar	127
+notariandonos	notariándonos	notariar	131
+notariandoos	notariándoos	notariar	174
+notariandose	notariándose	notariar	120
+notariandote	notariándote	notariar	119
+notariara		notariar	23
+notariara	notariará	notariar	52
+notariarais		notariar	61
+notariaramos	notariáramos	notariar	56
+notariaran		notariar	60
+notariaran	notariarán	notariar	57
+notariaras		notariar	45
+notariaras	notariarás	notariar	62
+notariare	notariaré	notariar	54
+notariareis	notariaréis	notariar	67
+notariaremos		notariar	63
+notariaria	notariaría	notariar	53
+notariariais	notariaríais	notariar	69
+notariariamos	notariaríamos	notariar	55
+notariarian	notariarían	notariar	70
+notariarias	notariarías	notariar	68
+notariarla		notariar	89
+notariarlas		notariar	113
+notariarle		notariar	91
+notariarles		notariar	99
+notariarlo		notariar	90
+notariarlos		notariar	101
+notariarme		notariar	31
+notariarnos		notariar	97
+notariaron		notariar	51
+notariaros		notariar	87
+notariarse		notariar	32
+notariarte		notariar	80
+notarias		notaria	0	notariar	20
+notarias	notariás	notariar	28
+notarias	notarías	notaría	0	notar	68
+notariase		notariar	23
+notariaseis		notariar	61
+notariasemos	notariásemos	notariar	56
+notariasen		notariar	60
+notariases		notariar	45
+notariaste		notariar	36
+notariasteis		notariar	59
+notarice		notarizar	3,4
+notarice	notaricé	notarizar	2
+notariceis	notaricéis	notarizar	48
+notaricemos		notarizar	49,47
+notaricen		notarizar	18,19
+notarices		notarizar	12
+notarices	notaricés	notarizar	1
+notarie		notariar	3,4
+notarie	notarié	notariar	2
+notarieis	notariéis	notariar	48
+notariemos		notariar	49,47
+notarien		notariar	18,19
+notaries		notariar	12
+notaries	notariés	notariar	1
+notario		notariar	13
+notario	notarió	notariar	30
+notarios		notario	0
+notariza		notarizar	5,6
+notariza	notarizá	notarizar	7
+notarizaba		notarizar	26
+notarizabais		notarizar	65
+notarizabamos	notarizábamos	notarizar	66
+notarizaban		notarizar	38
+notarizabas		notarizar	64
+notarizaciones		notarización	0
+notarizad		notarizar	24
+notarizada		notarizado	15
+notarizadas		notarizado	35
+notarizado		notarizar	22
+notarizados		notarizado	33
+notarizais	notarizáis	notarizar	40
+notarizamos		notarizar	50
+notarizan		notarizar	9
+notarizando		notarizar	46
+notarizara		notarizar	23
+notarizara	notarizará	notarizar	52
+notarizarais		notarizar	61
+notarizaramos	notarizáramos	notarizar	56
+notarizaran		notarizar	60
+notarizaran	notarizarán	notarizar	57
+notarizaras		notarizar	45
+notarizaras	notarizarás	notarizar	62
+notarizare	notarizaré	notarizar	54
+notarizareis	notarizaréis	notarizar	67
+notarizaremos		notarizar	63
+notarizaria	notarizaría	notarizar	53
+notarizariais	notarizaríais	notarizar	69
+notarizariamos	notarizaríamos	notarizar	55
+notarizarian	notarizarían	notarizar	70
+notarizarias	notarizarías	notarizar	68
+notarizaron		notarizar	51
+notarizas		notarizar	20
+notarizas	notarizás	notarizar	28
+notarizase		notarizar	23
+notarizaseis		notarizar	61
+notarizasemos	notarizásemos	notarizar	56
+notarizasen		notarizar	60
+notarizases		notarizar	45
+notarizaste		notarizar	36
+notarizasteis		notarizar	59
+notarizo		notarizar	13
+notarizo	notarizó	notarizar	30
+notarla		notar	89
+notarlas		notar	113
+notarle		notar	91
+notarles		notar	99
+notarlo		notar	90
+notarlos		notar	101
+notarme		notar	31
+notarnos		notar	97
+notaron		notar	51
+notaros		notar	87
+notarse		notar	32
+notarte		notar	80
+notas		nota	0	notar	20
+notas	notás	notar	28
+notas de corte		nota de corte	0
+notas reversales		nota reversal	0
+notase		notar	23
+notaseis		notar	61
+notasemos	notásemos	notar	56
+notasen		notar	60
+notases		notar	45
+notaste		notar	36
+notasteis		notar	59
+notate		notar	8
+note		notar	3,4
+note	noté	notar	2
+notebooks		notebook	0
+noteis	notéis	notar	48
+notelas	nótelas	notar	95
+notemos		notar	49,47
+noten		notar	18,19
+notense	nótense	notar	41
+noteras		notera	0
+noteros		notero	0
+notes		notar	12
+notes	notés	notar	1
+notese	nótese	notar	79
+noticia		noticiar	5,6
+noticia	noticiá	noticiar	7
+noticiaba		noticiar	26
+noticiabais		noticiar	65
+noticiabamos	noticiábamos	noticiar	66
+noticiaban		noticiar	38
+noticiabas		noticiar	64
+noticiables		noticiable	0
+noticiad		noticiar	24
+noticiada		noticiado	15
+noticiadas		noticiado	35
+noticiado		noticiar	22
+noticiados		noticiado	33
+noticiais	noticiáis	noticiar	40
+noticiamos		noticiar	50
+notician		noticiar	9
+noticiando		noticiar	46
+noticiandola	noticiándola	noticiar	141
+noticiandolas	noticiándolas	noticiar	158
+noticiandole	noticiándole	noticiar	117
+noticiandoles	noticiándoles	noticiar	136
+noticiandolo	noticiándolo	noticiar	103
+noticiandolos	noticiándolos	noticiar	165
+noticiandome	noticiándome	noticiar	127
+noticiandonos	noticiándonos	noticiar	131
+noticiandoos	noticiándoos	noticiar	174
+noticiandose	noticiándose	noticiar	120
+noticiandote	noticiándote	noticiar	119
+noticiara		noticiar	23
+noticiara	noticiará	noticiar	52
+noticiarais		noticiar	61
+noticiaramos	noticiáramos	noticiar	56
+noticiaran		noticiar	60
+noticiaran	noticiarán	noticiar	57
+noticiaras		noticiar	45
+noticiaras	noticiarás	noticiar	62
+noticiare	noticiaré	noticiar	54
+noticiareis	noticiaréis	noticiar	67
+noticiaremos		noticiar	63
+noticiaria	noticiaría	noticiar	53
+noticiariais	noticiaríais	noticiar	69
+noticiariamos	noticiaríamos	noticiar	55
+noticiarian	noticiarían	noticiar	70
+noticiarias	noticiarías	noticiar	68
+noticiarios		noticiario	0
+noticiarla		noticiar	89
+noticiarlas		noticiar	113
+noticiarle		noticiar	91
+noticiarles		noticiar	99
+noticiarlo		noticiar	90
+noticiarlos		noticiar	101
+noticiarme		noticiar	31
+noticiarnos		noticiar	97
+noticiaron		noticiar	51
+noticiaros		noticiar	87
+noticiarse		noticiar	32
+noticiarte		noticiar	80
+noticias		noticia	0	noticiar	20
+noticias	noticiás	noticiar	28
+noticiase		noticiar	23
+noticiaseis		noticiar	61
+noticiasemos	noticiásemos	noticiar	56
+noticiasen		noticiar	60
+noticiases		noticiar	45
+noticiaste		noticiar	36
+noticiasteis		noticiar	59
+noticie		noticiar	3,4
+noticie	noticié	noticiar	2
+noticieis	noticiéis	noticiar	48
+noticiemos		noticiar	49,47
+noticien		noticiar	18,19
+noticieras		noticiera	0
+noticieros		noticiero	0
+noticies		noticiar	12
+noticies	noticiés	noticiar	1
+noticio		noticiar	13
+noticio	notició	noticiar	30
+noticiones		notición	0
+noticiosa		noticioso	15
+noticiosas		noticioso	35
+noticiosos		noticioso	33
+notifica		notificar	5,6
+notifica	notificá	notificar	7
+notificaba		notificar	26
+notificabais		notificar	65
+notificabamos	notificábamos	notificar	66
+notificaban		notificar	38
+notificabas		notificar	64
+notificables		notificable	0
+notificaciones		notificación	0
+notificad		notificar	24
+notificada		notificado	15
+notificadas		notificado	35
+notificado		notificar	22
+notificadoras		notificadora	0
+notificadores		notificador	0
+notificados		notificado	33
+notificais	notificáis	notificar	40
+notificalo	notifícalo	notificar	25
+notificamos		notificar	50
+notifican		notificar	9
+notificando		notificar	46
+notificandola	notificándola	notificar	141
+notificandolas	notificándolas	notificar	158
+notificandole	notificándole	notificar	117
+notificandoles	notificándoles	notificar	136
+notificandolo	notificándolo	notificar	103
+notificandolos	notificándolos	notificar	165
+notificandome	notificándome	notificar	127
+notificandonos	notificándonos	notificar	131
+notificandoos	notificándoos	notificar	174
+notificandose	notificándose	notificar	120
+notificandote	notificándote	notificar	119
+notificara		notificar	23
+notificara	notificará	notificar	52
+notificarais		notificar	61
+notificaramos	notificáramos	notificar	56
+notificaran		notificar	60
+notificaran	notificarán	notificar	57
+notificaras		notificar	45
+notificaras	notificarás	notificar	62
+notificare	notificaré	notificar	54
+notificareis	notificaréis	notificar	67
+notificaremos		notificar	63
+notificaria	notificaría	notificar	53
+notificariais	notificaríais	notificar	69
+notificariamos	notificaríamos	notificar	55
+notificarian	notificarían	notificar	70
+notificarias	notificarías	notificar	68
+notificarla		notificar	89
+notificarlas		notificar	113
+notificarle		notificar	91
+notificarles		notificar	99
+notificarlo		notificar	90
+notificarlos		notificar	101
+notificarme		notificar	31
+notificarnos		notificar	97
+notificaron		notificar	51
+notificaros		notificar	87
+notificarse		notificar	32
+notificarsele	notificársele	notificar	162
+notificarselo	notificárselo	notificar	104
+notificarte		notificar	80
+notificas		notificar	20
+notificas	notificás	notificar	28
+notificase		notificar	23
+notificaseis		notificar	61
+notificasemos	notificásemos	notificar	56
+notificasen		notificar	60
+notificases		notificar	45
+notificaste		notificar	36
+notificasteis		notificar	59
+notificate		notificar	8
+notifico		notificar	13
+notifico	notificó	notificar	30
+notifique		notificar	3,4
+notifique	notifiqué	notificar	2
+notifiqueis	notifiquéis	notificar	48
+notifiquemos		notificar	49,47
+notifiquen		notificar	18,19
+notifiques		notificar	12
+notifiques	notifiqués	notificar	1
+notifiquese	notifíquese	notificar	79
+notitas		notita	0
+noto		notar	13
+noto	notó	notar	30
+notocordas		notocorda	0
+notocuerdas		notocuerda	0
+notoria		notorio	15
+notorias		notorio	35
+notoriedades		notoriedad	0
+notorios		notorio	33
+notos		noto	0
+notosuquios		notosuquio	0
+nototenidos	nototénidos	nototénido	0
+notoungulados		notoungulado	0
+notros		notro	0
+noumenos	noúmenos	noúmeno	0
+nova		novar	5,6
+nova	nová	novar	7
+novaba		novar	26
+novabais		novar	65
+novabamos	novábamos	novar	66
+novaban		novar	38
+novabas		novar	64
+novaciones		novación	0
+novad		novar	24
+novada		novado	15
+novadas		novado	35
+novado		novar	22
+novados		novado	33
+novais	nováis	novar	40
+novale		novar	21
+novales		novar	74
+novalo		novar	27
+novamos		novar	50
+novan		novar	9
+novando		novar	46
+novara		novar	23
+novara	novará	novar	52
+novarais		novar	61
+novaramos	nováramos	novar	56
+novaran		novar	60
+novaran	novarán	novar	57
+novaras		novar	45
+novaras	novarás	novar	62
+novare	novaré	novar	54
+novareis	novaréis	novar	67
+novaremos		novar	63
+novaria	novaría	novar	53
+novariais	novaríais	novar	69
+novariamos	novaríamos	novar	55
+novarian	novarían	novar	70
+novarias	novarías	novar	68
+novaron		novar	51
+novas		novo	35	nova	0	novar	20
+novas	novás	novar	28
+novase		novar	23
+novaseis		novar	61
+novasemos	novásemos	novar	56
+novasen		novar	60
+novases		novar	45
+novaste		novar	36
+novasteis		novar	59
+novata		novato	15
+novatadas		novatada	0
+novatas		novato	35	novata	0
+novate		novar	8
+novatos		novato	33,0
+nove		novar	3,4
+nove	nové	novar	2
+novecentismos		novecentismo	0
+novecentistas		novecentista	0
+novecientas		novecientos	37
+novedades		novedad	0
+novedosa		novedoso	15
+novedosas		novedoso	35
+novedosisima	novedosísima	novedosísimo	15
+novedosisimas	novedosísimas	novedosísimo	35
+novedosisimos	novedosísimos	novedosísimo	33
+novedosos		novedoso	33
+noveis	novéis	novar	48
+novela		novelar	5,6
+novela	novelá	novelar	7
+novelaba		novelar	26
+novelabais		novelar	65
+novelabamos	novelábamos	novelar	66
+novelaban		novelar	38
+novelabas		novelar	64
+novelables		novelable	0
+novelad		novelar	24
+novelada		novelado	15
+noveladas		novelado	35
+novelado		novelar	22
+novelados		novelado	33
+novelais	noveláis	novelar	40
+novelamos		novelar	50
+novelan		novelar	9
+novelando		novelar	46
+novelandola	novelándola	novelar	141
+novelandolas	novelándolas	novelar	158
+novelandole	novelándole	novelar	117
+novelandoles	novelándoles	novelar	136
+novelandolo	novelándolo	novelar	103
+novelandolos	novelándolos	novelar	165
+novelandome	novelándome	novelar	127
+novelandonos	novelándonos	novelar	131
+novelandoos	novelándoos	novelar	174
+novelandose	novelándose	novelar	120
+novelandote	novelándote	novelar	119
+novelara		novelar	23
+novelara	novelará	novelar	52
+novelarais		novelar	61
+novelaramos	noveláramos	novelar	56
+novelaran		novelar	60
+novelaran	novelarán	novelar	57
+novelaras		novelar	45
+novelaras	novelarás	novelar	62
+novelare	novelaré	novelar	54
+novelareis	novelaréis	novelar	67
+novelaremos		novelar	63
+novelaria	novelaría	novelar	53
+novelariais	novelaríais	novelar	69
+novelariamos	novelaríamos	novelar	55
+novelarian	novelarían	novelar	70
+novelarias	novelarías	novelar	68
+novelarla		novelar	89
+novelarlas		novelar	113
+novelarle		novelar	91
+novelarles		novelar	99
+novelarlo		novelar	90
+novelarlos		novelar	101
+novelarme		novelar	31
+novelarnos		novelar	97
+novelaron		novelar	51
+novelaros		novelar	87
+novelarse		novelar	32
+novelarte		novelar	80
+novelas		novela	0	novelar	20
+novelas	novelás	novelar	28
+novelas graficas	novelas gráficas	novela gráfica	0
+novelas negras		novela negra	0
+novelas visuales		novela visual	0
+novelase		novelar	23
+novelaseis		novelar	61
+novelasemos	novelásemos	novelar	56
+novelasen		novelar	60
+novelases		novelar	45
+novelaste		novelar	36
+novelasteis		novelar	59
+noveldenses		noveldense	0
+novele		novelar	3,4
+novele	novelé	novelar	2
+noveleis	noveléis	novelar	48
+novelemos		novelar	49,47
+novelen		novelar	18,19
+novelera		novelero	15
+noveleras		novelero	35	novelera	0
+novelerias	novelerías	novelería	0
+noveleros		novelero	33,0
+noveles		novel	0	novelar	12
+noveles	novelés	novelar	1
+noveles	nóveles	nóvel	0	novar	94
+novelesca		novelesco	15
+novelescas		novelesco	35
+novelescos		novelesco	33
+novelice		novelizar	3,4
+novelice	novelicé	novelizar	2
+noveliceis	novelicéis	novelizar	48
+novelicemos		novelizar	49,47
+novelicen		novelizar	18,19
+novelices		novelizar	12
+novelices	novelicés	novelizar	1
+novelines		novelín	0
+novelistas		novelista	0
+novelistica	novelística	novelístico	15
+novelisticas	novelísticas	novelístico	35
+novelisticos	novelísticos	novelístico	33
+novelitas		novelita	0
+noveliza		novelizar	5,6
+noveliza	novelizá	novelizar	7
+novelizaba		novelizar	26
+novelizabais		novelizar	65
+novelizabamos	novelizábamos	novelizar	66
+novelizaban		novelizar	38
+novelizabas		novelizar	64
+novelizaciones		novelización	0
+novelizad		novelizar	24
+novelizada		novelizado	15
+novelizadas		novelizado	35
+novelizado		novelizar	22
+novelizados		novelizado	33
+novelizais	novelizáis	novelizar	40
+novelizamos		novelizar	50
+novelizan		novelizar	9
+novelizando		novelizar	46
+novelizandola	novelizándola	novelizar	141
+novelizandolas	novelizándolas	novelizar	158
+novelizandole	novelizándole	novelizar	117
+novelizandoles	novelizándoles	novelizar	136
+novelizandolo	novelizándolo	novelizar	103
+novelizandolos	novelizándolos	novelizar	165
+novelizandome	novelizándome	novelizar	127
+novelizandonos	novelizándonos	novelizar	131
+novelizandoos	novelizándoos	novelizar	174
+novelizandose	novelizándose	novelizar	120
+novelizandote	novelizándote	novelizar	119
+novelizara		novelizar	23
+novelizara	novelizará	novelizar	52
+novelizarais		novelizar	61
+novelizaramos	novelizáramos	novelizar	56
+novelizaran		novelizar	60
+novelizaran	novelizarán	novelizar	57
+novelizaras		novelizar	45
+novelizaras	novelizarás	novelizar	62
+novelizare	novelizaré	novelizar	54
+novelizareis	novelizaréis	novelizar	67
+novelizaremos		novelizar	63
+novelizaria	novelizaría	novelizar	53
+novelizariais	novelizaríais	novelizar	69
+novelizariamos	novelizaríamos	novelizar	55
+novelizarian	novelizarían	novelizar	70
+novelizarias	novelizarías	novelizar	68
+novelizarla		novelizar	89
+novelizarlas		novelizar	113
+novelizarle		novelizar	91
+novelizarles		novelizar	99
+novelizarlo		novelizar	90
+novelizarlos		novelizar	101
+novelizarme		novelizar	31
+novelizarnos		novelizar	97
+novelizaron		novelizar	51
+novelizaros		novelizar	87
+novelizarse		novelizar	32
+novelizarte		novelizar	80
+novelizas		novelizar	20
+novelizas	novelizás	novelizar	28
+novelizase		novelizar	23
+novelizaseis		novelizar	61
+novelizasemos	novelizásemos	novelizar	56
+novelizasen		novelizar	60
+novelizases		novelizar	45
+novelizaste		novelizar	36
+novelizasteis		novelizar	59
+novelizo		novelizar	13
+novelizo	novelizó	novelizar	30
+novelo		novelar	13
+novelo	noveló	novelar	30
+novelones		novelón	0
+novemos		novar	49,47
+noven		novar	18,19
+novena		noveno	15
+novenarios		novenario	0
+novenas		noveno	35	novena	0
+novenos		noveno	33,0
+noventa y una		noventa y uno	37
+noventava		noventavo	15
+noventavas		noventavo	35
+noventavos		noventavo	33,0
+noventayochistas		noventayochista	0
+noventera		noventero	15
+noventeras		noventero	35	noventera	0
+noventeros		noventero	33,0
+noventistas		noventista	0
+noves		novar	12
+noves	novés	novar	1
+novgorodenses		novgorodense	0
+novgorodiana		novgorodiano	15
+novgorodianas		novgorodiano	35	novgorodiana	0
+novgorodianos		novgorodiano	33,0
+novgorodienses		novgorodiense	0
+novia		noviar	5,6
+novia	noviá	noviar	7
+noviaba		noviar	26
+noviabais		noviar	65
+noviabamos	noviábamos	noviar	66
+noviaban		noviar	38
+noviabas		noviar	64
+noviad		noviar	24
+noviada		noviado	15
+noviadas		noviado	35
+noviado		noviar	22
+noviados		noviado	33
+noviais	noviáis	noviar	40
+noviamos		noviar	50
+novian		noviar	9
+noviando		noviar	46
+noviara		noviar	23
+noviara	noviará	noviar	52
+noviarais		noviar	61
+noviaramos	noviáramos	noviar	56
+noviaran		noviar	60
+noviaran	noviarán	noviar	57
+noviaras		noviar	45
+noviaras	noviarás	noviar	62
+noviare	noviaré	noviar	54
+noviareis	noviaréis	noviar	67
+noviaremos		noviar	63
+noviaria	noviaría	noviar	53
+noviariais	noviaríais	noviar	69
+noviariamos	noviaríamos	noviar	55
+noviarian	noviarían	noviar	70
+noviarias	noviarías	noviar	68
+noviaron		noviar	51
+novias		novia	0	noviar	20
+novias	noviás	noviar	28
+noviase		noviar	23
+noviaseis		noviar	61
+noviasemos	noviásemos	noviar	56
+noviasen		noviar	60
+noviases		noviar	45
+noviaste		noviar	36
+noviasteis		noviar	59
+noviazgos		noviazgo	0
+noviciados		noviciado	0
+novicias		novicia	0
+novicios		novicio	0
+novie		noviar	3,4
+novie	novié	noviar	2
+noviecitas		noviecita	0
+noviecitos		noviecito	0
+novieis	noviéis	noviar	48
+noviembres		noviembre	0
+noviemos		noviar	49,47
+novien		noviar	18,19
+novies		noviar	12
+novies	noviés	noviar	1
+novietas		novieta	0
+novietes		noviete	0
+novilladas		novillada	0
+novillas		novilla	0
+novilleras		novillera	0
+novilleriles		novilleril	0
+novilleros		novillero	0
+novillos		novillo	0
+novilunios		novilunio	0
+novio		noviar	13
+novio	novió	noviar	30
+noviolenta		noviolento	15
+noviolentas		noviolento	35
+noviolentos		noviolento	33
+novios		novio	0
+novisima	novísima	novísimo	15
+novisimas	novísimas	novísimo	35
+novisimos	novísimos	novísimo	33
+novixs		novix	0
+novo		novar	13
+novo	novó	novar	30
+novohispana		novohispano	15
+novohispanas		novohispano	35	novohispana	0
+novohispanos		novohispano	33,0
+novoprogresistas		novoprogresista	0
+novos		novo	33
+nubarrones		nubarrón	0
+nubazones		nubazón	0
+nubecillas		nubecilla	0
+nubecitas		nubecita	0
+nubes		nube	0
+nubes de azucar	nubes de azúcar	nube de azúcar	0
+nubes de electrones		nube de electrones	0
+nubes de hongo		nube de hongo	0
+nubes de lluvia		nube de lluvia	0
+nubes de oort	nubes de Oort	nube de Oort	0
+nubia		nubio	15
+nubias		nubio	35	nubia	0
+nubiles	núbiles	núbil	0
+nubios		nubio	33,0
+nubla		nublar	5,6	nublo	15
+nubla	nublá	nublar	7
+nublaba		nublar	26
+nublabais		nublar	65
+nublabamos	nublábamos	nublar	66
+nublaban		nublar	38
+nublabas		nublar	64
+nublad		nublar	24
+nublada		nublado	15
+nubladas		nublado	35
+nublado		nublar	22
+nublados		nublado	33
+nublais	nubláis	nublar	40
+nublamos		nublar	50
+nublan		nublar	9
+nublando		nublar	46
+nublandola	nublándola	nublar	141
+nublandolas	nublándolas	nublar	158
+nublandole	nublándole	nublar	117
+nublandoles	nublándoles	nublar	136
+nublandolo	nublándolo	nublar	103
+nublandolos	nublándolos	nublar	165
+nublandome	nublándome	nublar	127
+nublandonos	nublándonos	nublar	131
+nublandoos	nublándoos	nublar	174
+nublandose	nublándose	nublar	120
+nublandote	nublándote	nublar	119
+nublara		nublar	23
+nublara	nublará	nublar	52
+nublarais		nublar	61
+nublaramos	nubláramos	nublar	56
+nublaran		nublar	60
+nublaran	nublarán	nublar	57
+nublaras		nublar	45
+nublaras	nublarás	nublar	62
+nublare	nublaré	nublar	54
+nublareis	nublaréis	nublar	67
+nublaremos		nublar	63
+nublaria	nublaría	nublar	53
+nublariais	nublaríais	nublar	69
+nublariamos	nublaríamos	nublar	55
+nublarian	nublarían	nublar	70
+nublarias	nublarías	nublar	68
+nublarla		nublar	89
+nublarlas		nublar	113
+nublarle		nublar	91
+nublarles		nublar	99
+nublarlo		nublar	90
+nublarlos		nublar	101
+nublarme		nublar	31
+nublarnos		nublar	97
+nublaron		nublar	51
+nublaros		nublar	87
+nublarse		nublar	32
+nublarte		nublar	80
+nublas		nublo	35	nublar	20
+nublas	nublás	nublar	28
+nublase		nublar	23
+nublaseis		nublar	61
+nublasemos	nublásemos	nublar	56
+nublasen		nublar	60
+nublases		nublar	45
+nublaste		nublar	36
+nublasteis		nublar	59
+nuble		nublar	3,4
+nuble	nublé	nublar	2
+nubleis	nubléis	nublar	48
+nublemos		nublar	49,47
+nublen		nublar	18,19
+nubles		nublar	12
+nubles	nublés	nublar	1
+nublo		nublar	13
+nublo	nubló	nublar	30
+nublos		nublo	33,0
+nublosa		nubloso	15
+nublosas		nubloso	35
+nublosos		nubloso	33
+nubosa		nuboso	15
+nubosas		nuboso	35
+nubosidades		nubosidad	0
+nubosos		nuboso	33
+nucales		nucal	0
+nucas		nuca	0
+nucelares		nucelar	0
+nucelas		nucela	0
+nuclea		nuclear	5,6
+nuclea	nucleá	nuclear	7
+nucleaba		nuclear	26
+nucleabais		nuclear	65
+nucleabamos	nucleábamos	nuclear	66
+nucleaban		nuclear	38
+nucleabas		nuclear	64
+nucleaciones		nucleación	0
+nuclead		nuclear	24
+nucleada		nucleado	15
+nucleadas		nucleado	35
+nucleado		nuclear	22
+nucleados		nucleado	33
+nucleais	nucleáis	nuclear	40
+nucleale		nuclear	21
+nucleamientos		nucleamiento	0
+nucleamos		nuclear	50
+nuclean		nuclear	9
+nucleando		nuclear	46
+nucleandola	nucleándola	nuclear	141
+nucleandolas	nucleándolas	nuclear	158
+nucleandole	nucleándole	nuclear	117
+nucleandoles	nucleándoles	nuclear	136
+nucleandolo	nucleándolo	nuclear	103
+nucleandolos	nucleándolos	nuclear	165
+nucleandome	nucleándome	nuclear	127
+nucleandonos	nucleándonos	nuclear	131
+nucleandoos	nucleándoos	nuclear	174
+nucleandose	nucleándose	nuclear	120
+nucleandote	nucleándote	nuclear	119
+nucleara		nuclear	23
+nucleara	nucleará	nuclear	52
+nuclearais		nuclear	61
+nuclearamos	nucleáramos	nuclear	56
+nuclearan		nuclear	60
+nuclearan	nuclearán	nuclear	57
+nuclearas		nuclear	45
+nuclearas	nuclearás	nuclear	62
+nucleare	nuclearé	nuclear	54
+nucleareis	nuclearéis	nuclear	67
+nuclearemos		nuclear	63
+nucleares		nuclear	0
+nuclearia	nuclearía	nuclear	53
+nucleariais	nuclearíais	nuclear	69
+nucleariamos	nuclearíamos	nuclear	55
+nuclearian	nuclearían	nuclear	70
+nuclearias	nuclearías	nuclear	68
+nuclearice		nuclearizar	3,4
+nuclearice	nuclearicé	nuclearizar	2
+nucleariceis	nuclearicéis	nuclearizar	48
+nuclearicemos		nuclearizar	49,47
+nuclearicen		nuclearizar	18,19
+nuclearices		nuclearizar	12
+nuclearices	nuclearicés	nuclearizar	1
+nucleariza		nuclearizar	5,6
+nucleariza	nuclearizá	nuclearizar	7
+nuclearizaba		nuclearizar	26
+nuclearizabais		nuclearizar	65
+nuclearizabamos	nuclearizábamos	nuclearizar	66
+nuclearizaban		nuclearizar	38
+nuclearizabas		nuclearizar	64
+nuclearizaciones		nuclearización	0
+nuclearizad		nuclearizar	24
+nuclearizada		nuclearizado	15
+nuclearizadas		nuclearizado	35
+nuclearizado		nuclearizar	22
+nuclearizados		nuclearizado	33
+nuclearizais	nuclearizáis	nuclearizar	40
+nuclearizamos		nuclearizar	50
+nuclearizan		nuclearizar	9
+nuclearizando		nuclearizar	46
+nuclearizara		nuclearizar	23
+nuclearizara	nuclearizará	nuclearizar	52
+nuclearizarais		nuclearizar	61
+nuclearizaramos	nuclearizáramos	nuclearizar	56
+nuclearizaran		nuclearizar	60
+nuclearizaran	nuclearizarán	nuclearizar	57
+nuclearizaras		nuclearizar	45
+nuclearizaras	nuclearizarás	nuclearizar	62
+nuclearizare	nuclearizaré	nuclearizar	54
+nuclearizareis	nuclearizaréis	nuclearizar	67
+nuclearizaremos		nuclearizar	63
+nuclearizaria	nuclearizaría	nuclearizar	53
+nuclearizariais	nuclearizaríais	nuclearizar	69
+nuclearizariamos	nuclearizaríamos	nuclearizar	55
+nuclearizarian	nuclearizarían	nuclearizar	70
+nuclearizarias	nuclearizarías	nuclearizar	68
+nuclearizaron		nuclearizar	51
+nuclearizas		nuclearizar	20
+nuclearizas	nuclearizás	nuclearizar	28
+nuclearizase		nuclearizar	23
+nuclearizaseis		nuclearizar	61
+nuclearizasemos	nuclearizásemos	nuclearizar	56
+nuclearizasen		nuclearizar	60
+nuclearizases		nuclearizar	45
+nuclearizaste		nuclearizar	36
+nuclearizasteis		nuclearizar	59
+nuclearizo		nuclearizar	13
+nuclearizo	nuclearizó	nuclearizar	30
+nuclearla		nuclear	89
+nuclearlas		nuclear	113
+nuclearle		nuclear	91
+nuclearles		nuclear	99
+nuclearlo		nuclear	90
+nuclearlos		nuclear	101
+nuclearme		nuclear	31
+nuclearnos		nuclear	97
+nuclearon		nuclear	51
+nuclearos		nuclear	87
+nuclearse		nuclear	32
+nuclearte		nuclear	80
+nucleas		nuclear	20
+nucleas	nucleás	nuclear	28
+nucleasas		nucleasa	0
+nuclease		nuclear	23
+nucleaseis		nuclear	61
+nucleasemos	nucleásemos	nuclear	56
+nucleasen		nuclear	60
+nucleases		nuclear	45
+nucleaste		nuclear	36
+nucleasteis		nuclear	59
+nucleate		nuclear	8
+nuclee		nuclear	3,4
+nuclee	nucleé	nuclear	2
+nucleeis	nucleéis	nuclear	48
+nucleemos		nuclear	49,47
+nucleen		nuclear	18,19
+nuclees		nuclear	12
+nuclees	nucleés	nuclear	1
+nucleica		nucleico	15
+nucleica	nucléica	nucléico	15
+nucleicas		nucleico	35
+nucleicas	nucléicas	nucléico	35
+nucleicos		nucleico	33
+nucleicos	nucléicos	nucléico	33
+nucleidos		nucleido	0
+nucleinas	nucleínas	nucleína	0
+nucleo		nuclear	13
+nucleo	nucleó	nuclear	30
+nucleocapsides	nucleocápsides	nucleocápside	0
+nucleocitoplasmatica	nucleocitoplasmática	nucleocitoplasmático	15
+nucleocitoplasmaticas	nucleocitoplasmáticas	nucleocitoplasmático	35
+nucleocitoplasmaticos	nucleocitoplasmáticos	nucleocitoplasmático	33
+nucleoelectrica	nucleoeléctrica	nucleoeléctrico	15
+nucleoelectricas	nucleoeléctricas	nucleoeléctrico	35
+nucleoenergetica	nucleoenergética	nucleoenergético	15
+nucleoenergeticas	nucleoenergéticas	nucleoenergético	35
+nucleoenergeticos	nucleoenergéticos	nucleoenergético	33
+nucleofila	nucleófila	nucleófilo	15
+nucleofilas	nucleófilas	nucleófilo	35
+nucleofilica	nucleofílica	nucleofílico	15
+nucleofilicas	nucleofílicas	nucleofílico	35
+nucleofilicos	nucleofílicos	nucleofílico	33
+nucleofilos	nucleófilos	nucleófilo	33,0
+nucleogenica	nucleogénica	nucleogénico	15
+nucleogenicas	nucleogénicas	nucleogénico	35
+nucleogenicos	nucleogénicos	nucleogénico	33
+nucleolares		nucleolar	0
+nucleolos		nucleolo	0
+nucleolos	nucléolos	nucléolo	0
+nucleones		nucleón	0
+nucleoplasmas		nucleoplasma	0
+nucleoporinas		nucleoporina	0
+nucleoproteinas	nucleoproteínas	nucleoproteína	0
+nucleos	núcleos	núcleo	0
+nucleos atomicos	núcleos atómicos	núcleo atómico	0
+nucleos caudados	núcleos caudados	núcleo caudado	0
+nucleos duros	núcleos duros	núcleo duro	0
+nucleosidicos	nucleosídicos	nucleosídico	33
+nucleosidos	nucleósidos	nucleósido	0
+nucleosintetica	nucleosintética	nucleosintético	15
+nucleosinteticas	nucleosintéticas	nucleosintético	35
+nucleosinteticos	nucleosintéticos	nucleosintético	33
+nucleosomas		nucleosoma	0
+nucleotidica	nucleotídica	nucleotídico	15
+nucleotidicas	nucleotídicas	nucleotídico	35
+nucleotidos	nucleótidos	nucleótido	0
+nucleotidos	nucléotidos	nucléotido	0
+nuclidos	núclidos	núclido	0
+nucos		nuco	0
+nuculas	núculas	núcula	0
+nucus	nucús	nucú	0
+nuda		nudo	15
+nudas		nudo	35
+nudes		nude	0
+nudibranquios		nudibranquio	0
+nudillistas		nudillista	0
+nudillos		nudillo	0
+nudismos		nudismo	0
+nudistas		nudista	0
+nudos		nudo	33,0
+nudos corredizos		nudo corredizo	0
+nudos de ocho		nudo de ocho	0
+nudos de rizo		nudo de rizo	0
+nudos gordianos		nudo gordiano	0
+nudos llanos		nudo llano	0
+nudosa		nudoso	15
+nudosas		nudoso	35
+nudosidades		nudosidad	0
+nudosos		nudoso	33
+nudra		nudrir	3,4
+nudrais	nudráis	nudrir	48
+nudramos		nudrir	49,47
+nudran		nudrir	18,19
+nudras		nudrir	12
+nudras	nudrás	nudrir	1
+nudre		nudrir	5,6
+nudren		nudrir	9
+nudres		nudrir	20
+nudri	nudrí	nudrir	2,7
+nudria	nudría	nudrir	26
+nudriais	nudríais	nudrir	65
+nudriamos	nudríamos	nudrir	66
+nudrian	nudrían	nudrir	38
+nudrias	nudrías	nudrir	64
+nudrid		nudrir	24
+nudrida		nudrido	15
+nudridas		nudrido	35
+nudrido		nudrir	22
+nudridos		nudrido	33
+nudriendo		nudrir	46
+nudriendola	nudriéndola	nudrir	141
+nudriendolas	nudriéndolas	nudrir	158
+nudriendole	nudriéndole	nudrir	117
+nudriendoles	nudriéndoles	nudrir	136
+nudriendolo	nudriéndolo	nudrir	103
+nudriendolos	nudriéndolos	nudrir	165
+nudriendome	nudriéndome	nudrir	127
+nudriendonos	nudriéndonos	nudrir	131
+nudriendoos	nudriéndoos	nudrir	174
+nudriendose	nudriéndose	nudrir	120
+nudriendote	nudriéndote	nudrir	119
+nudriera		nudrir	23
+nudrierais		nudrir	61
+nudrieramos	nudriéramos	nudrir	56
+nudrieran		nudrir	60
+nudrieras		nudrir	45
+nudrieron		nudrir	51
+nudriese		nudrir	23
+nudrieseis		nudrir	61
+nudriesemos	nudriésemos	nudrir	56
+nudriesen		nudrir	60
+nudrieses		nudrir	45
+nudrimos		nudrir	50
+nudrio	nudrió	nudrir	30
+nudrira	nudrirá	nudrir	52
+nudriran	nudrirán	nudrir	57
+nudriras	nudrirás	nudrir	62
+nudrire	nudriré	nudrir	54
+nudrireis	nudriréis	nudrir	67
+nudriremos		nudrir	63
+nudriria	nudriría	nudrir	53
+nudririais	nudriríais	nudrir	69
+nudririamos	nudriríamos	nudrir	55
+nudririan	nudrirían	nudrir	70
+nudririas	nudrirías	nudrir	68
+nudrirla		nudrir	89
+nudrirlas		nudrir	113
+nudrirle		nudrir	91
+nudrirles		nudrir	99
+nudrirlo		nudrir	90
+nudrirlos		nudrir	101
+nudrirme		nudrir	31
+nudrirnos		nudrir	97
+nudriros		nudrir	87
+nudrirse		nudrir	32
+nudrirte		nudrir	80
+nudris	nudrís	nudrir	28,40
+nudriste		nudrir	36
+nudristeis		nudrir	59
+nudro		nudrir	13
+nueba		nuebo	15
+nuebas		nuebo	35
+nuebos		nuebo	33
+nuececillas		nuececilla	0
+nueces		nuez	0
+nueces de adan	nueces de Adán	nuez de Adán	0
+nueces de areca		nuez de areca	0
+nueces moscadas		nuez moscada	0
+nueces pecanas		nuez pecana	0
+nuegados		nuegado	0
+nuegados	nuégados	nuégado	0
+nueras		nuera	0
+nueres		nuer	0
+nuesa		nueso	15
+nuesas		nueso	35
+nuesos		nueso	33
+nueva		nuevo	15
+nuevaolera		nuevaolero	15
+nuevaoleras		nuevaolero	35
+nuevaoleros		nuevaolero	33
+nuevas		nuevo	35	nueva	0
+nueveabrileña		nueveabrileño	15
+nueveabrileñas		nueveabrileño	35	nueveabrileña	0
+nueveabrileños		nueveabrileño	33,0
+nuevecita		nuevecito	15
+nuevecitas		nuevecito	35
+nuevecitos		nuevecito	33
+nueves		nueve	0
+nuevisima	nuevísima	nuevísimo	15
+nuevisimas	nuevísimas	nuevísimo	35
+nuevisimos	nuevísimos	nuevísimo	33
+nuevita		nuevito	15
+nuevitas		nuevito	35
+nuevitera		nuevitero	15
+nueviteras		nuevitero	35	nuevitera	0
+nueviteros		nuevitero	33,0
+nuevitos		nuevito	33
+nuevoleonesa		nuevoleonés	15
+nuevoleonesas		nuevoleonés	35
+nuevoleoneses		nuevoleonés	33
+nuevos		nuevo	33
+nuezas		nueza	0
+nugatoria		nugatorio	15
+nugatorias		nugatorio	35
+nugatorios		nugatorio	33
+nukea		nukear	5,6
+nukea	nukeá	nukear	7
+nukeaba		nukear	26
+nukeabais		nukear	65
+nukeabamos	nukeábamos	nukear	66
+nukeaban		nukear	38
+nukeabas		nukear	64
+nukead		nukear	24
+nukeada		nukeado	15
+nukeadas		nukeado	35
+nukeado		nukear	22
+nukeados		nukeado	33
+nukeais	nukeáis	nukear	40
+nukeamos		nukear	50
+nukean		nukear	9
+nukeando		nukear	46
+nukeara		nukear	23
+nukeara	nukeará	nukear	52
+nukearais		nukear	61
+nukearamos	nukeáramos	nukear	56
+nukearan		nukear	60
+nukearan	nukearán	nukear	57
+nukearas		nukear	45
+nukearas	nukearás	nukear	62
+nukeare	nukearé	nukear	54
+nukeareis	nukearéis	nukear	67
+nukearemos		nukear	63
+nukearia	nukearía	nukear	53
+nukeariais	nukearíais	nukear	69
+nukeariamos	nukearíamos	nukear	55
+nukearian	nukearían	nukear	70
+nukearias	nukearías	nukear	68
+nukearon		nukear	51
+nukeas		nukear	20
+nukeas	nukeás	nukear	28
+nukease		nukear	23
+nukeaseis		nukear	61
+nukeasemos	nukeásemos	nukear	56
+nukeasen		nukear	60
+nukeases		nukear	45
+nukeaste		nukear	36
+nukeasteis		nukear	59
+nukee		nukear	3,4
+nukee	nukeé	nukear	2
+nukeeis	nukeéis	nukear	48
+nukeemos		nukear	49,47
+nukeen		nukear	18,19
+nukees		nukear	12
+nukees	nukeés	nukear	1
+nukeo		nukear	13
+nukeo	nukeó	nukear	30
+nula		nulo	15
+nulas		nulo	35
+nulidades		nulidad	0
+nulifica		nulificar	5,6
+nulifica	nulificá	nulificar	7
+nulificaba		nulificar	26
+nulificabais		nulificar	65
+nulificabamos	nulificábamos	nulificar	66
+nulificaban		nulificar	38
+nulificabas		nulificar	64
+nulificad		nulificar	24
+nulificada		nulificado	15
+nulificadas		nulificado	35
+nulificado		nulificar	22
+nulificados		nulificado	33
+nulificais	nulificáis	nulificar	40
+nulificamos		nulificar	50
+nulifican		nulificar	9
+nulificando		nulificar	46
+nulificandola	nulificándola	nulificar	141
+nulificandolas	nulificándolas	nulificar	158
+nulificandole	nulificándole	nulificar	117
+nulificandoles	nulificándoles	nulificar	136
+nulificandolo	nulificándolo	nulificar	103
+nulificandolos	nulificándolos	nulificar	165
+nulificandome	nulificándome	nulificar	127
+nulificandonos	nulificándonos	nulificar	131
+nulificandoos	nulificándoos	nulificar	174
+nulificandose	nulificándose	nulificar	120
+nulificandote	nulificándote	nulificar	119
+nulificara		nulificar	23
+nulificara	nulificará	nulificar	52
+nulificarais		nulificar	61
+nulificaramos	nulificáramos	nulificar	56
+nulificaran		nulificar	60
+nulificaran	nulificarán	nulificar	57
+nulificaras		nulificar	45
+nulificaras	nulificarás	nulificar	62
+nulificare	nulificaré	nulificar	54
+nulificareis	nulificaréis	nulificar	67
+nulificaremos		nulificar	63
+nulificaria	nulificaría	nulificar	53
+nulificariais	nulificaríais	nulificar	69
+nulificariamos	nulificaríamos	nulificar	55
+nulificarian	nulificarían	nulificar	70
+nulificarias	nulificarías	nulificar	68
+nulificarla		nulificar	89
+nulificarlas		nulificar	113
+nulificarle		nulificar	91
+nulificarles		nulificar	99
+nulificarlo		nulificar	90
+nulificarlos		nulificar	101
+nulificarme		nulificar	31
+nulificarnos		nulificar	97
+nulificaron		nulificar	51
+nulificaros		nulificar	87
+nulificarse		nulificar	32
+nulificarte		nulificar	80
+nulificas		nulificar	20
+nulificas	nulificás	nulificar	28
+nulificase		nulificar	23
+nulificaseis		nulificar	61
+nulificasemos	nulificásemos	nulificar	56
+nulificasen		nulificar	60
+nulificases		nulificar	45
+nulificaste		nulificar	36
+nulificasteis		nulificar	59
+nulifico		nulificar	13
+nulifico	nulificó	nulificar	30
+nulifique		nulificar	3,4
+nulifique	nulifiqué	nulificar	2
+nulifiqueis	nulifiquéis	nulificar	48
+nulifiquemos		nulificar	49,47
+nulifiquen		nulificar	18,19
+nulifiques		nulificar	12
+nulifiques	nulifiqués	nulificar	1
+nulos		nulo	33
+numantina		numantino	15
+numantinas		numantino	35	numantina	0
+numantinos		numantino	33,0
+numenes	númenes	numen	0
+numera		numerar	5,6
+numera	numerá	numerar	7
+numeraba		numerar	26
+numerabais		numerar	65
+numerabamos	numerábamos	numerar	66
+numeraban		numerar	38
+numerabas		numerar	64
+numerables		numerable	0
+numeraciones		numeración	0
+numerad		numerar	24
+numerada		numerado	15
+numeradas		numerado	35
+numerado		numerar	22
+numeradores		numerador	0
+numerados		numerado	33
+numerais	numeráis	numerar	40
+numerala		numerar	17
+numerale		numerar	21
+numerale	numérale	numerar	34
+numerales		numeral	0	numerar	74
+numerales	numérales	numerar	77
+numeralo		numerar	27
+numeramos		numerar	50
+numeran		numerar	9
+numerando		numerar	46
+numerandola	numerándola	numerar	141
+numerandolas	numerándolas	numerar	158
+numerandole	numerándole	numerar	117
+numerandoles	numerándoles	numerar	136
+numerandolo	numerándolo	numerar	103
+numerandolos	numerándolos	numerar	165
+numerandome	numerándome	numerar	127
+numerandonos	numerándonos	numerar	131
+numerandoos	numerándoos	numerar	174
+numerandose	numerándose	numerar	120
+numerandote	numerándote	numerar	119
+numerara		numerar	23
+numerara	numerará	numerar	52
+numerarais		numerar	61
+numeraramos	numeráramos	numerar	56
+numeraran		numerar	60
+numeraran	numerarán	numerar	57
+numeraras		numerar	45
+numeraras	numerarás	numerar	62
+numerare	numeraré	numerar	54
+numerareis	numeraréis	numerar	67
+numeraremos		numerar	63
+numeraria		numerario	15
+numeraria	numeraría	numerar	53
+numerariais	numeraríais	numerar	69
+numerariamos	numeraríamos	numerar	55
+numerarian	numerarían	numerar	70
+numerarias		numerario	35
+numerarias	numerarías	numerar	68
+numerarios		numerario	33,0
+numerarla		numerar	89
+numerarlas		numerar	113
+numerarle		numerar	91
+numerarles		numerar	99
+numerarlo		numerar	90
+numerarlos		numerar	101
+numerarme		numerar	31
+numerarnos		numerar	97
+numeraron		numerar	51
+numeraros		numerar	87
+numerarse		numerar	32
+numerarte		numerar	80
+numeras		numerar	20
+numeras	numerás	numerar	28
+numerase		numerar	23
+numeraseis		numerar	61
+numerasemos	numerásemos	numerar	56
+numerasen		numerar	60
+numerases		numerar	45
+numeraste		numerar	36
+numerasteis		numerar	59
+numerate		numerar	8
+numere		numerar	3,4
+numere	numeré	numerar	2
+numereis	numeréis	numerar	48
+numeremos		numerar	49,47
+numeren		numerar	18,19
+numeres		numerar	12
+numeres	numerés	numerar	1
+numerica	numérica	numérico	15
+numericas	numéricas	numérico	35
+numericos	numéricos	numérico	33
+numerismos		numerismo	0
+numeritos		numerito	0
+numero		numerar	13
+numero	numeró	numerar	30
+numerologias	numerologías	numerología	0
+numeronimos	numerónimos	numerónimo	0
+numeros	números	número	0
+numeros arabigos	números arábigos	número arábigo	0
+numeros atomicos	números atómicos	número atómico	0
+numeros cardinales	números cardinales	número cardinal	0
+numeros complejos	números complejos	número complejo	0
+numeros cuanticos	números cuánticos	número cuántico	0
+numeros de serie	números de serie	número de serie	0
+numeros de telefono	números de teléfono	número de teléfono	0
+numeros enteros	números enteros	número entero	0
+numeros imaginarios	números imaginarios	número imaginario	0
+numeros impares	números impares	número impar	0
+numeros irracionales	números irracionales	número irracional	0
+numeros naturales	números naturales	número natural	0
+numeros pares	números pares	número par	0
+numeros pin	números pin	número pin	0
+numeros primos	números primos	número primo	0
+numeros racionales	números racionales	número racional	0
+numeros reales	números reales	número real	0
+numeros romanos	números romanos	número romano	0
+numerosa		numeroso	15
+numerosas		numeroso	35
+numerosidades		numerosidad	0
+numerosisima	numerosísima	numerosísimo	15
+numerosisimas	numerosísimas	numerosísimo	35
+numerosisimos	numerosísimos	numerosísimo	33
+numerosos		numeroso	33
+numida	númida	númido	15
+numidas	númidas	númido	35	númida	0
+numidos	númidos	númido	33
+numinosa		numinoso	15
+numismas		numisma	0
+numismatica	numismática	numismático	15
+numismaticas	numismáticas	numismático	35	numismática	0
+numismaticos	numismáticos	numismático	33,0
+numos		numo	0
+nums	núms	núm	0
+nunciaturas		nunciatura	0
+nuncios		nuncio	0
+nuncupatoria		nuncupatorio	15
+nupciales		nupcial	0
+nuquiblanca		nuquiblanco	15
+nuquiblancas		nuquiblanco	35
+nuquiblancos		nuquiblanco	33
+nuragica	nurágica	nurágico	15
+nuragicas	nurágicas	nurágico	35
+nuragicos	nurágicos	nurágico	33
+nuristanies	nuristaníes	nuristaní	0
+nuristanis	nuristanís	nuristaní	0
+nutaciones		nutación	0
+nutelas		nutela	0
+nutellas		nutella	0
+nutra		nutrir	3,4
+nutraceutica	nutracéutica	nutracéutico	15
+nutraceuticas	nutracéuticas	nutracéutico	35
+nutraceuticos	nutracéuticos	nutracéutico	33
+nutrais	nutráis	nutrir	48
+nutramos		nutrir	49,47
+nutran		nutrir	18,19
+nutras		nutrir	12
+nutras	nutrás	nutrir	1
+nutre		nutrir	5,6
+nutren		nutrir	9
+nutres		nutrir	20
+nutri	nutrí	nutrir	2,7
+nutria	nutría	nutrir	26
+nutriais	nutríais	nutrir	65
+nutriamos	nutríamos	nutrir	66
+nutrian	nutrían	nutrir	38
+nutrias		nutria	0
+nutrias	nutrías	nutrir	64
+nutrias gigantes		nutria gigante	0
+nutricia		nutricio	15
+nutricias		nutricio	35
+nutricionales		nutricional	0
+nutriciones		nutrición	0
+nutricionismos		nutricionismo	0
+nutricionistas		nutricionista	0
+nutricios		nutricio	33
+nutrid		nutrir	24
+nutrida		nutrido	15
+nutridas		nutrido	35
+nutrido		nutrir	22
+nutridos		nutrido	33
+nutriendo		nutrir	46
+nutriendola	nutriéndola	nutrir	141
+nutriendolas	nutriéndolas	nutrir	158
+nutriendole	nutriéndole	nutrir	117
+nutriendoles	nutriéndoles	nutrir	136
+nutriendolo	nutriéndolo	nutrir	103
+nutriendolos	nutriéndolos	nutrir	165
+nutriendome	nutriéndome	nutrir	127
+nutriendonos	nutriéndonos	nutrir	131
+nutriendoos	nutriéndoos	nutrir	174
+nutriendose	nutriéndose	nutrir	120
+nutriendote	nutriéndote	nutrir	119
+nutrientes		nutriente	0
+nutriera		nutrir	23
+nutrierais		nutrir	61
+nutrieramos	nutriéramos	nutrir	56
+nutrieran		nutrir	60
+nutrieras		nutrir	45
+nutrieron		nutrir	51
+nutriese		nutrir	23
+nutrieseis		nutrir	61
+nutriesemos	nutriésemos	nutrir	56
+nutriesen		nutrir	60
+nutrieses		nutrir	45
+nutrimentales		nutrimental	0
+nutrimentos		nutrimento	0
+nutrimos		nutrir	50
+nutrio	nutrió	nutrir	30
+nutriologas	nutriólogas	nutrióloga	0
+nutriologos	nutriólogos	nutriólogo	0
+nutrira	nutrirá	nutrir	52
+nutriran	nutrirán	nutrir	57
+nutriras	nutrirás	nutrir	62
+nutrire	nutriré	nutrir	54
+nutrireis	nutriréis	nutrir	67
+nutriremos		nutrir	63
+nutriria	nutriría	nutrir	53
+nutririais	nutriríais	nutrir	69
+nutririamos	nutriríamos	nutrir	55
+nutririan	nutrirían	nutrir	70
+nutririas	nutrirías	nutrir	68
+nutrirla		nutrir	89
+nutrirlas		nutrir	113
+nutrirle		nutrir	91
+nutrirles		nutrir	99
+nutrirlo		nutrir	90
+nutrirlos		nutrir	101
+nutrirme		nutrir	31
+nutrirnos		nutrir	97
+nutriros		nutrir	87
+nutrirse		nutrir	32
+nutrirte		nutrir	80
+nutris	nutrís	nutrir	28,40
+nutriste		nutrir	36
+nutristeis		nutrir	59
+nutrite		nutrir	8
+nutritiva		nutritivo	15
+nutritivas		nutritivo	35
+nutritivos		nutritivo	33
+nutro		nutrir	13
+nys		ny	0

@@ -1,0 +1,1733 @@
+
+qataries	qataríes	qatarí	0
+qataris	qatarís	qatarí	0
+qoppas		qoppa	0
+quadraduras		quadradura	0
+quads		quad	0
+qualys		qualy	0
+quanta		quanto	15
+quanta	quánta	quánto	15
+quantas		quanto	35
+quantas	quántas	quánto	35
+quantizada		quantizado	15
+quantizadas		quantizado	35
+quantizados		quantizado	33
+quantos		quanto	33
+quantos	quántos	quánto	33
+quarks		quark	0
+quarks abajo		quark abajo	0
+quarks arriba		quark arriba	0
+quarks cima		quark cima	0
+quarks encantados		quark encantado	0
+quarks extraños		quark extraño	0
+quarks fondo		quark fondo	0
+quarta		quarto	15
+quartas		quarto	35
+quarterbacks		quarterback	0
+quartos		quarto	33,0
+quasares	quásares	quásar	0
+quasitropicales		quasitropical	0
+qubits		qubit	0
+que tanta	qué tanta	qué tanto	15
+que tantas	qué tantas	qué tanto	35
+que tantos	qué tantos	qué tanto	33
+quebequenses		quebequense	0
+quebequesa		quebequés	15
+quebequesas		quebequés	35	quebequesa	0
+quebequeses		quebequés	33
+quebra	quebrá	quebrar	7
+quebraba		quebrar	26
+quebrabais		quebrar	65
+quebrabamos	quebrábamos	quebrar	66
+quebraban		quebrar	38
+quebrabas		quebrar	64
+quebrachales		quebrachal	0
+quebrachos		quebracho	0
+quebrad		quebrar	24
+quebrada		quebrado	15
+quebradas		quebrado	35	quebrada	0
+quebraderos		quebradero	0
+quebraderos de cabeza		quebradero de cabeza	0
+quebraditas		quebradita	0
+quebradiza		quebradizo	15
+quebradizas		quebradizo	35
+quebradizos		quebradizo	33
+quebrado		quebrar	22
+quebradores		quebrador	0
+quebrados		quebrado	33,0
+quebrados de compas	quebrados de compás	quebrado de compás	0
+quebraduras		quebradura	0
+quebrais	quebráis	quebrar	40
+quebramos		quebrar	50
+quebrando		quebrar	46
+quebrandola	quebrándola	quebrar	141
+quebrandolas	quebrándolas	quebrar	158
+quebrandole	quebrándole	quebrar	117
+quebrandoles	quebrándoles	quebrar	136
+quebrandolo	quebrándolo	quebrar	103
+quebrandolos	quebrándolos	quebrar	165
+quebrandome	quebrándome	quebrar	127
+quebrandonos	quebrándonos	quebrar	131
+quebrandoos	quebrándoos	quebrar	174
+quebrandose	quebrándose	quebrar	120
+quebrandote	quebrándote	quebrar	119
+quebranta		quebrantar	5,6
+quebranta	quebrantá	quebrantar	7
+quebrantaba		quebrantar	26
+quebrantabais		quebrantar	65
+quebrantabamos	quebrantábamos	quebrantar	66
+quebrantaban		quebrantar	38
+quebrantabas		quebrantar	64
+quebrantad		quebrantar	24
+quebrantada		quebrantado	15
+quebrantadas		quebrantado	35
+quebrantado		quebrantar	22
+quebrantadora		quebrantador	15
+quebrantadoras		quebrantador	35	quebrantadora	0
+quebrantadores		quebrantador	33,0
+quebrantados		quebrantado	33
+quebrantais	quebrantáis	quebrantar	40
+quebrantamientos		quebrantamiento	0
+quebrantamos		quebrantar	50
+quebrantan		quebrantar	9
+quebrantando		quebrantar	46
+quebrantandola	quebrantándola	quebrantar	141
+quebrantandolas	quebrantándolas	quebrantar	158
+quebrantandole	quebrantándole	quebrantar	117
+quebrantandoles	quebrantándoles	quebrantar	136
+quebrantandolo	quebrantándolo	quebrantar	103
+quebrantandolos	quebrantándolos	quebrantar	165
+quebrantandome	quebrantándome	quebrantar	127
+quebrantandonos	quebrantándonos	quebrantar	131
+quebrantandoos	quebrantándoos	quebrantar	174
+quebrantandose	quebrantándose	quebrantar	120
+quebrantandote	quebrantándote	quebrantar	119
+quebrantara		quebrantar	23
+quebrantara	quebrantará	quebrantar	52
+quebrantarais		quebrantar	61
+quebrantaramos	quebrantáramos	quebrantar	56
+quebrantaran		quebrantar	60
+quebrantaran	quebrantarán	quebrantar	57
+quebrantaras		quebrantar	45
+quebrantaras	quebrantarás	quebrantar	62
+quebrantare	quebrantaré	quebrantar	54
+quebrantareis	quebrantaréis	quebrantar	67
+quebrantaremos		quebrantar	63
+quebrantaria	quebrantaría	quebrantar	53
+quebrantariais	quebrantaríais	quebrantar	69
+quebrantariamos	quebrantaríamos	quebrantar	55
+quebrantarian	quebrantarían	quebrantar	70
+quebrantarias	quebrantarías	quebrantar	68
+quebrantarla		quebrantar	89
+quebrantarlas		quebrantar	113
+quebrantarle		quebrantar	91
+quebrantarles		quebrantar	99
+quebrantarlo		quebrantar	90
+quebrantarlos		quebrantar	101
+quebrantarme		quebrantar	31
+quebrantarnos		quebrantar	97
+quebrantaron		quebrantar	51
+quebrantaros		quebrantar	87
+quebrantarse		quebrantar	32
+quebrantarte		quebrantar	80
+quebrantas		quebrantar	20
+quebrantas	quebrantás	quebrantar	28
+quebrantase		quebrantar	23
+quebrantaseis		quebrantar	61
+quebrantasemos	quebrantásemos	quebrantar	56
+quebrantasen		quebrantar	60
+quebrantases		quebrantar	45
+quebrantaste		quebrantar	36
+quebrantasteis		quebrantar	59
+quebrante		quebrantar	3,4
+quebrante	quebranté	quebrantar	2
+quebranteis	quebrantéis	quebrantar	48
+quebrantemos		quebrantar	49,47
+quebranten		quebrantar	18,19
+quebrantes		quebrantar	12
+quebrantes	quebrantés	quebrantar	1
+quebranto		quebrantar	13
+quebranto	quebrantó	quebrantar	30
+quebrantos		quebranto	0
+quebrara		quebrar	23
+quebrara	quebrará	quebrar	52
+quebrarais		quebrar	61
+quebraramos	quebráramos	quebrar	56
+quebraran		quebrar	60
+quebraran	quebrarán	quebrar	57
+quebraras		quebrar	45
+quebraras	quebrarás	quebrar	62
+quebrare	quebraré	quebrar	54
+quebrareis	quebraréis	quebrar	67
+quebraremos		quebrar	63
+quebraria	quebraría	quebrar	53
+quebrariais	quebraríais	quebrar	69
+quebrariamos	quebraríamos	quebrar	55
+quebrarian	quebrarían	quebrar	70
+quebrarias	quebrarías	quebrar	68
+quebrarla		quebrar	89
+quebrarlas		quebrar	113
+quebrarle		quebrar	91
+quebrarles		quebrar	99
+quebrarlo		quebrar	90
+quebrarlos		quebrar	101
+quebrarme		quebrar	31
+quebrarnos		quebrar	97
+quebraron		quebrar	51
+quebraros		quebrar	87
+quebrarse		quebrar	32
+quebrarte		quebrar	80
+quebras	quebrás	quebrar	28
+quebrase		quebrar	23
+quebraseis		quebrar	61
+quebrasemos	quebrásemos	quebrar	56
+quebrasen		quebrar	60
+quebrases		quebrar	45
+quebraste		quebrar	36
+quebrasteis		quebrar	59
+quebre	quebré	quebrar	2
+quebreis	quebréis	quebrar	48
+quebremos		quebrar	49,47
+quebres	quebrés	quebrar	1
+quebro	quebró	quebrar	30
+quechemarines		quechemarín	0
+queches		queche	0
+quechuahablantes		quechuahablante	0
+quechuas		quechua	0
+quechuismos		quechuismo	0
+queda		quedo	15	quedar	5,6
+queda	quedá	quedar	7
+quedaba		quedar	26
+quedabais		quedar	65
+quedabamos	quedábamos	quedar	66
+quedaban		quedar	38
+quedabas		quedar	64
+quedad		quedar	24
+quedada		quedado	15
+quedadas		quedada	0	quedado	35
+quedado		quedar	22
+quedados		quedado	33
+quedais	quedáis	quedar	40
+quedale		quedar	21
+quedale	quédale	quedar	34
+quedamos		quedar	50
+quedan		quedar	9
+quedando		quedar	46
+quedandola	quedándola	quedar	141
+quedandolas	quedándolas	quedar	158
+quedandole	quedándole	quedar	117
+quedandoles	quedándoles	quedar	136
+quedandolo	quedándolo	quedar	103
+quedandolos	quedándolos	quedar	165
+quedandome	quedándome	quedar	127
+quedandonos	quedándonos	quedar	131
+quedandoos	quedándoos	quedar	174
+quedandose	quedándose	quedar	120
+quedandoselo	quedándoselo	quedar	176
+quedandote	quedándote	quedar	119
+quedaos		quedar	78
+quedara		quedar	23
+quedara	quedará	quedar	52
+quedarais		quedar	61
+quedaramos	quedáramos	quedar	56
+quedaran		quedar	60
+quedaran	quedarán	quedar	57
+quedaras		quedar	45
+quedaras	quedarás	quedar	62
+quedare	quedaré	quedar	54
+quedareis	quedaréis	quedar	67
+quedaremos		quedar	63
+quedaria	quedaría	quedar	53
+quedariais	quedaríais	quedar	69
+quedariamos	quedaríamos	quedar	55
+quedarian	quedarían	quedar	70
+quedarias	quedarías	quedar	68
+quedarla		quedar	89
+quedarlas		quedar	113
+quedarle		quedar	91
+quedarles		quedar	99
+quedarlo		quedar	90
+quedarlos		quedar	101
+quedarme		quedar	31
+quedarmelo	quedármelo	quedar	109
+quedarnos		quedar	97
+quedaron		quedar	51
+quedaros		quedar	87
+quedarse		quedar	32
+quedarsela	quedársela	quedar	164
+quedarselas	quedárselas	quedar	163
+quedarselo	quedárselo	quedar	104
+quedarselos	quedárselos	quedar	161
+quedarte		quedar	80
+quedartelo	quedártelo	quedar	106
+quedas		quedo	35	queda	0	quedar	20
+quedas	quedás	quedar	28
+quedase		quedar	23
+quedaseis		quedar	61
+quedasemos	quedásemos	quedar	56
+quedasen		quedar	60
+quedases		quedar	45
+quedaste		quedar	36
+quedasteis		quedar	59
+quedate		quedar	8
+quedate	quédate	quedar	14
+quedatelo	quédatelo	quedar	126
+quede		quedar	3,4
+quede	quedé	quedar	2
+quedeis	quedéis	quedar	48
+quedemonos	quedémonos	quedar	81
+quedemos		quedar	49,47
+queden		quedar	18,19
+quedense	quédense	quedar	41
+quedes		quedar	12
+quedes	quedés	quedar	1
+quedese	quédese	quedar	79
+quedeselo	quédeselo	quedar	121
+quedo		quedar	13
+quedo	quedó	quedar	30
+quedos		quedo	33
+quehaceres		quehacer	0
+queimadas		queimada	0
+queismos	queísmos	queísmo	0
+quejaba		quejarse	83
+quejabais		quejarse	65
+quejabamos	quejábamos	quejarse	66
+quejaban		quejarse	38
+quejabas		quejarse	64
+quejada		quejado	15
+quejadas		quejado	35
+quejaderas		quejadera	0
+quejado		quejarse	22
+quejados		quejado	33
+quejais	quejáis	quejarse	40
+quejamos		quejarse	50
+quejan		quejarse	9
+quejandome	quejándome	quejarse	46
+quejandonos	quejándonos	quejarse	46
+quejandoos	quejándoos	quejarse	46
+quejandose	quejándose	quejarse	46
+quejandote	quejándote	quejarse	46
+quejaos		quejarse	24
+quejara		quejarse	71
+quejara	quejará	quejarse	52
+quejarais		quejarse	61
+quejaramos	quejáramos	quejarse	56
+quejaran		quejarse	60
+quejaran	quejarán	quejarse	57
+quejaras		quejarse	45
+quejaras	quejarás	quejarse	62
+quejare	quejaré	quejarse	54
+quejareis	quejaréis	quejarse	67
+quejaremos		quejarse	63
+quejaria	quejaría	quejarse	84
+quejariais	quejaríais	quejarse	69
+quejariamos	quejaríamos	quejarse	55
+quejarian	quejarían	quejarse	70
+quejarias	quejarías	quejarse	68
+quejarla		quejar	89
+quejarlas		quejar	113
+quejarle		quejar	91
+quejarles		quejar	99
+quejarlo		quejar	90
+quejarlos		quejar	101
+quejarme		quejarse	98
+quejarnos		quejarse	98
+quejaron		quejarse	51
+quejaros		quejarse	98
+quejarsele	quejársele	quejar	162
+quejarte		quejarse	98
+quejas		queja	0	quejarse	20
+quejas	quejás	quejarse	28
+quejase		quejarse	71
+quejaseis		quejarse	61
+quejasemos	quejásemos	quejarse	56
+quejasen		quejarse	60
+quejases		quejarse	45
+quejaste		quejarse	36
+quejasteis		quejarse	59
+quejate	quéjate	quejarse	6
+quejazones		quejazón	0
+queje		quejarse	29
+queje	quejé	quejarse	2
+quejeis	quejéis	quejarse	48
+quejemonos	quejémonos	quejarse	47
+quejense	quéjense	quejarse	19
+quejes		quejarse	12
+quejes	quejés	quejarse	1
+quejese	quéjese	quejarse	4
+quejicas		quejica	0
+quejicosa		quejicoso	15
+quejicosas		quejicoso	35
+quejicosos		quejicoso	33
+quejidos		quejido	0
+quejigales		quejigal	0
+quejigares		quejigar	0
+quejigos		quejigo	0
+quejo		quejarse	13
+quejo	quejó	quejarse	30
+quejosa		quejoso	15
+quejosas		quejoso	35
+quejosos		quejoso	33
+quejumbres		quejumbre	0
+quejumbrosa		quejumbroso	15
+quejumbrosas		quejumbroso	35
+quejumbrosos		quejumbroso	33
+quela		quelar	5,6
+quela	quelá	quelar	7
+quelaba		quelar	26
+quelabais		quelar	65
+quelabamos	quelábamos	quelar	66
+quelaban		quelar	38
+quelabas		quelar	64
+quelaciones		quelación	0
+quelad		quelar	24
+quelada		quelado	15
+queladas		quelado	35
+quelado		quelar	22
+quelados		quelado	33
+quelais	queláis	quelar	40
+quelamos		quelar	50
+quelan		quelar	9
+quelando		quelar	46
+quelantes		quelante	0
+quelara		quelar	23
+quelara	quelará	quelar	52
+quelarais		quelar	61
+quelaramos	queláramos	quelar	56
+quelaran		quelar	60
+quelaran	quelarán	quelar	57
+quelaras		quelar	45
+quelaras	quelarás	quelar	62
+quelare	quelaré	quelar	54
+quelareis	quelaréis	quelar	67
+quelaremos		quelar	63
+quelaria	quelaría	quelar	53
+quelariais	quelaríais	quelar	69
+quelariamos	quelaríamos	quelar	55
+quelarian	quelarían	quelar	70
+quelarias	quelarías	quelar	68
+quelaron		quelar	51
+quelas		quelar	20
+quelas	quelás	quelar	28
+quelase		quelar	23
+quelaseis		quelar	61
+quelasemos	quelásemos	quelar	56
+quelasen		quelar	60
+quelases		quelar	45
+quelaste		quelar	36
+quelasteis		quelar	59
+quelate		quelar	8
+quelatos		quelato	0
+quele		quelar	3,4
+quele	quelé	quelar	2
+queleis	queléis	quelar	48
+queleles		quelele	0
+quelemos		quelar	49,47
+quelen		quelar	18,19
+queles		quelar	12
+queles	quelés	quelar	1
+quelicerados		quelicerado	0
+queliceros	quelíceros	quelícero	0
+quelites		quelite	0
+quelo		quelar	13
+quelo	queló	quelar	30
+queloides		queloide	0
+quelonia		quelonio	15
+quelonias		quelonio	35
+quelonios		quelonio	33,0
+quelpos		quelpo	0
+queltehues		queltehue	0
+queltehues comunes		queltehue común	0
+queltehues de la puna		queltehue de la puna	0
+quelvachos		quelvacho	0
+quema		quemar	5,6
+quema	quemá	quemar	7
+quemaba		quemar	26
+quemabais		quemar	65
+quemabamos	quemábamos	quemar	66
+quemaban		quemar	38
+quemabas		quemar	64
+quemad		quemar	24
+quemada		quemado	15
+quemadas		quemado	35	quemada	0
+quemadla		quemar	152
+quemadlas		quemar	154
+quemadlo		quemar	93
+quemadlos		quemar	142
+quemado		quemar	22
+quemadora		quemador	15
+quemadoras		quemador	35	quemadora	0
+quemadores		quemador	33,0
+quemados		quemado	33,0
+quemaduras		quemadura	0
+quemaduras de congelacion	quemaduras de congelación	quemadura de congelación	0
+quemagrasas		quemagrasa	0
+quemais	quemáis	quemar	40
+quemala	quémala	quemar	16
+quemalas	quémalas	quemar	86
+quemale	quémale	quemar	34
+quemales	quémales	quemar	77
+quemalo	quémalo	quemar	25
+quemalos	quémalos	quemar	114
+quemame	quémame	quemar	10
+quemamos		quemar	50
+queman		quemar	9
+quemando		quemar	46
+quemandola	quemándola	quemar	141
+quemandolas	quemándolas	quemar	158
+quemandole	quemándole	quemar	117
+quemandoles	quemándoles	quemar	136
+quemandolo	quemándolo	quemar	103
+quemandolos	quemándolos	quemar	165
+quemandome	quemándome	quemar	127
+quemandonos	quemándonos	quemar	131
+quemandoos	quemándoos	quemar	174
+quemandose	quemándose	quemar	120
+quemandote	quemándote	quemar	119
+quemantes		quemante	0
+quemaos		quemar	78
+quemara		quemar	23
+quemara	quemará	quemar	52
+quemarais		quemar	61
+quemaramos	quemáramos	quemar	56
+quemaran		quemar	60
+quemaran	quemarán	quemar	57
+quemaras		quemar	45
+quemaras	quemarás	quemar	62
+quemare	quemaré	quemar	54
+quemareis	quemaréis	quemar	67
+quemaremos		quemar	63
+quemaria	quemaría	quemar	53
+quemariais	quemaríais	quemar	69
+quemariamos	quemaríamos	quemar	55
+quemarian	quemarían	quemar	70
+quemarias	quemarías	quemar	68
+quemarla		quemar	89
+quemarlas		quemar	113
+quemarle		quemar	91
+quemarles		quemar	99
+quemarlo		quemar	90
+quemarlos		quemar	101
+quemarme		quemar	31
+quemarnos		quemar	97
+quemaron		quemar	51
+quemaros		quemar	87
+quemarse		quemar	32
+quemarte		quemar	80
+quemas		quema	0	quemar	20
+quemas	quemás	quemar	28
+quemase		quemar	23
+quemaseis		quemar	61
+quemasemos	quemásemos	quemar	56
+quemasen		quemar	60
+quemases		quemar	45
+quemaste		quemar	36
+quemasteis		quemar	59
+quemate	quémate	quemar	14
+quemazones		quemazón	0
+queme		quemar	3,4
+queme	quemé	quemar	2
+quemeis	queméis	quemar	48
+quememos		quemar	49,47
+quememosla	quemémosla	quemar	171
+quememoslas	quemémoslas	quemar	173
+quememoslo	quemémoslo	quemar	100
+quememoslos	quemémoslos	quemar	172
+quemen		quemar	18,19
+quemenla	quémenla	quemar	128
+quemenlas	quémenlas	quemar	147
+quemenle	quémenle	quemar	112
+quemenles	quémenles	quemar	148
+quemenlo	quémenlo	quemar	102
+quemenlos	quémenlos	quemar	115
+quemense	quémense	quemar	41
+quemes		queme	0	quemar	12
+quemes	quemés	quemar	1
+quemo		quemar	13
+quemo	quemó	quemar	30
+quenachos		quenacho	0
+quenas		quena	0
+quenefas		quenefa	0
+quenepas		quenepa	0
+quenistas		quenista	0
+quenistica	quenística	quenístico	15
+quenisticas	quenísticas	quenístico	35
+quenisticos	quenísticos	quenístico	33
+quenodesoxicolatos		quenodesoxicolato	0
+quenodesoxicolica	quenodesoxicólica	quenodesoxicólico	15
+quenodesoxicolicas	quenodesoxicólicas	quenodesoxicólico	35
+quenodesoxicolicos	quenodesoxicólicos	quenodesoxicólico	33
+quepa		caber	3,4
+quepais	quepáis	caber	48
+quepala	quépala	caber	82
+quepalas	quépalas	caber	95
+quepale	quépale	caber	75
+quepales	quépales	caber	94
+quepalo	quépalo	caber	73
+quepalos	quépalos	caber	140
+quepame	quépame	caber	88
+quepamonos	quepámonos	caber	81
+quepamoos	quepámoos	caber	192
+quepamos		caber	49,47
+quepamosla	quepámosla	caber	171
+quepamoslas	quepámoslas	caber	173
+quepamosle	quepámosle	caber	125
+quepamosles	quepámosles	caber	169
+quepamoslo	quepámoslo	caber	100
+quepamoslos	quepámoslos	caber	172
+quepamoste	quepámoste	caber	191
+quepan		caber	18,19
+quepanla	quépanla	caber	128
+quepanlas	quépanlas	caber	147
+quepanle	quépanle	caber	112
+quepanles	quépanles	caber	148
+quepanlo	quépanlo	caber	102
+quepanlos	quépanlos	caber	115
+quepanme	quépanme	caber	39
+quepannos	quépannos	caber	129
+quepanos	quépanos	caber	118
+quepanse	quépanse	caber	41
+quepas		caber	12
+quepas	quepás	caber	1
+quepase	quépase	caber	79
+queperis	queperís	queperí	0
+quepies	quepíes	quepí	0
+quepis	quepís	quepí	0
+quepo		caber	13
+quepoas		quepoa	0
+queques		queque	0
+quequisques		quequisque	0
+quequitos		quequito	0
+querais	queráis	querer	48
+queramonos	querámonos	querer	81
+queramoos	querámoos	querer	192
+queramos		querer	49,47
+queramosla	querámosla	querer	171
+queramoslas	querámoslas	querer	173
+queramosle	querámosle	querer	125
+queramosles	querámosles	querer	169
+queramoslo	querámoslo	querer	100
+queramoslos	querámoslos	querer	172
+queramoste	querámoste	querer	191
+querandies	querandíes	querandí	0
+querandis	querandís	querandí	0
+queras		quera	0
+queras	querás	querer	1
+queratinas		queratina	0
+queratinice		queratinizar	3,4
+queratinice	queratinicé	queratinizar	2
+queratiniceis	queratinicéis	queratinizar	48
+queratinicemos		queratinizar	49,47
+queratinicen		queratinizar	18,19
+queratinices		queratinizar	12
+queratinices	queratinicés	queratinizar	1
+queratiniza		queratinizar	5,6
+queratiniza	queratinizá	queratinizar	7
+queratinizaba		queratinizar	26
+queratinizabais		queratinizar	65
+queratinizabamos	queratinizábamos	queratinizar	66
+queratinizaban		queratinizar	38
+queratinizabas		queratinizar	64
+queratinizaciones		queratinización	0
+queratinizad		queratinizar	24
+queratinizada		queratinizado	15
+queratinizadas		queratinizado	35
+queratinizado		queratinizar	22
+queratinizados		queratinizado	33
+queratinizais	queratinizáis	queratinizar	40
+queratinizamos		queratinizar	50
+queratinizan		queratinizar	9
+queratinizando		queratinizar	46
+queratinizara		queratinizar	23
+queratinizara	queratinizará	queratinizar	52
+queratinizarais		queratinizar	61
+queratinizaramos	queratinizáramos	queratinizar	56
+queratinizaran		queratinizar	60
+queratinizaran	queratinizarán	queratinizar	57
+queratinizaras		queratinizar	45
+queratinizaras	queratinizarás	queratinizar	62
+queratinizare	queratinizaré	queratinizar	54
+queratinizareis	queratinizaréis	queratinizar	67
+queratinizaremos		queratinizar	63
+queratinizaria	queratinizaría	queratinizar	53
+queratinizariais	queratinizaríais	queratinizar	69
+queratinizariamos	queratinizaríamos	queratinizar	55
+queratinizarian	queratinizarían	queratinizar	70
+queratinizarias	queratinizarías	queratinizar	68
+queratinizaron		queratinizar	51
+queratinizas		queratinizar	20
+queratinizas	queratinizás	queratinizar	28
+queratinizase		queratinizar	23
+queratinizaseis		queratinizar	61
+queratinizasemos	queratinizásemos	queratinizar	56
+queratinizasen		queratinizar	60
+queratinizases		queratinizar	45
+queratinizaste		queratinizar	36
+queratinizasteis		queratinizar	59
+queratinizo		queratinizar	13
+queratinizo	queratinizó	queratinizar	30
+queratinocitos		queratinocito	0
+queratocitos		queratocito	0
+queratoconos		queratocono	0
+queratodermias		queratodermia	0
+queratoplastias		queratoplastia	0
+quercetinas		quercetina	0
+quercineas	quercíneas	quercínea	0
+quere	queré	querer	7
+quered		querer	24
+queredla		querer	152
+queredlas		querer	154
+queredle		querer	44
+queredles		querer	76
+queredlo		querer	93
+queredlos		querer	142
+queredme		querer	123
+querednos		querer	153
+quereis	queréis	querer	40
+querela		querer	17
+querelas		querer	85
+querele		querer	21
+quereles		querer	74
+querellaba		querellarse	83
+querellabais		querellarse	65
+querellabamos	querellábamos	querellarse	66
+querellaban		querellarse	38
+querellabas		querellarse	64
+querellada		querellado	15
+querelladas		querellado	35
+querellado		querellarse	22
+querellados		querellado	33
+querellais	querelláis	querellarse	40
+querellamos		querellarse	50
+querellan		querellarse	9
+querellandose	querellándose	querellarse	46
+querellantes		querellante	0
+querellaos		querellarse	24
+querellara		querellarse	71
+querellara	querellará	querellarse	52
+querellarais		querellarse	61
+querellaramos	querelláramos	querellarse	56
+querellaran		querellarse	60
+querellaran	querellarán	querellarse	57
+querellaras		querellarse	45
+querellaras	querellarás	querellarse	62
+querellare	querellaré	querellarse	54
+querellareis	querellaréis	querellarse	67
+querellaremos		querellarse	63
+querellaria	querellaría	querellarse	84
+querellariais	querellaríais	querellarse	69
+querellariamos	querellaríamos	querellarse	55
+querellarian	querellarían	querellarse	70
+querellarias	querellarías	querellarse	68
+querellaron		querellarse	51
+querellas		querella	0	querellarse	20
+querellas	querellás	querellarse	28
+querellase		querellarse	71
+querellaseis		querellarse	61
+querellasemos	querellásemos	querellarse	56
+querellasen		querellarse	60
+querellases		querellarse	45
+querellaste		querellarse	36
+querellasteis		querellarse	59
+querellate	queréllate	querellarse	6
+querelle		querellarse	29
+querelle	querellé	querellarse	2
+querelleis	querelléis	querellarse	48
+querellemonos	querellémonos	querellarse	47
+querellense	queréllense	querellarse	19
+querelles		querellarse	12
+querelles	querellés	querellarse	1
+querellese	queréllese	querellarse	4
+querello		querellarse	13
+querello	querelló	querellarse	30
+querellosa		querelloso	15
+querellosas		querelloso	35
+querellosos		querelloso	33
+querelo		querer	27
+queremos		querer	43
+querencias		querencia	0
+querendona		querendón	15
+querendonas		querendón	35	querendona	0
+querendones		querendón	33,0
+quereos		querer	78
+quereres		querer	0
+quererla		querer	89
+quererlas		querer	113
+quererle		querer	91
+quererles		querer	99
+quererlo		querer	90
+quererlos		querer	101
+quererme		querer	31
+querernos		querer	97
+quereros		querer	87
+quererse		querer	32
+querersela	querérsela	querer	164
+quererte		querer	80
+queres	querés	querer	28
+queretana		queretano	15
+queretanas		queretano	35	queretana	0
+queretanos		queretano	33,0
+queria	quería	querer	26
+queriais	queríais	querer	65
+queriamos	queríamos	querer	66
+querian	querían	querer	38
+querias	querías	querer	64
+queribles		querible	0
+querida		querido	15
+queridas		querido	35	querida	0
+queridisima	queridísima	queridísimo	15
+queridisimas	queridísimas	queridísimo	35
+queridisimos	queridísimos	queridísimo	33
+querido		querer	22
+queridos		querido	33,0
+queriendo		querer	46
+queriendola	queriéndola	querer	141
+queriendolas	queriéndolas	querer	158
+queriendole	queriéndole	querer	117
+queriendoles	queriéndoles	querer	136
+queriendolo	queriéndolo	querer	103
+queriendolos	queriéndolos	querer	165
+queriendome	queriéndome	querer	127
+queriendonos	queriéndonos	querer	131
+queriendoos	queriéndoos	querer	174
+queriendose	queriéndose	querer	120
+queriendote	queriéndote	querer	119
+querogenos	querógenos	querógeno	0
+queros		quero	0
+querosenes		querosene	0	querosén	0
+querosines		querosín	0
+querques		querque	0
+querra	querrá	querer	52
+querran	querrán	querer	57
+querras	querrás	querer	62
+querre	querré	querer	54
+querreis	querréis	querer	67
+querremos		querer	63
+querria	querría	querer	53
+querriais	querríais	querer	69
+querriamos	querríamos	querer	55
+querrian	querrían	querer	70
+querrias	querrías	querer	68
+querubes		querube	0
+querubica	querúbica	querúbico	15
+querubicas	querúbicas	querúbico	35
+querubicos	querúbicos	querúbico	33
+querubines		querubín	0
+querulantes		querulante	0
+queruscas		querusca	0
+queruscos		querusco	0
+quesadillas		quesadilla	0
+quesera		quesero	15
+queseras		quesero	35	quesera	0
+queserias	queserías	quesería	0
+queseros		quesero	33,0
+quesillos		quesillo	0
+quesines		quesín	0
+quesitos		quesito	0
+quesos		queso	0
+quesos flameados		queso flameado	0
+quesos frescos		queso fresco	0
+quesuismos		quesuismo	0
+quetas		queta	0
+quetenos		queteno	0
+quetiapinas		quetiapina	0
+quetognatos		quetognato	0
+quetognatos	quetógnatos	quetógnato	0
+quetonas		quetona	0
+quetros		quetro	0
+quetros de cabeza blanca		quetro de cabeza blanca	0
+quetros malvineros		quetro malvinero	0
+quetros no voladores		quetro no volador	0
+quetros voladores		quetro volador	0
+quetrus		quetru	0
+quetzales		quetzal	0
+quetzalteca		quetzalteco	15
+quetzaltecas		quetzalteco	35	quetzalteca	0
+quetzaltecos		quetzalteco	33,0
+quevediana		quevediano	15
+quevedianas		quevediano	35
+quevedianos		quevediano	33
+quezaltecas		quezalteca	0
+quezaltecos		quezalteco	0
+queñoas		queñoa	0
+queñuales		queñual	0
+quia	quía	quío	15
+quiaqueña		quiaqueño	15
+quiaqueñas		quiaqueño	35	quiaqueña	0
+quiaqueños		quiaqueño	33,0
+quias	quías	quío	35	quía	0
+quiasmas		quiasma	0
+quiasmas opticos	quiasmas ópticos	quiasma óptico	0
+quiasmos		quiasmo	0
+quichelenses		quichelense	0
+quiches		quiche	0
+quiches	quichés	quiché	0
+quichuas		quichua	0
+quicios		quicio	0
+quidams	quídams	quídam	0
+quideñes		quideñe	0
+quids		quid	0
+quiebra		quebrar	5,6
+quiebrala	quiébrala	quebrar	16
+quiebralas	quiébralas	quebrar	86
+quiebrale	quiébrale	quebrar	34
+quiebrales	quiébrales	quebrar	77
+quiebralo	quiébralo	quebrar	25
+quiebralos	quiébralos	quebrar	114
+quiebrame	quiébrame	quebrar	10
+quiebran		quebrar	9
+quiebras		quiebra	0	quebrar	20
+quiebre		quebrar	3,4
+quiebrela	quiébrela	quebrar	82
+quiebrelas	quiébrelas	quebrar	95
+quiebrele	quiébrele	quebrar	75
+quiebreles	quiébreles	quebrar	94
+quiebrelo	quiébrelo	quebrar	73
+quiebrelos	quiébrelos	quebrar	140
+quiebren		quebrar	18,19
+quiebres		quiebre	0	quebrar	12
+quiebrese	quiébrese	quebrar	79
+quiebro		quebrar	13
+quiebros		quiebro	0
+quiera		querer	3,4
+quierala	quiérala	querer	82
+quieralas	quiéralas	querer	95
+quierale	quiérale	querer	75
+quierales	quiérales	querer	94
+quieralo	quiéralo	querer	73
+quieralos	quiéralos	querer	140
+quierame	quiérame	querer	88
+quieran		querer	18,19
+quieranla	quiéranla	querer	128
+quieranlas	quiéranlas	querer	147
+quieranle	quiéranle	querer	112
+quieranles	quiéranles	querer	148
+quieranlo	quiéranlo	querer	102
+quieranlos	quiéranlos	querer	115
+quieranme	quiéranme	querer	39
+quierannos	quiérannos	querer	129
+quieranos	quiéranos	querer	118
+quieranse	quiéranse	querer	41
+quieras		querer	12
+quierase	quiérase	querer	79
+quiere		querer	5,6
+quierela	quiérela	querer	16
+quierelas	quiérelas	querer	86
+quierele	quiérele	querer	34
+quiereles	quiéreles	querer	77
+quierelo	quiérelo	querer	25
+quierelos	quiérelos	querer	114
+quiereme	quiéreme	querer	10
+quieren		querer	9
+quierenos	quiérenos	querer	92
+quieres		querer	20
+quierete	quiérete	querer	14
+quiero		querer	13
+quiescentes		quiescente	0
+quieta		quieto	15	quietar	5,6
+quieta	quietá	quietar	7
+quietaba		quietar	26
+quietabais		quietar	65
+quietabamos	quietábamos	quietar	66
+quietaban		quietar	38
+quietabas		quietar	64
+quietad		quietar	24
+quietada		quietado	15
+quietadas		quietado	35
+quietado		quietar	22
+quietados		quietado	33
+quietais	quietáis	quietar	40
+quietamos		quietar	50
+quietan		quietar	9
+quietando		quietar	46
+quietandola	quietándola	quietar	141
+quietandolas	quietándolas	quietar	158
+quietandole	quietándole	quietar	117
+quietandoles	quietándoles	quietar	136
+quietandolo	quietándolo	quietar	103
+quietandolos	quietándolos	quietar	165
+quietandome	quietándome	quietar	127
+quietandonos	quietándonos	quietar	131
+quietandoos	quietándoos	quietar	174
+quietandose	quietándose	quietar	120
+quietandote	quietándote	quietar	119
+quietara		quietar	23
+quietara	quietará	quietar	52
+quietarais		quietar	61
+quietaramos	quietáramos	quietar	56
+quietaran		quietar	60
+quietaran	quietarán	quietar	57
+quietaras		quietar	45
+quietaras	quietarás	quietar	62
+quietare	quietaré	quietar	54
+quietareis	quietaréis	quietar	67
+quietaremos		quietar	63
+quietaria	quietaría	quietar	53
+quietariais	quietaríais	quietar	69
+quietariamos	quietaríamos	quietar	55
+quietarian	quietarían	quietar	70
+quietarias	quietarías	quietar	68
+quietarla		quietar	89
+quietarlas		quietar	113
+quietarle		quietar	91
+quietarles		quietar	99
+quietarlo		quietar	90
+quietarlos		quietar	101
+quietarme		quietar	31
+quietarnos		quietar	97
+quietaron		quietar	51
+quietaros		quietar	87
+quietarse		quietar	32
+quietarte		quietar	80
+quietas		quieto	35	quietar	20
+quietas	quietás	quietar	28
+quietase		quietar	23
+quietaseis		quietar	61
+quietasemos	quietásemos	quietar	56
+quietasen		quietar	60
+quietases		quietar	45
+quietaste		quietar	36
+quietasteis		quietar	59
+quietate		quietar	8
+quiete		quietar	3,4
+quiete	quieté	quietar	2
+quietecita		quietecito	15
+quietecitas		quietecito	35
+quietecitos		quietecito	33
+quieteis	quietéis	quietar	48
+quietemos		quietar	49,47
+quieten		quietar	18,19
+quietes		quietar	12
+quietes	quietés	quietar	1
+quietismos		quietismo	0
+quietistas		quietista	0
+quieto		quietar	13
+quieto	quietó	quietar	30
+quietos		quieto	33
+quietudes		quietud	0
+quifes		quife	0
+quijadas		quijada	0
+quijas		quija	0
+quijos		quijo	0
+quijotes		quijote	0
+quijotesca		quijotesco	15
+quijotescas		quijotesco	35
+quijotescos		quijotesco	33
+quijotica	quijótica	quijótico	15
+quijoticas	quijóticas	quijótico	35
+quijoticos	quijóticos	quijótico	33
+quijotismos		quijotismo	0
+quilas		quila	0
+quilata		quilatar	5,6
+quilata	quilatá	quilatar	7
+quilataba		quilatar	26
+quilatabais		quilatar	65
+quilatabamos	quilatábamos	quilatar	66
+quilataban		quilatar	38
+quilatabas		quilatar	64
+quilatad		quilatar	24
+quilatada		quilatado	15
+quilatadas		quilatado	35
+quilatado		quilatar	22
+quilatados		quilatado	33
+quilatais	quilatáis	quilatar	40
+quilatamos		quilatar	50
+quilatan		quilatar	9
+quilatando		quilatar	46
+quilatandola	quilatándola	quilatar	141
+quilatandolas	quilatándolas	quilatar	158
+quilatandole	quilatándole	quilatar	117
+quilatandoles	quilatándoles	quilatar	136
+quilatandolo	quilatándolo	quilatar	103
+quilatandolos	quilatándolos	quilatar	165
+quilatandome	quilatándome	quilatar	127
+quilatandonos	quilatándonos	quilatar	131
+quilatandoos	quilatándoos	quilatar	174
+quilatandose	quilatándose	quilatar	120
+quilatandote	quilatándote	quilatar	119
+quilatara		quilatar	23
+quilatara	quilatará	quilatar	52
+quilatarais		quilatar	61
+quilataramos	quilatáramos	quilatar	56
+quilataran		quilatar	60
+quilataran	quilatarán	quilatar	57
+quilataras		quilatar	45
+quilataras	quilatarás	quilatar	62
+quilatare	quilataré	quilatar	54
+quilatareis	quilataréis	quilatar	67
+quilataremos		quilatar	63
+quilataria	quilataría	quilatar	53
+quilatariais	quilataríais	quilatar	69
+quilatariamos	quilataríamos	quilatar	55
+quilatarian	quilatarían	quilatar	70
+quilatarias	quilatarías	quilatar	68
+quilatarla		quilatar	89
+quilatarlas		quilatar	113
+quilatarle		quilatar	91
+quilatarles		quilatar	99
+quilatarlo		quilatar	90
+quilatarlos		quilatar	101
+quilatarme		quilatar	31
+quilatarnos		quilatar	97
+quilataron		quilatar	51
+quilataros		quilatar	87
+quilatarse		quilatar	32
+quilatarte		quilatar	80
+quilatas		quilatar	20
+quilatas	quilatás	quilatar	28
+quilatase		quilatar	23
+quilataseis		quilatar	61
+quilatasemos	quilatásemos	quilatar	56
+quilatasen		quilatar	60
+quilatases		quilatar	45
+quilataste		quilatar	36
+quilatasteis		quilatar	59
+quilate		quilatar	3,4
+quilate	quilaté	quilatar	2
+quilateis	quilatéis	quilatar	48
+quilatemos		quilatar	49,47
+quilaten		quilatar	18,19
+quilates		quilate	0	quilatar	12
+quilates	quilatés	quilatar	1
+quilato		quilatar	13
+quilato	quilató	quilatar	30
+quiliarcas		quiliarca	0
+quillacingas		quillacinga	0
+quillada		quillado	15
+quilladas		quillado	35
+quillados		quillado	33
+quillangos		quillango	0
+quillas		quilla	0
+quillotana		quillotano	15
+quillotanas		quillotano	35	quillotana	0
+quillotanos		quillotano	33,0
+quilmahues		quilmahue	0
+quilmeña		quilmeño	15
+quilmeñas		quilmeño	35	quilmeña	0
+quilmeños		quilmeño	33,0
+quilocalorias	quilocalorías	quilocaloría	0
+quilogrametros	quilográmetros	quilográmetro	0
+quilogramos		quilogramo	0
+quilojulios		quilojulio	0
+quilolitros		quilolitro	0
+quilombolas		quilombola	0
+quilombos		quilombo	0
+quilometrajes		quilometraje	0
+quilometros	quilómetros	quilómetro	0
+quilomicrones		quilomicrón	0
+quilopodos	quilópodos	quilópodo	0
+quilos		quilo	0
+quiltros		quiltro	0
+quimba		quimbar	5,6
+quimba	quimbá	quimbar	7
+quimbaba		quimbar	26
+quimbabais		quimbar	65
+quimbabamos	quimbábamos	quimbar	66
+quimbaban		quimbar	38
+quimbabas		quimbar	64
+quimbad		quimbar	24
+quimbada		quimbado	15
+quimbadas		quimbado	35
+quimbado		quimbar	22
+quimbados		quimbado	33
+quimbais	quimbáis	quimbar	40
+quimbamos		quimbar	50
+quimban		quimbar	9
+quimbando		quimbar	46
+quimbandola	quimbándola	quimbar	141
+quimbandolas	quimbándolas	quimbar	158
+quimbandole	quimbándole	quimbar	117
+quimbandoles	quimbándoles	quimbar	136
+quimbandolo	quimbándolo	quimbar	103
+quimbandolos	quimbándolos	quimbar	165
+quimbandome	quimbándome	quimbar	127
+quimbandonos	quimbándonos	quimbar	131
+quimbandoos	quimbándoos	quimbar	174
+quimbandose	quimbándose	quimbar	120
+quimbandote	quimbándote	quimbar	119
+quimbara		quimbar	23
+quimbara	quimbará	quimbar	52
+quimbarais		quimbar	61
+quimbaramos	quimbáramos	quimbar	56
+quimbaran		quimbar	60
+quimbaran	quimbarán	quimbar	57
+quimbaras		quimbar	45
+quimbaras	quimbarás	quimbar	62
+quimbare	quimbaré	quimbar	54
+quimbareis	quimbaréis	quimbar	67
+quimbaremos		quimbar	63
+quimbaria	quimbaría	quimbar	53
+quimbariais	quimbaríais	quimbar	69
+quimbariamos	quimbaríamos	quimbar	55
+quimbarian	quimbarían	quimbar	70
+quimbarias	quimbarías	quimbar	68
+quimbarla		quimbar	89
+quimbarlas		quimbar	113
+quimbarle		quimbar	91
+quimbarles		quimbar	99
+quimbarlo		quimbar	90
+quimbarlos		quimbar	101
+quimbarme		quimbar	31
+quimbarnos		quimbar	97
+quimbaron		quimbar	51
+quimbaros		quimbar	87
+quimbarse		quimbar	32
+quimbarte		quimbar	80
+quimbas		quimbar	20
+quimbas	quimbás	quimbar	28
+quimbase		quimbar	23
+quimbaseis		quimbar	61
+quimbasemos	quimbásemos	quimbar	56
+quimbasen		quimbar	60
+quimbases		quimbar	45
+quimbaste		quimbar	36
+quimbasteis		quimbar	59
+quimbayas		quimbaya	0
+quimbe		quimbar	3,4
+quimbe	quimbé	quimbar	2
+quimbeis	quimbéis	quimbar	48
+quimbemos		quimbar	49,47
+quimben		quimbar	18,19
+quimbes		quimbar	12
+quimbes	quimbés	quimbar	1
+quimbo		quimbar	13
+quimbo	quimbó	quimbar	30
+quimbosa		quimboso	15
+quimbosas		quimboso	35
+quimbosos		quimboso	33
+quimeras		quimera	0
+quimerica	quimérica	quimérico	15
+quimericas	quiméricas	quimérico	35
+quimericos	quiméricos	quimérico	33
+quimica	química	químico	15
+quimicas	químicas	químico	35	química	0
+quimicos	químicos	químico	33,0
+quimioatrayentes		quimioatrayente	0
+quimiocinas		quimiocina	0
+quimiolitotrofos	quimiolitótrofos	quimiolitótrofo	0
+quimioprevenciones		quimioprevención	0
+quimioquinas		quimioquina	0
+quimiorreceptores		quimiorreceptor	33,0
+quimios		quimio	0
+quimioselectividades		quimioselectividad	0
+quimiosintetica	quimiosintética	quimiosintético	15
+quimiosinteticas	quimiosintéticas	quimiosintético	35
+quimiosinteticos	quimiosintéticos	quimiosintético	33
+quimiotactica	quimiotáctica	quimiotáctico	15
+quimiotacticas	quimiotácticas	quimiotáctico	35
+quimiotacticos	quimiotácticos	quimiotáctico	33
+quimioterapeutica	quimioterapéutica	quimioterapéutico	15
+quimioterapeuticas	quimioterapéuticas	quimioterapéutico	35
+quimioterapeuticos	quimioterapéuticos	quimioterapéutico	33
+quimioterapias		quimioterapia	0
+quimioterapica	quimioterápica	quimioterápico	15
+quimioterapicas	quimioterápicas	quimioterápico	35
+quimioterapicos	quimioterápicos	quimioterápico	33,0
+quimiqueras		quimiquero	35
+quimiqueros		quimiquero	33
+quimonos		quimono	0
+quimotripsinas		quimotripsina	0
+quinaquinas		quinaquina	0
+quinarios		quinario	0
+quinas		quina	0
+quinasas		quinasa	0
+quinazolinas		quinazolina	0
+quincallas		quincalla	0
+quincalleras		quincallera	0
+quincallerias	quincallerías	quincallería	0
+quincalleros		quincallero	0
+quinceava		quinceavo	15
+quinceavas		quinceavo	35
+quinceavos		quinceavo	33,0
+quinceañeras		quinceañera	0
+quinceañeros		quinceañero	0
+quincena		quinceno	15
+quincenales		quincenal	0
+quincenaria		quincenario	15
+quincenarias		quincenario	35
+quincenarios		quincenario	33,0
+quincenas		quinceno	35	quincena	0
+quincenos		quinceno	33
+quinchos		quincho	0
+quincuagesima	quincuagésima	quincuagésimo	15
+quincuagesima cuarta	quincuagésima cuarta	quincuagésimo cuarto	15
+quincuagesima novena	quincuagésima novena	quincuagésimo noveno	15
+quincuagesima octava	quincuagésima octava	quincuagésimo octavo	15
+quincuagesima primera	quincuagésima primera	quincuagésimo primero	15
+quincuagesima quinta	quincuagésima quinta	quincuagésimo quinto	15
+quincuagesima segunda	quincuagésima segunda	quincuagésimo segundo	15
+quincuagesima septima	quincuagésima séptima	quincuagésimo séptimo	15
+quincuagesima sexta	quincuagésima sexta	quincuagésimo sexto	15
+quincuagesima tercera	quincuagésima tercera	quincuagésimo tercero	15
+quincuagesimas	quincuagésimas	quincuagésimo	35	quincuagésima	0
+quincuagesimas cuartas	quincuagésimas cuartas	quincuagésimo cuarto	35
+quincuagesimas novenas	quincuagésimas novenas	quincuagésimo noveno	35
+quincuagesimas octavas	quincuagésimas octavas	quincuagésimo octavo	35
+quincuagesimas primeras	quincuagésimas primeras	quincuagésimo primero	35
+quincuagesimas quintas	quincuagésimas quintas	quincuagésimo quinto	35
+quincuagesimas segundas	quincuagésimas segundas	quincuagésimo segundo	35
+quincuagesimas septimas	quincuagésimas séptimas	quincuagésimo séptimo	35
+quincuagesimas sextas	quincuagésimas sextas	quincuagésimo sexto	35
+quincuagesimas terceras	quincuagésimas terceras	quincuagésimo tercero	35
+quincuagesimos	quincuagésimos	quincuagésimo	33,0
+quincuagesimos cuartos	quincuagésimos cuartos	quincuagésimo cuarto	33
+quincuagesimos novenos	quincuagésimos novenos	quincuagésimo noveno	33
+quincuagesimos octavos	quincuagésimos octavos	quincuagésimo octavo	33
+quincuagesimos primeros	quincuagésimos primeros	quincuagésimo primero	33
+quincuagesimos quintos	quincuagésimos quintos	quincuagésimo quinto	33
+quincuagesimos segundos	quincuagésimos segundos	quincuagésimo segundo	33
+quincuagesimos septimos	quincuagésimos séptimos	quincuagésimo séptimo	33
+quincuagesimos sextos	quincuagésimos sextos	quincuagésimo sexto	33
+quincuagesimos terceros	quincuagésimos terceros	quincuagésimo tercero	33
+quincunces		quincunce	0
+quindes		quinde	0
+quindiana		quindiano	15
+quindianas		quindiano	35	quindiana	0
+quindianos		quindiano	33,0
+quineles		quinel	0
+quinesica	quinésica	quinésico	15
+quinesicas	quinésicas	quinésico	35
+quinesicos	quinésicos	quinésico	33
+quinesiologias	quinesiologías	quinesiología	0
+quinesiologos	quinesiólogos	quinesiólogo	0
+quinetica	quinética	quinético	15
+quineticas	quinéticas	quinético	35
+quineticos	quinéticos	quinético	33
+quingentesima	quingentésima	quingentésimo	15
+quingentesimas	quingentésimas	quingentésimo	35
+quingentesimos	quingentésimos	quingentésimo	33,0
+quingombos	quingombós	quingombó	0
+quinidinas		quinidina	0
+quinielas		quiniela	0
+quinientas		quinientos	35
+quinimiles		quinimil	0
+quinoas		quinoa	0
+quinoas	quínoas	quínoa	0
+quinoleinas	quinoleínas	quinoleína	0
+quinolinas		quinolina	0
+quinolonas		quinolona	0
+quinonas		quinona	0
+quinorrincos		quinorrinco	0
+quinos		quino	0
+quinotos		quinoto	0
+quinquemestres		quinquemestre	0
+quinquenales		quinquenal	0
+quinquenios		quinquenio	0
+quinquerremes		quinquerreme	0
+quinques	quinqués	quinqué	0
+quinquilleros		quinquillero	0
+quinquis		quinqui	0
+quinta		quinto	15
+quintacolumnistas		quintacolumnista	0
+quintaesencia		quintaesenciar	5,6
+quintaesencia	quintaesenciá	quintaesenciar	7
+quintaesenciaba		quintaesenciar	26
+quintaesenciabais		quintaesenciar	65
+quintaesenciabamos	quintaesenciábamos	quintaesenciar	66
+quintaesenciaban		quintaesenciar	38
+quintaesenciabas		quintaesenciar	64
+quintaesenciad		quintaesenciar	24
+quintaesenciada		quintaesenciado	15
+quintaesenciadas		quintaesenciado	35
+quintaesenciado		quintaesenciar	22
+quintaesenciados		quintaesenciado	33
+quintaesenciais	quintaesenciáis	quintaesenciar	40
+quintaesenciamos		quintaesenciar	50
+quintaesencian		quintaesenciar	9
+quintaesenciando		quintaesenciar	46
+quintaesenciandola	quintaesenciándola	quintaesenciar	141
+quintaesenciandolas	quintaesenciándolas	quintaesenciar	158
+quintaesenciandole	quintaesenciándole	quintaesenciar	117
+quintaesenciandoles	quintaesenciándoles	quintaesenciar	136
+quintaesenciandolo	quintaesenciándolo	quintaesenciar	103
+quintaesenciandolos	quintaesenciándolos	quintaesenciar	165
+quintaesenciandome	quintaesenciándome	quintaesenciar	127
+quintaesenciandonos	quintaesenciándonos	quintaesenciar	131
+quintaesenciandoos	quintaesenciándoos	quintaesenciar	174
+quintaesenciandose	quintaesenciándose	quintaesenciar	120
+quintaesenciandote	quintaesenciándote	quintaesenciar	119
+quintaesenciara		quintaesenciar	23
+quintaesenciara	quintaesenciará	quintaesenciar	52
+quintaesenciarais		quintaesenciar	61
+quintaesenciaramos	quintaesenciáramos	quintaesenciar	56
+quintaesenciaran		quintaesenciar	60
+quintaesenciaran	quintaesenciarán	quintaesenciar	57
+quintaesenciaras		quintaesenciar	45
+quintaesenciaras	quintaesenciarás	quintaesenciar	62
+quintaesenciare	quintaesenciaré	quintaesenciar	54
+quintaesenciareis	quintaesenciaréis	quintaesenciar	67
+quintaesenciaremos		quintaesenciar	63
+quintaesenciaria	quintaesenciaría	quintaesenciar	53
+quintaesenciariais	quintaesenciaríais	quintaesenciar	69
+quintaesenciariamos	quintaesenciaríamos	quintaesenciar	55
+quintaesenciarian	quintaesenciarían	quintaesenciar	70
+quintaesenciarias	quintaesenciarías	quintaesenciar	68
+quintaesenciarla		quintaesenciar	89
+quintaesenciarlas		quintaesenciar	113
+quintaesenciarle		quintaesenciar	91
+quintaesenciarles		quintaesenciar	99
+quintaesenciarlo		quintaesenciar	90
+quintaesenciarlos		quintaesenciar	101
+quintaesenciarme		quintaesenciar	31
+quintaesenciarnos		quintaesenciar	97
+quintaesenciaron		quintaesenciar	51
+quintaesenciaros		quintaesenciar	87
+quintaesenciarse		quintaesenciar	32
+quintaesenciarte		quintaesenciar	80
+quintaesencias		quintaesencia	0	quintaesenciar	20
+quintaesencias	quintaesenciás	quintaesenciar	28
+quintaesenciase		quintaesenciar	23
+quintaesenciaseis		quintaesenciar	61
+quintaesenciasemos	quintaesenciásemos	quintaesenciar	56
+quintaesenciasen		quintaesenciar	60
+quintaesenciases		quintaesenciar	45
+quintaesenciaste		quintaesenciar	36
+quintaesenciasteis		quintaesenciar	59
+quintaesencie		quintaesenciar	3,4
+quintaesencie	quintaesencié	quintaesenciar	2
+quintaesencieis	quintaesenciéis	quintaesenciar	48
+quintaesenciemos		quintaesenciar	49,47
+quintaesencien		quintaesenciar	18,19
+quintaesencies		quintaesenciar	12
+quintaesencies	quintaesenciés	quintaesenciar	1
+quintaesencio		quintaesenciar	13
+quintaesencio	quintaesenció	quintaesenciar	30
+quintales		quintal	0
+quintales metricos	quintales métricos	quintal métrico	0
+quintana		quintano	15
+quintanarroenses		quintanarroense	0
+quintanas		quintano	35	quintana	0
+quintanos		quintano	33
+quintas		quinto	35	quinta	0
+quintas columnas		quinta columna	0
+quintas ruedas		quinta rueda	0
+quintentos		quintento	0
+quinteronas		quinterona	0
+quinterones		quinterón	0
+quintetas		quinteta	0
+quintetos		quinteto	0
+quintica	quíntica	quíntico	15
+quintiles		quintil	0
+quintillas		quintilla	0
+quintillizas		quintilliza	0
+quintillizos		quintillizo	0
+quintillones		quintillón	0
+quintitos		quintito	0
+quintos		quinto	33,0
+quintos pinos		quinto pino	0
+quintupla	quíntupla	quíntuplo	15
+quintuplas	quíntuplas	quíntuplo	35
+quintuples	quíntuples	quíntuple	0
+quintuplica		quintuplicar	5,6
+quintuplica	quintuplicá	quintuplicar	7
+quintuplicaba		quintuplicar	26
+quintuplicabais		quintuplicar	65
+quintuplicabamos	quintuplicábamos	quintuplicar	66
+quintuplicaban		quintuplicar	38
+quintuplicabas		quintuplicar	64
+quintuplicad		quintuplicar	24
+quintuplicada		quintuplicado	15
+quintuplicadas		quintuplicado	35
+quintuplicado		quintuplicar	22
+quintuplicados		quintuplicado	33
+quintuplicais	quintuplicáis	quintuplicar	40
+quintuplicamos		quintuplicar	50
+quintuplican		quintuplicar	9
+quintuplicando		quintuplicar	46
+quintuplicandola	quintuplicándola	quintuplicar	141
+quintuplicandolas	quintuplicándolas	quintuplicar	158
+quintuplicandole	quintuplicándole	quintuplicar	117
+quintuplicandoles	quintuplicándoles	quintuplicar	136
+quintuplicandolo	quintuplicándolo	quintuplicar	103
+quintuplicandolos	quintuplicándolos	quintuplicar	165
+quintuplicandome	quintuplicándome	quintuplicar	127
+quintuplicandonos	quintuplicándonos	quintuplicar	131
+quintuplicandoos	quintuplicándoos	quintuplicar	174
+quintuplicandose	quintuplicándose	quintuplicar	120
+quintuplicandote	quintuplicándote	quintuplicar	119
+quintuplicara		quintuplicar	23
+quintuplicara	quintuplicará	quintuplicar	52
+quintuplicarais		quintuplicar	61
+quintuplicaramos	quintuplicáramos	quintuplicar	56
+quintuplicaran		quintuplicar	60
+quintuplicaran	quintuplicarán	quintuplicar	57
+quintuplicaras		quintuplicar	45
+quintuplicaras	quintuplicarás	quintuplicar	62
+quintuplicare	quintuplicaré	quintuplicar	54
+quintuplicareis	quintuplicaréis	quintuplicar	67
+quintuplicaremos		quintuplicar	63
+quintuplicaria	quintuplicaría	quintuplicar	53
+quintuplicariais	quintuplicaríais	quintuplicar	69
+quintuplicariamos	quintuplicaríamos	quintuplicar	55
+quintuplicarian	quintuplicarían	quintuplicar	70
+quintuplicarias	quintuplicarías	quintuplicar	68
+quintuplicarla		quintuplicar	89
+quintuplicarlas		quintuplicar	113
+quintuplicarle		quintuplicar	91
+quintuplicarles		quintuplicar	99
+quintuplicarlo		quintuplicar	90
+quintuplicarlos		quintuplicar	101
+quintuplicarme		quintuplicar	31
+quintuplicarnos		quintuplicar	97
+quintuplicaron		quintuplicar	51
+quintuplicaros		quintuplicar	87
+quintuplicarse		quintuplicar	32
+quintuplicarte		quintuplicar	80
+quintuplicas		quintuplicar	20
+quintuplicas	quintuplicás	quintuplicar	28
+quintuplicase		quintuplicar	23
+quintuplicaseis		quintuplicar	61
+quintuplicasemos	quintuplicásemos	quintuplicar	56
+quintuplicasen		quintuplicar	60
+quintuplicases		quintuplicar	45
+quintuplicaste		quintuplicar	36
+quintuplicasteis		quintuplicar	59
+quintuplicate		quintuplicar	8
+quintuplico		quintuplicar	13
+quintuplico	quintuplicó	quintuplicar	30
+quintuplique		quintuplicar	3,4
+quintuplique	quintupliqué	quintuplicar	2
+quintupliqueis	quintupliquéis	quintuplicar	48
+quintupliquemos		quintuplicar	49,47
+quintupliquen		quintuplicar	18,19
+quintupliques		quintuplicar	12
+quintupliques	quintupliqués	quintuplicar	1
+quintuplos	quíntuplos	quíntuplo	33
+quinuas		quinua	0
+quios	quíos	quío	33,0
+quioscos		quiosco	0
+quiosqueras		quiosquera	0
+quiosqueros		quiosquero	0
+quiosquitos		quiosquito	0
+quiotas		quiota	0
+quiotes		quiote	0
+quipes		quipe	0
+quipos		quipo	0
+quipus		quipu	0
+quiques		quique	0
+quiquiriquies	quiquiriquíes	quiquiriquí	0
+quiquiriquis	quiquiriquís	quiquiriquí	0
+quiquis		quiqui	0
+quirales		quiral	0
+quiralidades		quiralidad	0
+quireos		quireo	0
+quireñes		quireñe	0
+quirofanos	quirófanos	quirófano	0
+quirografaria		quirografario	15
+quirografarias		quirografario	35
+quirografarios		quirografario	33
+quirografica	quirográfica	quirográfico	15
+quirograficas	quirográficas	quirográfico	35
+quirograficos	quirográficos	quirográfico	33
+quiromancias		quiromancia	0
+quiromantica	quiromántica	quiromántico	15
+quiromanticas	quirománticas	quiromántico	35	quiromántica	0
+quiromanticos	quirománticos	quiromántico	33,0
+quiromasajes		quiromasaje	0
+quiromasajistas		quiromasajista	0
+quiropractica	quiropráctica	quiropráctico	15
+quiropracticas	quiroprácticas	quiropráctico	35	quiropráctica	0
+quiropracticos	quiroprácticos	quiropráctico	33,0
+quiroptera	quiróptera	quiróptero	15
+quiropteras	quirópteras	quiróptero	35
+quiropteros	quirópteros	quiróptero	33,0
+quirquinchos		quirquincho	0
+quirquinchos andinos		quirquincho andino	0
+quiruelas		quiruela	0
+quirurgica	quirúrgica	quirúrgico	15
+quirurgicas	quirúrgicas	quirúrgico	35
+quirurgicos	quirúrgicos	quirúrgico	33
+quisames	quísames	quísame	0
+quiscales		quiscal	0
+quiscos		quisco	0
+quise		querer	2
+quisicosas		quisicosa	0
+quisiera		querer	23
+quisierais		querer	61
+quisieramos	quisiéramos	querer	56
+quisieran		querer	60
+quisieras		querer	45
+quisieron		querer	51
+quisiese		querer	23
+quisieseis		querer	61
+quisiesemos	quisiésemos	querer	56
+quisiesen		querer	60
+quisieses		querer	45
+quisimos		querer	58
+quisiste		querer	36
+quisisteis		querer	59
+quismondanos		quismondano	33,0
+quiso		querer	30
+quisqueyana		quisqueyano	15
+quisqueyanas		quisqueyano	35	quisqueyana	0
+quisqueyanos		quisqueyano	33,0
+quisquillas		quisquilla	0
+quisquillosa		quisquilloso	15
+quisquillosas		quisquilloso	35	quisquillosa	0
+quisquillosos		quisquilloso	33,0
+quista		quisto	15
+quistas		quisto	35
+quistes		quiste	0
+quistica	quística	quístico	15
+quisticas	quísticas	quístico	35
+quisticos	quísticos	quístico	33
+quisto		querer	22
+quistos		quisto	33
+quita		quito	15	quitar	5,6
+quita	quitá	quitar	7
+quitaba		quitar	26
+quitabais		quitar	65
+quitabamos	quitábamos	quitar	66
+quitaban		quitar	38
+quitabas		quitar	64
+quitad		quitar	24
+quitada		quitado	15
+quitadas		quitado	35
+quitadla		quitar	152
+quitadlas		quitar	154
+quitadle		quitar	44
+quitadles		quitar	76
+quitadlo		quitar	93
+quitadlos		quitar	142
+quitadme		quitar	123
+quitadnos		quitar	153
+quitado		quitar	22
+quitados		quitado	33
+quitaesmaltes		quitaesmalte	0
+quitais	quitáis	quitar	40
+quitala	quítala	quitar	16
+quitalas	quítalas	quitar	86
+quitale		quitar	21
+quitale	quítale	quitar	34
+quitales	quítales	quitar	77
+quitalo	quítalo	quitar	25
+quitalos	quítalos	quitar	114
+quitame	quítame	quitar	10
+quitamelo	quítamelo	quitar	105
+quitamos		quitar	50
+quitan		quitar	9
+quitando		quitar	46
+quitandola	quitándola	quitar	141
+quitandolas	quitándolas	quitar	158
+quitandole	quitándole	quitar	117
+quitandoles	quitándoles	quitar	136
+quitandolo	quitándolo	quitar	103
+quitandolos	quitándolos	quitar	165
+quitandome	quitándome	quitar	127
+quitandonos	quitándonos	quitar	131
+quitandoos	quitándoos	quitar	174
+quitandose	quitándose	quitar	120
+quitandosela	quitándosela	quitar	179
+quitandoselas	quitándoselas	quitar	180
+quitandosele	quitándosele	quitar	183
+quitandoselo	quitándoselo	quitar	176
+quitandoselos	quitándoselos	quitar	178
+quitandote	quitándote	quitar	119
+quitanieves		quitanieve	0
+quitanos	quítanos	quitar	92
+quitaos		quitar	78
+quitara		quitar	23
+quitara	quitará	quitar	52
+quitarais		quitar	61
+quitaramos	quitáramos	quitar	56
+quitaran		quitar	60
+quitaran	quitarán	quitar	57
+quitaras		quitar	45
+quitaras	quitarás	quitar	62
+quitare	quitaré	quitar	54
+quitareis	quitaréis	quitar	67
+quitaremos		quitar	63
+quitaria	quitaría	quitar	53
+quitariais	quitaríais	quitar	69
+quitariamos	quitaríamos	quitar	55
+quitarian	quitarían	quitar	70
+quitarias	quitarías	quitar	68
+quitarla		quitar	89
+quitarlas		quitar	113
+quitarle		quitar	91
+quitarles		quitar	99
+quitarlo		quitar	90
+quitarlos		quitar	101
+quitarme		quitar	31
+quitarmela	quitármela	quitar	155
+quitarmelas	quitármelas	quitar	135
+quitarmelo	quitármelo	quitar	109
+quitarmelos	quitármelos	quitar	156
+quitarnos		quitar	97
+quitarnosla	quitárnosla	quitar	168
+quitarnoslo	quitárnoslo	quitar	177
+quitaron		quitar	51
+quitaros		quitar	87
+quitarse		quitar	32
+quitarsela	quitársela	quitar	164
+quitarselas	quitárselas	quitar	163
+quitarsele	quitársele	quitar	162
+quitarselo	quitárselo	quitar	104
+quitarselos	quitárselos	quitar	161
+quitarte		quitar	80
+quitartela	quitártela	quitar	181
+quitartelo	quitártelo	quitar	106
+quitas		quito	35	quita	0	quitar	20
+quitas	quitás	quitar	28
+quitase		quitar	23
+quitaseis		quitar	61
+quitaselo	quítaselo	quitar	108
+quitasemos	quitásemos	quitar	56
+quitasen		quitar	60
+quitases		quitar	45
+quitasoles		quitasol	0
+quitaste		quitar	36
+quitasteis		quitar	59
+quitasueños		quitasueño	0
+quitate	quítate	quitar	14
+quitatela	quítatela	quitar	130
+quitatelo	quítatelo	quitar	126
+quite		quitar	3,4
+quite	quité	quitar	2
+quiteis	quitéis	quitar	48
+quitela	quítela	quitar	82
+quitelas	quítelas	quitar	95
+quitele	quítele	quitar	75
+quiteles	quíteles	quitar	94
+quitelo	quítelo	quitar	73
+quitelos	quítelos	quitar	140
+quiteme	quíteme	quitar	88
+quitemos		quitar	49,47
+quitemosla	quitémosla	quitar	171
+quitemoslas	quitémoslas	quitar	173
+quitemosle	quitémosle	quitar	125
+quitemosles	quitémosles	quitar	169
+quitemoslo	quitémoslo	quitar	100
+quitemoslos	quitémoslos	quitar	172
+quiten		quitar	18,19
+quitenla	quítenla	quitar	128
+quitenlas	quítenlas	quitar	147
+quitenle	quítenle	quitar	112
+quitenles	quítenles	quitar	148
+quitenlo	quítenlo	quitar	102
+quitenlos	quítenlos	quitar	115
+quitenme	quítenme	quitar	39
+quitenmelo	quítenmelo	quitar	137
+quitennos	quítennos	quitar	129
+quitenos	quítenos	quitar	118
+quitense	quítense	quitar	41
+quites		quite	0	quitar	12
+quites	quités	quitar	1
+quitese	quítese	quitar	79
+quitesela	quítesela	quitar	188
+quiteña		quiteño	15
+quiteñas		quiteño	35	quiteña	0
+quiteños		quiteño	33,0
+quitinas		quitina	0
+quitinosa		quitinoso	15
+quitinosas		quitinoso	35
+quitinosos		quitinoso	33
+quito		quitar	13
+quito	quitó	quitar	30
+quitones		quitón	0
+quitos		quito	33
+quitosanos		quitosano	0
+quiñones		quiñón	0
+quorumes	quórumes	quórum	0
+quorums	quórums	quórum	0
+quotas		quota	0

@@ -1,0 +1,921 @@
+
+y comerciales		y comercial	0
+yaacabos	yaacabós	yaacabó	0
+yabas		yaba	0
+yabunas		yabuna	0
+yacares	yacarés	yacaré	0
+yacas		yaca	0
+yace		yacer	5,6
+yace	yacé	yacer	7
+yaced		yacer	24
+yaceis	yacéis	yacer	40
+yacemos		yacer	43
+yacen		yacer	9
+yacentes		yacente	0
+yacera	yacerá	yacer	52
+yaceran	yacerán	yacer	57
+yaceras	yacerás	yacer	62
+yacere	yaceré	yacer	54
+yacereis	yaceréis	yacer	67
+yaceremos		yacer	63
+yaceria	yacería	yacer	53
+yaceriais	yaceríais	yacer	69
+yaceriamos	yaceríamos	yacer	55
+yacerian	yacerían	yacer	70
+yacerias	yacerías	yacer	68
+yaces		yacer	20
+yaces	yacés	yacer	28
+yaci	yací	yacer	2
+yacia	yacía	yacer	26
+yaciais	yacíais	yacer	65
+yaciamos	yacíamos	yacer	66
+yacian	yacían	yacer	38
+yacias	yacías	yacer	64
+yacida		yacido	15
+yacidas		yacido	35
+yacido		yacer	22
+yacidos		yacido	33
+yaciendo		yacer	46
+yacientes		yaciente	0
+yaciera		yacer	23
+yacierais		yacer	61
+yacieramos	yaciéramos	yacer	56
+yacieran		yacer	60
+yacieras		yacer	45
+yacieron		yacer	51
+yaciese		yacer	23
+yacieseis		yacer	61
+yaciesemos	yaciésemos	yacer	56
+yaciesen		yacer	60
+yacieses		yacer	45
+yacigia		yacigio	15
+yacigias		yacigio	35	yacigia	0
+yacigios		yacigio	33,0
+yacijas		yacija	0
+yacimientos		yacimiento	0
+yacimos		yacer	58
+yacio	yació	yacer	30
+yaciste		yacer	36
+yacisteis		yacer	59
+yacs		yac	0
+yaga		yacer	3,4
+yagais	yagáis	yacer	48
+yagamos		yacer	49,47
+yagan		yacer	18,19
+yagana		yagán	15
+yaganas		yagán	35
+yaganes		yagán	33
+yagas		yacer	12
+yagas	yagás	yacer	1
+yago		yacer	13
+yagrumas		yagruma	0
+yagrumos		yagrumo	0
+yaguajayenses		yaguajayense	0
+yaguales		yagual	0
+yaguares		yaguar	0
+yaguaretes	yaguaretés	yaguareté	0
+yaguarlocros		yaguarlocro	0
+yaguarundies	yaguarundíes	yaguarundí	0
+yaguarundis	yaguarundís	yaguarundí	0
+yaguas		yagua	0
+yaguasas		yaguasa	0
+yaguayajenses		yaguayajense	0
+yahvistas		yahvista	0
+yainas		yaina	0
+yaks		yak	0
+yakutos		yakuto	0
+yakuzas		yakuza	0
+yales		yal	0
+yamanas	yámanas	yámana	0
+yambica	yámbica	yámbico	15
+yambicas	yámbicas	yámbico	35
+yambicos	yámbicos	yámbico	33
+yambografas	yambógrafas	yambógrafa	0
+yambografos	yambógrafos	yambógrafo	0
+yambos		yambo	0
+yampues	yampúes	yampú	0
+yampus	yampús	yampú	0
+yanaconas		yanacona	0
+yaniqueques		yaniqueque	0
+yankees		yankee	0
+yankis		yanki	0
+yanomamis		yanomami	0
+yanquis		yanqui	0
+yanta		yantar	5,6
+yanta	yantá	yantar	7
+yantaba		yantar	26
+yantabais		yantar	65
+yantabamos	yantábamos	yantar	66
+yantaban		yantar	38
+yantabas		yantar	64
+yantad		yantar	24
+yantada		yantado	15
+yantadas		yantado	35
+yantado		yantar	22
+yantados		yantado	33
+yantais	yantáis	yantar	40
+yantamos		yantar	50
+yantan		yantar	9
+yantando		yantar	46
+yantara		yantar	23
+yantara	yantará	yantar	52
+yantarais		yantar	61
+yantaramos	yantáramos	yantar	56
+yantaran		yantar	60
+yantaran	yantarán	yantar	57
+yantaras		yantar	45
+yantaras	yantarás	yantar	62
+yantare	yantaré	yantar	54
+yantareis	yantaréis	yantar	67
+yantaremos		yantar	63
+yantares		yantar	0
+yantaria	yantaría	yantar	53
+yantariais	yantaríais	yantar	69
+yantariamos	yantaríamos	yantar	55
+yantarian	yantarían	yantar	70
+yantarias	yantarías	yantar	68
+yantaron		yantar	51
+yantas		yantar	20
+yantas	yantás	yantar	28
+yantase		yantar	23
+yantaseis		yantar	61
+yantasemos	yantásemos	yantar	56
+yantasen		yantar	60
+yantases		yantar	45
+yantaste		yantar	36
+yantasteis		yantar	59
+yante		yantar	3,4
+yante	yanté	yantar	2
+yanteis	yantéis	yantar	48
+yantemos		yantar	49,47
+yanten		yantar	18,19
+yantes		yantar	12
+yantes	yantés	yantar	1
+yanto		yantar	13
+yanto	yantó	yantar	30
+yapa		yapar	5,6
+yapa	yapá	yapar	7
+yapaba		yapar	26
+yapabais		yapar	65
+yapabamos	yapábamos	yapar	66
+yapaban		yapar	38
+yapabas		yapar	64
+yapad		yapar	24
+yapada		yapado	15
+yapadas		yapado	35
+yapado		yapar	22
+yapados		yapado	33
+yapais	yapáis	yapar	40
+yapamos		yapar	50
+yapan		yapar	9
+yapando		yapar	46
+yapara		yapar	23
+yapara	yapará	yapar	52
+yaparais		yapar	61
+yaparamos	yapáramos	yapar	56
+yaparan		yapar	60
+yaparan	yaparán	yapar	57
+yaparas		yapar	45
+yaparas	yaparás	yapar	62
+yapare	yaparé	yapar	54
+yapareis	yaparéis	yapar	67
+yaparemos		yapar	63
+yaparia	yaparía	yapar	53
+yapariais	yaparíais	yapar	69
+yapariamos	yaparíamos	yapar	55
+yaparian	yaparían	yapar	70
+yaparias	yaparías	yapar	68
+yaparon		yapar	51
+yapas		yapa	0	yapar	20
+yapas	yapás	yapar	28
+yapase		yapar	23
+yapaseis		yapar	61
+yapasemos	yapásemos	yapar	56
+yapasen		yapar	60
+yapases		yapar	45
+yapaste		yapar	36
+yapasteis		yapar	59
+yape		yapar	3,4
+yape	yapé	yapar	2
+yapea		yapear	5,6
+yapea	yapeá	yapear	7
+yapeaba		yapear	26
+yapeabais		yapear	65
+yapeabamos	yapeábamos	yapear	66
+yapeaban		yapear	38
+yapeabas		yapear	64
+yapead		yapear	24
+yapeada		yapeado	15
+yapeadas		yapeado	35
+yapeado		yapear	22
+yapeados		yapeado	33
+yapeais	yapeáis	yapear	40
+yapeamos		yapear	50
+yapean		yapear	9
+yapeando		yapear	46
+yapeara		yapear	23
+yapeara	yapeará	yapear	52
+yapearais		yapear	61
+yapearamos	yapeáramos	yapear	56
+yapearan		yapear	60
+yapearan	yapearán	yapear	57
+yapearas		yapear	45
+yapearas	yapearás	yapear	62
+yapeare	yapearé	yapear	54
+yapeareis	yapearéis	yapear	67
+yapearemos		yapear	63
+yapearia	yapearía	yapear	53
+yapeariais	yapearíais	yapear	69
+yapeariamos	yapearíamos	yapear	55
+yapearian	yapearían	yapear	70
+yapearias	yapearías	yapear	68
+yapearon		yapear	51
+yapeas		yapear	20
+yapeas	yapeás	yapear	28
+yapease		yapear	23
+yapeaseis		yapear	61
+yapeasemos	yapeásemos	yapear	56
+yapeasen		yapear	60
+yapeases		yapear	45
+yapeaste		yapear	36
+yapeasteis		yapear	59
+yapee		yapear	3,4
+yapee	yapeé	yapear	2
+yapeeis	yapeéis	yapear	48
+yapeemos		yapear	49,47
+yapeen		yapear	18,19
+yapees		yapear	12
+yapees	yapeés	yapear	1
+yapeis	yapéis	yapar	48
+yapemos		yapar	49,47
+yapen		yapar	18,19
+yapeo		yapear	13
+yapeo	yapeó	yapear	30
+yapes		yapar	12
+yapes	yapés	yapar	1
+yapeses		yapese	0
+yapo		yapar	13
+yapo	yapó	yapar	30
+yaquis		yaqui	0
+yaracuyana		yaracuyano	15
+yaracuyanas		yaracuyano	35	yaracuyana	0
+yaracuyanos		yaracuyano	33,0
+yararas	yararás	yarará	0
+yardajes		yardaje	0
+yardas		yarda	0
+yaresanies	yaresaníes	yaresaní	0
+yaretas		yareta	0
+yariguies	yariguíes	yariguí	0
+yariguis	yariguís	yariguí	0
+yaros		yaro	0
+yarumos		yarumo	0
+yaruros		yaruro	33,0
+yataganes		yatagán	0
+yatayes		yatay	0
+yates		yate	0
+yatistas		yatista	0
+yautias	yautías	yautía	0
+yayabera		yayabero	15
+yayaberas		yayabero	35	yayabera	0
+yayaberos		yayabero	33,0
+yayas		yaya	0
+yayoflautas		yayoflauta	0
+yayos		yayo	0
+yaz		yacer	6
+yazca		yacer	3,4
+yazcais	yazcáis	yacer	48
+yazcamos		yacer	49,47
+yazcan		yacer	18,19
+yazcas		yacer	12
+yazcas	yazcás	yacer	1
+yazco		yacer	13
+yazga		yacer	3,4
+yazgais	yazgáis	yacer	48
+yazgamos		yacer	49,47
+yazgan		yacer	18,19
+yazgas		yacer	12
+yazgas	yazgás	yacer	1
+yazgo		yacer	13
+yazidies	yazidíes	yazidí	0
+yazidis		yazidi	0
+yazidis	yazidís	yazidí	0
+yazidismos		yazidismo	0
+yaziga	yáziga	yázigo	15
+yazigas	yázigas	yázigo	35
+yazigos	yázigos	yázigo	33,0
+yazlo		yacer	25
+yebalies	yebalíes	yebalí	0
+yebalis	yebalís	yebalí	0
+yecas		yeca	0
+yeclana		yeclano	15
+yeclanas		yeclano	35	yeclana	0
+yeclanos		yeclano	33,0
+yecos		yeco	0
+yedras		yedra	0
+yeguadas		yeguada	0
+yeguares		yeguar	0
+yeguarizos		yeguarizo	33
+yeguas		yegua	0
+yelas		yela	0
+yelmos		yelmo	0
+yemas		yema	0
+yemas del dedo		yema del dedo	0
+yembes		yembe	0
+yemenies	yemeníes	yemení	0
+yemenis	yemenís	yemení	0
+yemenitas		yemenita	0
+yendo		ir	46
+yendola	yéndola	ir	141
+yendolas	yéndolas	ir	158
+yendole	yéndole	ir	117
+yendoles	yéndoles	ir	136
+yendolo	yéndolo	ir	103
+yendolos	yéndolos	ir	165
+yendome	yéndome	ir	127
+yendonos	yéndonos	ir	131
+yendoos	yéndoos	ir	174
+yendose	yéndose	ir	120
+yendote	yéndote	ir	119
+yenes		yen	0
+yera		yerar	5,6
+yera	yerá	yerar	7
+yeraba		yerar	26
+yerabais		yerar	65
+yerabamos	yerábamos	yerar	66
+yeraban		yerar	38
+yerabas		yerar	64
+yerad		yerar	24
+yerada		yerado	15
+yeradas		yerado	35
+yerado		yerar	22
+yerados		yerado	33
+yerais	yeráis	yerar	40
+yeramos		yerar	50
+yeran		yerar	9
+yerando		yerar	46
+yerara		yerar	23
+yerara	yerará	yerar	52
+yerarais		yerar	61
+yeraramos	yeráramos	yerar	56
+yeraran		yerar	60
+yeraran	yerarán	yerar	57
+yeraras		yerar	45
+yeraras	yerarás	yerar	62
+yerare	yeraré	yerar	54
+yerareis	yeraréis	yerar	67
+yeraremos		yerar	63
+yeraria	yeraría	yerar	53
+yerariais	yeraríais	yerar	69
+yerariamos	yeraríamos	yerar	55
+yerarian	yerarían	yerar	70
+yerarias	yerarías	yerar	68
+yeraron		yerar	51
+yeras		yerar	20
+yeras	yerás	yerar	28
+yerase		yerar	23
+yeraseis		yerar	61
+yerasemos	yerásemos	yerar	56
+yerasen		yerar	60
+yerases		yerar	45
+yeraste		yerar	36
+yerasteis		yerar	59
+yerbabuenas		yerbabuena	0
+yerbales		yerbal	0
+yerbaluisas		yerbaluisa	0
+yerbas		yerba	0
+yerbas buenas		yerba buena	0
+yerbas mansas		yerba mansa	0
+yerbatales		yerbatal	0
+yerbatera		yerbatero	15
+yerbateras		yerbatero	35	yerbatera	0
+yerbateros		yerbatero	33,0
+yerbenses		yerbense	0
+yerberas		yerbera	0
+yerberos		yerbero	0
+yerbitas		yerbita	0
+yere		yerar	3,4
+yere	yeré	yerar	2
+yereis	yeréis	yerar	48
+yeremos		yerar	49,47
+yeren		yerar	18,19
+yeres		yerar	12
+yeres	yerés	yerar	1
+yerga		erguir	3,4
+yergais	yergáis	erguir	48
+yergamos		erguir	49,47
+yergan		erguir	18,19
+yergas		erguir	12
+yergas	yergás	erguir	1
+yergo		erguir	13
+yergue		erguir	5,6
+yerguen		erguir	9
+yergues		erguir	20
+yerma		yermo	15	yermar	5,6
+yerma	yermá	yermar	7
+yermaba		yermar	26
+yermabais		yermar	65
+yermabamos	yermábamos	yermar	66
+yermaban		yermar	38
+yermabas		yermar	64
+yermad		yermar	24
+yermada		yermado	15
+yermadas		yermado	35
+yermado		yermar	22
+yermados		yermado	33
+yermais	yermáis	yermar	40
+yermamos		yermar	50
+yerman		yermar	9
+yermando		yermar	46
+yermara		yermar	23
+yermara	yermará	yermar	52
+yermarais		yermar	61
+yermaramos	yermáramos	yermar	56
+yermaran		yermar	60
+yermaran	yermarán	yermar	57
+yermaras		yermar	45
+yermaras	yermarás	yermar	62
+yermare	yermaré	yermar	54
+yermareis	yermaréis	yermar	67
+yermaremos		yermar	63
+yermaria	yermaría	yermar	53
+yermariais	yermaríais	yermar	69
+yermariamos	yermaríamos	yermar	55
+yermarian	yermarían	yermar	70
+yermarias	yermarías	yermar	68
+yermaron		yermar	51
+yermas		yermo	35	yermar	20
+yermas	yermás	yermar	28
+yermase		yermar	23
+yermaseis		yermar	61
+yermasemos	yermásemos	yermar	56
+yermasen		yermar	60
+yermases		yermar	45
+yermaste		yermar	36
+yermasteis		yermar	59
+yerme		yermar	3,4
+yerme	yermé	yermar	2
+yermeis	yerméis	yermar	48
+yermemos		yermar	49,47
+yermen		yermar	18,19
+yermes		yermar	12
+yermes	yermés	yermar	1
+yermo		yermar	13
+yermo	yermó	yermar	30
+yermos		yermo	33,0
+yernos		yerno	0
+yero		yerar	13
+yero	yeró	yerar	30
+yeros		yero	0
+yerra		errar	5,6
+yerran		errar	9
+yerras		errar	20
+yerre		errar	3,4
+yerren		errar	18,19
+yerres		errar	12
+yerro		errar	13
+yerros		yerro	0
+yerseis		yérsey	0
+yerseyes	yérseyes	yérsey	0
+yerseys	yérseys	yérsey	0
+yersis		yersi	0
+yerta		yerto	15
+yertas		yerto	35
+yertos		yerto	33
+yeruties	yerutíes	yerutí	0
+yerutis	yerutís	yerutí	0
+yes		ye	0
+yescas		yesca	0
+yeseras		yesera	0
+yeserias	yeserías	yesería	0
+yeseros		yesero	0
+yeshivas	yeshivás	yeshivá	0
+yesifera	yesífera	yesífero	15
+yesiferas	yesíferas	yesífero	35
+yesiferos	yesíferos	yesífero	33
+yesos		yeso	0
+yesosa		yesoso	15
+yesosas		yesoso	35
+yesosos		yesoso	33
+yesqueros		yesquero	0
+yetapas	yetapás	yetapá	0
+yetas		yeta	0
+yetis		yeti	0
+yeyes	yeyés	yeyé	0
+yeyos		yeyo	0
+yeyuna		yeyuno	15
+yeyunas		yeyuno	35
+yeyunos		yeyuno	33,0
+yeyunostomias	yeyunostomías	yeyunostomía	0
+yezgos		yezgo	0
+yglesias		yglesia	0
+yibutiana		yibutiano	15
+yibutianas		yibutiano	35	yibutiana	0
+yibutianos		yibutiano	33,0
+yidahistas		yidahista	0
+yiguirros	yigüirros	yigüirro	0
+yihadistas		yihadista	0
+yinalea		yinalear	5,6
+yinalea	yinaleá	yinalear	7
+yinaleaba		yinalear	26
+yinaleabais		yinalear	65
+yinaleabamos	yinaleábamos	yinalear	66
+yinaleaban		yinalear	38
+yinaleabas		yinalear	64
+yinalead		yinalear	24
+yinaleada		yinaleado	15
+yinaleadas		yinaleado	35
+yinaleado		yinalear	22
+yinaleados		yinaleado	33
+yinaleais	yinaleáis	yinalear	40
+yinaleamos		yinalear	50
+yinalean		yinalear	9
+yinaleando		yinalear	46
+yinaleara		yinalear	23
+yinaleara	yinaleará	yinalear	52
+yinalearais		yinalear	61
+yinalearamos	yinaleáramos	yinalear	56
+yinalearan		yinalear	60
+yinalearan	yinalearán	yinalear	57
+yinalearas		yinalear	45
+yinalearas	yinalearás	yinalear	62
+yinaleare	yinalearé	yinalear	54
+yinaleareis	yinalearéis	yinalear	67
+yinalearemos		yinalear	63
+yinalearia	yinalearía	yinalear	53
+yinaleariais	yinalearíais	yinalear	69
+yinaleariamos	yinalearíamos	yinalear	55
+yinalearian	yinalearían	yinalear	70
+yinalearias	yinalearías	yinalear	68
+yinalearon		yinalear	51
+yinaleas		yinalear	20
+yinaleas	yinaleás	yinalear	28
+yinalease		yinalear	23
+yinaleaseis		yinalear	61
+yinaleasemos	yinaleásemos	yinalear	56
+yinaleasen		yinalear	60
+yinaleases		yinalear	45
+yinaleaste		yinalear	36
+yinaleasteis		yinalear	59
+yinalee		yinalear	3,4
+yinalee	yinaleé	yinalear	2
+yinaleeis	yinaleéis	yinalear	48
+yinaleemos		yinalear	49,47
+yinaleen		yinalear	18,19
+yinalees		yinalear	12
+yinalees	yinaleés	yinalear	1
+yinaleo		yinalear	13
+yinaleo	yinaleó	yinalear	30
+yinas		yina	0
+yincanas		yincana	0
+yines		yine	0	yin	0
+yinyangs		yinyang	0
+yipetas		yipeta	0
+yipis		yipi	0
+yipnis		yipni	0
+yira		yirar	5,6
+yira	yirá	yirar	7
+yiraba		yirar	26
+yirabais		yirar	65
+yirabamos	yirábamos	yirar	66
+yiraban		yirar	38
+yirabas		yirar	64
+yirad		yirar	24
+yirada		yirado	15
+yiradas		yirado	35
+yirado		yirar	22
+yirados		yirado	33
+yirais	yiráis	yirar	40
+yiramos		yirar	50
+yiran		yirar	9
+yirando		yirar	46
+yirara		yirar	23
+yirara	yirará	yirar	52
+yirarais		yirar	61
+yiraramos	yiráramos	yirar	56
+yiraran		yirar	60
+yiraran	yirarán	yirar	57
+yiraras		yirar	45
+yiraras	yirarás	yirar	62
+yirare	yiraré	yirar	54
+yirareis	yiraréis	yirar	67
+yiraremos		yirar	63
+yiraria	yiraría	yirar	53
+yirariais	yiraríais	yirar	69
+yirariamos	yiraríamos	yirar	55
+yirarian	yirarían	yirar	70
+yirarias	yirarías	yirar	68
+yiraron		yirar	51
+yiras		yira	0	yirar	20
+yiras	yirás	yirar	28
+yirase		yirar	23
+yiraseis		yirar	61
+yirasemos	yirásemos	yirar	56
+yirasen		yirar	60
+yirases		yirar	45
+yiraste		yirar	36
+yirasteis		yirar	59
+yire		yirar	3,4
+yire	yiré	yirar	2
+yireis	yiréis	yirar	48
+yiremos		yirar	49,47
+yiren		yirar	18,19
+yires		yirar	12
+yires	yirés	yirar	1
+yiro		yirar	13
+yiro	yiró	yirar	30
+yiyis		yiyi	0
+yizias		yizia	0
+yndia		yndio	15
+yndias		yndio	35	yndia	0
+yndios		yndio	33,0
+ynfantes		ynfante	0
+yobacas		yobaca	0
+yoctogramos		yoctogramo	0
+yodada		yodado	15
+yodadas		yodado	35
+yodados		yodado	33
+yodatos		yodato	0
+yodizaciones		yodización	0
+yodoformos		yodoformo	0
+yodopsinas		yodopsina	0
+yodos		yodo	0
+yodura		yodurar	5,6
+yodura	yodurá	yodurar	7
+yoduraba		yodurar	26
+yodurabais		yodurar	65
+yodurabamos	yodurábamos	yodurar	66
+yoduraban		yodurar	38
+yodurabas		yodurar	64
+yodurad		yodurar	24
+yodurada		yodurado	15
+yoduradas		yodurado	35
+yodurado		yodurar	22
+yodurados		yodurado	33
+yodurais	yoduráis	yodurar	40
+yoduramos		yodurar	50
+yoduran		yodurar	9
+yodurando		yodurar	46
+yodurara		yodurar	23
+yodurara	yodurará	yodurar	52
+yodurarais		yodurar	61
+yoduraramos	yoduráramos	yodurar	56
+yoduraran		yodurar	60
+yoduraran	yodurarán	yodurar	57
+yoduraras		yodurar	45
+yoduraras	yodurarás	yodurar	62
+yodurare	yoduraré	yodurar	54
+yodurareis	yoduraréis	yodurar	67
+yoduraremos		yodurar	63
+yoduraria	yoduraría	yodurar	53
+yodurariais	yoduraríais	yodurar	69
+yodurariamos	yoduraríamos	yodurar	55
+yodurarian	yodurarían	yodurar	70
+yodurarias	yodurarías	yodurar	68
+yoduraron		yodurar	51
+yoduras		yodurar	20
+yoduras	yodurás	yodurar	28
+yodurase		yodurar	23
+yoduraseis		yodurar	61
+yodurasemos	yodurásemos	yodurar	56
+yodurasen		yodurar	60
+yodurases		yodurar	45
+yoduraste		yodurar	36
+yodurasteis		yodurar	59
+yodure		yodurar	3,4
+yodure	yoduré	yodurar	2
+yodureis	yoduréis	yodurar	48
+yoduremos		yodurar	49,47
+yoduren		yodurar	18,19
+yodures		yodurar	12
+yodures	yodurés	yodurar	1
+yoduro		yodurar	13
+yoduro	yoduró	yodurar	30
+yoduros		yoduro	0
+yoes		yo	0
+yogas		yoga	0
+yoguica	yóguica	yóguico	15
+yoguicas	yóguicas	yóguico	35
+yoguicos	yóguicos	yóguico	33
+yoguis		yogui	0
+yogures		yogur	0
+yogurines		yogurín	0
+yogurterias	yogurterías	yogurtería	0
+yogurts		yogurt	0
+yohimbinas		yohimbina	0
+yoismos		yoismo	0
+yoistas		yoista	0
+yokuts		yokut	0
+yolas		yola	0
+yolillales		yolillal	0
+yonkeras		yonkera	0
+yonkeros		yonkero	0
+yonkes		yonke	0
+yonkis		yonki	0
+yonques		yonque	0
+yonquis		yonqui	0
+yopes		yope	0
+yoqueis		yóquey	0
+yoradores		yorador	0
+yoremes		yoreme	0
+yoreña		yoreño	15
+yoreñas		yoreño	35	yoreña	0
+yoreños		yoreño	33,0
+yorkies		yorkie	0
+yorkina		yorkino	15
+yorkinas		yorkino	35
+yorkinos		yorkino	33,0
+yorkistas		yorkista	0
+yorquina		yorquino	15
+yorquinas		yorquino	35	yorquina	0
+yorquinos		yorquino	33,0
+yorubas		yoruba	0
+yoruguas		yorugua	0
+yos		yo	0
+yottametros		yottametro	0
+youtuberas		youtubera	0
+youtuberes		youtuber	0
+youtuberos		youtubero	0
+youtubers		youtuber	0
+yoyegas		yoyega	0
+yoyos		yoyo	0
+yoyos	yoyós	yoyó	0
+yrigoyenismos		yrigoyenismo	0
+yrigoyenistas		yrigoyenista	0
+yslas		ysla	0
+yuanes		yuan	0
+yubartas		yubarta	0
+yucales		yucal	0
+yucas		yuca	0
+yucateca		yucateco	15
+yucatecas		yucateco	35	yucateca	0
+yucatecos		yucateco	33,0
+yucatequismos		yucatequismo	0
+yudocas		yudoca	0
+yugadas		yugada	0
+yugales		yugal	0
+yugoeslava		yugoeslavo	15
+yugoeslavas		yugoeslavo	35	yugoeslava	0
+yugoeslavos		yugoeslavo	33,0
+yugos		yugo	0
+yugoslava		yugoslavo	15
+yugoslavas		yugoslavo	35	yugoslava	0
+yugoslavismos		yugoslavismo	0
+yugoslavistas		yugoslavista	0
+yugoslavos		yugoslavo	33,0
+yugueros		yuguero	0
+yugula		yugular	5,6
+yugula	yugulá	yugular	7
+yugulaba		yugular	26
+yugulabais		yugular	65
+yugulabamos	yugulábamos	yugular	66
+yugulaban		yugular	38
+yugulabas		yugular	64
+yugulad		yugular	24
+yugulada		yugulado	15
+yuguladas		yugulado	35
+yugulado		yugular	22
+yugulados		yugulado	33
+yugulais	yuguláis	yugular	40
+yugulamos		yugular	50
+yugulan		yugular	9
+yugulando		yugular	46
+yugulara		yugular	23
+yugulara	yugulará	yugular	52
+yugularais		yugular	61
+yugularamos	yuguláramos	yugular	56
+yugularan		yugular	60
+yugularan	yugularán	yugular	57
+yugularas		yugular	45
+yugularas	yugularás	yugular	62
+yugulare	yugularé	yugular	54
+yugulareis	yugularéis	yugular	67
+yugularemos		yugular	63
+yugulares		yugular	0
+yugularia	yugularía	yugular	53
+yugulariais	yugularíais	yugular	69
+yugulariamos	yugularíamos	yugular	55
+yugularian	yugularían	yugular	70
+yugularias	yugularías	yugular	68
+yugularon		yugular	51
+yugulas		yugular	20
+yugulas	yugulás	yugular	28
+yugulase		yugular	23
+yugulaseis		yugular	61
+yugulasemos	yugulásemos	yugular	56
+yugulasen		yugular	60
+yugulases		yugular	45
+yugulaste		yugular	36
+yugulasteis		yugular	59
+yugule		yugular	3,4
+yugule	yugulé	yugular	2
+yuguleis	yuguléis	yugular	48
+yugulemos		yugular	49,47
+yugulen		yugular	18,19
+yugules		yugular	12
+yugules	yugulés	yugular	1
+yugulo		yugular	13
+yugulo	yuguló	yugular	30
+yukis		yuki	0
+yukpas		yukpa	0
+yumas		yuma	0
+yumurina		yumurino	15
+yumurinas		yumurino	35	yumurina	0
+yumurinos		yumurino	33,0
+yuncos		yunco	0
+yungas		yunga	0
+yungueña		yungueño	15
+yunquecitos		yunquecito	0
+yunques		yunque	0
+yuntas		yunta	0
+yunteros		yuntero	0
+yupanas		yupana	0
+yupis		yupi	0
+yuppies		yuppie	0
+yuppys		yuppy	0
+yuquitas		yuquita	0
+yuracares	yuracarés	yuracaré	0
+yurtas		yurta	0
+yushos		yusho	0
+yutes		yute	0
+yuxtacorticales		yuxtacortical	0
+yuxtaglomerulares		yuxtaglomerular	0
+yuxtapon	yuxtapón	yuxtaponer	6
+yuxtapondra	yuxtapondrá	yuxtaponer	52
+yuxtapondran	yuxtapondrán	yuxtaponer	57
+yuxtapondras	yuxtapondrás	yuxtaponer	62
+yuxtapondre	yuxtapondré	yuxtaponer	54
+yuxtapondreis	yuxtapondréis	yuxtaponer	67
+yuxtapondremos		yuxtaponer	63
+yuxtapondria	yuxtapondría	yuxtaponer	53
+yuxtapondriais	yuxtapondríais	yuxtaponer	69
+yuxtapondriamos	yuxtapondríamos	yuxtaponer	55
+yuxtapondrian	yuxtapondrían	yuxtaponer	70
+yuxtapondrias	yuxtapondrías	yuxtaponer	68
+yuxtapone		yuxtaponer	5
+yuxtapone	yuxtaponé	yuxtaponer	7
+yuxtaponed		yuxtaponer	24
+yuxtaponeis	yuxtaponéis	yuxtaponer	40
+yuxtaponemos		yuxtaponer	43
+yuxtaponen		yuxtaponer	9
+yuxtaponerla		yuxtaponer	89
+yuxtaponerlas		yuxtaponer	113
+yuxtaponerle		yuxtaponer	91
+yuxtaponerles		yuxtaponer	99
+yuxtaponerlo		yuxtaponer	90
+yuxtaponerlos		yuxtaponer	101
+yuxtaponerme		yuxtaponer	31
+yuxtaponernos		yuxtaponer	97
+yuxtaponeros		yuxtaponer	87
+yuxtaponerse		yuxtaponer	32
+yuxtaponerte		yuxtaponer	80
+yuxtapones		yuxtaponer	20
+yuxtapones	yuxtaponés	yuxtaponer	28
+yuxtaponga		yuxtaponer	3,4
+yuxtapongais	yuxtapongáis	yuxtaponer	48
+yuxtapongamos		yuxtaponer	49,47
+yuxtapongan		yuxtaponer	18,19
+yuxtapongas		yuxtaponer	12
+yuxtapongas	yuxtapongás	yuxtaponer	1
+yuxtapongo		yuxtaponer	13
+yuxtaponia	yuxtaponía	yuxtaponer	26
+yuxtaponiais	yuxtaponíais	yuxtaponer	65
+yuxtaponiamos	yuxtaponíamos	yuxtaponer	66
+yuxtaponian	yuxtaponían	yuxtaponer	38
+yuxtaponias	yuxtaponías	yuxtaponer	64
+yuxtaponiendo		yuxtaponer	46
+yuxtaponiendola	yuxtaponiéndola	yuxtaponer	141
+yuxtaponiendolas	yuxtaponiéndolas	yuxtaponer	158
+yuxtaponiendole	yuxtaponiéndole	yuxtaponer	117
+yuxtaponiendoles	yuxtaponiéndoles	yuxtaponer	136
+yuxtaponiendolo	yuxtaponiéndolo	yuxtaponer	103
+yuxtaponiendolos	yuxtaponiéndolos	yuxtaponer	165
+yuxtaponiendome	yuxtaponiéndome	yuxtaponer	127
+yuxtaponiendonos	yuxtaponiéndonos	yuxtaponer	131
+yuxtaponiendoos	yuxtaponiéndoos	yuxtaponer	174
+yuxtaponiendose	yuxtaponiéndose	yuxtaponer	120
+yuxtaponiendote	yuxtaponiéndote	yuxtaponer	119
+yuxtaposiciones		yuxtaposición	0
+yuxtapuesta		yuxtapuesto	15
+yuxtapuestas		yuxtapuesto	35
+yuxtapuesto		yuxtaponer	22
+yuxtapuestos		yuxtapuesto	33
+yuxtapuse		yuxtaponer	2
+yuxtapusiera		yuxtaponer	23
+yuxtapusierais		yuxtaponer	61
+yuxtapusieramos	yuxtapusiéramos	yuxtaponer	56
+yuxtapusieran		yuxtaponer	60
+yuxtapusieras		yuxtaponer	45
+yuxtapusieron		yuxtaponer	51
+yuxtapusiese		yuxtaponer	23
+yuxtapusieseis		yuxtaponer	61
+yuxtapusiesemos	yuxtapusiésemos	yuxtaponer	56
+yuxtapusiesen		yuxtaponer	60
+yuxtapusieses		yuxtaponer	45
+yuxtapusimos		yuxtaponer	58
+yuxtapusiste		yuxtaponer	36
+yuxtapusisteis		yuxtaponer	59
+yuxtapuso		yuxtaponer	30
+yuyeras		yuyera	0
+yuyeros		yuyero	0
+yuyos		yuyo	0
+yuzus		yuzu	0

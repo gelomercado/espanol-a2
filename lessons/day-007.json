@@ -51,7 +51,7 @@
       { "es": "¿Qué significa “apellido”?", "en": "What does “apellido” mean?" },
       { "es": "Una pregunta, por favor.", "en": "A question, please." },
       { "es": "No lo sé.", "en": "I don't know." },
-      { "es": "¡Feliz Navidad!", "en": "Merry Christmas! (Tonight is Nochebuena, Christmas Eve.)" }
+      { "es": "¡Feliz Navidad!", "en": "Merry Christmas! (24 December is Nochebuena, Christmas Eve.)" }
     ]
   },
   "exam": [
@@ -59,7 +59,7 @@
       "test": "listening", "task": "Tarea 3", "fixed": true,
       "instructions": "Va a escuchar una conversación entre dos compañeros, Hugo y Nerea. Indique si los enunciados se refieren a Hugo (A), a Nerea (B) o a ninguno de los dos (C). Escuchará la conversación dos veces.",
       "instructionsEn": "Listen to two classmates, Hugo and Nerea. Decide if each sentence is about Hugo, Nerea or neither of them. Play it twice.",
-      "note": "This is the real format: one conversation, 6 sentences. Read the sentences first: in the exam you have 30 seconds.",
+      "note": "This is the real format: one conversation, 6 sentences. Read the sentences first: in the exam you get a short time for that.",
       "tracks": [
         {
           "label": "Conversación",

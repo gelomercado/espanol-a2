@@ -57,7 +57,7 @@
       "test": "reading", "task": "Tarea 1",
       "instructions": "Lea el correo que Irene ha escrito a su amigo Raúl. Conteste a las preguntas y seleccione la opción correcta (A, B o C).",
       "instructionsEn": "Read Irene's email to her friend Raúl and answer the questions.",
-      "note": "The real task is one longer email (about 200 words) with 5 questions.",
+      "note": "The real task is one longer email (250–300 words) with 5 questions.",
       "texts": [
         { "title": "Correo de Irene", "text": "Hola, Raúl:\n¿Cómo estás? Yo estoy muy contenta porque tengo un trabajo nuevo. Trabajo en un hotel de Málaga, en la oficina. El hotel es grande y mis compañeros son muy simpáticos. Mi jefa se llama Silvia y es italiana.\nTrabajo de lunes a viernes, por la mañana. Por la tarde estudio inglés en una academia, porque en el hotel hablo con personas de muchos países.\n¿Y tú? ¿Trabajas en el restaurante de tu tío?\nUn abrazo,\nIrene" }
       ],

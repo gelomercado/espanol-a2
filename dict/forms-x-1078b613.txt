@@ -1,0 +1,204 @@
+
+xabeques		xabeque	0
+xabones		xabon	0
+xadres		xadre	0
+xalapeña		xalapeño	15
+xalapeñas		xalapeño	35	xalapeña	0
+xalapeños		xalapeño	33,0
+xaminies	xaminíes	xaminí	0
+xaminis	xaminís	xaminí	0
+xantanas		xantana	0
+xantanos		xantano	0
+xantatos		xantato	0
+xantica	xántica	xántico	15
+xanticas	xánticas	xántico	35
+xanticos	xánticos	xántico	33
+xantinas		xantina	0
+xantofilas	xantófilas	xantófila	0
+xantoforos	xantóforos	xantóforo	0
+xaponeses		xapones	0
+xateras		xatera	0
+xateros		xatero	0
+xates		xate	0
+xatos	xatós	xató	0
+xboxers		xboxer	0
+xefes		xefe	0
+xeneixes		xeneixe	0
+xeneizes		xeneize	0
+xenismos		xenismo	0
+xenoandrogenicos	xenoandrogénicos	xenoandrogénico	33
+xenobiologias	xenobiologías	xenobiología	0
+xenobiotica	xenobiótica	xenobiótico	15
+xenobioticas	xenobióticas	xenobiótico	35
+xenobioticos	xenobióticos	xenobiótico	33
+xenocentrismos		xenocentrismo	0
+xenofioforos	xenofióforos	xenofióforo	0
+xenofoba	xenófoba	xenófobo	15
+xenofobas	xenófobas	xenófobo	35	xenófoba	0
+xenofobias		xenofobia	0
+xenofobica	xenofóbica	xenofóbico	15
+xenofobicas	xenofóbicas	xenofóbico	35
+xenofobicos	xenofóbicos	xenofóbico	33
+xenofobos	xenófobos	xenófobo	33,0
+xenoglosias		xenoglosia	0
+xenolitos		xenolito	0
+xenomorfos		xenomorfo	0
+xenotrasplantes		xenotrasplante	0
+xerecistas		xerecista	0
+xerica	xérica	xérico	15
+xericas	xéricas	xérico	35
+xericos	xéricos	xérico	33
+xerocopia		xerocopiar	5,6
+xerocopia	xerocopiá	xerocopiar	7
+xerocopiaba		xerocopiar	26
+xerocopiabais		xerocopiar	65
+xerocopiabamos	xerocopiábamos	xerocopiar	66
+xerocopiaban		xerocopiar	38
+xerocopiabas		xerocopiar	64
+xerocopiad		xerocopiar	24
+xerocopiada		xerocopiado	15
+xerocopiadas		xerocopiado	35
+xerocopiado		xerocopiar	22
+xerocopiados		xerocopiado	33
+xerocopiais	xerocopiáis	xerocopiar	40
+xerocopiamos		xerocopiar	50
+xerocopian		xerocopiar	9
+xerocopiando		xerocopiar	46
+xerocopiara		xerocopiar	23
+xerocopiara	xerocopiará	xerocopiar	52
+xerocopiarais		xerocopiar	61
+xerocopiaramos	xerocopiáramos	xerocopiar	56
+xerocopiaran		xerocopiar	60
+xerocopiaran	xerocopiarán	xerocopiar	57
+xerocopiaras		xerocopiar	45
+xerocopiaras	xerocopiarás	xerocopiar	62
+xerocopiare	xerocopiaré	xerocopiar	54
+xerocopiareis	xerocopiaréis	xerocopiar	67
+xerocopiaremos		xerocopiar	63
+xerocopiaria	xerocopiaría	xerocopiar	53
+xerocopiariais	xerocopiaríais	xerocopiar	69
+xerocopiariamos	xerocopiaríamos	xerocopiar	55
+xerocopiarian	xerocopiarían	xerocopiar	70
+xerocopiarias	xerocopiarías	xerocopiar	68
+xerocopiaron		xerocopiar	51
+xerocopias		xerocopiar	20
+xerocopias	xerocopiás	xerocopiar	28
+xerocopiase		xerocopiar	23
+xerocopiaseis		xerocopiar	61
+xerocopiasemos	xerocopiásemos	xerocopiar	56
+xerocopiasen		xerocopiar	60
+xerocopiases		xerocopiar	45
+xerocopiaste		xerocopiar	36
+xerocopiasteis		xerocopiar	59
+xerocopiate		xerocopiar	8
+xerocopie		xerocopiar	3,4
+xerocopie	xerocopié	xerocopiar	2
+xerocopieis	xerocopiéis	xerocopiar	48
+xerocopiemos		xerocopiar	49,47
+xerocopien		xerocopiar	18,19
+xerocopies		xerocopiar	12
+xerocopies	xerocopiés	xerocopiar	1
+xerocopio		xerocopiar	13
+xerocopio	xerocopió	xerocopiar	30
+xerofila	xerófila	xerófilo	15
+xerofilas	xerófilas	xerófilo	35
+xerofilos	xerófilos	xerófilo	33
+xerofitas	xerófitas	xerófita	0
+xerofitica	xerofítica	xerofítico	15
+xerofiticas	xerofíticas	xerofítico	35
+xerofiticos	xerofíticos	xerofítico	33
+xerofitos	xerófitos	xerófito	0
+xeroftalmias		xeroftalmia	0
+xerografia	xerografiá	xerografiar	7
+xerografia	xerografía	xerografiar	5,6
+xerografiaba		xerografiar	26
+xerografiabais		xerografiar	65
+xerografiabamos	xerografiábamos	xerografiar	66
+xerografiaban		xerografiar	38
+xerografiabas		xerografiar	64
+xerografiad		xerografiar	24
+xerografiada		xerografiado	15
+xerografiadas		xerografiado	35
+xerografiado		xerografiar	22
+xerografiados		xerografiado	33
+xerografiais	xerografiáis	xerografiar	40
+xerografiamos		xerografiar	50
+xerografian	xerografían	xerografiar	9
+xerografiando		xerografiar	46
+xerografiara		xerografiar	23
+xerografiara	xerografiará	xerografiar	52
+xerografiarais		xerografiar	61
+xerografiaramos	xerografiáramos	xerografiar	56
+xerografiaran		xerografiar	60
+xerografiaran	xerografiarán	xerografiar	57
+xerografiaras		xerografiar	45
+xerografiaras	xerografiarás	xerografiar	62
+xerografiare	xerografiaré	xerografiar	54
+xerografiareis	xerografiaréis	xerografiar	67
+xerografiaremos		xerografiar	63
+xerografiaria	xerografiaría	xerografiar	53
+xerografiariais	xerografiaríais	xerografiar	69
+xerografiariamos	xerografiaríamos	xerografiar	55
+xerografiarian	xerografiarían	xerografiar	70
+xerografiarias	xerografiarías	xerografiar	68
+xerografiaron		xerografiar	51
+xerografias	xerografiás	xerografiar	28
+xerografias	xerografías	xerografía	0	xerografiar	20
+xerografiase		xerografiar	23
+xerografiaseis		xerografiar	61
+xerografiasemos	xerografiásemos	xerografiar	56
+xerografiasen		xerografiar	60
+xerografiases		xerografiar	45
+xerografiaste		xerografiar	36
+xerografiasteis		xerografiar	59
+xerografica	xerográfica	xerográfico	15
+xerograficas	xerográficas	xerográfico	35
+xerograficos	xerográficos	xerográfico	33
+xerografie	xerografié	xerografiar	2
+xerografie	xerografíe	xerografiar	3,4
+xerografieis	xerografiéis	xerografiar	48
+xerografiemos		xerografiar	49,47
+xerografien	xerografíen	xerografiar	18,19
+xerografies	xerografiés	xerografiar	1
+xerografies	xerografíes	xerografiar	12
+xerografio	xerografió	xerografiar	30
+xerografio	xerografío	xerografiar	13
+xeromorficas	xeromórficas	xeromórfico	35
+xeromorficos	xeromórficos	xeromórfico	33
+xerotermica	xerotérmica	xerotérmico	15
+xerotermicas	xerotérmicas	xerotérmico	35
+xerotermicos	xerotérmicos	xerotérmico	33
+xhosas		xhosa	0
+xianbeis		xianbei	0
+xies	xíes	xi	0
+xifoides		xifoide	0
+xilanos		xilano	0
+xilemas		xilema	0
+xilematica	xilemática	xilemático	15
+xilematicas	xilemáticas	xilemático	35
+xilematicos	xilemáticos	xilemático	33
+xilenos		xileno	0
+xilitoles		xilitol	0
+xilofaga	xilófaga	xilófago	15
+xilofagas	xilófagas	xilófago	35	xilófaga	0
+xilofagos	xilófagos	xilófago	33,0
+xilofonistas		xilofonista	0
+xilofonos	xilófonos	xilófono	0
+xiloglucanos		xiloglucano	0
+xilografias	xilografías	xilografía	0
+xilografica	xilográfica	xilográfico	15
+xilograficas	xilográficas	xilográfico	35
+xilograficos	xilográficos	xilográfico	33
+xilografos	xilógrafos	xilógrafo	0
+xilosas		xilosa	0
+xilulosas		xilulosa	0
+xincas		xinca	0
+xochiles	xóchiles	xóchil	0
+xochimilcas		xochimilca	0
+xoconostles		xoconostle	0
+xocoyotes		xocoyote	0
+xoloitzcuintles		xoloitzcuintle	0
+xolos		xolo	0
+xoloscuintles		xoloscuintle	0
+xuratas		xurata	0
+xylitoles		xylitol	0

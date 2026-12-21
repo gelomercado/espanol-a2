@@ -17,6 +17,7 @@ A static web app (no build step, no dependencies) for studying one full day of t
 - `images/`: drawings used by the days
 - `lessons/day-NNN.json`, `curriculum.json`: the first 14 short lessons, kept as extra practice with their saved scores. Finished: add new content to `days/`. Only the first 14 entries of `curriculum.json` are used
 - `docs/exam-facts.md`: official exam format, scoring, dates, sources, and what is unconfirmed
+- `dict/`: the offline dictionary. Generated, never edit by hand. `tools/dictionary/build.py` makes it, `tools/dictionary/main-meanings.json` holds the checked short meanings (see “Dictionary”)
 - `index.html`, `main.js`, `main.css`, `sw.js`, `manifest.json`, `icons/`: the app
 - `tools/validate.mjs`: the checker (`node tools/validate.mjs`). `tools/serve.ps1`: local preview at http://localhost:8123
 
@@ -52,6 +53,15 @@ Exam tasks add `exam` (R1, L1, W1, S1…), `instructions` in Spanish, `instructi
 
 Questions: `q`, `why`, and either `options` + `answer` (position from 0) or `accept[]` (typed; the first one is shown as the answer). Typed answers ignore capitals and punctuation, and a missing accent is accepted with a reminder. `strict: true` requires the right accents, capitals and marks. `loose: true` lets the learner count an answer that means the same. Options keep their order, so spread the right answers. Never mention option letters in `why`.
 
+## Dictionary
+
+Spanish to English and back, about 121,000 entries, for any word the learner meets. Meanings come from the English Wiktionary and are not rewritten. When there is no entry the app says so; it must never guess.
+
+- `main-meanings.json` is the only text written for the app: the short meaning shown first for everyday words, plus fixed phrases and “se” verbs without a Wiktionary page. When a new day teaches a word, look it up in the app; if the first meaning is not the one a beginner needs, add it here and rebuild. Check each one in a real dictionary, and prefer Spain Spanish.
+- To rebuild: download the Spanish JSONL from [kaikki.org](https://kaikki.org/dictionary/Spanish/) and `freq.json` from the npm package `@langle/es`, then run `python3 -I tools/dictionary/build.py es.jsonl.gz freq.json` and `node tools/validate.mjs`. Never commit the downloads.
+- Every file name in `dict/index.json` contains its version, so phones download only what changed. `keyOf` in `main.js` and `bare` in `build.py` must stay the same.
+- Licence: Wiktionary text and the word list are CC BY-SA 4.0. Keep `dict/LICENCE.md` and the source line on the dictionary pages.
+
 ## Quality rules
 
 - Spain Spanish only: vosotros, móvil, ordenador, piso, zumo, coche, billete, conducir.
@@ -66,4 +76,5 @@ Questions: `q`, `why`, and either `options` + `answer` (position from 0) or `acc
 ## App rules
 
 - Saved progress lives in `localStorage` under `dele-a2-progress`. Never rename or drop a key the app already uses.
+- Everything must work without internet. `saveOffline()` in `main.js` saves the whole app after each opening; a new kind of file must be added there. The Dictionary page shows whether it is complete.
 - `sw.js` can pair files from two versions on a slow connection. If `index.html` and the script must change together, give the script a new file name.

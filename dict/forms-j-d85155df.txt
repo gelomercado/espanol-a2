@@ -1,0 +1,3616 @@
+
+jabaa		jabao	15
+jabalcones		jabalcón	0
+jabalies	jabalíes	jabalí	0
+jabalinas		jabalina	0
+jabalis	jabalís	jabalí	0
+jabas		jaba	0
+jabata		jabato	15
+jabatas		jabato	35	jabata	0
+jabatos		jabato	33,0
+jabebas		jabeba	0
+jabegas	jábegas	jábega	0
+jabeques		jabeque	0
+jabillos		jabillo	0
+jabirus	jabirús	jabirú	0
+jabona		jabonar	5,6
+jabona	jaboná	jabonar	7
+jabonaba		jabonar	26
+jabonabais		jabonar	65
+jabonabamos	jabonábamos	jabonar	66
+jabonaban		jabonar	38
+jabonabas		jabonar	64
+jabonad		jabonar	24
+jabonada		jabonado	15
+jabonadas		jabonado	35
+jabonado		jabonar	22
+jabonados		jabonado	33
+jabonaduras		jabonadura	0
+jabonais	jabonáis	jabonar	40
+jabonamos		jabonar	50
+jabonan		jabonar	9
+jabonando		jabonar	46
+jabonandola	jabonándola	jabonar	141
+jabonandolas	jabonándolas	jabonar	158
+jabonandole	jabonándole	jabonar	117
+jabonandoles	jabonándoles	jabonar	136
+jabonandolo	jabonándolo	jabonar	103
+jabonandolos	jabonándolos	jabonar	165
+jabonandome	jabonándome	jabonar	127
+jabonandonos	jabonándonos	jabonar	131
+jabonandoos	jabonándoos	jabonar	174
+jabonandose	jabonándose	jabonar	120
+jabonandote	jabonándote	jabonar	119
+jabonara		jabonar	23
+jabonara	jabonará	jabonar	52
+jabonarais		jabonar	61
+jabonaramos	jabonáramos	jabonar	56
+jabonaran		jabonar	60
+jabonaran	jabonarán	jabonar	57
+jabonaras		jabonar	45
+jabonaras	jabonarás	jabonar	62
+jabonare	jabonaré	jabonar	54
+jabonareis	jabonaréis	jabonar	67
+jabonaremos		jabonar	63
+jabonaria	jabonaría	jabonar	53
+jabonariais	jabonaríais	jabonar	69
+jabonariamos	jabonaríamos	jabonar	55
+jabonarian	jabonarían	jabonar	70
+jabonarias	jabonarías	jabonar	68
+jabonarla		jabonar	89
+jabonarlas		jabonar	113
+jabonarle		jabonar	91
+jabonarles		jabonar	99
+jabonarlo		jabonar	90
+jabonarlos		jabonar	101
+jabonarme		jabonar	31
+jabonarnos		jabonar	97
+jabonaron		jabonar	51
+jabonaros		jabonar	87
+jabonarse		jabonar	32
+jabonarte		jabonar	80
+jabonas		jabonar	20
+jabonas	jabonás	jabonar	28
+jabonase		jabonar	23
+jabonaseis		jabonar	61
+jabonasemos	jabonásemos	jabonar	56
+jabonasen		jabonar	60
+jabonases		jabonar	45
+jabonaste		jabonar	36
+jabonasteis		jabonar	59
+jaboncillos		jaboncillo	0
+jabone		jabonar	3,4
+jabone	jaboné	jabonar	2
+jaboneis	jabonéis	jabonar	48
+jabonemos		jabonar	49,47
+jabonen		jabonar	18,19
+jabonera		jabonero	15
+jaboneras		jabonero	35	jabonera	0
+jabonerias	jabonerías	jabonería	0
+jaboneros		jabonero	33,0
+jabones		jabón	0	jabonar	12
+jabones	jabonés	jabonar	1
+jabonetes		jabonete	0
+jabono		jabonar	13
+jabono	jabonó	jabonar	30
+jabonosa		jabonoso	15
+jabonosas		jabonoso	35
+jabonosos		jabonoso	33
+jaborandis		jaborandi	0
+jabs		jab	0
+jabuticabas		jabuticaba	0
+jaca		jaquir	3,4
+jacais	jacáis	jaquir	48
+jacalera		jacalero	15
+jacaleras		jacalero	35	jacalera	0
+jacaleros		jacalero	33,0
+jacales		jacal	0
+jacalteca		jacalteco	15
+jacaltecas		jacalteco	35	jacalteca	0
+jacaltecos		jacalteco	33,0
+jacamaras	jacamarás	jacamará	0
+jacamos		jaquir	49,47
+jacan		jaquir	18,19
+jacaranda		jacarando	15
+jacarandas		jacarando	35	jacaranda	0
+jacarandas	jacarandás	jacarandá	0
+jacarandos		jacarando	33
+jacarandosa		jacarandoso	15
+jacarandosas		jacarandoso	35
+jacarandosos		jacarandoso	33
+jacaras	jácaras	jácara	0
+jacas		jaca	0	jaquir	12
+jacas	jacás	jaquir	1
+jace		jacer	5
+jace	jacé	jacer	7
+jaced		jacer	24
+jaceis	jacéis	jacer	40
+jacemos		jacer	43
+jacen		jacer	9
+jacenas	jácenas	jácena	0
+jacerla		jacer	89
+jacerlas		jacer	113
+jacerle		jacer	91
+jacerles		jacer	99
+jacerlo		jacer	90
+jacerlos		jacer	101
+jacerme		jacer	31
+jacernos		jacer	97
+jaceros		jacer	87
+jacerse		jacer	32
+jacerte		jacer	80
+jaces		jacer	20
+jaces	jacés	jacer	28
+jacetana		jacetano	15
+jacetanas		jacetano	35	jacetana	0
+jacetanos		jacetano	33,0
+jacete		jacer	8
+jacha		jacho	15
+jachapuris		jachapuri	0
+jachas		jacho	35
+jachkares		jachkar	0
+jachos		jacho	33
+jacia	jacía	jacer	26
+jaciais	jacíais	jacer	65
+jaciamos	jacíamos	jacer	66
+jacian	jacían	jacer	38
+jacias	jacías	jacer	64
+jaciendo		jacer	46
+jaciendola	jaciéndola	jacer	141
+jaciendolas	jaciéndolas	jacer	158
+jaciendole	jaciéndole	jacer	117
+jaciendoles	jaciéndoles	jacer	136
+jaciendolo	jaciéndolo	jacer	103
+jaciendolos	jaciéndolos	jacer	165
+jaciendome	jaciéndome	jacer	127
+jaciendonos	jaciéndonos	jacer	131
+jaciendoos	jaciéndoos	jacer	174
+jaciendose	jaciéndose	jacer	120
+jaciendote	jaciéndote	jacer	119
+jacintos		jacinto	0
+jackfruits		jackfruit	0
+jacksoniana		jacksoniano	15
+jacksonianas		jacksoniano	35
+jacksonianos		jacksoniano	33
+jaco		jaquir	13
+jacobea		jacobeo	15
+jacobeas		jacobeo	35
+jacobeos		jacobeo	33
+jacobiana		jacobiano	15
+jacobianas		jacobiano	35
+jacobianos		jacobiano	33,0
+jacobina		jacobino	15
+jacobinas		jacobino	35	jacobina	0
+jacobinismos		jacobinismo	0
+jacobinos		jacobino	33,0
+jacobitas		jacobita	0
+jacos		jaco	0
+jacta		jactar	5,6
+jacta	jactá	jactar	7
+jactaba		jactar	26
+jactabais		jactar	65
+jactabamos	jactábamos	jactar	66
+jactaban		jactar	38
+jactabas		jactar	64
+jactaciones		jactación	0
+jactad		jactar	24
+jactada		jactado	15
+jactadas		jactado	35
+jactado		jactar	22
+jactados		jactado	33
+jactais	jactáis	jactar	40
+jactamos		jactar	50
+jactan		jactar	9
+jactancias		jactancia	0
+jactanciosa		jactancioso	15
+jactanciosas		jactancioso	35	jactanciosa	0
+jactanciosos		jactancioso	33,0
+jactando		jactar	46
+jactandola	jactándola	jactar	141
+jactandolas	jactándolas	jactar	158
+jactandole	jactándole	jactar	117
+jactandoles	jactándoles	jactar	136
+jactandolo	jactándolo	jactar	103
+jactandolos	jactándolos	jactar	165
+jactandome	jactándome	jactar	127
+jactandonos	jactándonos	jactar	131
+jactandoos	jactándoos	jactar	174
+jactandose	jactándose	jactar	120
+jactandote	jactándote	jactar	119
+jactaos		jactar	78
+jactara		jactar	23
+jactara	jactará	jactar	52
+jactarais		jactar	61
+jactaramos	jactáramos	jactar	56
+jactaran		jactar	60
+jactaran	jactarán	jactar	57
+jactaras		jactar	45
+jactaras	jactarás	jactar	62
+jactare	jactaré	jactar	54
+jactareis	jactaréis	jactar	67
+jactaremos		jactar	63
+jactaria	jactaría	jactar	53
+jactariais	jactaríais	jactar	69
+jactariamos	jactaríamos	jactar	55
+jactarian	jactarían	jactar	70
+jactarias	jactarías	jactar	68
+jactarla		jactar	89
+jactarlas		jactar	113
+jactarle		jactar	91
+jactarles		jactar	99
+jactarlo		jactar	90
+jactarlos		jactar	101
+jactarme		jactar	31
+jactarnos		jactar	97
+jactaron		jactar	51
+jactaros		jactar	87
+jactarse		jactar	32
+jactarte		jactar	80
+jactas		jactar	20
+jactas	jactás	jactar	28
+jactase		jactar	23
+jactaseis		jactar	61
+jactasemos	jactásemos	jactar	56
+jactasen		jactar	60
+jactases		jactar	45
+jactaste		jactar	36
+jactasteis		jactar	59
+jactate		jactar	8
+jactate	jáctate	jactar	14
+jacte		jactar	3,4
+jacte	jacté	jactar	2
+jacteis	jactéis	jactar	48
+jactemonos	jactémonos	jactar	81
+jactemos		jactar	49,47
+jacten		jactar	18,19
+jactense	jáctense	jactar	41
+jactes		jactar	12
+jactes	jactés	jactar	1
+jactese	jáctese	jactar	79
+jacto		jactar	13
+jacto	jactó	jactar	30
+jaculatoria		jaculatorio	15
+jaculatorias		jaculatorio	35
+jaculatorios		jaculatorio	33
+jaculos	jáculos	jáculo	0
+jacuzzis		jacuzzi	0
+jadea		jadear	5,6
+jadea	jadeá	jadear	7
+jadeaba		jadear	26
+jadeabais		jadear	65
+jadeabamos	jadeábamos	jadear	66
+jadeaban		jadear	38
+jadeabas		jadear	64
+jadead		jadear	24
+jadeada		jadeado	15
+jadeadas		jadeado	35
+jadeado		jadear	22
+jadeados		jadeado	33
+jadeais	jadeáis	jadear	40
+jadeamos		jadear	50
+jadean		jadear	9
+jadeando		jadear	46
+jadeantes		jadeante	0
+jadeara		jadear	23
+jadeara	jadeará	jadear	52
+jadearais		jadear	61
+jadearamos	jadeáramos	jadear	56
+jadearan		jadear	60
+jadearan	jadearán	jadear	57
+jadearas		jadear	45
+jadearas	jadearás	jadear	62
+jadeare	jadearé	jadear	54
+jadeareis	jadearéis	jadear	67
+jadearemos		jadear	63
+jadearia	jadearía	jadear	53
+jadeariais	jadearíais	jadear	69
+jadeariamos	jadearíamos	jadear	55
+jadearian	jadearían	jadear	70
+jadearias	jadearías	jadear	68
+jadearon		jadear	51
+jadeas		jadear	20
+jadeas	jadeás	jadear	28
+jadease		jadear	23
+jadeaseis		jadear	61
+jadeasemos	jadeásemos	jadear	56
+jadeasen		jadear	60
+jadeases		jadear	45
+jadeaste		jadear	36
+jadeasteis		jadear	59
+jadee		jadear	3,4
+jadee	jadeé	jadear	2
+jadeeis	jadeéis	jadear	48
+jadeemos		jadear	49,47
+jadeen		jadear	18,19
+jadees		jadear	12
+jadees	jadeés	jadear	1
+jadeitas	jadeítas	jadeíta	0
+jadeo		jadear	13
+jadeo	jadeó	jadear	30
+jadeos		jadeo	0
+jades		jade	0
+jadices		jadiz	0
+jaeces		jaez	0
+jaenera		jaenero	15
+jaeneras		jaenero	35	jaenera	0
+jaeneros		jaenero	33,0
+jaenesa		jaenés	15
+jaenesas		jaenés	35	jaenesa	0
+jaeneses		jaenés	33,0
+jaga		jacer	3,4
+jagais	jagáis	jacer	48
+jagamos		jacer	49,47
+jagan		jacer	18,19
+jaganatos		jaganato	0
+jagas		jacer	12
+jagas	jagás	jacer	1
+jago		jacer	13
+jaguares		jaguar	0
+jaguarzos		jaguarzo	0
+jagueyes	jagüeyes	jagüey	0
+jaibas		jaiba	0
+jailbreaks		jailbreak	0
+jaimas		jaima	0
+jaimistas		jaimista	0
+jainas		jaina	0
+jainea		jainear	5,6
+jainea	jaineá	jainear	7
+jaineaba		jainear	26
+jaineabais		jainear	65
+jaineabamos	jaineábamos	jainear	66
+jaineaban		jainear	38
+jaineabas		jainear	64
+jainead		jainear	24
+jaineada		jaineado	15
+jaineadas		jaineado	35
+jaineado		jainear	22
+jaineados		jaineado	33
+jaineais	jaineáis	jainear	40
+jaineamos		jainear	50
+jainean		jainear	9
+jaineando		jainear	46
+jaineara		jainear	23
+jaineara	jaineará	jainear	52
+jainearais		jainear	61
+jainearamos	jaineáramos	jainear	56
+jainearan		jainear	60
+jainearan	jainearán	jainear	57
+jainearas		jainear	45
+jainearas	jainearás	jainear	62
+jaineare	jainearé	jainear	54
+jaineareis	jainearéis	jainear	67
+jainearemos		jainear	63
+jainearia	jainearía	jainear	53
+jaineariais	jainearíais	jainear	69
+jaineariamos	jainearíamos	jainear	55
+jainearian	jainearían	jainear	70
+jainearias	jainearías	jainear	68
+jainearon		jainear	51
+jaineas		jainear	20
+jaineas	jaineás	jainear	28
+jainease		jainear	23
+jaineaseis		jainear	61
+jaineasemos	jaineásemos	jainear	56
+jaineasen		jainear	60
+jaineases		jainear	45
+jaineaste		jainear	36
+jaineasteis		jainear	59
+jainee		jainear	3,4
+jainee	jaineé	jainear	2
+jaineeis	jaineéis	jainear	48
+jaineemos		jainear	49,47
+jaineen		jainear	18,19
+jainees		jainear	12
+jainees	jaineés	jainear	1
+jaineo		jainear	13
+jaineo	jaineó	jainear	30
+jainistas		jainista	0
+jala		jalar	5,6
+jala	jalá	jalar	7
+jalaba		jalar	26
+jalabais		jalar	65
+jalabamos	jalábamos	jalar	66
+jalaban		jalar	38
+jalabas		jalar	64
+jalad		jalar	24
+jalada		jalado	15
+jaladas		jalado	35
+jaladla		jalar	152
+jaladle		jalar	44
+jaladles		jalar	76
+jaladlo		jalar	93
+jaladlos		jalar	142
+jaladme		jalar	123
+jaladnos		jalar	153
+jalado		jalar	22
+jaladores		jalador	0
+jalados		jalado	33
+jalais	jaláis	jalar	40
+jalala		jalar	17
+jalala	jálala	jalar	16
+jalalas	jálalas	jalar	86
+jalale	jálale	jalar	34
+jalales	jálales	jalar	77
+jalalo	jálalo	jalar	25
+jalalos	jálalos	jalar	114
+jalame	jálame	jalar	10
+jalamos		jalar	50
+jalan		jalar	9
+jalando		jalar	46
+jalandola	jalándola	jalar	141
+jalandolas	jalándolas	jalar	158
+jalandole	jalándole	jalar	117
+jalandoles	jalándoles	jalar	136
+jalandolo	jalándolo	jalar	103
+jalandolos	jalándolos	jalar	165
+jalandome	jalándome	jalar	127
+jalandonos	jalándonos	jalar	131
+jalandoos	jalándoos	jalar	174
+jalandose	jalándose	jalar	120
+jalandote	jalándote	jalar	119
+jalanos	jálanos	jalar	92
+jalaos		jalao	0	jalar	78
+jalapeña		jalapeño	15
+jalapeñas		jalapeño	35	jalapeña	0
+jalapeños		jalapeño	33,0
+jalara		jalar	23
+jalara	jalará	jalar	52
+jalarais		jalar	61
+jalaramos	jaláramos	jalar	56
+jalaran		jalar	60
+jalaran	jalarán	jalar	57
+jalaras		jalar	45
+jalaras	jalarás	jalar	62
+jalare	jalaré	jalar	54
+jalareis	jalaréis	jalar	67
+jalaremos		jalar	63
+jalaria	jalaría	jalar	53
+jalariais	jalaríais	jalar	69
+jalariamos	jalaríamos	jalar	55
+jalarian	jalarían	jalar	70
+jalarias	jalarías	jalar	68
+jalarla		jalar	89
+jalarlas		jalar	113
+jalarle		jalar	91
+jalarles		jalar	99
+jalarlo		jalar	90
+jalarlos		jalar	101
+jalarme		jalar	31
+jalarnos		jalar	97
+jalaron		jalar	51
+jalaros		jalar	87
+jalarse		jalar	32
+jalarsela	jalársela	jalar	164
+jalarte		jalar	80
+jalas		jalar	20
+jalas	jalás	jalá	0	jalar	28
+jalase		jalar	23
+jalaseis		jalar	61
+jalasemos	jalásemos	jalar	56
+jalasen		jalar	60
+jalases		jalar	45
+jalaste		jalar	36
+jalasteis		jalar	59
+jalate	jálate	jalar	14
+jalbega		jalbegar	5,6
+jalbega	jalbegá	jalbegar	7
+jalbegaba		jalbegar	26
+jalbegabais		jalbegar	65
+jalbegabamos	jalbegábamos	jalbegar	66
+jalbegaban		jalbegar	38
+jalbegabas		jalbegar	64
+jalbegad		jalbegar	24
+jalbegada		jalbegado	15
+jalbegadas		jalbegado	35
+jalbegado		jalbegar	22
+jalbegados		jalbegado	33
+jalbegais	jalbegáis	jalbegar	40
+jalbegamos		jalbegar	50
+jalbegan		jalbegar	9
+jalbegando		jalbegar	46
+jalbegara		jalbegar	23
+jalbegara	jalbegará	jalbegar	52
+jalbegarais		jalbegar	61
+jalbegaramos	jalbegáramos	jalbegar	56
+jalbegaran		jalbegar	60
+jalbegaran	jalbegarán	jalbegar	57
+jalbegaras		jalbegar	45
+jalbegaras	jalbegarás	jalbegar	62
+jalbegare	jalbegaré	jalbegar	54
+jalbegareis	jalbegaréis	jalbegar	67
+jalbegaremos		jalbegar	63
+jalbegaria	jalbegaría	jalbegar	53
+jalbegariais	jalbegaríais	jalbegar	69
+jalbegariamos	jalbegaríamos	jalbegar	55
+jalbegarian	jalbegarían	jalbegar	70
+jalbegarias	jalbegarías	jalbegar	68
+jalbegaron		jalbegar	51
+jalbegas		jalbegar	20
+jalbegas	jalbegás	jalbegar	28
+jalbegase		jalbegar	23
+jalbegaseis		jalbegar	61
+jalbegasemos	jalbegásemos	jalbegar	56
+jalbegasen		jalbegar	60
+jalbegases		jalbegar	45
+jalbegaste		jalbegar	36
+jalbegasteis		jalbegar	59
+jalbego		jalbegar	13
+jalbego	jalbegó	jalbegar	30
+jalbegue		jalbegar	3,4
+jalbegue	jalbegué	jalbegar	2
+jalbegueis	jalbeguéis	jalbegar	48
+jalbeguemos		jalbegar	49,47
+jalbeguen		jalbegar	18,19
+jalbegues		jalbegue	0	jalbegar	12
+jalbegues	jalbegués	jalbegar	1
+jale		jalar	3,4
+jale	jalé	jalar	2
+jalea		jalear	5,6
+jalea	jaleá	jalear	7
+jaleaba		jalear	26
+jaleabais		jalear	65
+jaleabamos	jaleábamos	jalear	66
+jaleaban		jalear	38
+jaleabas		jalear	64
+jalead		jalear	24
+jaleada		jaleado	15
+jaleadas		jaleado	35
+jaleado		jalear	22
+jaleados		jaleado	33
+jaleais	jaleáis	jalear	40
+jaleamos		jalear	50
+jalean		jalear	9
+jaleando		jalear	46
+jaleandola	jaleándola	jalear	141
+jaleandolas	jaleándolas	jalear	158
+jaleandole	jaleándole	jalear	117
+jaleandoles	jaleándoles	jalear	136
+jaleandolo	jaleándolo	jalear	103
+jaleandolos	jaleándolos	jalear	165
+jaleandome	jaleándome	jalear	127
+jaleandonos	jaleándonos	jalear	131
+jaleandoos	jaleándoos	jalear	174
+jaleandose	jaleándose	jalear	120
+jaleandote	jaleándote	jalear	119
+jaleara		jalear	23
+jaleara	jaleará	jalear	52
+jalearais		jalear	61
+jalearamos	jaleáramos	jalear	56
+jalearan		jalear	60
+jalearan	jalearán	jalear	57
+jalearas		jalear	45
+jalearas	jalearás	jalear	62
+jaleare	jalearé	jalear	54
+jaleareis	jalearéis	jalear	67
+jalearemos		jalear	63
+jalearia	jalearía	jalear	53
+jaleariais	jalearíais	jalear	69
+jaleariamos	jalearíamos	jalear	55
+jalearian	jalearían	jalear	70
+jalearias	jalearías	jalear	68
+jalearla		jalear	89
+jalearlas		jalear	113
+jalearle		jalear	91
+jalearles		jalear	99
+jalearlo		jalear	90
+jalearlos		jalear	101
+jalearme		jalear	31
+jalearnos		jalear	97
+jalearon		jalear	51
+jalearos		jalear	87
+jalearse		jalear	32
+jalearte		jalear	80
+jaleas		jalea	0	jalear	20
+jaleas	jaleás	jalear	28
+jalease		jalear	23
+jaleaseis		jalear	61
+jaleasemos	jaleásemos	jalear	56
+jaleasen		jalear	60
+jaleases		jalear	45
+jaleaste		jalear	36
+jaleasteis		jalear	59
+jalee		jalear	3,4
+jalee	jaleé	jalear	2
+jaleeis	jaleéis	jalear	48
+jaleemos		jalear	49,47
+jaleen		jalear	18,19
+jalees		jalear	12
+jalees	jaleés	jalear	1
+jaleis	jaléis	jalar	48
+jalela	jálela	jalar	82
+jalelas	jálelas	jalar	95
+jalele	jálele	jalar	75
+jaleles	jáleles	jalar	94
+jalelo	jálelo	jalar	73
+jalelos	jálelos	jalar	140
+jaleme	jáleme	jalar	88
+jalemos		jalar	49,47
+jalemosla	jalémosla	jalar	171
+jalemoslas	jalémoslas	jalar	173
+jalemosle	jalémosle	jalar	125
+jalemosles	jalémosles	jalar	169
+jalemoslo	jalémoslo	jalar	100
+jalemoslos	jalémoslos	jalar	172
+jalen		jalar	18,19
+jalenla	jálenla	jalar	128
+jalenlas	jálenlas	jalar	147
+jalenle	jálenle	jalar	112
+jalenles	jálenles	jalar	148
+jalenlo	jálenlo	jalar	102
+jalenlos	jálenlos	jalar	115
+jalenme	jálenme	jalar	39
+jalennos	jálennos	jalar	129
+jalenos	jálenos	jalar	118
+jalense	jálense	jalar	41
+jaleo		jalear	13
+jaleo	jaleó	jalear	30
+jaleos		jaleo	0
+jales		jale	0	jalar	12
+jales	jalés	jalar	1
+jalese	jálese	jalar	79
+jalifas		jalifa	0
+jaliscienses		jalisciense	0
+jalmas		jalma	0
+jalmichis		jalmichi	0
+jalo		jalar	13
+jalo	jaló	jalar	30
+jalona		jalonar	5,6
+jalona	jaloná	jalonar	7
+jalonaba		jalonar	26
+jalonabais		jalonar	65
+jalonabamos	jalonábamos	jalonar	66
+jalonaban		jalonar	38
+jalonabas		jalonar	64
+jalonad		jalonar	24
+jalonada		jalonado	15
+jalonadas		jalonado	35
+jalonado		jalonar	22
+jalonadoras		jalonadora	0
+jalonadores		jalonador	0
+jalonados		jalonado	33
+jalonais	jalonáis	jalonar	40
+jalonamos		jalonar	50
+jalonan		jalonar	9
+jalonando		jalonar	46
+jalonandola	jalonándola	jalonar	141
+jalonandolas	jalonándolas	jalonar	158
+jalonandole	jalonándole	jalonar	117
+jalonandoles	jalonándoles	jalonar	136
+jalonandolo	jalonándolo	jalonar	103
+jalonandolos	jalonándolos	jalonar	165
+jalonandome	jalonándome	jalonar	127
+jalonandonos	jalonándonos	jalonar	131
+jalonandoos	jalonándoos	jalonar	174
+jalonandose	jalonándose	jalonar	120
+jalonandote	jalonándote	jalonar	119
+jalonara		jalonar	23
+jalonara	jalonará	jalonar	52
+jalonarais		jalonar	61
+jalonaramos	jalonáramos	jalonar	56
+jalonaran		jalonar	60
+jalonaran	jalonarán	jalonar	57
+jalonaras		jalonar	45
+jalonaras	jalonarás	jalonar	62
+jalonare	jalonaré	jalonar	54
+jalonareis	jalonaréis	jalonar	67
+jalonaremos		jalonar	63
+jalonaria	jalonaría	jalonar	53
+jalonariais	jalonaríais	jalonar	69
+jalonariamos	jalonaríamos	jalonar	55
+jalonarian	jalonarían	jalonar	70
+jalonarias	jalonarías	jalonar	68
+jalonarla		jalonar	89
+jalonarlas		jalonar	113
+jalonarle		jalonar	91
+jalonarles		jalonar	99
+jalonarlo		jalonar	90
+jalonarlos		jalonar	101
+jalonarme		jalonar	31
+jalonarnos		jalonar	97
+jalonaron		jalonar	51
+jalonaros		jalonar	87
+jalonarse		jalonar	32
+jalonarte		jalonar	80
+jalonas		jalonar	20
+jalonas	jalonás	jalonar	28
+jalonase		jalonar	23
+jalonaseis		jalonar	61
+jalonasemos	jalonásemos	jalonar	56
+jalonasen		jalonar	60
+jalonases		jalonar	45
+jalonaste		jalonar	36
+jalonasteis		jalonar	59
+jalone		jalonar	3,4
+jalone	jaloné	jalonar	2
+jalonea		jalonear	5,6
+jalonea	jaloneá	jalonear	7
+jaloneaba		jalonear	26
+jaloneabais		jalonear	65
+jaloneabamos	jaloneábamos	jalonear	66
+jaloneaban		jalonear	38
+jaloneabas		jalonear	64
+jalonead		jalonear	24
+jaloneada		jaloneado	15
+jaloneadas		jaloneado	35
+jaloneado		jalonear	22
+jaloneados		jaloneado	33
+jaloneais	jaloneáis	jalonear	40
+jaloneamos		jalonear	50
+jalonean		jalonear	9
+jaloneando		jalonear	46
+jaloneara		jalonear	23
+jaloneara	jaloneará	jalonear	52
+jalonearais		jalonear	61
+jalonearamos	jaloneáramos	jalonear	56
+jalonearan		jalonear	60
+jalonearan	jalonearán	jalonear	57
+jalonearas		jalonear	45
+jalonearas	jalonearás	jalonear	62
+jaloneare	jalonearé	jalonear	54
+jaloneareis	jalonearéis	jalonear	67
+jalonearemos		jalonear	63
+jalonearia	jalonearía	jalonear	53
+jaloneariais	jalonearíais	jalonear	69
+jaloneariamos	jalonearíamos	jalonear	55
+jalonearian	jalonearían	jalonear	70
+jalonearias	jalonearías	jalonear	68
+jalonearon		jalonear	51
+jaloneas		jalonear	20
+jaloneas	jaloneás	jalonear	28
+jalonease		jalonear	23
+jaloneaseis		jalonear	61
+jaloneasemos	jaloneásemos	jalonear	56
+jaloneasen		jalonear	60
+jaloneases		jalonear	45
+jaloneaste		jalonear	36
+jaloneasteis		jalonear	59
+jalonee		jalonear	3,4
+jalonee	jaloneé	jalonear	2
+jaloneeis	jaloneéis	jalonear	48
+jaloneemos		jalonear	49,47
+jaloneen		jalonear	18,19
+jalonees		jalonear	12
+jalonees	jaloneés	jalonear	1
+jaloneis	jalonéis	jalonar	48
+jalonemos		jalonar	49,47
+jalonen		jalonar	18,19
+jaloneo		jalonear	13
+jaloneo	jaloneó	jalonear	30
+jaloneos		jaloneo	0
+jalones		jalón	0	jalonar	12
+jalones	jalonés	jalonar	1
+jalono		jalonar	13
+jalono	jalonó	jalonar	30
+jalta		jalto	15
+jaltas		jalto	35
+jaltos		jalto	33
+jam sessions		jam session	0
+jamacucos		jamacuco	0
+jamaicana		jamaicano	15
+jamaicanas		jamaicano	35	jamaicana	0
+jamaicanos		jamaicano	33,0
+jamaiquina		jamaiquino	15
+jamaiquinas		jamaiquino	35	jamaiquina	0
+jamaiquinos		jamaiquino	33,0
+jamas		jama	0
+jamban		jambarse	9
+jambas		jamba	0	jambarse	20
+jambas	jambás	jambarse	28
+jambe		jambarse	29
+jambes		jambarse	12
+jambes	jambés	jambarse	1
+jambo		jambarse	13
+jamelgas		jamelga	0
+jamelgos		jamelgo	0
+jamonas		jamona	0
+jamoncillos		jamoncillo	0
+jamonera		jamonero	15
+jamoneras		jamonero	35
+jamoneros		jamonero	33,0
+jamones		jamón	0
+jamones de york	jamones de York	jamón de York	0
+jamones serranos		jamón serrano	0
+jamones york		jamón york	0
+jams		jam	0
+janatos		janato	0
+jangadas		jangada	0
+janguea		janguear	5,6
+janguea	jangueá	janguear	7
+jangueaba		janguear	26
+jangueabais		janguear	65
+jangueabamos	jangueábamos	janguear	66
+jangueaban		janguear	38
+jangueabas		janguear	64
+janguead		janguear	24
+jangueada		jangueado	15
+jangueadas		jangueado	35
+jangueado		janguear	22
+jangueados		jangueado	33
+jangueais	jangueáis	janguear	40
+jangueamos		janguear	50
+janguean		janguear	9
+jangueando		janguear	46
+jangueara		janguear	23
+jangueara	jangueará	janguear	52
+janguearais		janguear	61
+janguearamos	jangueáramos	janguear	56
+janguearan		janguear	60
+janguearan	janguearán	janguear	57
+janguearas		janguear	45
+janguearas	janguearás	janguear	62
+jangueare	janguearé	janguear	54
+jangueareis	janguearéis	janguear	67
+janguearemos		janguear	63
+janguearia	janguearía	janguear	53
+jangueariais	janguearíais	janguear	69
+jangueariamos	janguearíamos	janguear	55
+janguearian	janguearían	janguear	70
+janguearias	janguearías	janguear	68
+janguearon		janguear	51
+jangueas		janguear	20
+jangueas	jangueás	janguear	28
+janguease		janguear	23
+jangueaseis		janguear	61
+jangueasemos	jangueásemos	janguear	56
+jangueasen		janguear	60
+jangueases		janguear	45
+jangueaste		janguear	36
+jangueasteis		janguear	59
+janguee		janguear	3,4
+janguee	jangueé	janguear	2
+jangueeis	jangueéis	janguear	48
+jangueemos		janguear	49,47
+jangueen		janguear	18,19
+janguees		janguear	12
+janguees	jangueés	janguear	1
+jangueo		janguear	13
+jangueo	jangueó	janguear	30
+janjaweeds		janjaweed	0
+jansenistas		jansenista	0
+janyares	janyáres	janyar	0
+japas		japa	0
+japis		japi	0
+japona		japón	15
+japonas		japón	35
+japones		japón	33
+japonesa		japonés	15
+japonesas		japonés	35	japonesa	0
+japoneses		japonés	33,0
+japonica	japónica	japónico	15
+japonicas	japónicas	japónico	35
+japonicos	japónicos	japónico	33
+japonofilos		japonofilo	0
+japos		japo	0
+jaque		jaquir	5,6
+jaque mates		jaque mate	0
+jaquea		jaquear	5,6
+jaquea	jaqueá	jaquear	7
+jaqueaba		jaquear	26
+jaqueabais		jaquear	65
+jaqueabamos	jaqueábamos	jaquear	66
+jaqueaban		jaquear	38
+jaqueabas		jaquear	64
+jaquead		jaquear	24
+jaqueada		jaqueado	15
+jaqueadas		jaqueado	35
+jaqueado		jaquear	22
+jaqueados		jaqueado	33
+jaqueais	jaqueáis	jaquear	40
+jaqueamos		jaquear	50
+jaquean		jaquear	9
+jaqueando		jaquear	46
+jaqueara		jaquear	23
+jaqueara	jaqueará	jaquear	52
+jaquearais		jaquear	61
+jaquearamos	jaqueáramos	jaquear	56
+jaquearan		jaquear	60
+jaquearan	jaquearán	jaquear	57
+jaquearas		jaquear	45
+jaquearas	jaquearás	jaquear	62
+jaqueare	jaquearé	jaquear	54
+jaqueareis	jaquearéis	jaquear	67
+jaquearemos		jaquear	63
+jaquearia	jaquearía	jaquear	53
+jaqueariais	jaquearíais	jaquear	69
+jaqueariamos	jaquearíamos	jaquear	55
+jaquearian	jaquearían	jaquear	70
+jaquearias	jaquearías	jaquear	68
+jaquearon		jaquear	51
+jaqueas		jaquear	20
+jaqueas	jaqueás	jaquear	28
+jaquease		jaquear	23
+jaqueaseis		jaquear	61
+jaqueasemos	jaqueásemos	jaquear	56
+jaqueasen		jaquear	60
+jaqueases		jaquear	45
+jaqueaste		jaquear	36
+jaqueasteis		jaquear	59
+jaquecas		jaqueca	0
+jaquee		jaquear	3,4
+jaquee	jaqueé	jaquear	2
+jaqueeis	jaqueéis	jaquear	48
+jaqueemos		jaquear	49,47
+jaqueen		jaquear	18,19
+jaquees		jaquear	12
+jaquees	jaqueés	jaquear	1
+jaquelada		jaquelado	15
+jaqueladas		jaquelado	35
+jaquelados		jaquelado	33
+jaqueles		jaquel	0
+jaquen		jaquir	9
+jaqueo		jaquear	13
+jaqueo	jaqueó	jaquear	30
+jaques		jaque	0	jaquir	20
+jaques mate		jaque mate	0
+jaques mates		jaque mate	0
+jaquesa		jaqués	15
+jaquesas		jaqués	35	jaquesa	0
+jaqueses		jaqués	33,0
+jaquetana		jaquetano	15
+jaquetanas		jaquetano	35	jaquetana	0
+jaquetanos		jaquetano	33,0
+jaquetas		jaqueta	0
+jaquetona		jaquetón	15
+jaquetonas		jaquetón	35
+jaquetones		jaquetón	33,0
+jaqui	jaquí	jaquir	2,7
+jaquia	jaquía	jaquir	26
+jaquiais	jaquíais	jaquir	65
+jaquiamos	jaquíamos	jaquir	66
+jaquian	jaquían	jaquir	38
+jaquias	jaquías	jaquir	64
+jaquid		jaquir	24
+jaquida		jaquido	15
+jaquidas		jaquido	35
+jaquido		jaquir	22
+jaquidos		jaquido	33
+jaquiendo		jaquir	46
+jaquiera		jaquir	23
+jaquierais		jaquir	61
+jaquieramos	jaquiéramos	jaquir	56
+jaquieran		jaquir	60
+jaquieras		jaquir	45
+jaquieron		jaquir	51
+jaquiese		jaquir	23
+jaquieseis		jaquir	61
+jaquiesemos	jaquiésemos	jaquir	56
+jaquiesen		jaquir	60
+jaquieses		jaquir	45
+jaquimas	jáquimas	jáquima	0
+jaquimos		jaquir	50
+jaquio	jaquió	jaquir	30
+jaquira	jaquirá	jaquir	52
+jaquiran	jaquirán	jaquir	57
+jaquiras	jaquirás	jaquir	62
+jaquire	jaquiré	jaquir	54
+jaquireis	jaquiréis	jaquir	67
+jaquiremos		jaquir	63
+jaquiria	jaquiría	jaquir	53
+jaquiriais	jaquiríais	jaquir	69
+jaquiriamos	jaquiríamos	jaquir	55
+jaquirian	jaquirían	jaquir	70
+jaquirias	jaquirías	jaquir	68
+jaquis	jaquís	jaquir	28,40
+jaquiste		jaquir	36
+jaquisteis		jaquir	59
+jara		jaro	15
+jara	jará	jacer	52
+jarabacoeña		jarabacoeño	15
+jarabacoeñas		jarabacoeño	35	jarabacoeña	0
+jarabacoeños		jarabacoeño	33,0
+jarabes		jarabe	0
+jarabes de arce		jarabe de arce	0
+jarabes de maiz	jarabes de maíz	jarabe de maíz	0
+jarabes de palo		jarabe de palo	0
+jaracatales		jaracatal	0
+jaraices	jaraíces	jaraíz	0
+jarales		jaral	0
+jaramagos		jaramago	0
+jarambeles		jarambel	0
+jaran	jarán	jacer	57
+jaranas		jarana	0
+jaranea		jaranear	5,6
+jaranea	jaraneá	jaranear	7
+jaraneaba		jaranear	26
+jaraneabais		jaranear	65
+jaraneabamos	jaraneábamos	jaranear	66
+jaraneaban		jaranear	38
+jaraneabas		jaranear	64
+jaranead		jaranear	24
+jaraneada		jaraneado	15
+jaraneadas		jaraneado	35
+jaraneado		jaranear	22
+jaraneados		jaraneado	33
+jaraneais	jaraneáis	jaranear	40
+jaraneamos		jaranear	50
+jaranean		jaranear	9
+jaraneando		jaranear	46
+jaraneara		jaranear	23
+jaraneara	jaraneará	jaranear	52
+jaranearais		jaranear	61
+jaranearamos	jaraneáramos	jaranear	56
+jaranearan		jaranear	60
+jaranearan	jaranearán	jaranear	57
+jaranearas		jaranear	45
+jaranearas	jaranearás	jaranear	62
+jaraneare	jaranearé	jaranear	54
+jaraneareis	jaranearéis	jaranear	67
+jaranearemos		jaranear	63
+jaranearia	jaranearía	jaranear	53
+jaraneariais	jaranearíais	jaranear	69
+jaraneariamos	jaranearíamos	jaranear	55
+jaranearian	jaranearían	jaranear	70
+jaranearias	jaranearías	jaranear	68
+jaranearon		jaranear	51
+jaraneas		jaranear	20
+jaraneas	jaraneás	jaranear	28
+jaranease		jaranear	23
+jaraneaseis		jaranear	61
+jaraneasemos	jaraneásemos	jaranear	56
+jaraneasen		jaranear	60
+jaraneases		jaranear	45
+jaraneaste		jaranear	36
+jaraneasteis		jaranear	59
+jaranee		jaranear	3,4
+jaranee	jaraneé	jaranear	2
+jaraneeis	jaraneéis	jaranear	48
+jaraneemos		jaranear	49,47
+jaraneen		jaranear	18,19
+jaranees		jaranear	12
+jaranees	jaraneés	jaranear	1
+jaraneo		jaranear	13
+jaraneo	jaraneó	jaranear	30
+jaranera		jaranero	15
+jaraneras		jaranero	35	jaranera	0
+jaraneros		jaranero	33,0
+jaras		jaro	35	jara	0
+jaras	jarás	jacer	62
+jarchas		jarcha	0
+jarcias		jarcia	0
+jardincillos		jardincillo	0
+jardincitos		jardincito	0
+jardineras		jardinera	0
+jardinerias	jardinerías	jardinería	0
+jardineros		jardinero	0
+jardines		jardín	0
+jardines botanicos	jardines botánicos	jardín botánico	0
+jardines de infancia		jardín de infancia	0
+jardines infantiles		jardín infantil	0
+jardinillos		jardinillo	0
+jare	jaré	jacer	54
+jaredies	jaredíes	jaredí	0
+jaredis	jaredís	jaredí	0
+jareditas		jaredita	0
+jareis	jaréis	jacer	67
+jaremos		jacer	63
+jaretas		jareta	0
+jargonzas		jargonza	0
+jaria	jaría	jacer	53
+jariais	jaríais	jacer	69
+jariamos	jaríamos	jacer	55
+jarian	jarían	jacer	70
+jarias	jarías	jacer	68
+jarillas		jarilla	0
+jaripeos		jaripeo	0
+jariyies	jariyíes	jariyí	0
+jariyis	jariyís	jariyí	0
+jariyitas		jariyita	0
+jarocha		jarocho	15
+jarochas		jarocho	35	jarocha	0
+jarochos		jarocho	33,0
+jaropes		jarope	0
+jaros		jaro	33,0
+jarositas		jarosita	0
+jarras		jarra	0
+jarrea		jarrear	5,6
+jarrea	jarreá	jarrear	7
+jarreaba		jarrear	26
+jarreabais		jarrear	65
+jarreabamos	jarreábamos	jarrear	66
+jarreaban		jarrear	38
+jarreabas		jarrear	64
+jarread		jarrear	24
+jarreada		jarreado	15
+jarreadas		jarreado	35
+jarreado		jarrear	22
+jarreados		jarreado	33
+jarreais	jarreáis	jarrear	40
+jarreamos		jarrear	50
+jarrean		jarrear	9
+jarreando		jarrear	46
+jarreara		jarrear	23
+jarreara	jarreará	jarrear	52
+jarrearais		jarrear	61
+jarrearamos	jarreáramos	jarrear	56
+jarrearan		jarrear	60
+jarrearan	jarrearán	jarrear	57
+jarrearas		jarrear	45
+jarrearas	jarrearás	jarrear	62
+jarreare	jarrearé	jarrear	54
+jarreareis	jarrearéis	jarrear	67
+jarrearemos		jarrear	63
+jarrearia	jarrearía	jarrear	53
+jarreariais	jarrearíais	jarrear	69
+jarreariamos	jarrearíamos	jarrear	55
+jarrearian	jarrearían	jarrear	70
+jarrearias	jarrearías	jarrear	68
+jarrearon		jarrear	51
+jarreas		jarrear	20
+jarreas	jarreás	jarrear	28
+jarrease		jarrear	23
+jarreaseis		jarrear	61
+jarreasemos	jarreásemos	jarrear	56
+jarreasen		jarrear	60
+jarreases		jarrear	45
+jarreaste		jarrear	36
+jarreasteis		jarrear	59
+jarree		jarrear	3,4
+jarree	jarreé	jarrear	2
+jarreeis	jarreéis	jarrear	48
+jarreemos		jarrear	49,47
+jarreen		jarrear	18,19
+jarrees		jarrear	12
+jarrees	jarreés	jarrear	1
+jarreo		jarrear	13
+jarreo	jarreó	jarrear	30
+jarreros		jarrero	33,0
+jarretes		jarrete	0
+jarrillera		jarrillero	15
+jarrilleras		jarrillero	35	jarrillera	0
+jarrilleros		jarrillero	33,0
+jarritas		jarrita	0
+jarritos		jarrito	0
+jarrones		jarrón	0
+jarros		jarro	0
+jarros de agua fria	jarros de agua fría	jarro de agua fría	0
+jarta		jarto	15
+jartas		jarto	35
+jartos		jarto	33
+jarturas		jartura	0
+jasidica	jasídica	jasídico	15
+jasidicas	jasídicas	jasídico	35
+jasidicos	jasídicos	jasídico	33
+jasidies	jasidíes	jasidí	0
+jasidis	jasidís	jasidí	0
+jaspea		jaspear	5,6
+jaspea	jaspeá	jaspear	7
+jaspeaba		jaspear	26
+jaspeabais		jaspear	65
+jaspeabamos	jaspeábamos	jaspear	66
+jaspeaban		jaspear	38
+jaspeabas		jaspear	64
+jaspead		jaspear	24
+jaspeada		jaspeado	15
+jaspeadas		jaspeado	35
+jaspeado		jaspear	22
+jaspeados		jaspeado	33
+jaspeais	jaspeáis	jaspear	40
+jaspeamos		jaspear	50
+jaspean		jaspear	9
+jaspeando		jaspear	46
+jaspeandola	jaspeándola	jaspear	141
+jaspeandolas	jaspeándolas	jaspear	158
+jaspeandole	jaspeándole	jaspear	117
+jaspeandoles	jaspeándoles	jaspear	136
+jaspeandolo	jaspeándolo	jaspear	103
+jaspeandolos	jaspeándolos	jaspear	165
+jaspeandome	jaspeándome	jaspear	127
+jaspeandonos	jaspeándonos	jaspear	131
+jaspeandoos	jaspeándoos	jaspear	174
+jaspeandose	jaspeándose	jaspear	120
+jaspeandote	jaspeándote	jaspear	119
+jaspeara		jaspear	23
+jaspeara	jaspeará	jaspear	52
+jaspearais		jaspear	61
+jaspearamos	jaspeáramos	jaspear	56
+jaspearan		jaspear	60
+jaspearan	jaspearán	jaspear	57
+jaspearas		jaspear	45
+jaspearas	jaspearás	jaspear	62
+jaspeare	jaspearé	jaspear	54
+jaspeareis	jaspearéis	jaspear	67
+jaspearemos		jaspear	63
+jaspearia	jaspearía	jaspear	53
+jaspeariais	jaspearíais	jaspear	69
+jaspeariamos	jaspearíamos	jaspear	55
+jaspearian	jaspearían	jaspear	70
+jaspearias	jaspearías	jaspear	68
+jaspearla		jaspear	89
+jaspearlas		jaspear	113
+jaspearle		jaspear	91
+jaspearles		jaspear	99
+jaspearlo		jaspear	90
+jaspearlos		jaspear	101
+jaspearme		jaspear	31
+jaspearnos		jaspear	97
+jaspearon		jaspear	51
+jaspearos		jaspear	87
+jaspearse		jaspear	32
+jaspearte		jaspear	80
+jaspeas		jaspear	20
+jaspeas	jaspeás	jaspear	28
+jaspease		jaspear	23
+jaspeaseis		jaspear	61
+jaspeasemos	jaspeásemos	jaspear	56
+jaspeasen		jaspear	60
+jaspeases		jaspear	45
+jaspeaste		jaspear	36
+jaspeasteis		jaspear	59
+jaspee		jaspear	3,4
+jaspee	jaspeé	jaspear	2
+jaspeeis	jaspeéis	jaspear	48
+jaspeemos		jaspear	49,47
+jaspeen		jaspear	18,19
+jaspees		jaspear	12
+jaspees	jaspeés	jaspear	1
+jaspeo		jaspear	13
+jaspeo	jaspeó	jaspear	30
+jaspes		jaspe	0
+jatiboniquenses		jatiboniquense	0
+jatos		jato	0
+jaujas		jauja	0
+jaulas		jaula	0
+jaulas de faraday	jaulas de Faraday	jaula de Faraday	0
+jaulillas		jaulilla	0
+jaurias	jaurías	jauría	0
+javanesa		javanés	15
+javanesas		javanés	35	javanesa	0
+javaneses		javanés	33,0
+javieristas		javierista	0
+javillas		javilla	0
+jayana		jayán	15
+jayanas		jayán	35	jayana	0
+jayanes		jayán	33,0
+jayaris		jayari	0
+jaz		jacer	6
+jazara	jázara	jázaro	15
+jazaras	jázaras	jázaro	35	jázara	0
+jazaros	jázaros	jázaro	33,0
+jazmines		jazmín	0
+jazzbands		jazzband	0
+jazzistas		jazzista	0
+jazzistica	jazzística	jazzístico	15
+jazzisticas	jazzísticas	jazzístico	35
+jazzisticos	jazzísticos	jazzístico	33
+jazzmans		jazzman	0
+jañas		jaña	0
+jaños		jaño	0
+jeans		jean	0
+jebes		jebe	0
+jebuseos		jebuseo	33,0
+jecha		jecho	15
+jechas		jecho	35
+jecho		jacer	22
+jechos		jecho	33
+jeda		jedar	5,6
+jedan		jedar	9
+jede		jedar	3,4
+jedeme		jeder	11
+jeden		jedar	18,19
+jedes		jedar	12
+jedete		jeder	8
+jedi	jedí	jeder	2
+jedionda		jediondo	15
+jediondas		jediondo	35
+jediondos		jediondo	33
+jedis		jedi	0
+jedo		jedar	13
+jeepetas		jeepeta	0
+jeepneyes		jeepney	0
+jeepneys		jeepney	0
+jeeps		jeep	0
+jefas		jefa	0
+jefaturas		jefatura	0
+jefazas		jefaza	0
+jefazos		jefazo	0
+jefea		jefear	5,6
+jefea	jefeá	jefear	7
+jefeaba		jefear	26
+jefeabais		jefear	65
+jefeabamos	jefeábamos	jefear	66
+jefeaban		jefear	38
+jefeabas		jefear	64
+jefead		jefear	24
+jefeada		jefeado	15
+jefeadas		jefeado	35
+jefeado		jefear	22
+jefeados		jefeado	33
+jefeais	jefeáis	jefear	40
+jefeamos		jefear	50
+jefean		jefear	9
+jefeando		jefear	46
+jefeara		jefear	23
+jefeara	jefeará	jefear	52
+jefearais		jefear	61
+jefearamos	jefeáramos	jefear	56
+jefearan		jefear	60
+jefearan	jefearán	jefear	57
+jefearas		jefear	45
+jefearas	jefearás	jefear	62
+jefeare	jefearé	jefear	54
+jefeareis	jefearéis	jefear	67
+jefearemos		jefear	63
+jefearia	jefearía	jefear	53
+jefeariais	jefearíais	jefear	69
+jefeariamos	jefearíamos	jefear	55
+jefearian	jefearían	jefear	70
+jefearias	jefearías	jefear	68
+jefearon		jefear	51
+jefeas		jefear	20
+jefeas	jefeás	jefear	28
+jefease		jefear	23
+jefeaseis		jefear	61
+jefeasemos	jefeásemos	jefear	56
+jefeasen		jefear	60
+jefeases		jefear	45
+jefeaste		jefear	36
+jefeasteis		jefear	59
+jefecillos		jefecillo	0
+jefecitos		jefecito	0
+jefee		jefear	3,4
+jefee	jefeé	jefear	2
+jefeeis	jefeéis	jefear	48
+jefeemos		jefear	49,47
+jefeen		jefear	18,19
+jefees		jefear	12
+jefees	jefeés	jefear	1
+jefeo		jefear	13
+jefeo	jefeó	jefear	30
+jefes		jefe	0
+jefes de estudios		jefe de estudios	0
+jefes de prensa		jefe de prensa	0
+jefes de redaccion	jefes de redacción	jefe de redacción	0
+jeffersoniana		jeffersoniano	15
+jeffersonianas		jeffersoniano	35
+jeffersonianos		jeffersoniano	33
+jeiques		jeique	0
+jejeneros		jejenero	0
+jejenes		jején	0
+jelengues		jelengue	0
+jeltzales		jeltzale	0
+jemeres		jemer	0
+jemes		jeme	0
+jenabes		jenabe	0
+jenables		jenable	0
+jenerales		jeneral	0
+jengibres		jengibre	0
+jenizaros	jenízaros	jenízaro	0
+jenofaneana		jenofaneano	15
+jenofaneanas		jenofaneano	35	jenofaneana	0
+jenofaneanos		jenofaneano	33,0
+jeografica	jeográfica	jeográfico	15
+jeograficas	jeográficas	jeográfico	35
+jeques		jeque	0
+jequesas		jequesa	0
+jerarcas		jerarca	0
+jerarquias	jerarquías	jerarquía	0
+jerarquica	jerárquica	jerárquico	15
+jerarquicas	jerárquicas	jerárquico	35
+jerarquice		jerarquizar	3,4
+jerarquice	jerarquicé	jerarquizar	2
+jerarquiceis	jerarquicéis	jerarquizar	48
+jerarquicemos		jerarquizar	49,47
+jerarquicen		jerarquizar	18,19
+jerarquices		jerarquizar	12
+jerarquices	jerarquicés	jerarquizar	1
+jerarquicos	jerárquicos	jerárquico	33
+jerarquiza		jerarquizar	5,6
+jerarquiza	jerarquizá	jerarquizar	7
+jerarquizaba		jerarquizar	26
+jerarquizabais		jerarquizar	65
+jerarquizabamos	jerarquizábamos	jerarquizar	66
+jerarquizaban		jerarquizar	38
+jerarquizabas		jerarquizar	64
+jerarquizaciones		jerarquización	0
+jerarquizad		jerarquizar	24
+jerarquizada		jerarquizado	15
+jerarquizadas		jerarquizado	35
+jerarquizado		jerarquizar	22
+jerarquizados		jerarquizado	33
+jerarquizais	jerarquizáis	jerarquizar	40
+jerarquizamos		jerarquizar	50
+jerarquizan		jerarquizar	9
+jerarquizando		jerarquizar	46
+jerarquizandola	jerarquizándola	jerarquizar	141
+jerarquizandolas	jerarquizándolas	jerarquizar	158
+jerarquizandole	jerarquizándole	jerarquizar	117
+jerarquizandoles	jerarquizándoles	jerarquizar	136
+jerarquizandolo	jerarquizándolo	jerarquizar	103
+jerarquizandolos	jerarquizándolos	jerarquizar	165
+jerarquizandome	jerarquizándome	jerarquizar	127
+jerarquizandonos	jerarquizándonos	jerarquizar	131
+jerarquizandoos	jerarquizándoos	jerarquizar	174
+jerarquizandose	jerarquizándose	jerarquizar	120
+jerarquizandote	jerarquizándote	jerarquizar	119
+jerarquizara		jerarquizar	23
+jerarquizara	jerarquizará	jerarquizar	52
+jerarquizarais		jerarquizar	61
+jerarquizaramos	jerarquizáramos	jerarquizar	56
+jerarquizaran		jerarquizar	60
+jerarquizaran	jerarquizarán	jerarquizar	57
+jerarquizaras		jerarquizar	45
+jerarquizaras	jerarquizarás	jerarquizar	62
+jerarquizare	jerarquizaré	jerarquizar	54
+jerarquizareis	jerarquizaréis	jerarquizar	67
+jerarquizaremos		jerarquizar	63
+jerarquizaria	jerarquizaría	jerarquizar	53
+jerarquizariais	jerarquizaríais	jerarquizar	69
+jerarquizariamos	jerarquizaríamos	jerarquizar	55
+jerarquizarian	jerarquizarían	jerarquizar	70
+jerarquizarias	jerarquizarías	jerarquizar	68
+jerarquizarla		jerarquizar	89
+jerarquizarlas		jerarquizar	113
+jerarquizarle		jerarquizar	91
+jerarquizarles		jerarquizar	99
+jerarquizarlo		jerarquizar	90
+jerarquizarlos		jerarquizar	101
+jerarquizarme		jerarquizar	31
+jerarquizarnos		jerarquizar	97
+jerarquizaron		jerarquizar	51
+jerarquizaros		jerarquizar	87
+jerarquizarse		jerarquizar	32
+jerarquizarte		jerarquizar	80
+jerarquizas		jerarquizar	20
+jerarquizas	jerarquizás	jerarquizar	28
+jerarquizase		jerarquizar	23
+jerarquizaseis		jerarquizar	61
+jerarquizasemos	jerarquizásemos	jerarquizar	56
+jerarquizasen		jerarquizar	60
+jerarquizases		jerarquizar	45
+jerarquizaste		jerarquizar	36
+jerarquizasteis		jerarquizar	59
+jerarquizo		jerarquizar	13
+jerarquizo	jerarquizó	jerarquizar	30
+jerbos		jerbo	0
+jereces		jerez	0
+jeremiaca	jeremíaca	jeremíaco	15
+jeremiacas	jeremíacas	jeremíaco	35
+jeremiacos	jeremíacos	jeremíaco	33
+jeremiadas		jeremiada	0
+jerezana		jerezano	15
+jerezanas		jerezano	35	jerezana	0
+jerezanos		jerezano	33,0
+jergales		jergal	0
+jergas		jerga	0
+jergones		jergón	0
+jerifaltes		jerifalte	0
+jerifes		jerife	0
+jerigonzas		jerigonza	0
+jeringa		jeringar	5,6
+jeringa	jeringá	jeringar	7
+jeringaba		jeringar	26
+jeringabais		jeringar	65
+jeringabamos	jeringábamos	jeringar	66
+jeringaban		jeringar	38
+jeringabas		jeringar	64
+jeringad		jeringar	24
+jeringada		jeringado	15
+jeringadas		jeringado	35
+jeringado		jeringar	22
+jeringados		jeringado	33
+jeringais	jeringáis	jeringar	40
+jeringamos		jeringar	50
+jeringan		jeringar	9
+jeringando		jeringar	46
+jeringandola	jeringándola	jeringar	141
+jeringandolas	jeringándolas	jeringar	158
+jeringandole	jeringándole	jeringar	117
+jeringandoles	jeringándoles	jeringar	136
+jeringandolo	jeringándolo	jeringar	103
+jeringandolos	jeringándolos	jeringar	165
+jeringandome	jeringándome	jeringar	127
+jeringandonos	jeringándonos	jeringar	131
+jeringandoos	jeringándoos	jeringar	174
+jeringandose	jeringándose	jeringar	120
+jeringandote	jeringándote	jeringar	119
+jeringara		jeringar	23
+jeringara	jeringará	jeringar	52
+jeringarais		jeringar	61
+jeringaramos	jeringáramos	jeringar	56
+jeringaran		jeringar	60
+jeringaran	jeringarán	jeringar	57
+jeringaras		jeringar	45
+jeringaras	jeringarás	jeringar	62
+jeringare	jeringaré	jeringar	54
+jeringareis	jeringaréis	jeringar	67
+jeringaremos		jeringar	63
+jeringaria	jeringaría	jeringar	53
+jeringariais	jeringaríais	jeringar	69
+jeringariamos	jeringaríamos	jeringar	55
+jeringarian	jeringarían	jeringar	70
+jeringarias	jeringarías	jeringar	68
+jeringarla		jeringar	89
+jeringarlas		jeringar	113
+jeringarle		jeringar	91
+jeringarles		jeringar	99
+jeringarlo		jeringar	90
+jeringarlos		jeringar	101
+jeringarme		jeringar	31
+jeringarnos		jeringar	97
+jeringaron		jeringar	51
+jeringaros		jeringar	87
+jeringarse		jeringar	32
+jeringarte		jeringar	80
+jeringas		jeringa	0	jeringar	20
+jeringas	jeringás	jeringar	28
+jeringase		jeringar	23
+jeringaseis		jeringar	61
+jeringasemos	jeringásemos	jeringar	56
+jeringasen		jeringar	60
+jeringases		jeringar	45
+jeringaste		jeringar	36
+jeringasteis		jeringar	59
+jeringo		jeringar	13
+jeringo	jeringó	jeringar	30
+jeringue		jeringar	3,4
+jeringue	jeringué	jeringar	2
+jeringueis	jeringuéis	jeringar	48
+jeringuemos		jeringar	49,47
+jeringuen		jeringar	18,19
+jeringues		jeringar	12
+jeringues	jeringués	jeringar	1
+jeringuillas		jeringuilla	0
+jermus		jermu	0
+jeroglifica	jeroglífica	jeroglífico	15
+jeroglificas	jeroglíficas	jeroglífico	35
+jeroglificos	jeroglíficos	jeroglífico	33,0
+jeronima	jerónima	jerónimo	15
+jeronimas	jerónimas	jerónimo	35	jerónima	0
+jeronimos	jerónimos	jerónimo	33,0
+jerosolimitana		jerosolimitano	15
+jerosolimitanas		jerosolimitano	35	jerosolimitana	0
+jerosolimitanos		jerosolimitano	33,0
+jerrejerres		jerrejerre	0
+jerseis	jerséis	jersey	0
+jerseys		jersey	0
+jesuitas		jesuita	0
+jesuitica	jesuítica	jesuítico	15
+jesuiticas	jesuíticas	jesuítico	35
+jesuiticos	jesuíticos	jesuítico	33
+jesusmarienses		jesusmariense	0
+jetas		jeta	0
+jets		jet	0
+jevas		jeva	0
+jezailes		jezail	0
+jia		jier	3,4
+jian		jier	18,19
+jibara	jíbara	jíbaro	15
+jibaras	jíbaras	jíbaro	35	jíbara	0
+jibarice		jibarizar	3,4
+jibarice	jibaricé	jibarizar	2
+jibariceis	jibaricéis	jibarizar	48
+jibaricemos		jibarizar	49,47
+jibaricen		jibarizar	18,19
+jibarices		jibarizar	12
+jibarices	jibaricés	jibarizar	1
+jibariza		jibarizar	5,6
+jibariza	jibarizá	jibarizar	7
+jibarizaba		jibarizar	26
+jibarizabais		jibarizar	65
+jibarizabamos	jibarizábamos	jibarizar	66
+jibarizaban		jibarizar	38
+jibarizabas		jibarizar	64
+jibarizaciones		jibarización	0
+jibarizad		jibarizar	24
+jibarizada		jibarizado	15
+jibarizadas		jibarizado	35
+jibarizado		jibarizar	22
+jibarizados		jibarizado	33
+jibarizais	jibarizáis	jibarizar	40
+jibarizamos		jibarizar	50
+jibarizan		jibarizar	9
+jibarizando		jibarizar	46
+jibarizara		jibarizar	23
+jibarizara	jibarizará	jibarizar	52
+jibarizarais		jibarizar	61
+jibarizaramos	jibarizáramos	jibarizar	56
+jibarizaran		jibarizar	60
+jibarizaran	jibarizarán	jibarizar	57
+jibarizaras		jibarizar	45
+jibarizaras	jibarizarás	jibarizar	62
+jibarizare	jibarizaré	jibarizar	54
+jibarizareis	jibarizaréis	jibarizar	67
+jibarizaremos		jibarizar	63
+jibarizaria	jibarizaría	jibarizar	53
+jibarizariais	jibarizaríais	jibarizar	69
+jibarizariamos	jibarizaríamos	jibarizar	55
+jibarizarian	jibarizarían	jibarizar	70
+jibarizarias	jibarizarías	jibarizar	68
+jibarizarme		jibarizar	31
+jibarizaron		jibarizar	51
+jibarizas		jibarizar	20
+jibarizas	jibarizás	jibarizar	28
+jibarizase		jibarizar	23
+jibarizaseis		jibarizar	61
+jibarizasemos	jibarizásemos	jibarizar	56
+jibarizasen		jibarizar	60
+jibarizases		jibarizar	45
+jibarizaste		jibarizar	36
+jibarizasteis		jibarizar	59
+jibarizo		jibarizar	13
+jibarizo	jibarizó	jibarizar	30
+jibaros	jíbaros	jíbaro	33,0
+jibias		jibia	0
+jibiones		jibión	0
+jicamas	jícamas	jícama	0
+jicaques		jicaque	0
+jicaras	jícaras	jícara	0
+jicarazos		jicarazo	0
+jicaros	jícaros	jícaro	0
+jice		jacer	2
+jiciera		jacer	23
+jicierais		jacer	61
+jicieramos	jiciéramos	jacer	56
+jicieran		jacer	60
+jicieras		jacer	45
+jicieron		jacer	51
+jiciese		jacer	23
+jicieseis		jacer	61
+jiciesemos	jiciésemos	jacer	56
+jiciesen		jacer	60
+jicieses		jacer	45
+jicimos		jacer	58
+jiciste		jacer	36
+jicisteis		jacer	59
+jicorias		jicoria	0
+jicoteras		jicotera	0
+jicotes		jicote	0
+jicotillos		jicotillo	0
+jie		jier	5,6,7
+jied		jier	24
+jiedo		jeder	13
+jiela		jier	16,17
+jielas		jier	86,85
+jiele		jier	34,21
+jieles		jier	77,74
+jien		jier	9
+jienenses		jienense	0
+jiennenses		jiennense	0
+jies		jier	20,28
+jies	jíes	ji	0
+jigas		jiga	0
+jigotes		jigote	0
+jijea		jijear	5,6
+jijea	jijeá	jijear	7
+jijeaba		jijear	26
+jijeabais		jijear	65
+jijeabamos	jijeábamos	jijear	66
+jijeaban		jijear	38
+jijeabas		jijear	64
+jijead		jijear	24
+jijeada		jijeado	15
+jijeadas		jijeado	35
+jijeado		jijear	22
+jijeados		jijeado	33
+jijeais	jijeáis	jijear	40
+jijeamos		jijear	50
+jijean		jijear	9
+jijeando		jijear	46
+jijeara		jijear	23
+jijeara	jijeará	jijear	52
+jijearais		jijear	61
+jijearamos	jijeáramos	jijear	56
+jijearan		jijear	60
+jijearan	jijearán	jijear	57
+jijearas		jijear	45
+jijearas	jijearás	jijear	62
+jijeare	jijearé	jijear	54
+jijeareis	jijearéis	jijear	67
+jijearemos		jijear	63
+jijearia	jijearía	jijear	53
+jijeariais	jijearíais	jijear	69
+jijeariamos	jijearíamos	jijear	55
+jijearian	jijearían	jijear	70
+jijearias	jijearías	jijear	68
+jijearon		jijear	51
+jijeas		jijear	20
+jijeas	jijeás	jijear	28
+jijease		jijear	23
+jijeaseis		jijear	61
+jijeasemos	jijeásemos	jijear	56
+jijeasen		jijear	60
+jijeases		jijear	45
+jijeaste		jijear	36
+jijeasteis		jijear	59
+jijee		jijear	3,4
+jijee	jijeé	jijear	2
+jijeeis	jijeéis	jijear	48
+jijeemos		jijear	49,47
+jijeen		jijear	18,19
+jijees		jijear	12
+jijees	jijeés	jijear	1
+jijeo		jijear	13
+jijeo	jijeó	jijear	30
+jijeos		jijeo	0
+jilgueros		jilguero	0
+jilgueros andinos		jilguero andino	0
+jilgueros antillanos		jilguero antillano	0
+jilgueros australes		jilguero austral	0
+jilgueros azafranados		jilguero azafranado	0
+jilgueros cabecinegros		jilguero cabecinegro	0
+jilgueros capirotados		jilguero capirotado	0
+jilgueros cariamarillos		jilguero cariamarillo	0
+jilgueros cordilleranos		jilguero cordillerano	0
+jilgueros corona negra		jilguero corona negra	0
+jilgueros de lawrence	jilgueros de Lawrence	jilguero de Lawrence	0
+jilgueros golinegros		jilguero golinegro	0
+jilgueros grandes		jilguero grande	0
+jilgueros menores		jilguero menor	0
+jilgueros negros		jilguero negro	0
+jilgueros norteamericanos		jilguero norteamericano	0
+jilgueros olivaceos	jilgueros oliváceos	jilguero oliváceo	0
+jilgueros peruanos		jilguero peruano	0
+jilgueros rojos		jilguero rojo	0
+jilgueros tibetanos		jilguero tibetano	0
+jilgueros ventriamarillos		jilguero ventriamarillo	0
+jilgueros yanquis		jilguero yanqui	0
+jilotes		jilote	0
+jima		jimar	5,6
+jima	jimá	jimar	7
+jimaba		jimar	26
+jimabais		jimar	65
+jimabamos	jimábamos	jimar	66
+jimaban		jimar	38
+jimabas		jimar	64
+jimad		jimar	24
+jimada		jimado	15
+jimadas		jimado	35
+jimado		jimar	22
+jimadoras		jimadora	0
+jimadores		jimador	0
+jimados		jimado	33
+jimaguas		jimagua	0
+jimais	jimáis	jimar	40
+jimamos		jimar	50
+jiman		jimar	9
+jimando		jimar	46
+jimara		jimar	23
+jimara	jimará	jimar	52
+jimarais		jimar	61
+jimaramos	jimáramos	jimar	56
+jimaran		jimar	60
+jimaran	jimarán	jimar	57
+jimaras		jimar	45
+jimaras	jimarás	jimar	62
+jimare	jimaré	jimar	54
+jimareis	jimaréis	jimar	67
+jimaremos		jimar	63
+jimaria	jimaría	jimar	53
+jimariais	jimaríais	jimar	69
+jimariamos	jimaríamos	jimar	55
+jimarian	jimarían	jimar	70
+jimarias	jimarías	jimar	68
+jimaron		jimar	51
+jimas		jima	0	jimar	20
+jimas	jimás	jimar	28
+jimase		jimar	23
+jimaseis		jimar	61
+jimasemos	jimásemos	jimar	56
+jimasen		jimar	60
+jimases		jimar	45
+jimaste		jimar	36
+jimasteis		jimar	59
+jime		jimar	3,4
+jime	jimé	jimar	2
+jimeis	jiméis	jimar	48
+jimemos		jimar	49,47
+jimen		jimar	18,19
+jimenistas		jimenista	0
+jimes		jimar	12
+jimes	jimés	jimar	1
+jimias		jimia	0
+jimios		jimio	0
+jimo		jimar	13
+jimo	jimó	jimar	30
+jindamas		jindama	0
+jinetas		jineta	0
+jinetea		jinetear	5,6
+jinetea	jineteá	jinetear	7
+jineteaba		jinetear	26
+jineteabais		jinetear	65
+jineteabamos	jineteábamos	jinetear	66
+jineteaban		jinetear	38
+jineteabas		jinetear	64
+jinetead		jinetear	24
+jineteada		jineteado	15
+jineteadas		jineteado	35
+jineteado		jinetear	22
+jineteados		jineteado	33
+jineteais	jineteáis	jinetear	40
+jineteamos		jinetear	50
+jinetean		jinetear	9
+jineteando		jinetear	46
+jineteara		jinetear	23
+jineteara	jineteará	jinetear	52
+jinetearais		jinetear	61
+jinetearamos	jineteáramos	jinetear	56
+jinetearan		jinetear	60
+jinetearan	jinetearán	jinetear	57
+jinetearas		jinetear	45
+jinetearas	jinetearás	jinetear	62
+jineteare	jinetearé	jinetear	54
+jineteareis	jinetearéis	jinetear	67
+jinetearemos		jinetear	63
+jinetearia	jinetearía	jinetear	53
+jineteariais	jinetearíais	jinetear	69
+jineteariamos	jinetearíamos	jinetear	55
+jinetearian	jinetearían	jinetear	70
+jinetearias	jinetearías	jinetear	68
+jinetearon		jinetear	51
+jineteas		jinetear	20
+jineteas	jineteás	jinetear	28
+jinetease		jinetear	23
+jineteaseis		jinetear	61
+jineteasemos	jineteásemos	jinetear	56
+jineteasen		jinetear	60
+jineteases		jinetear	45
+jineteaste		jinetear	36
+jineteasteis		jinetear	59
+jinetee		jinetear	3,4
+jinetee	jineteé	jinetear	2
+jineteeis	jineteéis	jinetear	48
+jineteemos		jinetear	49,47
+jineteen		jinetear	18,19
+jinetees		jinetear	12
+jinetees	jineteés	jinetear	1
+jineteo		jinetear	13
+jineteo	jineteó	jinetear	30
+jineteras		jinetera	35
+jineteros		jinetero	0
+jinetes		jinete	0
+jingles		jingle	0
+jingoismos	jingoísmos	jingoísmo	0
+jingoistas	jingoístas	jingoísta	0
+jinjoleros		jinjolero	0
+jinns		jinn	0
+jinotegana		jinotegano	15
+jinoteganas		jinotegano	35	jinotegana	0
+jinoteganos		jinotegano	33,0
+jio		jier	13,30
+jiotes		jiote	0
+jipidos		jipido	0
+jipijapas		jipijapa	0
+jipijapenses		jipijapense	0
+jipiosa		jipioso	15
+jipiosas		jipioso	35	jipiosa	0
+jipiosos		jipioso	33,0
+jipis		jipi	0
+jirafas		jirafa	0
+jirafidos	jiráfidos	jiráfido	0
+jirajaras		jirajara	0
+jiras		jira	0
+jironada		jironado	15
+jirones		jirón	0
+jitanjaforas	jitanjáforas	jitanjáfora	0
+jitomates		jitomate	0
+jits		jit	0
+jivara	jívara	jívaro	15
+jivaras	jívaras	jívaro	35	jívara	0
+jivaros	jívaros	jívaro	33,0
+jizo		jacer	30
+jiña		jiñar	5,6
+jiña	jiñá	jiñar	7
+jiñaba		jiñar	26
+jiñabais		jiñar	65
+jiñabamos	jiñábamos	jiñar	66
+jiñaban		jiñar	38
+jiñabas		jiñar	64
+jiñad		jiñar	24
+jiñada		jiñado	15
+jiñadas		jiñada	0	jiñado	35
+jiñado		jiñar	22
+jiñados		jiñado	33
+jiñais	jiñáis	jiñar	40
+jiñamos		jiñar	50
+jiñan		jiñar	9
+jiñando		jiñar	46
+jiñara		jiñar	23
+jiñara	jiñará	jiñar	52
+jiñarais		jiñar	61
+jiñaramos	jiñáramos	jiñar	56
+jiñaran		jiñar	60
+jiñaran	jiñarán	jiñar	57
+jiñaras		jiñar	45
+jiñaras	jiñarás	jiñar	62
+jiñare	jiñaré	jiñar	54
+jiñareis	jiñaréis	jiñar	67
+jiñaremos		jiñar	63
+jiñaria	jiñaría	jiñar	53
+jiñariais	jiñaríais	jiñar	69
+jiñariamos	jiñaríamos	jiñar	55
+jiñarian	jiñarían	jiñar	70
+jiñarias	jiñarías	jiñar	68
+jiñaron		jiñar	51
+jiñarse		jiñar	32
+jiñas		jiñar	20
+jiñas	jiñás	jiñar	28
+jiñase		jiñar	23
+jiñaseis		jiñar	61
+jiñasemos	jiñásemos	jiñar	56
+jiñasen		jiñar	60
+jiñases		jiñar	45
+jiñaste		jiñar	36
+jiñasteis		jiñar	59
+jiñe		jiñar	3,4
+jiñe	jiñé	jiñar	2
+jiñeis	jiñéis	jiñar	48
+jiñemos		jiñar	49,47
+jiñen		jiñar	18,19
+jiñes		jiñar	12
+jiñes	jiñés	jiñar	1
+jiño		jiñar	13
+jiño	jiñó	jiñar	30
+joanica	joánica	joánico	15
+joanicas	joánicas	joánico	35
+joanicos	joánicos	joánico	33
+jochis		jochi	0
+jochos		jocho	0
+jocicuda		jocicudo	15
+jocicudas		jocicudo	35
+jocicudos		jocicudo	33
+jockeys		jockey	0
+joconostles		joconostle	0
+jocosa		jocoso	15
+jocosas		jocoso	35
+jocosidades		jocosidad	0
+jocosos		jocoso	33
+jocotes		jocote	0
+jocunda		jocundo	15
+jocundas		jocundo	35
+jocundos		jocundo	33
+joda		joder	3,4
+jodais	jodáis	joder	48
+jodame	jódame	joder	88
+jodamonos	jodámonos	joder	81
+jodamos		joder	49,47
+jodan		joder	18,19
+jodanme	jódanme	joder	39
+jodanse	jódanse	joder	41
+jodas		joda	0	joder	12
+jodas	jodás	joder	1
+jodase	jódase	joder	79
+jode		joder	5,6
+jode	jodé	joder	7
+joded		joder	24
+jodedme		joder	123
+jodedores		jodedor	0
+jodeis	jodéis	joder	40
+jodele		joder	21
+jodeme	jódeme	joder	10
+jodemos		joder	43
+joden		joder	9
+jodeos		joder	78
+jodera	joderá	joder	52
+joderan	joderán	joder	57
+joderas	joderás	joder	62
+jodere	joderé	joder	54
+jodereis	joderéis	joder	67
+joderemos		joder	63
+joderia	jodería	joder	53
+joderiais	joderíais	joder	69
+joderiamos	joderíamos	joder	55
+joderian	joderían	joder	70
+joderias	joderías	joder	68
+joderla		joder	89
+joderlas		joder	113
+joderle		joder	91
+joderles		joder	99
+joderlo		joder	90
+joderlos		joder	101
+joderme		joder	31
+jodernos		joder	97
+joderos		joder	87
+joderse		joder	32
+joderte		joder	80
+jodes		joder	20
+jodes	jodés	joder	28
+jodete		joder	8
+jodete	jódete	joder	14
+jodi	jodí	joder	2
+jodia	jodía	joder	26
+jodiais	jodíais	joder	65
+jodiamos	jodíamos	joder	66
+jodian	jodían	joder	38
+jodias	jodías	joder	64
+jodibles		jodible	0
+jodida		jodido	15
+jodidas		jodido	35	joder	22
+jodidisima	jodidísima	jodidísimo	15
+jodidisimas	jodidísimas	jodidísimo	35
+jodidisimos	jodidísimos	jodidísimo	33
+jodido		joder	22
+jodidos		jodido	33
+jodiendas		jodienda	0
+jodiendo		joder	46
+jodiendola	jodiéndola	joder	141
+jodiendolas	jodiéndolas	joder	158
+jodiendole	jodiéndole	joder	117
+jodiendoles	jodiéndoles	joder	136
+jodiendolo	jodiéndolo	joder	103
+jodiendolos	jodiéndolos	joder	165
+jodiendome	jodiéndome	joder	127
+jodiendonos	jodiéndonos	joder	131
+jodiendoos	jodiéndoos	joder	174
+jodiendose	jodiéndose	joder	120
+jodiendote	jodiéndote	joder	119
+jodiera		joder	23
+jodierais		joder	61
+jodieramos	jodiéramos	joder	56
+jodieran		joder	60
+jodieras		joder	45
+jodieron		joder	51
+jodiese		joder	23
+jodieseis		joder	61
+jodiesemos	jodiésemos	joder	56
+jodiesen		joder	60
+jodieses		joder	45
+jodimos		joder	58
+jodio	jodió	joder	30
+jodiste		joder	36
+jodisteis		joder	59
+jodo		joder	13
+jodona		jodón	15
+jodonas		jodón	35
+jodones		jodón	33
+jodontona		jodontón	15
+jodontonas		jodontón	35
+jodontones		jodontón	33
+jofainas		jofaina	0
+johannesburguesa		johannesburgués	15
+johannesburguesas		johannesburgués	35	johannesburguesa	0
+johannesburgueses		johannesburgués	33,0
+joisanas		joisano	35
+jojobas		jojoba	0
+jojota		jojoto	15
+jojotas		jojoto	35
+jojotos		jojoto	33,0
+jolgorios		jolgorio	0
+jonda		jondo	15
+jondas		jondo	35
+jondos		jondo	33
+jonia		jonio	15
+jonias		jonio	35	jonia	0
+jonica	jónica	jónico	15
+jonicas	jónicas	jónico	35	jónica	0
+jonicos	jónicos	jónico	33,0
+jonios		jonio	33,0
+jonronazos		jonronazo	0
+jonronea		jonronear	5,6
+jonronea	jonroneá	jonronear	7
+jonroneaba		jonronear	26
+jonroneabais		jonronear	65
+jonroneabamos	jonroneábamos	jonronear	66
+jonroneaban		jonronear	38
+jonroneabas		jonronear	64
+jonronead		jonronear	24
+jonroneada		jonroneado	15
+jonroneadas		jonroneado	35
+jonroneado		jonronear	22
+jonroneados		jonroneado	33
+jonroneais	jonroneáis	jonronear	40
+jonroneamos		jonronear	50
+jonronean		jonronear	9
+jonroneando		jonronear	46
+jonroneara		jonronear	23
+jonroneara	jonroneará	jonronear	52
+jonronearais		jonronear	61
+jonronearamos	jonroneáramos	jonronear	56
+jonronearan		jonronear	60
+jonronearan	jonronearán	jonronear	57
+jonronearas		jonronear	45
+jonronearas	jonronearás	jonronear	62
+jonroneare	jonronearé	jonronear	54
+jonroneareis	jonronearéis	jonronear	67
+jonronearemos		jonronear	63
+jonronearia	jonronearía	jonronear	53
+jonroneariais	jonronearíais	jonronear	69
+jonroneariamos	jonronearíamos	jonronear	55
+jonronearian	jonronearían	jonronear	70
+jonronearias	jonronearías	jonronear	68
+jonronearon		jonronear	51
+jonroneas		jonronear	20
+jonroneas	jonroneás	jonronear	28
+jonronease		jonronear	23
+jonroneaseis		jonronear	61
+jonroneasemos	jonroneásemos	jonronear	56
+jonroneasen		jonronear	60
+jonroneases		jonronear	45
+jonroneaste		jonronear	36
+jonroneasteis		jonronear	59
+jonronee		jonronear	3,4
+jonronee	jonroneé	jonronear	2
+jonroneeis	jonroneéis	jonronear	48
+jonroneemos		jonronear	49,47
+jonroneen		jonronear	18,19
+jonronees		jonronear	12
+jonronees	jonroneés	jonronear	1
+jonroneo		jonronear	13
+jonroneo	jonroneó	jonronear	30
+jonronera		jonronero	15
+jonroneras		jonronero	35
+jonroneros		jonronero	33
+jonrones		jonrón	0
+jopos		jopo	0
+joputas		joputa	0
+joras		jora	0
+jorasanies	jorasaníes	jorasaní	0
+jordana		jordano	15
+jordanas		jordano	35	jordana	0
+jordanistas		jordanista	0
+jordanos		jordano	33,0
+jorezmitas		jorezmita	0
+jorges		jorge	0
+jorguinas		jorguina	0
+jorguinerias	jorguinerías	jorguinería	0
+jorguines		jorguín	0
+jornadas		jornada	0
+jornadas de reflexion	jornadas de reflexión	jornada de reflexión	0
+jornadas electorales		jornada electoral	0
+jornaleras		jornalera	0
+jornaleros		jornalero	0
+jornales		jornal	0
+joroba		jorobar	5,6
+joroba	jorobá	jorobar	7
+jorobaba		jorobar	26
+jorobabais		jorobar	65
+jorobabamos	jorobábamos	jorobar	66
+jorobaban		jorobar	38
+jorobabas		jorobar	64
+jorobad		jorobar	24
+jorobada		jorobado	15
+jorobadas		jorobado	35	jorobada	0
+jorobaditos		jorobadito	0
+jorobado		jorobar	22
+jorobados		jorobado	33,0
+jorobais	jorobáis	jorobar	40
+jorobamos		jorobar	50
+joroban		jorobar	9
+jorobando		jorobar	46
+jorobandola	jorobándola	jorobar	141
+jorobandolas	jorobándolas	jorobar	158
+jorobandole	jorobándole	jorobar	117
+jorobandoles	jorobándoles	jorobar	136
+jorobandolo	jorobándolo	jorobar	103
+jorobandolos	jorobándolos	jorobar	165
+jorobandome	jorobándome	jorobar	127
+jorobandonos	jorobándonos	jorobar	131
+jorobandoos	jorobándoos	jorobar	174
+jorobandose	jorobándose	jorobar	120
+jorobandote	jorobándote	jorobar	119
+jorobara		jorobar	23
+jorobara	jorobará	jorobar	52
+jorobarais		jorobar	61
+jorobaramos	jorobáramos	jorobar	56
+jorobaran		jorobar	60
+jorobaran	jorobarán	jorobar	57
+jorobaras		jorobar	45
+jorobaras	jorobarás	jorobar	62
+jorobare	jorobaré	jorobar	54
+jorobareis	jorobaréis	jorobar	67
+jorobaremos		jorobar	63
+jorobaria	jorobaría	jorobar	53
+jorobariais	jorobaríais	jorobar	69
+jorobariamos	jorobaríamos	jorobar	55
+jorobarian	jorobarían	jorobar	70
+jorobarias	jorobarías	jorobar	68
+jorobarla		jorobar	89
+jorobarlas		jorobar	113
+jorobarle		jorobar	91
+jorobarles		jorobar	99
+jorobarlo		jorobar	90
+jorobarlos		jorobar	101
+jorobarme		jorobar	31
+jorobarnos		jorobar	97
+jorobaron		jorobar	51
+jorobaros		jorobar	87
+jorobarse		jorobar	32
+jorobarte		jorobar	80
+jorobas		joroba	0	jorobar	20
+jorobas	jorobás	jorobar	28
+jorobase		jorobar	23
+jorobaseis		jorobar	61
+jorobasemos	jorobásemos	jorobar	56
+jorobasen		jorobar	60
+jorobases		jorobar	45
+jorobaste		jorobar	36
+jorobasteis		jorobar	59
+jorobe		jorobar	3,4
+jorobe	jorobé	jorobar	2
+jorobeis	jorobéis	jorobar	48
+jorobemos		jorobar	49,47
+joroben		jorobar	18,19
+jorobes		jorobar	12
+jorobes	jorobés	jorobar	1
+jorobo		jorobar	13
+jorobo	jorobó	jorobar	30
+jorongos		jorongo	0
+joropos		joropo	0
+jorovodes		jorovod	0
+jorundas		jorunda	0
+josea		josear	5,6
+josea	joseá	josear	7
+joseaba		josear	26
+joseabais		josear	65
+joseabamos	joseábamos	josear	66
+joseaban		josear	38
+joseabas		josear	64
+josead		josear	24
+joseada		joseado	15
+joseadas		joseado	35
+joseado		josear	22
+joseadoras		joseadora	0
+joseadores		joseador	0
+joseados		joseado	33
+joseais	joseáis	josear	40
+joseamos		josear	50
+josean		josear	9
+joseando		josear	46
+joseara		josear	23
+joseara	joseará	josear	52
+josearais		josear	61
+josearamos	joseáramos	josear	56
+josearan		josear	60
+josearan	josearán	josear	57
+josearas		josear	45
+josearas	josearás	josear	62
+joseare	josearé	josear	54
+joseareis	josearéis	josear	67
+josearemos		josear	63
+josearia	josearía	josear	53
+joseariais	josearíais	josear	69
+joseariamos	josearíamos	josear	55
+josearian	josearían	josear	70
+josearias	josearías	josear	68
+josearon		josear	51
+joseas		josear	20
+joseas	joseás	josear	28
+josease		josear	23
+joseaseis		josear	61
+joseasemos	joseásemos	josear	56
+joseasen		josear	60
+joseases		josear	45
+joseaste		josear	36
+joseasteis		josear	59
+josee		josear	3,4
+josee	joseé	josear	2
+joseeis	joseéis	josear	48
+joseemos		josear	49,47
+joseen		josear	18,19
+josees		josear	12
+josees	joseés	josear	1
+josefina		josefino	15
+josefinas		josefino	35	josefina	0
+josefinos		josefino	33,0
+joseo		josear	13
+joseo	joseó	josear	30
+josos		joso	0
+jotas		jota	0
+jotea		jotear	5,6
+jotea	joteá	jotear	7
+joteaba		jotear	26
+joteabais		jotear	65
+joteabamos	joteábamos	jotear	66
+joteaban		jotear	38
+joteabas		jotear	64
+jotead		jotear	24
+joteada		joteado	15
+joteadas		joteado	35
+joteado		jotear	22
+joteados		joteado	33
+joteais	joteáis	jotear	40
+joteamos		jotear	50
+jotean		jotear	9
+joteando		jotear	46
+joteara		jotear	23
+joteara	joteará	jotear	52
+jotearais		jotear	61
+jotearamos	joteáramos	jotear	56
+jotearan		jotear	60
+jotearan	jotearán	jotear	57
+jotearas		jotear	45
+jotearas	jotearás	jotear	62
+joteare	jotearé	jotear	54
+joteareis	jotearéis	jotear	67
+jotearemos		jotear	63
+jotearia	jotearía	jotear	53
+joteariais	jotearíais	jotear	69
+joteariamos	jotearíamos	jotear	55
+jotearian	jotearían	jotear	70
+jotearias	jotearías	jotear	68
+jotearon		jotear	51
+joteas		jotear	20
+joteas	joteás	jotear	28
+jotease		jotear	23
+joteaseis		jotear	61
+joteasemos	joteásemos	jotear	56
+joteasen		jotear	60
+joteases		jotear	45
+joteaste		jotear	36
+joteasteis		jotear	59
+jotee		jotear	3,4
+jotee	joteé	jotear	2
+joteeis	joteéis	jotear	48
+joteemos		jotear	49,47
+joteen		jotear	18,19
+jotees		jotear	12
+jotees	joteés	jotear	1
+joteo		jotear	13
+joteo	joteó	jotear	30
+jotera		jotero	15
+joteras		jotero	35	jotera	0
+joterias	joterías	jotería	0
+joteros		jotero	33,0
+jotes		jote	0
+jotitas		jotita	0
+jotitos		jotito	0
+jotos		joto	0
+jotrabas		jotraba	0
+joules		joule	0
+jovencillas		jovencilla	0
+jovencillos		jovencillo	0
+jovencisima	jovencísima	jovencísimo	15
+jovencisimas	jovencísimas	jovencísimo	35
+jovencisimos	jovencísimos	jovencísimo	33
+jovencita		jovencito	15
+jovencitas		jovencito	35	jovencita	0
+jovencitos		jovencito	33,0
+jovenes	jóvenes	joven	0
+jovenzuelas		jovenzuela	0
+jovenzuelos		jovenzuelo	0
+joviales		jovial	0
+jovialidades		jovialidad	0
+joviana		joviano	15
+jovianas		joviano	35
+jovianos		joviano	33
+joyas		joya	0
+joyceana		joyceano	15
+joyceanas		joyceano	35	joyceana	0
+joyceanos		joyceano	33,0
+joyeles		joyel	0
+joyeras		joyera	0
+joyerias	joyerías	joyería	0
+joyeros		joyero	0
+joyitas		joyita	0
+joyos		joyo	0
+joysticks		joystick	0
+juaga		juagar	5,6
+juaga	juagá	juagar	7
+juagaba		juagar	26
+juagabais		juagar	65
+juagabamos	juagábamos	juagar	66
+juagaban		juagar	38
+juagabas		juagar	64
+juagad		juagar	24
+juagada		juagado	15
+juagadas		juagado	35
+juagado		juagar	22
+juagados		juagado	33
+juagais	juagáis	juagar	40
+juagamos		juagar	50
+juagan		juagar	9
+juagando		juagar	46
+juagara		juagar	23
+juagara	juagará	juagar	52
+juagarais		juagar	61
+juagaramos	juagáramos	juagar	56
+juagaran		juagar	60
+juagaran	juagarán	juagar	57
+juagaras		juagar	45
+juagaras	juagarás	juagar	62
+juagare	juagaré	juagar	54
+juagareis	juagaréis	juagar	67
+juagaremos		juagar	63
+juagaria	juagaría	juagar	53
+juagariais	juagaríais	juagar	69
+juagariamos	juagaríamos	juagar	55
+juagarian	juagarían	juagar	70
+juagarias	juagarías	juagar	68
+juagaron		juagar	51
+juagarzos		juagarzo	0
+juagas		juagar	20
+juagas	juagás	juagar	28
+juagase		juagar	23
+juagaseis		juagar	61
+juagasemos	juagásemos	juagar	56
+juagasen		juagar	60
+juagases		juagar	45
+juagaste		juagar	36
+juagasteis		juagar	59
+juago		juagar	13
+juago	juagó	juagar	30
+juague		juagar	3,4
+juague	juagué	juagar	2
+juagueis	juaguéis	juagar	48
+juaguemos		juagar	49,47
+juaguen		juagar	18,19
+juagues		juagar	12
+juagues	juagués	juagar	1
+juanes		juane	0
+juanetes		juanete	0
+juanistas		juanista	0
+juanitos		juanito	0
+juarenses		juarense	0
+juaristas		juarista	0
+juatos		juato	0
+jubas		juba	0
+jubila		jubilar	5,6
+jubila	jubilá	jubilar	7
+jubilaba		jubilar	26
+jubilabais		jubilar	65
+jubilabamos	jubilábamos	jubilar	66
+jubilaban		jubilar	38
+jubilabas		jubilar	64
+jubilaciones		jubilación	0
+jubilad		jubilar	24
+jubilada		jubilado	15
+jubiladas		jubilado	35	jubilada	0
+jubilado		jubilar	22
+jubilados		jubilado	33,0
+jubilais	jubiláis	jubilar	40
+jubilamos		jubilar	50
+jubilan		jubilar	9
+jubilando		jubilar	46
+jubilandola	jubilándola	jubilar	141
+jubilandolas	jubilándolas	jubilar	158
+jubilandole	jubilándole	jubilar	117
+jubilandoles	jubilándoles	jubilar	136
+jubilandolo	jubilándolo	jubilar	103
+jubilandolos	jubilándolos	jubilar	165
+jubilandome	jubilándome	jubilar	127
+jubilandonos	jubilándonos	jubilar	131
+jubilandoos	jubilándoos	jubilar	174
+jubilandose	jubilándose	jubilar	120
+jubilandote	jubilándote	jubilar	119
+jubilaos		jubilar	78
+jubilara		jubilar	23
+jubilara	jubilará	jubilar	52
+jubilarais		jubilar	61
+jubilaramos	jubiláramos	jubilar	56
+jubilaran		jubilar	60
+jubilaran	jubilarán	jubilar	57
+jubilaras		jubilar	45
+jubilaras	jubilarás	jubilar	62
+jubilare	jubilaré	jubilar	54
+jubilareis	jubilaréis	jubilar	67
+jubilaremos		jubilar	63
+jubilaria	jubilaría	jubilar	53
+jubilariais	jubilaríais	jubilar	69
+jubilariamos	jubilaríamos	jubilar	55
+jubilarian	jubilarían	jubilar	70
+jubilarias	jubilarías	jubilar	68
+jubilarla		jubilar	89
+jubilarlas		jubilar	113
+jubilarle		jubilar	91
+jubilarles		jubilar	99
+jubilarlo		jubilar	90
+jubilarlos		jubilar	101
+jubilarme		jubilar	31
+jubilarnos		jubilar	97
+jubilaron		jubilar	51
+jubilaros		jubilar	87
+jubilarse		jubilar	32
+jubilarte		jubilar	80
+jubilas		jubilar	20
+jubilas	jubilás	jubilar	28
+jubilase		jubilar	23
+jubilaseis		jubilar	61
+jubilasemos	jubilásemos	jubilar	56
+jubilasen		jubilar	60
+jubilases		jubilar	45
+jubilaste		jubilar	36
+jubilasteis		jubilar	59
+jubilatas		jubilata	0
+jubilate		jubilar	8
+jubilate	jubílate	jubilar	14
+jubilatoria		jubilatorio	15
+jubilatorias		jubilatorio	35
+jubilatorios		jubilatorio	33
+jubile		jubilar	3,4
+jubile	jubilé	jubilar	2
+jubileis	jubiléis	jubilar	48
+jubilemonos	jubilémonos	jubilar	81
+jubilemos		jubilar	49,47
+jubilen		jubilar	18,19
+jubilense	jubílense	jubilar	41
+jubileos		jubileo	0
+jubiles		jubilar	12
+jubiles	jubilés	jubilar	1
+jubilese	jubílese	jubilar	79
+jubilo		jubilar	13
+jubilo	jubiló	jubilar	30
+jubilos	júbilos	júbilo	0
+jubilosa		jubiloso	15
+jubilosas		jubiloso	35
+jubilosos		jubiloso	33
+jubones		jubón	0
+jucas		juca	0
+juchiteca		juchiteco	15
+juchitecas		juchiteco	35	juchiteca	0
+juchitecos		juchiteco	33,0
+judaica		judaico	15
+judaicas		judaico	35
+judaice	judaicé	judaizar	2
+judaice	judaíce	judaizar	3,4
+judaiceis	judaicéis	judaizar	48
+judaicemos		judaizar	49,47
+judaicen	judaícen	judaizar	18,19
+judaices	judaicés	judaizar	1
+judaices	judaíces	judaizar	12
+judaicos		judaico	33
+judaiza	judaizá	judaizar	7
+judaiza	judaíza	judaizar	5,6
+judaizaba		judaizar	26
+judaizabais		judaizar	65
+judaizabamos	judaizábamos	judaizar	66
+judaizaban		judaizar	38
+judaizabas		judaizar	64
+judaizaciones		judaización	0
+judaizad		judaizar	24
+judaizada		judaizado	15
+judaizadas		judaizado	35
+judaizado		judaizar	22
+judaizados		judaizado	33
+judaizais	judaizáis	judaizar	40
+judaizamos		judaizar	50
+judaizan	judaízan	judaizar	9
+judaizando		judaizar	46
+judaizantes		judaizante	0
+judaizara		judaizar	23
+judaizara	judaizará	judaizar	52
+judaizarais		judaizar	61
+judaizaramos	judaizáramos	judaizar	56
+judaizaran		judaizar	60
+judaizaran	judaizarán	judaizar	57
+judaizaras		judaizar	45
+judaizaras	judaizarás	judaizar	62
+judaizare	judaizaré	judaizar	54
+judaizareis	judaizaréis	judaizar	67
+judaizaremos		judaizar	63
+judaizaria	judaizaría	judaizar	53
+judaizariais	judaizaríais	judaizar	69
+judaizariamos	judaizaríamos	judaizar	55
+judaizarian	judaizarían	judaizar	70
+judaizarias	judaizarías	judaizar	68
+judaizaron		judaizar	51
+judaizas	judaizás	judaizar	28
+judaizas	judaízas	judaizar	20
+judaizase		judaizar	23
+judaizaseis		judaizar	61
+judaizasemos	judaizásemos	judaizar	56
+judaizasen		judaizar	60
+judaizases		judaizar	45
+judaizaste		judaizar	36
+judaizasteis		judaizar	59
+judaizo	judaizó	judaizar	30
+judaizo	judaízo	judaizar	13
+judeidades		judeidad	0
+judeoconversas		judeoconversa	0
+judeoconversos		judeoconverso	0
+judeocristiana		judeocristiano	15
+judeocristianas		judeocristiano	35	judeocristiana	0
+judeocristianos		judeocristiano	33,0
+judeoespañola		judeoespañol	15
+judeoespañolas		judeoespañol	35
+judeoespañoles		judeoespañol	33
+judeomasonica	judeomasónica	judeomasónico	15
+judeopolaca		judeopolaco	15
+judeopolacas		judeopolaco	35
+judeopolacos		judeopolaco	33
+juderias	juderías	judería	0
+judia	judía	judío	15
+judias	judías	judío	35	judía	0
+judias verdes	judías verdes	judía verde	0
+judica		judicar	5,6
+judica	judicá	judicar	7
+judicaba		judicar	26
+judicabais		judicar	65
+judicabamos	judicábamos	judicar	66
+judicaban		judicar	38
+judicabas		judicar	64
+judicad		judicar	24
+judicada		judicado	15
+judicadas		judicado	35
+judicado		judicar	22
+judicados		judicado	33
+judicais	judicáis	judicar	40
+judicamos		judicar	50
+judican		judicar	9
+judicando		judicar	46
+judicara		judicar	23
+judicara	judicará	judicar	52
+judicarais		judicar	61
+judicaramos	judicáramos	judicar	56
+judicaran		judicar	60
+judicaran	judicarán	judicar	57
+judicaras		judicar	45
+judicaras	judicarás	judicar	62
+judicare	judicaré	judicar	54
+judicareis	judicaréis	judicar	67
+judicaremos		judicar	63
+judicaria	judicaría	judicar	53
+judicariais	judicaríais	judicar	69
+judicariamos	judicaríamos	judicar	55
+judicarian	judicarían	judicar	70
+judicarias	judicarías	judicar	68
+judicaron		judicar	51
+judicas		judicar	20
+judicas	judicás	judicar	28
+judicase		judicar	23
+judicaseis		judicar	61
+judicasemos	judicásemos	judicar	56
+judicasen		judicar	60
+judicases		judicar	45
+judicaste		judicar	36
+judicasteis		judicar	59
+judicate		judicar	8
+judicaturas		judicatura	0
+judiciales		judicial	0
+judicialice		judicializar	3,4
+judicialice	judicialicé	judicializar	2
+judicialiceis	judicialicéis	judicializar	48
+judicialicemos		judicializar	49,47
+judicialicen		judicializar	18,19
+judicialices		judicializar	12
+judicialices	judicialicés	judicializar	1
+judicializa		judicializar	5,6
+judicializa	judicializá	judicializar	7
+judicializaba		judicializar	26
+judicializabais		judicializar	65
+judicializabamos	judicializábamos	judicializar	66
+judicializaban		judicializar	38
+judicializabas		judicializar	64
+judicializaciones		judicialización	0
+judicializad		judicializar	24
+judicializada		judicializado	15
+judicializadas		judicializado	35
+judicializado		judicializar	22
+judicializados		judicializado	33
+judicializais	judicializáis	judicializar	40
+judicializamos		judicializar	50
+judicializan		judicializar	9
+judicializando		judicializar	46
+judicializandola	judicializándola	judicializar	141
+judicializandolas	judicializándolas	judicializar	158
+judicializandole	judicializándole	judicializar	117
+judicializandoles	judicializándoles	judicializar	136
+judicializandolo	judicializándolo	judicializar	103
+judicializandolos	judicializándolos	judicializar	165
+judicializandome	judicializándome	judicializar	127
+judicializandonos	judicializándonos	judicializar	131
+judicializandoos	judicializándoos	judicializar	174
+judicializandose	judicializándose	judicializar	120
+judicializandote	judicializándote	judicializar	119
+judicializara		judicializar	23
+judicializara	judicializará	judicializar	52
+judicializarais		judicializar	61
+judicializaramos	judicializáramos	judicializar	56
+judicializaran		judicializar	60
+judicializaran	judicializarán	judicializar	57
+judicializaras		judicializar	45
+judicializaras	judicializarás	judicializar	62
+judicializare	judicializaré	judicializar	54
+judicializareis	judicializaréis	judicializar	67
+judicializaremos		judicializar	63
+judicializaria	judicializaría	judicializar	53
+judicializariais	judicializaríais	judicializar	69
+judicializariamos	judicializaríamos	judicializar	55
+judicializarian	judicializarían	judicializar	70
+judicializarias	judicializarías	judicializar	68
+judicializarla		judicializar	89
+judicializarlas		judicializar	113
+judicializarle		judicializar	91
+judicializarles		judicializar	99
+judicializarlo		judicializar	90
+judicializarlos		judicializar	101
+judicializarme		judicializar	31
+judicializarnos		judicializar	97
+judicializaron		judicializar	51
+judicializaros		judicializar	87
+judicializarse		judicializar	32
+judicializarte		judicializar	80
+judicializas		judicializar	20
+judicializas	judicializás	judicializar	28
+judicializase		judicializar	23
+judicializaseis		judicializar	61
+judicializasemos	judicializásemos	judicializar	56
+judicializasen		judicializar	60
+judicializases		judicializar	45
+judicializaste		judicializar	36
+judicializasteis		judicializar	59
+judicializo		judicializar	13
+judicializo	judicializó	judicializar	30
+judicios		judicio	0
+judico		judicar	13
+judico	judicó	judicar	30
+judiega		judiego	15
+judiegas		judiego	35
+judiegos		judiego	33
+judiones		judión	0
+judios	judíos	judío	33,0
+judique		judicar	3,4
+judique	judiqué	judicar	2
+judiqueis	judiquéis	judicar	48
+judiquemos		judicar	49,47
+judiquen		judicar	18,19
+judiques		judicar	12
+judiques	judiqués	judicar	1
+judocas		judoca	0
+jueces		juez	0
+jueces de paz		juez de paz	0
+jueces pedaneos	jueces pedáneos	juez pedáneo	0
+juega		jugar	5,6
+juegan		jugar	9
+juegas		jugar	20
+juegazos		juegazo	0
+juego		jugar	13
+juegos		juego	0
+juegos de azar		juego de azar	0
+juegos de mesa		juego de mesa	0
+juegos de palabras		juego de palabras	0
+juegos de rol		juego de rol	0
+juegue		jugar	3,4
+jueguecitos		jueguecito	0
+jueguele	juéguele	jugar	75
+jueguen		jugar	18,19
+juegues		jugar	12
+jueguillos		jueguillo	0
+jueguitos		jueguito	0
+juelagranputas		juelagranputa	0
+juelgos		juelgo	0
+jueputas		jueputa	0
+juergas		juerga	0
+juerguistas		juerguista	0
+jueves larderos		jueves lardero	0
+jueyes		juey	0
+juezas		jueza	0
+juga	jugá	jugar	7
+jugaba		jugar	26
+jugabais		jugar	65
+jugabamos	jugábamos	jugar	66
+jugaban		jugar	38
+jugabas		jugar	64
+jugables		jugable	0
+jugad		jugar	24
+jugada		jugado	15
+jugadas		jugado	35	jugada	0
+jugadas de eleccion	jugadas de elección	jugada de elección	0
+jugado		jugar	22
+jugadoras		jugadora	0
+jugadorazos		jugadorazo	0
+jugadores		jugador	0
+jugados		jugado	33
+jugais	jugáis	jugar	40
+jugale		jugar	21
+jugamos		jugar	50
+jugando		jugar	46
+jugandola	jugándola	jugar	141
+jugandolas	jugándolas	jugar	158
+jugandole	jugándole	jugar	117
+jugandoles	jugándoles	jugar	136
+jugandolo	jugándolo	jugar	103
+jugandolos	jugándolos	jugar	165
+jugandome	jugándome	jugar	127
+jugandonos	jugándonos	jugar	131
+jugandoos	jugándoos	jugar	174
+jugandose	jugándose	jugar	120
+jugandote	jugándote	jugar	119
+jugara		jugar	23
+jugara	jugará	jugar	52
+jugarais		jugar	61
+jugaramos	jugáramos	jugar	56
+jugaran		jugar	60
+jugaran	jugarán	jugar	57
+jugaras		jugar	45
+jugaras	jugarás	jugar	62
+jugare	jugaré	jugar	54
+jugareis	jugaréis	jugar	67
+jugaremos		jugar	63
+jugaria	jugaría	jugar	53
+jugariais	jugaríais	jugar	69
+jugariamos	jugaríamos	jugar	55
+jugarian	jugarían	jugar	70
+jugarias	jugarías	jugar	68
+jugarla		jugar	89
+jugarlas		jugar	113
+jugarle		jugar	91
+jugarles		jugar	99
+jugarlo		jugar	90
+jugarlos		jugar	101
+jugarme		jugar	31
+jugarmela	jugármela	jugar	155
+jugarnos		jugar	97
+jugaron		jugar	51
+jugaros		jugar	87
+jugarretas		jugarreta	0
+jugarse		jugar	32
+jugarselo	jugárselo	jugar	104
+jugarte		jugar	80
+jugas	jugás	jugar	28
+jugase		jugar	23
+jugaseis		jugar	61
+jugasemos	jugásemos	jugar	56
+jugasen		jugar	60
+jugases		jugar	45
+jugaste		jugar	36
+jugasteis		jugar	59
+jugate		jugar	8
+juglares		juglar	0
+juglaresca		juglaresco	15
+juglarescas		juglaresco	35
+juglarescos		juglaresco	33
+juglarias	juglarías	juglaría	0
+jugo	jugó	jugar	30
+jugones		jugón	0
+jugos		jugo	0
+jugos gastricos	jugos gástricos	jugo gástrico	0
+jugosa		jugoso	15
+jugosas		jugoso	35
+jugosidades		jugosidad	0
+jugosos		jugoso	33
+jugue	jugué	jugar	2
+jugueis	juguéis	jugar	48
+juguemos		jugar	49,47
+jugueras		juguera	0
+jugues	jugués	jugar	1
+juguetea		juguetear	5,6
+juguetea	jugueteá	juguetear	7
+jugueteaba		juguetear	26
+jugueteabais		juguetear	65
+jugueteabamos	jugueteábamos	juguetear	66
+jugueteaban		juguetear	38
+jugueteabas		juguetear	64
+juguetead		juguetear	24
+jugueteada		jugueteado	15
+jugueteadas		jugueteado	35
+jugueteado		juguetear	22
+jugueteados		jugueteado	33
+jugueteais	jugueteáis	juguetear	40
+jugueteamos		juguetear	50
+juguetean		juguetear	9
+jugueteando		juguetear	46
+jugueteara		juguetear	23
+jugueteara	jugueteará	juguetear	52
+juguetearais		juguetear	61
+juguetearamos	jugueteáramos	juguetear	56
+juguetearan		juguetear	60
+juguetearan	juguetearán	juguetear	57
+juguetearas		juguetear	45
+juguetearas	juguetearás	juguetear	62
+jugueteare	juguetearé	juguetear	54
+jugueteareis	juguetearéis	juguetear	67
+juguetearemos		juguetear	63
+juguetearia	juguetearía	juguetear	53
+jugueteariais	juguetearíais	juguetear	69
+jugueteariamos	juguetearíamos	juguetear	55
+juguetearian	juguetearían	juguetear	70
+juguetearias	juguetearías	juguetear	68
+juguetearon		juguetear	51
+jugueteas		juguetear	20
+jugueteas	jugueteás	juguetear	28
+juguetease		juguetear	23
+jugueteaseis		juguetear	61
+jugueteasemos	jugueteásemos	juguetear	56
+jugueteasen		juguetear	60
+jugueteases		juguetear	45
+jugueteaste		juguetear	36
+jugueteasteis		juguetear	59
+juguetee		juguetear	3,4
+juguetee	jugueteé	juguetear	2
+jugueteeis	jugueteéis	juguetear	48
+jugueteemos		juguetear	49,47
+jugueteen		juguetear	18,19
+juguetees		juguetear	12
+juguetees	jugueteés	juguetear	1
+jugueteo		juguetear	13
+jugueteo	jugueteó	juguetear	30
+jugueteos		jugueteo	0
+jugueteras		juguetera	0
+jugueterias	jugueterías	juguetería	0
+jugueteros		juguetero	0
+juguetes		juguete	0
+juguetitos		juguetito	0
+juguetona		juguetón	15
+juguetonas		juguetón	35
+juguetones		juguetón	33
+juicios		juicio	0
+juiciosa		juicioso	15
+juiciosas		juicioso	35
+juiciosos		juicioso	33
+juidas		juida	0
+juisques		juisque	0
+juizios		juizio	0
+jujeña		jujeño	15
+jujeñas		jujeño	35	jujeña	0
+jujeños		jujeño	33,0
+jujus		juju	0
+julais		julai	0
+julas		jula	0
+juliana		juliano	15
+julianas		juliano	35	juliana	0
+julianos		juliano	33
+juliobrigenses		juliobrigense	0
+julios		julio	0
+juma		jumo	15
+jumaba		jumarse	83
+jumabais		jumarse	65
+jumabamos	jumábamos	jumarse	66
+jumaban		jumarse	38
+jumabas		jumarse	64
+jumada		jumado	15
+jumadas		jumado	35
+jumado		jumarse	22
+jumados		jumado	33
+jumais	jumáis	jumarse	40
+jumamos		jumarse	50
+juman		jumarse	9
+jumandose	jumándose	jumarse	46
+jumaos		jumarse	24
+jumara		jumarse	71
+jumara	jumará	jumarse	52
+jumarais		jumarse	61
+jumaramos	jumáramos	jumarse	56
+jumaran		jumarse	60
+jumaran	jumarán	jumarse	57
+jumaras		jumarse	45
+jumaras	jumarás	jumarse	62
+jumare	jumaré	jumarse	54
+jumareis	jumaréis	jumarse	67
+jumaremos		jumarse	63
+jumaria	jumaría	jumarse	84
+jumariais	jumaríais	jumarse	69
+jumariamos	jumaríamos	jumarse	55
+jumarian	jumarían	jumarse	70
+jumarias	jumarías	jumarse	68
+jumaron		jumarse	51
+jumas		jumo	35	juma	0	jumarse	20
+jumas	jumás	jumarse	28
+jumase		jumarse	71
+jumaseis		jumarse	61
+jumasemos	jumásemos	jumarse	56
+jumasen		jumarse	60
+jumases		jumarse	45
+jumaste		jumarse	36
+jumasteis		jumarse	59
+jumate		jumarse	7
+jumate	júmate	jumarse	6
+jume		jumarse	29
+jume	jumé	jumarse	2
+jumeis	juméis	jumarse	48
+jumemonos	jumémonos	jumarse	47
+jumense	júmense	jumarse	19
+jumentillos		jumentillo	0
+jumentos		jumento	0
+jumeras		jumera	0
+jumes		jume	0	jumarse	12
+jumes	jumés	jumarse	1
+jumese	júmese	jumarse	4
+jumiles		jumil	0
+jumillana		jumillano	15
+jumo		jumarse	13
+jumo	jumó	jumarse	30
+jumos		jumo	33,0
+jumpsuits		jumpsuit	0
+juncaceas	juncáceas	juncácea	0
+juncales		juncal	0
+juncias		juncia	0
+juncos		junco	0
+junenes		junene	0
+jungiana		jungiano	15
+jungianas		jungiano	35
+jungianos		jungiano	33
+junglas		jungla	0
+junguiana		junguiano	15
+junguianas		junguiano	35
+junguianos		junguiano	33
+junina		junino	15
+juninas		junino	35
+juninenses		juninense	0
+juninos		junino	33
+juniores	júniores	júnior	0
+junios		junio	0
+juniperos	juníperos	junípero	0
+junqueras		junquera	0
+junquillos		junquillo	0
+junta		junto	15	juntar	5,6
+junta	juntá	juntar	7
+juntaba		juntar	26
+juntabais		juntar	65
+juntabamos	juntábamos	juntar	66
+juntaban		juntar	38
+juntabas		juntar	64
+juntad		juntar	24
+juntada		juntado	15
+juntadas		juntado	35
+juntado		juntar	22
+juntados		juntado	33
+juntais	juntáis	juntar	40
+juntamos		juntar	50
+juntan		juntar	9
+juntando		juntar	46
+juntandola	juntándola	juntar	141
+juntandolas	juntándolas	juntar	158
+juntandole	juntándole	juntar	117
+juntandoles	juntándoles	juntar	136
+juntandolo	juntándolo	juntar	103
+juntandolos	juntándolos	juntar	165
+juntandome	juntándome	juntar	127
+juntandonos	juntándonos	juntar	131
+juntandoos	juntándoos	juntar	174
+juntandose	juntándose	juntar	120
+juntandote	juntándote	juntar	119
+juntaos		juntar	78
+juntara		juntar	23
+juntara	juntará	juntar	52
+juntarais		juntar	61
+juntaramos	juntáramos	juntar	56
+juntaran		juntar	60
+juntaran	juntarán	juntar	57
+juntaras		juntar	45
+juntaras	juntarás	juntar	62
+juntare	juntaré	juntar	54
+juntareis	juntaréis	juntar	67
+juntaremos		juntar	63
+juntaria	juntaría	juntar	53
+juntariais	juntaríais	juntar	69
+juntariamos	juntaríamos	juntar	55
+juntarian	juntarían	juntar	70
+juntarias	juntarías	juntar	68
+juntarla		juntar	89
+juntarlas		juntar	113
+juntarle		juntar	91
+juntarles		juntar	99
+juntarlo		juntar	90
+juntarlos		juntar	101
+juntarme		juntar	31
+juntarnos		juntar	97
+juntaron		juntar	51
+juntaros		juntar	87
+juntarse		juntar	32
+juntarsele	juntársele	juntar	162
+juntarte		juntar	80
+juntas		junto	35	junta	0	juntar	20
+juntas	juntás	juntar	28
+juntas municipales		junta municipal	0
+juntase		juntar	23
+juntaseis		juntar	61
+juntasemos	juntásemos	juntar	56
+juntasen		juntar	60
+juntases		juntar	45
+juntaste		juntar	36
+juntasteis		juntar	59
+juntate	júntate	juntar	14
+junte		juntar	3,4
+junte	junté	juntar	2
+junteis	juntéis	juntar	48
+juntemonos	juntémonos	juntar	81
+juntemos		juntar	49,47
+junten		juntar	18,19
+juntense	júntense	juntar	41
+juntera		juntero	15
+junteras		juntero	35	juntera	0
+junteros		juntero	33,0
+juntes		juntar	12
+juntes	juntés	juntar	1
+juntese	júntese	juntar	79
+juntilla		juntillo	15
+juntillas		juntillo	35
+juntillos		juntillo	33
+juntistas		juntista	0
+juntita		juntito	15
+juntitas		juntito	35
+juntitos		juntito	33
+junto		juntar	13
+junto	juntó	juntar	30
+juntos		junto	33
+junturas		juntura	0
+jupiteriana		jupiteriano	15
+jupiterianas		jupiteriano	35
+jupiterianos		jupiteriano	33
+jupiterina		jupiterino	15
+jupiterinas		jupiterino	35
+jupiterinos		jupiterino	33
+jura		jurar	5,6
+jura	jurá	jurar	7
+juraba		jurar	26
+jurabais		jurar	65
+jurabamos	jurábamos	jurar	66
+juraban		jurar	38
+jurabas		jurar	64
+juracos		juraco	0
+jurad		jurar	24
+jurada		jurado	15
+juradas		jurada	0	jurado	35
+jurado		jurar	22
+jurados		jurado	0,33
+jurais	juráis	jurar	40
+juralo	júralo	jurar	25
+jurame	júrame	jurar	10
+juramelo	júramelo	jurar	105
+juramenta		juramentar	5,6
+juramenta	juramentá	juramentar	7
+juramentaba		juramentar	26
+juramentabais		juramentar	65
+juramentabamos	juramentábamos	juramentar	66
+juramentaban		juramentar	38
+juramentabas		juramentar	64
+juramentaciones		juramentación	0
+juramentad		juramentar	24
+juramentada		juramentado	15
+juramentadas		juramentado	35
+juramentado		juramentar	22
+juramentados		juramentado	33,0
+juramentais	juramentáis	juramentar	40
+juramentamos		juramentar	50
+juramentan		juramentar	9
+juramentando		juramentar	46
+juramentandola	juramentándola	juramentar	141
+juramentandolas	juramentándolas	juramentar	158
+juramentandole	juramentándole	juramentar	117
+juramentandoles	juramentándoles	juramentar	136
+juramentandolo	juramentándolo	juramentar	103
+juramentandolos	juramentándolos	juramentar	165
+juramentandome	juramentándome	juramentar	127
+juramentandonos	juramentándonos	juramentar	131
+juramentandoos	juramentándoos	juramentar	174
+juramentandose	juramentándose	juramentar	120
+juramentandote	juramentándote	juramentar	119
+juramentara		juramentar	23
+juramentara	juramentará	juramentar	52
+juramentarais		juramentar	61
+juramentaramos	juramentáramos	juramentar	56
+juramentaran		juramentar	60
+juramentaran	juramentarán	juramentar	57
+juramentaras		juramentar	45
+juramentaras	juramentarás	juramentar	62
+juramentare	juramentaré	juramentar	54
+juramentareis	juramentaréis	juramentar	67
+juramentaremos		juramentar	63
+juramentaria	juramentaría	juramentar	53
+juramentariais	juramentaríais	juramentar	69
+juramentariamos	juramentaríamos	juramentar	55
+juramentarian	juramentarían	juramentar	70
+juramentarias	juramentarías	juramentar	68
+juramentarla		juramentar	89
+juramentarlas		juramentar	113
+juramentarle		juramentar	91
+juramentarles		juramentar	99
+juramentarlo		juramentar	90
+juramentarlos		juramentar	101
+juramentarme		juramentar	31
+juramentarnos		juramentar	97
+juramentaron		juramentar	51
+juramentaros		juramentar	87
+juramentarse		juramentar	32
+juramentarte		juramentar	80
+juramentas		juramentar	20
+juramentas	juramentás	juramentar	28
+juramentase		juramentar	23
+juramentaseis		juramentar	61
+juramentasemos	juramentásemos	juramentar	56
+juramentasen		juramentar	60
+juramentases		juramentar	45
+juramentaste		juramentar	36
+juramentasteis		juramentar	59
+juramente		juramentar	3,4
+juramente	juramenté	juramentar	2
+juramenteis	juramentéis	juramentar	48
+juramentemos		juramentar	49,47
+juramenten		juramentar	18,19
+juramentes		juramentar	12
+juramentes	juramentés	juramentar	1
+juramento		juramentar	13
+juramento	juramentó	juramentar	30
+juramentos		juramento	0
+juramos		jurar	50
+juran		jurar	9
+jurando		jurar	46
+jurandola	jurándola	jurar	141
+jurandolas	jurándolas	jurar	158
+jurandole	jurándole	jurar	117
+jurandoles	jurándoles	jurar	136
+jurandolo	jurándolo	jurar	103
+jurandolos	jurándolos	jurar	165
+jurandome	jurándome	jurar	127
+jurandonos	jurándonos	jurar	131
+jurandoos	jurándoos	jurar	174
+jurandose	jurándose	jurar	120
+jurandote	jurándote	jurar	119
+jurara		jurar	23
+jurara	jurará	jurar	52
+jurarais		jurar	61
+juraramos	juráramos	jurar	56
+juraran		jurar	60
+juraran	jurarán	jurar	57
+juraras		jurar	45
+juraras	jurarás	jurar	62
+jurare	juraré	jurar	54
+jurareis	juraréis	jurar	67
+juraremos		jurar	63
+juraria	juraría	jurar	53
+jurariais	juraríais	jurar	69
+jurariamos	juraríamos	jurar	55
+jurarian	jurarían	jurar	70
+jurarias	jurarías	jurar	68
+jurarla		jurar	89
+jurarlas		jurar	113
+jurarle		jurar	91
+jurarles		jurar	99
+jurarlo		jurar	90
+jurarlos		jurar	101
+jurarme		jurar	31
+jurarnos		jurar	97
+juraron		jurar	51
+juraros		jurar	87
+jurarse		jurar	32
+jurarte		jurar	80
+juras		jurar	20
+juras	jurás	jurar	28
+jurase		jurar	23
+juraseis		jurar	61
+jurasemos	jurásemos	jurar	56
+jurasen		jurar	60
+jurases		jurar	45
+jurasica	jurásica	jurásico	15
+jurasicas	jurásicas	jurásico	35
+jurasicos	jurásicos	jurásico	33
+juraste		jurar	36
+jurasteis		jurar	59
+jurate		jurar	8
+juratoria		juratorio	15
+jure		jurar	3,4
+jure	juré	jurar	2
+jureis	juréis	jurar	48
+jureles		jurel	0
+juremas		jurema	0
+jureme	júreme	jurar	88
+juremos		jurar	49,47
+juren		jurar	18,19
+jures		jurar	12
+jures	jurés	jurar	1
+juridica	jurídica	jurídico	15
+juridicas	jurídicas	jurídico	35
+juridicidades		juridicidad	0
+juridicistas		juridicista	0
+juridicos	jurídicos	jurídico	33
+jurisconsultas		jurisconsulta	0
+jurisconsultos		jurisconsulto	0
+jurisdiccionales		jurisdiccional	0
+jurisdicciones		jurisdicción	0
+jurisperitas		jurisperita	0
+jurisperitos		jurisperito	0
+jurisprudenciales		jurisprudencial	0
+jurisprudencias		jurisprudencia	0
+juristas		jurista	0
+juro		jurar	13
+juro	juró	jurar	30
+juros		juro	0
+justa		justo	15	justar	5,6
+justa	justá	justar	7
+justaba		justar	26
+justabais		justar	65
+justabamos	justábamos	justar	66
+justaban		justar	38
+justabas		justar	64
+justad		justar	24
+justada		justado	15
+justadas		justado	35
+justado		justar	22
+justados		justado	33
+justais	justáis	justar	40
+justamos		justar	50
+justan		justar	9
+justando		justar	46
+justanes		justán	0
+justara		justar	23
+justara	justará	justar	52
+justarais		justar	61
+justaramos	justáramos	justar	56
+justaran		justar	60
+justaran	justarán	justar	57
+justaras		justar	45
+justaras	justarás	justar	62
+justare	justaré	justar	54
+justareis	justaréis	justar	67
+justaremos		justar	63
+justaria	justaría	justar	53
+justariais	justaríais	justar	69
+justariamos	justaríamos	justar	55
+justarian	justarían	justar	70
+justarias	justarías	justar	68
+justaron		justar	51
+justas		justo	35	justa	0	justar	20
+justas	justás	justar	28
+justase		justar	23
+justaseis		justar	61
+justasemos	justásemos	justar	56
+justasen		justar	60
+justases		justar	45
+justaste		justar	36
+justasteis		justar	59
+juste		justar	3,4
+juste	justé	justar	2
+justedades		justedad	0
+justeis	justéis	justar	48
+justemos		justar	49,47
+justen		justar	18,19
+justes		justar	12
+justes	justés	justar	1
+justezas		justeza	0
+justiciables		justiciable	0
+justicialismos		justicialismo	0
+justicialistas		justicialista	0
+justicias		justicia	0
+justicias mayores		justicia mayor	0
+justiciera		justiciero	15
+justicieras		justiciero	35
+justicieros		justiciero	33,0
+justifica		justificar	5,6
+justifica	justificá	justificar	7
+justificaba		justificar	26
+justificabais		justificar	65
+justificabamos	justificábamos	justificar	66
+justificaban		justificar	38
+justificabas		justificar	64
+justificables		justificable	0
+justificaciones		justificación	0
+justificad		justificar	24
+justificada		justificado	15
+justificadas		justificado	35
+justificado		justificar	22
+justificadora		justificador	15
+justificadores		justificador	33,0
+justificados		justificado	33
+justificais	justificáis	justificar	40
+justificamos		justificar	50
+justifican		justificar	9
+justificando		justificar	46
+justificandola	justificándola	justificar	141
+justificandolas	justificándolas	justificar	158
+justificandole	justificándole	justificar	117
+justificandoles	justificándoles	justificar	136
+justificandolo	justificándolo	justificar	103
+justificandolos	justificándolos	justificar	165
+justificandome	justificándome	justificar	127
+justificandonos	justificándonos	justificar	131
+justificandoos	justificándoos	justificar	174
+justificandose	justificándose	justificar	120
+justificandote	justificándote	justificar	119
+justificantes		justificante	0
+justificara		justificar	23
+justificara	justificará	justificar	52
+justificarais		justificar	61
+justificaramos	justificáramos	justificar	56
+justificaran		justificar	60
+justificaran	justificarán	justificar	57
+justificaras		justificar	45
+justificaras	justificarás	justificar	62
+justificare	justificaré	justificar	54
+justificareis	justificaréis	justificar	67
+justificaremos		justificar	63
+justificaria	justificaría	justificar	53
+justificariais	justificaríais	justificar	69
+justificariamos	justificaríamos	justificar	55
+justificarian	justificarían	justificar	70
+justificarias	justificarías	justificar	68
+justificarla		justificar	89
+justificarlas		justificar	113
+justificarle		justificar	91
+justificarles		justificar	99
+justificarlo		justificar	90
+justificarlos		justificar	101
+justificarme		justificar	31
+justificarnos		justificar	97
+justificaron		justificar	51
+justificaros		justificar	87
+justificarse		justificar	32
+justificarte		justificar	80
+justificas		justificar	20
+justificas	justificás	justificar	28
+justificase		justificar	23
+justificaseis		justificar	61
+justificasemos	justificásemos	justificar	56
+justificasen		justificar	60
+justificases		justificar	45
+justificaste		justificar	36
+justificasteis		justificar	59
+justificate		justificar	8
+justificativa		justificativo	15
+justificativas		justificativo	35
+justificativos		justificativo	33
+justifico		justificar	13
+justifico	justificó	justificar	30
+justifique		justificar	3,4
+justifique	justifiqué	justificar	2
+justifiqueis	justifiquéis	justificar	48
+justifiquemos		justificar	49,47
+justifiquen		justificar	18,19
+justifiques		justificar	12
+justifiques	justifiqués	justificar	1
+justillos		justillo	0
+justinianas		justiniano	35
+justinianea		justinianeo	15
+justinianeas		justinianeo	35
+justinianeos		justinianeo	33
+justiprecia		justipreciar	5,6
+justiprecia	justipreciá	justipreciar	7
+justipreciaba		justipreciar	26
+justipreciabais		justipreciar	65
+justipreciabamos	justipreciábamos	justipreciar	66
+justipreciaban		justipreciar	38
+justipreciabas		justipreciar	64
+justipreciad		justipreciar	24
+justipreciada		justipreciado	15
+justipreciadas		justipreciado	35
+justipreciado		justipreciar	22
+justipreciados		justipreciado	33
+justipreciais	justipreciáis	justipreciar	40
+justipreciamos		justipreciar	50
+justiprecian		justipreciar	9
+justipreciando		justipreciar	46
+justipreciandola	justipreciándola	justipreciar	141
+justipreciandolas	justipreciándolas	justipreciar	158
+justipreciandole	justipreciándole	justipreciar	117
+justipreciandoles	justipreciándoles	justipreciar	136
+justipreciandolo	justipreciándolo	justipreciar	103
+justipreciandolos	justipreciándolos	justipreciar	165
+justipreciandome	justipreciándome	justipreciar	127
+justipreciandonos	justipreciándonos	justipreciar	131
+justipreciandoos	justipreciándoos	justipreciar	174
+justipreciandose	justipreciándose	justipreciar	120
+justipreciandote	justipreciándote	justipreciar	119
+justipreciara		justipreciar	23
+justipreciara	justipreciará	justipreciar	52
+justipreciarais		justipreciar	61
+justipreciaramos	justipreciáramos	justipreciar	56
+justipreciaran		justipreciar	60
+justipreciaran	justipreciarán	justipreciar	57
+justipreciaras		justipreciar	45
+justipreciaras	justipreciarás	justipreciar	62
+justipreciare	justipreciaré	justipreciar	54
+justipreciareis	justipreciaréis	justipreciar	67
+justipreciaremos		justipreciar	63
+justipreciaria	justipreciaría	justipreciar	53
+justipreciariais	justipreciaríais	justipreciar	69
+justipreciariamos	justipreciaríamos	justipreciar	55
+justipreciarian	justipreciarían	justipreciar	70
+justipreciarias	justipreciarías	justipreciar	68
+justipreciarla		justipreciar	89
+justipreciarlas		justipreciar	113
+justipreciarle		justipreciar	91
+justipreciarles		justipreciar	99
+justipreciarlo		justipreciar	90
+justipreciarlos		justipreciar	101
+justipreciarme		justipreciar	31
+justipreciarnos		justipreciar	97
+justipreciaron		justipreciar	51
+justipreciaros		justipreciar	87
+justipreciarse		justipreciar	32
+justipreciarte		justipreciar	80
+justiprecias		justipreciar	20
+justiprecias	justipreciás	justipreciar	28
+justipreciase		justipreciar	23
+justipreciaseis		justipreciar	61
+justipreciasemos	justipreciásemos	justipreciar	56
+justipreciasen		justipreciar	60
+justipreciases		justipreciar	45
+justipreciaste		justipreciar	36
+justipreciasteis		justipreciar	59
+justiprecie		justipreciar	3,4
+justiprecie	justiprecié	justipreciar	2
+justiprecieis	justipreciéis	justipreciar	48
+justipreciemos		justipreciar	49,47
+justiprecien		justipreciar	18,19
+justiprecies		justipreciar	12
+justiprecies	justipreciés	justipreciar	1
+justiprecio		justipreciar	13
+justiprecio	justipreció	justipreciar	30
+justiprecios		justiprecio	0
+justisima	justísima	justísimo	15
+justisimas	justísimas	justísimo	35
+justisimos	justísimos	justísimo	33
+justita		justito	15
+justitas		justito	35
+justitos		justito	33
+justo		justar	13
+justo	justó	justar	30
+justofues	justofués	justofué	0
+justojueces		justojuez	0
+justos		justo	33
+jutas		juta	0
+jutiapaneca		jutiapaneco	15
+jutiapanecas		jutiapaneco	35	jutiapaneca	0
+jutiapanecos		jutiapaneco	33,0
+jutias	jutías	jutía	0
+jutores	jútores	jútor	0
+jutos		juto	0
+jutungos		jutungo	33,0
+juveniles		juvenil	0
+juventina		juventino	15
+juventinas		juventino	35	juventina	0
+juventinos		juventino	33,0
+juventudes		juventud	0
+juycios		juycio	0
+juyzios		juyzio	0
+juzga		juzgar	5,6
+juzga	juzgá	juzgar	7
+juzgaba		juzgar	26
+juzgabais		juzgar	65
+juzgabamos	juzgábamos	juzgar	66
+juzgaban		juzgar	38
+juzgabas		juzgar	64
+juzgad		juzgar	24
+juzgada		juzgado	15
+juzgadas		juzgado	35
+juzgado		juzgar	22
+juzgadora		juzgador	15
+juzgadoras		juzgador	35
+juzgadores		juzgador	33,0
+juzgados		juzgado	0,33
+juzgados de instruccion	juzgados de instrucción	juzgado de instrucción	0
+juzgados de paz		juzgado de paz	0
+juzgados de primera instancia		juzgado de primera instancia	0
+juzgais	juzgáis	juzgar	40
+juzgamientos		juzgamiento	0
+juzgamos		juzgar	50
+juzgan		juzgar	9
+juzgando		juzgar	46
+juzgandola	juzgándola	juzgar	141
+juzgandolas	juzgándolas	juzgar	158
+juzgandole	juzgándole	juzgar	117
+juzgandoles	juzgándoles	juzgar	136
+juzgandolo	juzgándolo	juzgar	103
+juzgandolos	juzgándolos	juzgar	165
+juzgandome	juzgándome	juzgar	127
+juzgandonos	juzgándonos	juzgar	131
+juzgandoos	juzgándoos	juzgar	174
+juzgandose	juzgándose	juzgar	120
+juzgandote	juzgándote	juzgar	119
+juzgaos		juzgao	0	juzgar	78
+juzgara		juzgar	23
+juzgara	juzgará	juzgar	52
+juzgarais		juzgar	61
+juzgaramos	juzgáramos	juzgar	56
+juzgaran		juzgar	60
+juzgaran	juzgarán	juzgar	57
+juzgaras		juzgar	45
+juzgaras	juzgarás	juzgar	62
+juzgare	juzgaré	juzgar	54
+juzgareis	juzgaréis	juzgar	67
+juzgaremos		juzgar	63
+juzgaria	juzgaría	juzgar	53
+juzgariais	juzgaríais	juzgar	69
+juzgariamos	juzgaríamos	juzgar	55
+juzgarian	juzgarían	juzgar	70
+juzgarias	juzgarías	juzgar	68
+juzgarla		juzgar	89
+juzgarlas		juzgar	113
+juzgarle		juzgar	91
+juzgarles		juzgar	99
+juzgarlo		juzgar	90
+juzgarlos		juzgar	101
+juzgarme		juzgar	31
+juzgarnos		juzgar	97
+juzgaron		juzgar	51
+juzgaros		juzgar	87
+juzgarse		juzgar	32
+juzgarte		juzgar	80
+juzgas		juzgar	20
+juzgas	juzgás	juzgar	28
+juzgase		juzgar	23
+juzgaseis		juzgar	61
+juzgasemos	juzgásemos	juzgar	56
+juzgasen		juzgar	60
+juzgases		juzgar	45
+juzgaste		juzgar	36
+juzgasteis		juzgar	59
+juzgate	júzgate	juzgar	14
+juzgo		juzgar	13
+juzgo	juzgó	juzgar	30
+juzgue		juzgar	3,4
+juzgue	juzgué	juzgar	2
+juzgueis	juzguéis	juzgar	48
+juzguemos		juzgar	49,47
+juzguen		juzgar	18,19
+juzgues		juzgar	12
+juzgues	juzgués	juzgar	1
+juzguese	júzguese	juzgar	79

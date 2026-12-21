@@ -4,7 +4,7 @@ Checked on 18 December 2026. Check again before registering.
 
 ## Exam format
 
-Source: [official A2 model exam, version 2020](https://seul.cervantes.es/imagenes/File/DELE_modelos%20del%20examen_2025/DELE_A2_v2020_Modelo0.pdf) (Instituto Cervantes Seoul). Its speaking section is marked as valid from the February 2020 session.
+Source: [official A2 model exam, version 2020](https://seul.cervantes.es/imagenes/File/DELE_modelos%20del%20examen_2025/DELE_A2_v2020_Modelo0.pdf) (Instituto Cervantes Seoul). Its speaking section is marked as valid from the February 2020 session. Text lengths: [official A2 specifications 2020](https://agenda.cervantes.es/sites/default/files/Especificaciones_DELE_A2_2020.pdf), read on 22 December 2026.
 
 | Test | Time | Tasks | Questions |
 |---|---|---|---|
@@ -20,12 +20,16 @@ Source: [official A2 model exam, version 2020](https://seul.cervantes.es/imagene
 3. Three short personal texts. Match 6 questions to person A, B or C.
 4. One longer text, such as a blog. 6 questions, options A–C.
 
+Text lengths, from the official specifications: task 1, 250–300 words. Task 2, 50–80 words each. Task 3, 100–120 words each. Task 4, 375–425 words.
+
 ### Listening (everything is played twice)
 
 1. Six short conversations. Choose the right picture, A–C.
 2. Six radio adverts or programme extracts, one question each. Options A–C.
 3. One conversation between two people. Decide if 6 sentences are about person A, person B or neither.
 4. Seven messages plus an example. Match them to 11 sentences, one of which is used by the example.
+
+Text lengths, from the official specifications: task 1, 50–80 words each. Task 2, 40–60 words each. Task 3, 225–275 words. Task 4, 30–50 words each.
 
 ### Writing
 
@@ -72,7 +76,8 @@ The curriculum follows the Plan Curricular del Instituto Cervantes (PCIC), level
 ## Not confirmed
 
 - **The official exam guide could not be opened.** The old exam website now redirects to a page that says a new one is being prepared. The format above comes from the official model exam instead.
-- **Speaking time.** The model exam says 12 minutes of preparation. The Naples page says 15 + 15. This plan uses the model exam.
+- **Speaking time.** The model exam and the official specifications say 12 minutes of preparation and 12 minutes of exam. The Naples page says 15 + 15. This plan uses 12 + 12.
 - **Where to sit the exam.** No official page that was checked confirms an A2 session in Dubai or elsewhere in the UAE. Ask the exam centre. The speaking test may be on a different day from the written tests.
+- **Reading time before each listening task.** The exam gives a short time to read the questions, but no official page that could be opened states the seconds. Do not give a number.
 - **A1 or A2 labels.** The web version of the PCIC was read through a text extraction that lost some of the A1/A2 column labels, and part of the grammar page was only read as a summary. Check the live page when a point is in doubt.
 - **The Berlin page shows an older format** (5 reading tasks, 3 writing tasks). Don't use it, and be careful with practice books from before 2020.
