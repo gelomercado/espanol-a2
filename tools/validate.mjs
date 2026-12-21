@@ -25,6 +25,7 @@ const config = read('config.json'), plan = read('plan.json'), curriculum = read(
 /* ---------- plan and full days ---------- */
 plan.days.forEach((d, i) => { if (d.day !== i + 1) bad('plan.json', `day ${i + 1} has the wrong number`); });
 if (plan.weeks.length * 7 !== plan.days.length) bad('plan.json', 'needs 7 days for every week');
+if (Number(readFileSync(join(root, 'main.js'), 'utf8').match(/const VERSION = (\d+)/)?.[1]) !== config.version) bad('config.json', 'version must be the same number as VERSION in main.js');
 const full = files('days');
 if (full.length !== config.daysReady) bad('config.json', `daysReady is ${config.daysReady} but there are ${full.length} files in days/`);
 

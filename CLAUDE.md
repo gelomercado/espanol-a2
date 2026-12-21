@@ -76,5 +76,6 @@ Spanish to English and back, about 121,000 entries, for any word the learner mee
 ## App rules
 
 - Saved progress lives in `localStorage` under `dele-a2-progress`. Never rename or drop a key the app already uses.
+- When `main.js` or `main.css` changes, raise `VERSION` in `main.js` and `version` in `config.json` together. Phones then load the new app at the first opening. A new day needs only `daysReady`.
 - Everything must work without internet. `saveOffline()` in `main.js` saves the whole app after each opening; a new kind of file must be added there. The Dictionary page shows whether it is complete.
 - `sw.js` can pair files from two versions on a slow connection. If `index.html` and the script must change together, give the script a new file name.
