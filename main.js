@@ -17,7 +17,7 @@ let config, plan, curriculum, openedOn;
             t = texts, p = ticked points, m = self-marks 0-3, done = date finished
    mine = words added from the dictionary, looked = last words looked up */
 const KEY = 'dele-a2-progress';
-const VERSION = 4; // the same number as "version" in config.json: see newVersion()
+const VERSION = 5; // the same number as "version" in config.json: see newVersion()
 let state = { done: {}, scores: {}, texts: {}, theme: 'dark', days: {}, srs: {}, miss: {}, active: {}, best: {}, mine: {}, looked: [], name: '', city: '', slow: false };
 try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* start fresh */ }
 function save() {
@@ -332,14 +332,15 @@ async function homePage() {
     main = `<section class="hero"><div class="split"><div><p class="tag">Día ${n} of ${plan.days.length}</p><h2>${esc(d.topicEn)}</h2><p class="soft" lang="es">${esc(d.topic)}</p></div>${done ? ring(done / d.sections.length, `${done} of ${d.sections.length} steps done`) : ''}</div>
       ${link(`day/${n}${done ? '/' + (next ? next.id : 'finish') : ''}`, done ? (next ? `Continue: ${esc(next.title.split(':')[0])}` : 'See your results') : `Start Día ${n}`, 'btn primary')}
       <p class="soft small">About ${hours(d.minutes)} in ${d.sections.length} steps. Stop any time, your place is saved.</p></section>`;
-  } else main = `<section class="hero"><p class="tag">You're up to date</p><h2>Next: ${esc(plan.days[n - 1].topic)}</h2><p>Día ${n} is not in the app yet. Ask for your next reviewer in your DELE A2 project, and keep your words fresh here until it arrives.</p></section>`;
+  } else main = `<section class="hero"><p class="tag">You're up to date</p><h2>Next: ${esc(plan.days[n - 1].topic)}</h2><p>Día ${n} is not in the app yet. New days arrive by themselves: open the app with internet to get them. Keep your words fresh until then.</p></section>`;
   const words = await pool(), due = words.filter(isDue).length, miss = Object.keys(state.miss).length;
   const practice = words.length || miss ? `<section class="panel"><h2>Quick practice</h2>
     ${words.length ? link('words/cards', `<span><b>Word cards</b><small>${due ? plural(due, 'word') + ' to review today' : 'All reviewed for today'}</small></span>`, 'tile') : ''}
     ${words.length ? link('words/match', '<span><b>Match the pairs</b><small>Six pairs against the clock</small></span>', 'tile') : ''}
     ${miss ? link('words/fix', `<span><b>Fix my mistakes</b><small>${plural(miss, 'question')} to get right</small></span>`, 'tile') : ''}</section>` : '';
   const dates = studyDates(), week = Array.from({ length: 7 }, (_, i) => addDays(openedOn, i - 6));
-  const behind = plan.days.length - (n - 1) - left, reg = dayDiff(openedOn, config.registrationCloses);
+  const todo = plan.days.filter(d => !peek(d.day).done).length, behind = todo - left, // days can be finished out of order
+     reg = dayDiff(openedOn, config.registrationCloses);
   return `<div class="split"><h1>${hi}${state.name ? ', ' + esc(state.name) : ''}!</h1><button type="button" class="round" data-do="theme" aria-label="Switch light or dark mode">◐</button></div>
     ${state.name || state.skipName ? '' : `<form class="panel" data-do="who"><h2>What's your name?</h2><p class="soft small">The app uses it in emails and model answers. It is saved only on this phone.</p>
       <label>First name<input name="name" type="text" autocomplete="given-name" required></label><label>City where you live<input name="city" type="text" placeholder="Dubái" autocomplete="off"></label><div class="row"><button class="primary">Save</button><button type="button" data-do="skipName">Not now</button></div></form>`}
@@ -347,7 +348,7 @@ async function homePage() {
     <section class="panel"><div class="split"><h2>${s ? plural(s, 'day') + ' in a row' : 'Start your streak today'}</h2></div><div class="week">${week.map(d => `<div class="${dates.has(d) ? 'hit' : ''}${d === openedOn ? ' now' : ''}"><span>${'SMTWTFS'[new Date(d).getUTCDay()]}</span><i>${dates.has(d) ? ICON.tick : ''}</i></div>`).join('')}</div></section>
     ${practice}
     ${left > 0 ? `<section class="panel"><h2>${plural(left, 'day')} to the exam</h2><p class="soft">DELE A2, ${niceDate(config.examDate)}. ${reg >= 0 ? `Registration closes on ${niceDate(config.registrationCloses)}, in ${plural(reg, 'day')}.` : ''}</p>
-      ${n > 1 && n <= plan.days.length && behind > 0 ? `<p class="soft">You have ${plural(105 - n + 1, 'plan day')} left, so you need ${behind === 1 ? 'one extra day' : behind + ' extra days'} of study to finish in time. A Friday is a good moment for two.</p>` : ''}</section>` : ''}`;
+      ${n > 1 && n <= plan.days.length && behind > 0 ? `<p class="soft">You have ${plural(todo, 'plan day')} left, so you need ${behind === 1 ? 'one extra day' : behind + ' extra days'} of study to finish in time. A Friday is a good moment for two.</p>` : ''}</section>` : ''}`;
 }
 const hours = m => (m < 90 ? `${m} minutes` : `${(Math.round(m / 15) / 4).toString().replace('.25', '¼').replace('.5', '½').replace('.75', '¾')} hours`);
 
@@ -401,6 +402,7 @@ async function finishPage(n) {
     <section class="hero"><div class="split"><div><p class="tag">Día ${n}</p><h2>${t.got} / ${t.total} right</h2><p class="soft">${open ? `${plural(open, 'question')} still to answer.` : t.got >= need ? `Above the 60% target (${need}).` : `The target is 60%, or ${need}. Fix your mistakes and it will come.`}</p></div>${ring(part, `${Math.round(part * 100)} percent right`)}</div>
       ${t.parts.map(p => `<div class="bar-row"><span>${esc(p.name)}</span><span class="soft">${p.seen ? `${p.got} / ${p.total}` : 'not done'}</span><div class="meter"><i style="width:${p.got / p.total * 100}%"></i></div></div>`).join('')}</section>
     <button type="button" class="${rec.done ? '' : 'primary '}wide" data-do="finish">${rec.done ? `Finished on ${niceDate(rec.done)} (tap to undo)` : `Mark Día ${n} as finished`}</button>
+    ${rec.done && n < config.daysReady && !peek(n + 1).done ? link(`day/${n + 1}`, `Study ahead: Día ${n + 1}`, 'btn primary') : ''}
     <section class="panel"><h2>Get your work marked</h2><p>Copy your results and texts, then paste them in your DELE A2 project. Claude marks them like an examiner and brings your mistakes back in later days.</p><button type="button" class="wide" data-do="copyDay">Copy my results</button></section>
     ${wrong.length ? `<section class="panel"><h2>${plural(wrong.length, 'mistake')} to fix</h2>${wrong.slice(0, 8).map(([it, s]) => `<p><span lang="es">${inline(it.q)}</span><br><b class="yes" lang="es">${esc(it.options ? it.options[it.answer] : it.accept[0])}</b> <span class="soft small">${esc(s.title.split(':')[0])}</span></p>`).join('')}${wrong.length > 8 ? `<p class="soft">And ${wrong.length - 8} more.</p>` : ''}${link('words/fix', 'Fix my mistakes', 'btn')}</section>` : ''}`;
 }
