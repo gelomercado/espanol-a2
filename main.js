@@ -325,7 +325,7 @@ async function homePage() {
   const n = nextDay(), left = dayDiff(openedOn, config.examDate), s = streak(), h = dubaiHour();
   const hi = h < 5 || h >= 20 ? '¡Buenas noches' : h < 14 ? '¡Buenos días' : '¡Buenas tardes';
   let main;
-  if (left === 0) main = `<section class="hero"><h2>¡Mucha suerte!</h2><p>Today is your exam day. Take your passport or ID, your registration receipt, a number 2 pencil and a pen, and arrive at least 15 minutes early.</p></section>`;
+  if (left === 0) main = `<section class="hero"><h2>¡Mucha suerte!</h2><p>Today is your exam day. Take your passport or the ID you registered with, your registration receipt, the exam notice from your centre, a pen, a number 2 pencil, an eraser and a sharpener, and arrive at least 15 minutes early.</p></section>`;
   else if (n > plan.days.length) main = '<section class="hero"><h2>¡Enhorabuena!</h2><p>You finished all 105 days. Keep your words and mistakes fresh until the exam.</p></section>';
   else if (n <= config.daysReady) {
     const d = await getDay(n), done = stepsDone(d), next = d.sections.find(x => !peek(n).s[x.id]);

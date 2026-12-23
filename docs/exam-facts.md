@@ -52,6 +52,16 @@ Source: [Instituto Cervantes Naples, DELE A2](https://napoles.cervantes.es/es/di
 - Group 1 = reading + writing. Group 2 = listening + speaking.
 - To pass (APTO) you need at least 30 of 50 points in **each** group, in the same exam.
 
+## What to take on exam day
+
+Source: section 9 of the official DELE 2026 registration form ([copy at an exam centre](https://aabc.dk/wp-content/uploads/2026/01/formulario_inscripcion_DELE_2026.pdf)), read on 24 December 2026.
+
+- The registration receipt (*resguardo de inscripción*)
+- The original passport or official photo ID used to register
+- The official exam notice sent by the exam centre (*convocatoria oficial de examen*)
+
+The form does not mention pens or pencils. A pen, a number 2 pencil, an eraser and a sharpener are usual advice, so tell the learner to check the centre's own list.
+
 ## 2027 dates for the general A2 exam
 
 Source: [Instituto Cervantes, DELE](https://cervantes.org/es/examenes/dele)
