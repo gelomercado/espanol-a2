@@ -1,0 +1,798 @@
+{
+ "day": 5,
+ "topic": "Objetos personales y de clase",
+ "topicEn": "Personal and classroom objects",
+ "minutes": 115,
+ "goals": [
+  "name the things in my bag and in a classroom, one or many",
+  "use *el / la / los / las*, *un / una / unos / unas*, *al / del* and *este / ese / aquel*",
+  "match short texts to questions, and hear who has what in a conversation"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From Días 1 to 4",
+     "items": [
+      {
+       "q": "Correct this sentence: Soy una enfermera.",
+       "accept": [
+        "Soy enfermera",
+        "Yo soy enfermera"
+       ],
+       "why": "No article with jobs after ser."
+      },
+      {
+       "q": "____ problema",
+       "options": [
+        "el",
+        "la"
+       ],
+       "answer": 0,
+       "why": "An exception: many words in -ma, like problema and idioma, are masculine."
+      },
+      {
+       "q": "Lucía es ____. (español)",
+       "accept": [
+        "española"
+       ],
+       "why": "Lucía is a woman, so español adds -a."
+      },
+      {
+       "q": "¿____ es tu número de teléfono?",
+       "accept": [
+        "cuál"
+       ],
+       "why": "To ask for a number, name or address with es, Spanish says ¿Cuál es…?, not ¿Qué es…?"
+      },
+      {
+       "q": "Write 12 and 15 in Spanish words.",
+       "accept": [
+        "doce, quince",
+        "doce y quince"
+       ],
+       "why": "12 = doce, 15 = quince. Don't mix them up with dos (2) and cinco (5)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "En mi bolso, en mi mochila",
+     "items": [
+      {
+       "es": "la mochila",
+       "en": "backpack, school bag"
+      },
+      {
+       "es": "el bolso",
+       "en": "handbag",
+       "note": "A pocket is el bolsillo."
+      },
+      {
+       "es": "el móvil",
+       "en": "mobile phone"
+      },
+      {
+       "es": "la llave",
+       "en": "key",
+       "note": "Usually plural: las llaves de casa."
+      },
+      {
+       "es": "la cartera",
+       "en": "wallet",
+       "tl": "kartera"
+      },
+      {
+       "es": "las gafas",
+       "en": "glasses",
+       "note": "Always plural: mis gafas."
+      },
+      {
+       "es": "el reloj",
+       "en": "watch, clock",
+       "tl": "relo"
+      },
+      {
+       "es": "el ordenador",
+       "en": "computer"
+      },
+      {
+       "es": "el ordenador portátil",
+       "en": "laptop",
+       "note": "People often just say el portátil."
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "En la clase",
+     "items": [
+      {
+       "es": "el libro",
+       "en": "book",
+       "tl": "libro"
+      },
+      {
+       "es": "el cuaderno",
+       "en": "notebook",
+       "tl": "kuwaderno"
+      },
+      {
+       "es": "el bolígrafo",
+       "en": "pen",
+       "note": "In everyday Spanish: el boli."
+      },
+      {
+       "es": "el lápiz",
+       "en": "pencil",
+       "tl": "lapis"
+      },
+      {
+       "es": "la goma",
+       "en": "eraser, rubber",
+       "note": "Full name: la goma de borrar."
+      },
+      {
+       "es": "el sacapuntas",
+       "en": "pencil sharpener",
+       "note": "It ends in -s, but it is singular."
+      },
+      {
+       "es": "el estuche",
+       "en": "pencil case"
+      },
+      {
+       "es": "el diccionario",
+       "en": "dictionary",
+       "tl": "diksiyonaryo"
+      },
+      {
+       "es": "la carpeta",
+       "en": "folder",
+       "note": "Not “carpet”: that is la alfombra."
+      },
+      {
+       "es": "el papel",
+       "en": "paper",
+       "tl": "papel"
+      },
+      {
+       "es": "la mesa",
+       "en": "table, desk",
+       "tl": "mesa"
+      },
+      {
+       "es": "la silla",
+       "en": "chair",
+       "tl": "silya"
+      },
+      {
+       "es": "la pizarra",
+       "en": "board (in a classroom)",
+       "tl": "pisara"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Classroom phrases",
+     "items": [
+      {
+       "es": "¿Cómo se dice… en español?",
+       "en": "How do you say… in Spanish?",
+       "note": "¿Cómo se dice “pen” en español?"
+      },
+      {
+       "es": "¿Qué significa…?",
+       "en": "What does… mean?",
+       "note": "¿Qué significa “goma”?"
+      },
+      {
+       "es": "¿Puede repetir, por favor?",
+       "en": "Can you repeat, please? (formal)",
+       "note": "You can say this to the examiner."
+      },
+      {
+       "es": "Más despacio, por favor.",
+       "en": "More slowly, please."
+      },
+      {
+       "es": "No entiendo.",
+       "en": "I don't understand."
+      },
+      {
+       "es": "¿De quién es?",
+       "en": "Whose is it?",
+       "note": "Es de Lucía. = It's Lucía's."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Careful:** *la librería* is a bookshop. A library is *la biblioteca*.\n\nSome books and apps teach other words for the phone, the computer and glasses, because Latin America uses different ones. In Spain, say *el móvil*, *el ordenador* and *las gafas*."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: plurals, articles, this and that",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**A. Plurals**\n\n| Word ends in | Do this | Examples |\n|---|---|---|\n| a vowel | add **-s** | libro → libro**s**, mesa → mesa**s**, estudiante → estudiante**s** |\n| a consonant | add **-es** | reloj → reloj**es**, papel → papel**es**, profesor → profesor**es** |\n| **-z** | **z** becomes **ces** | lápiz → lápi**ces** |\n| **-ión** | **-iones**, no accent | lección → lecci**ones**, profesión → profesi**ones** |\n| **-s**, when the stress is not on the last syllable | no change | el sacapuntas → los sacapuntas |\n\nThe written accent can go or come, because the stress stays on the same syllable: *inglés → ingleses*, *joven → jóvenes* (young).\n\nA mixed group is masculine plural: *los profesores* = the teachers (men, or men and women).\n\n**B. The, a, some**\n\n| | Masculine | Feminine |\n|---|---|---|\n| the (one) | **el** libro | **la** mesa |\n| the (many) | **los** libros | **las** mesas |\n| a, an | **un** libro | **una** mesa |\n| some, a few | **unos** libros | **unas** mesas |\n\n**C. al and del**\n\nSpanish joins these words only with **el**:\n\n- **a + el = al**: *Voy **al** colegio.* = I go to school. (*voy* = I go)\n- **de + el = del**: *Es el libro **del** profesor.* = It's the teacher's book.\n- With *la, los, las* nothing changes: *Es **de la** profesora. Voy **a la** oficina.*\n\nSpanish has no 's. “The teacher's book” is “the book of the teacher”: *el libro **del** profesor*.\n\n**D. este, ese, aquel**\n\n| | near me (this) | near you (that) | far from both (that over there) |\n|---|---|---|---|\n| masculine | **este** libro | **ese** libro | **aquel** libro |\n| feminine | **esta** mesa | **esa** mesa | **aquella** mesa |\n| masculine plural | **estos** libros | **esos** libros | **aquellos** libros |\n| feminine plural | **estas** mesas | **esas** mesas | **aquellas** mesas |\n\n- The masculine singular ends in **-e**: *este libro*, not ~~esto libro~~.\n- Use **esto, eso, aquello** for a thing you don't name yet: *¿Qué es esto?* = What's this?\n- None of these words needs a written accent."
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Este libro es de Lucía.",
+       "This book is Lucía's."
+      ],
+      [
+       "Esta mochila es nueva.",
+       "This backpack is new."
+      ],
+      [
+       "¿Es tuyo ese móvil?",
+       "Is that phone (near you) yours?"
+      ],
+      [
+       "Esas llaves son del profesor.",
+       "Those keys are the teacher's."
+      ],
+      [
+       "Aquella pizarra es muy grande.",
+       "That board (over there) is very big."
+      ],
+      [
+       "¿Qué es esto? — Es un sacapuntas.",
+       "What's this? — It's a pencil sharpener."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "Mi clase de español",
+     "skill": "reading",
+     "texts": [
+      {
+       "text": "Me llamo Rafael. Soy filipino y soy estudiante de español en una academia de Madrid. En mi mochila tengo dos libros, un cuaderno, tres bolígrafos y un lápiz. También tengo el móvil y las llaves de casa.\n\nEl diccionario no es mío: es del profesor. Mi clase es pequeña: tenemos diez mesas, una pizarra y un ordenador. Mis compañeros son de cinco países.",
+       "gloss": "*tengo / tenemos* = I have / we have · *mío* = mine · *pequeña* = small · *estudia* = he studies · *tiene* = he, she, it has"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿De dónde es Rafael?",
+       "accept": [
+        "De Filipinas",
+        "es de filipinas",
+        "es filipino",
+        "filipino",
+        "filipinas",
+        "rafael es de filipinas",
+        "rafael es filipino"
+       ],
+       "why": "“Soy filipino.” Madrid is where he studies.",
+       "loose": true
+      },
+      {
+       "q": "¿Dónde estudia español?",
+       "accept": [
+        "En una academia de Madrid",
+        "en una academia",
+        "en una academia en madrid",
+        "estudia en una academia de madrid",
+        "estudia español en una academia de madrid",
+        "en madrid",
+        "una academia de madrid"
+       ],
+       "why": "“Soy estudiante de español en una academia de Madrid.”",
+       "loose": true
+      },
+      {
+       "q": "¿Cuántos bolígrafos tiene?",
+       "accept": [
+        "Tres",
+        "tiene tres",
+        "tres bolígrafos",
+        "tiene tres bolígrafos",
+        "3"
+       ],
+       "why": "“Tres bolígrafos.” Dos is the number of books."
+      },
+      {
+       "q": "¿De quién es el diccionario?",
+       "accept": [
+        "Del profesor",
+        "es del profesor",
+        "el diccionario es del profesor"
+       ],
+       "why": "“Es del profesor.” Remember: de + el = del."
+      },
+      {
+       "q": "¿Cuántas mesas tiene la clase?",
+       "accept": [
+        "Diez",
+        "tiene diez",
+        "diez mesas",
+        "tiene diez mesas",
+        "10"
+       ],
+       "why": "“Tenemos diez mesas.”"
+      },
+      {
+       "q": "¿Tiene la clase dos pizarras?",
+       "options": [
+        "Sí",
+        "No"
+       ],
+       "answer": 1,
+       "why": "“Una pizarra.” The class has only one board."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "¿Qué es esto? — Es un lápiz.",
+       "tip": "LA-pith: in Spain, z sounds like “th” in “think”"
+      },
+      {
+       "es": "Tengo dos lápices y un bolígrafo.",
+       "tip": "LA-pi-thes, bo-LI-gra-fo"
+      },
+      {
+       "es": "Mi cuaderno está en la mochila.",
+       "tip": "kwa-DER-no, mo-CHI-la. Here está = is (where something is)."
+      },
+      {
+       "es": "Esta pizarra es nueva.",
+       "tip": "pi-THA-rra: roll the rr"
+      },
+      {
+       "es": "Las llaves son de Javier.",
+       "tip": "YA-bes: ll sounds like y, and v like b"
+      },
+      {
+       "es": "Aquella silla es del profesor.",
+       "tip": "a-KE-ya, SI-ya"
+      },
+      {
+       "es": "¿Cómo se dice esto en español?",
+       "tip": "KO-mo se DI-the"
+      },
+      {
+       "es": "¿Puede repetir, por favor?",
+       "tip": "PWE-de re-pe-TIR"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "What's in your bag?",
+     "instructionsEn": "Hear each question and answer aloud in full sentences, as in the speaking test.",
+     "examiner": [
+      [
+       "¿Qué tiene usted en su bolso o en su mochila?",
+       "What do you have in your bag or backpack?"
+      ],
+      [
+       "¿Qué cosas tiene en su mesa de trabajo o de estudio?",
+       "What things do you have on your work or study desk?"
+      ],
+      [
+       "¿Qué necesita para el examen DELE?",
+       "What do you need for the DELE exam?"
+      ]
+     ],
+     "bank": [
+      [
+       "En mi bolso tengo… / En mi mochila tengo…",
+       "In my bag I have… / In my backpack I have…"
+      ],
+      [
+       "un… / una… / unos… / unas…",
+       "a… / some…"
+      ],
+      [
+       "También tengo…",
+       "I also have…"
+      ],
+      [
+       "No tengo…",
+       "I don't have…"
+      ],
+      [
+       "Para el examen necesito…",
+       "For the exam I need…"
+      ]
+     ],
+     "cards": [
+      "Bolso: móvil, cartera, llaves, gafas",
+      "Mesa: ordenador, bolígrafos, cuaderno",
+      "DELE: pasaporte, lápiz n.º 2, goma, sacapuntas",
+      "También tengo… / No tengo…",
+      "un / una / unos / unas"
+     ],
+     "model": "En mi bolso tengo el móvil, la cartera, las llaves de casa y las gafas. En mi mesa de trabajo tengo un ordenador, unos bolígrafos y un cuaderno. Para el examen DELE necesito el pasaporte, un lápiz, una goma y un sacapuntas.",
+     "gloss": "This is a real list for exam day: your passport (or the ID you registered with), a number 2 pencil, an eraser and a sharpener."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "My things",
+     "instructionsEn": "Write 3 sentences.",
+     "points": [
+      "three or four things in your bag, with *un, una, unos* or *unas*",
+      "one thing that isn't yours, and whose it is",
+      "one thing you need for the DELE exam"
+     ],
+     "template": "En mi mochila tengo ____, ____ y ____. Este / Esta ____ no es mío / mía: es de ____. Para el examen necesito ____.",
+     "models": [
+      {
+       "level": 0,
+       "text": "En mi mochila tengo un libro, unos bolígrafos y el móvil. Este cuaderno no es mío: es de Lucía. Para el examen necesito un lápiz, una goma y un sacapuntas.",
+       "note": "*mío* goes with a masculine thing (*el cuaderno*) and *mía* with a feminine thing (*la goma*). Check yours: *este*, not *esto*, before a noun."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "Relacione",
+       "en": "Match"
+      },
+      {
+       "es": "las preguntas",
+       "en": "the questions"
+      },
+      {
+       "es": "la conversación",
+       "en": "the conversation"
+      },
+      {
+       "es": "los enunciados",
+       "en": "the statements"
+      },
+      {
+       "es": "Indique si…",
+       "en": "Say whether…"
+      },
+      {
+       "es": "se refieren a…",
+       "en": "(they) refer to…, are about…"
+      },
+      {
+       "es": "ninguno de los dos",
+       "en": "neither of them"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "exam": "R3",
+     "skill": "reading",
+     "title": "Reading · Tarea 3",
+     "instructions": "Usted va a leer tres textos de tres estudiantes sobre sus cosas para la clase de español. Relacione las preguntas con los textos. Un texto puede corresponder a más de una pregunta.",
+     "instructionsEn": "You are going to read three texts by three students about their things for Spanish class. Match the questions with the texts. One text can match more than one question.",
+     "note": "Short version. The real task has 3 texts of 100–120 words and 6 questions.",
+     "texts": [
+      {
+       "title": "Yuki",
+       "text": "Soy Yuki, de Japón. Para la clase de español tengo una mochila azul con dos cuadernos, unos bolígrafos y un diccionario japonés-español. No tengo libro: el libro es de mi compañera. En clase uso el móvil para buscar palabras.",
+       "gloss": "*azul* = blue · *uso* = I use · *buscar palabras* = to look up words"
+      },
+      {
+       "title": "Omar",
+       "text": "Me llamo Omar y soy de El Cairo. Para la clase tengo el ordenador portátil, un cuaderno y un estuche con lápices y una goma. No tengo diccionario en papel: tengo uno en el ordenador. Mi libro de español es nuevo.",
+       "gloss": "*uno* = one"
+      },
+      {
+       "title": "Sara",
+       "text": "Soy Sara, de Lisboa. En el bolso tengo muchas cosas: las llaves, la cartera, las gafas y el móvil. Para la clase tengo el libro, un cuaderno y un bolígrafo rojo. ¡No tengo goma! La goma es de mi compañero.",
+       "gloss": "*muchas cosas* = many things · *rojo* = red"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Quién no tiene libro?",
+       "options": [
+        "Yuki",
+        "Omar",
+        "Sara"
+       ],
+       "answer": 0,
+       "why": "“No tengo libro: el libro es de mi compañera.” Sara also says “No tengo…”, but about the goma. She has the book."
+      },
+      {
+       "q": "¿Quién tiene un diccionario en el ordenador?",
+       "options": [
+        "Yuki",
+        "Omar",
+        "Sara"
+       ],
+       "answer": 1,
+       "why": "“Tengo uno en el ordenador.” Yuki has a dictionary too, but never mentions a computer."
+      },
+      {
+       "q": "¿Quién tiene gafas?",
+       "options": [
+        "Yuki",
+        "Omar",
+        "Sara"
+       ],
+       "answer": 2,
+       "why": "“Las llaves, la cartera, las gafas y el móvil.” Only Sara mentions them."
+      },
+      {
+       "q": "¿Quién tiene lápices?",
+       "options": [
+        "Yuki",
+        "Omar",
+        "Sara"
+       ],
+       "answer": 1,
+       "why": "“Un estuche con lápices.” Yuki and Sara have bolígrafos, which are pens."
+      },
+      {
+       "q": "¿Quién usa el móvil en clase?",
+       "options": [
+        "Yuki",
+        "Omar",
+        "Sara"
+       ],
+       "answer": 0,
+       "why": "“En clase uso el móvil para buscar palabras.” Sara has a phone in her bag, but never says she uses it in class."
+      }
+     ],
+     "lesson": "In Reading 3, every text mentions similar things. The answer depends on the exact detail: *no*, where, or what for. One text can answer two questions."
+    },
+    {
+     "type": "tip",
+     "md": "**Listening 3: *ninguno de los dos* is the trap.** Choose it when a thing is mentioned but **neither speaker** has it. It belongs to someone else, or one person asks for it and the other says *no*. Before you choose a name, check **who** has it and whether you heard ***no***."
+    },
+    {
+     "type": "listen",
+     "exam": "L3",
+     "title": "Listening · Tarea 3",
+     "instructions": "Usted va a escuchar una conversación entre dos compañeros de clase, Javier y Lucía. Escuchará la conversación dos veces. Indique si los enunciados se refieren a Javier, a Lucía o a ninguno de los dos.",
+     "instructionsEn": "You will hear a conversation between two classmates, Javier and Lucía, twice. Say whether each statement is about Javier, Lucía or neither of them.",
+     "note": "Short version. The real conversation has 225–275 words, with 6 statements.",
+     "tracks": [
+      {
+       "label": "Conversación",
+       "gloss": "*¿Es tuyo?* = Is it yours? · *Oye* = Hey · *Toma* = Here you are · *de la clase* = the class's (for everyone)",
+       "lines": [
+        {
+         "who": "F",
+         "name": "Lucía",
+         "text": "Hola, Javier. ¿Es tuyo este bolígrafo?"
+        },
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "No, no es mío. Mi bolígrafo es azul. Ese bolígrafo es del profesor."
+        },
+        {
+         "who": "F",
+         "name": "Lucía",
+         "text": "¿Y estas llaves?"
+        },
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "¡Sí, son mis llaves! Gracias. Oye, ¿tienes un lápiz?"
+        },
+        {
+         "who": "F",
+         "name": "Lucía",
+         "text": "Sí, tengo dos lápices. Toma."
+        },
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "Gracias. ¿Y tienes un diccionario?"
+        },
+        {
+         "who": "F",
+         "name": "Lucía",
+         "text": "No, no tengo diccionario. Pero aquel diccionario de la mesa es de la clase."
+        },
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "¡Perfecto! Tengo el libro, pero no tengo el cuaderno."
+        },
+        {
+         "who": "F",
+         "name": "Lucía",
+         "text": "Yo tengo dos cuadernos. Toma este."
+        }
+       ]
+      }
+     ],
+     "items": [
+      {
+       "q": "Tiene un bolígrafo azul.",
+       "options": [
+        "Javier",
+        "Lucía",
+        "Ninguno de los dos"
+       ],
+       "answer": 0,
+       "why": "Javier says “Mi bolígrafo es azul”. The pen that Lucía finds is the teacher's."
+      },
+      {
+       "q": "Tiene dos lápices.",
+       "options": [
+        "Javier",
+        "Lucía",
+        "Ninguno de los dos"
+       ],
+       "answer": 1,
+       "why": "Lucía says “Sí, tengo dos lápices”. Javier asks for one."
+      },
+      {
+       "q": "Tiene un diccionario.",
+       "options": [
+        "Javier",
+        "Lucía",
+        "Ninguno de los dos"
+       ],
+       "answer": 2,
+       "why": "Lucía says “No, no tengo diccionario”, and Javier asks for one. The dictionary on the table is for the whole class."
+      },
+      {
+       "q": "No tiene cuaderno.",
+       "options": [
+        "Javier",
+        "Lucía",
+        "Ninguno de los dos"
+       ],
+       "answer": 0,
+       "why": "Javier says “No tengo el cuaderno”. Lucía has two."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Write the plural",
+     "items": [
+      {
+       "q": "el lápiz → los ____",
+       "accept": [
+        "lápices"
+       ],
+       "why": "z changes to -ces. The accent stays on lá."
+      },
+      {
+       "q": "la lección → las ____",
+       "accept": [
+        "lecciones"
+       ],
+       "why": "-ión changes to -iones, without the accent."
+      },
+      {
+       "q": "el reloj → los ____",
+       "accept": [
+        "relojes"
+       ],
+       "why": "It ends in a consonant, so add -es."
+      },
+      {
+       "q": "un bolígrafo → ____ bolígrafos",
+       "accept": [
+        "unos"
+       ],
+       "why": "The plural of un is unos."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Al, del or de la?",
+     "items": [
+      {
+       "q": "El libro es ____ profesor.",
+       "accept": [
+        "del"
+       ],
+       "why": "de + el = del"
+      },
+      {
+       "q": "Las llaves son ____ profesora.",
+       "accept": [
+        "de la"
+       ],
+       "why": "With la, nothing joins: de la."
+      },
+      {
+       "q": "Voy ____ colegio. (voy = I go)",
+       "accept": [
+        "al"
+       ],
+       "why": "a + el = al"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Este, ese or aquel?",
+     "items": [
+      {
+       "q": "____ gafas son de Sara. (near me)",
+       "accept": [
+        "estas"
+       ],
+       "why": "Gafas is feminine plural, and near me: estas."
+      },
+      {
+       "q": "____ móvil es nuevo. (near you)",
+       "accept": [
+        "ese"
+       ],
+       "why": "Móvil is masculine singular, and near you: ese, not eso."
+      },
+      {
+       "q": "____ mesa es del profesor. (far from both of us)",
+       "accept": [
+        "aquella"
+       ],
+       "why": "Mesa is feminine singular, and far away: aquella."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
