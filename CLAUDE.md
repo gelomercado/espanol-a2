@@ -19,6 +19,7 @@ A static web app (no build step, no dependencies) for studying one full day of t
 - `docs/exam-facts.md`: official exam format, scoring, dates, sources, and what is unconfirmed
 - `dict/`: the offline dictionary. Generated, never edit by hand. `tools/dictionary/build.py` makes it, `tools/dictionary/main-meanings.json` holds the checked short meanings (see “Dictionary”)
 - `index.html`, `main.js`, `main.css`, `sw.js`, `manifest.json`, `icons/`: the app
+- `tools/faces.py`: small drawings of people for picture questions. A question's `pics[]` holds one emoji or inline SVG per option
 - `tools/validate.mjs`: the checker (`node tools/validate.mjs`). `tools/serve.ps1`: local preview at http://localhost:8123
 
 ## “Add the next reviewer to the app”

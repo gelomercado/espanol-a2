@@ -2193,7 +2193,7 @@
  "cuna": "cradle, cot",
  "plus": "bonus",
  "bordar": "to embroider",
- "pelirrojo": "red-haired; redhead",
+ "pelirrojo": "red-haired; red-haired man",
  "navaja": "pocketknife, penknife",
  "complemento": "complement; accessory",
  "carnicero": "butcher",
@@ -2652,5 +2652,14 @@
  "ene": "the name of the letter n",
  "casada": "married (feminine of casado); married woman",
  "oporto": "Porto (a city in Portugal, with a capital O); port wine",
- "manila": "Manila (the capital of the Philippines, with a capital M); manila (fabric)"
+ "manila": "Manila (the capital of the Philippines, with a capital M); manila (fabric)",
+ "rubia": "blond (feminine); blonde woman; also an old word for an estate car",
+ "gorda": "fat (feminine)",
+ "pelirroja": "red-haired (feminine); red-haired woman",
+ "calva": "bald (feminine); bald patch",
+ "escriba": "write! (formal command, from escribir); scribe",
+ "negro": "black",
+ "verde": "green",
+ "bigote": "moustache",
+ "calvo": "bald"
 }
