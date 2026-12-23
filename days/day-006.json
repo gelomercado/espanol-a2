@@ -1,0 +1,796 @@
+{
+ "day": 6,
+ "topic": "Presentar, dar las gracias, pedir perdón y despedirse",
+ "topicEn": "Introducing others, thanks, apologies and goodbyes",
+ "minutes": 115,
+ "goals": [
+  "introduce another person politely, as in the speaking test",
+  "choose between *tú, usted, vosotros* and *ustedes*, and keep the same one to the end",
+  "say thank you, sorry and goodbye, and find details in a diary"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From Días 3 to 5",
+     "items": [
+      {
+       "q": "Write the plural: el lápiz → los ____",
+       "accept": [
+        "lápices"
+       ],
+       "why": "Yesterday's rule: z changes to -ces."
+      },
+      {
+       "q": "____ llaves son de Javier. (these, near me)",
+       "accept": [
+        "estas"
+       ],
+       "why": "Llaves is feminine plural, and near me: estas."
+      },
+      {
+       "q": "El cuaderno es ____ profesor.",
+       "options": [
+        "de la",
+        "del",
+        "de el"
+       ],
+       "answer": 1,
+       "why": "de + el = del. Spanish always joins these two words."
+      },
+      {
+       "q": "Write the feminine: el camarero → la ____",
+       "accept": [
+        "camarera"
+       ],
+       "why": "Jobs in -o change to -a: camarero, camarera."
+      },
+      {
+       "q": "Sara es de Portugal. Es ____ y habla ____.",
+       "accept": [
+        "portuguesa, portugués",
+        "portuguesa y portugués",
+        "portuguesa portugués",
+        "portuguesa y habla portugués",
+        "es portuguesa y habla portugués"
+       ],
+       "why": "The person is a woman: portuguesa. The language is always masculine: portugués."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "Presentar a alguien (introducing people)",
+     "items": [
+      {
+       "es": "Este es… / Esta es…",
+       "en": "This is… (a man / a woman)",
+       "say": "Este es. Esta es."
+      },
+      {
+       "es": "Te presento a…",
+       "en": "Let me introduce you to… (to a friend)",
+       "say": "Te presento a"
+      },
+      {
+       "es": "Le presento a…",
+       "en": "Let me introduce you to… (formal)",
+       "say": "Le presento a"
+      },
+      {
+       "es": "Igualmente.",
+       "en": "Likewise. / You too.",
+       "note": "A good answer to *Encantado* and *Mucho gusto*."
+      },
+      {
+       "es": "el señor (Sr.)",
+       "en": "Mr; gentleman",
+       "tl": "senyor",
+       "say": "el señor"
+      },
+      {
+       "es": "la señora (Sra.)",
+       "en": "Mrs, Ms; lady",
+       "tl": "senyora",
+       "say": "la señora"
+      },
+      {
+       "es": "Bienvenido / Bienvenida",
+       "en": "Welcome (to a man / to a woman)",
+       "note": "To a group: *Bienvenidos*.",
+       "say": "Bienvenido. Bienvenida."
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Dar las gracias y pedir perdón (thanking and apologising)",
+     "items": [
+      {
+       "es": "Muchas gracias.",
+       "en": "Thank you very much."
+      },
+      {
+       "es": "Gracias por…",
+       "en": "Thank you for…",
+       "note": "*Gracias por la fiesta.* = Thank you for the party.",
+       "say": "Gracias por"
+      },
+      {
+       "es": "De nada.",
+       "en": "You're welcome."
+      },
+      {
+       "es": "Perdona. / Perdone.",
+       "en": "Excuse me, sorry. (to tú / to usted)",
+       "say": "Perdona. Perdone."
+      },
+      {
+       "es": "Lo siento (mucho).",
+       "en": "I'm (very) sorry.",
+       "say": "Lo siento mucho."
+      },
+      {
+       "es": "No pasa nada.",
+       "en": "It's all right. / No problem."
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Despedirse (saying goodbye)",
+     "items": [
+      {
+       "es": "Hasta mañana.",
+       "en": "See you tomorrow."
+      },
+      {
+       "es": "Hasta pronto.",
+       "en": "See you soon."
+      },
+      {
+       "es": "Nos vemos.",
+       "en": "See you. (informal)"
+      },
+      {
+       "es": "¡Buen fin de semana!",
+       "en": "Have a good weekend!"
+      },
+      {
+       "es": "Un abrazo. / Un beso.",
+       "en": "A hug. / A kiss.",
+       "note": "To end a message to a friend.",
+       "say": "Un abrazo. Un beso."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "You already know *hola*, *buenos días*, *adiós*, *hasta luego*, *encantado / encantada* and *mucho gusto* (Día 1).\n\n🇵🇭 *Adyos* comes from *adiós*, and *kumusta* comes from *¿Cómo está?* (How are you?).\n\n**Watch out**\n\n- ***Lo siento*** is “I'm sorry”. To get someone's attention, say ***Perdone*** or ***Perdona***.\n- ***De nada*** answers *gracias*. ***No pasa nada*** answers *perdón* and *lo siento*. Don't mix them up.\n- ***Encantado / Encantada*** agrees with **the person who speaks**, not the person you meet. A woman always says *Encantad**a***.\n- Use the article when you talk **about** someone: *Es **el** señor Díaz.* Leave it out when you talk **to** them: *Buenos días, señor Díaz.*"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: tú, usted, vosotros, ustedes",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Spanish has four ways to say “you”.\n\n| | One person | More than one |\n|---|---|---|\n| **Informal**: friends, family, classmates, children | **tú** | **vosotros / vosotras** |\n| **Formal**: officials, older people you don't know | **usted** | **ustedes** |\n\n- In Spain people use **tú** and **vosotros** a lot, often with colleagues too. **Usted** is the safe choice with the examiner, officials and older people you don't know.\n- A group of only women is *vosotras*.\n- In Latin America, *ustedes* is used for every group. *Vosotros* is from Spain.\n- **Usted** takes the *él / ella* form. **Ustedes** takes the *ellos / ellas* form.\n\n**The whole sentence has to match**\n\n| You | to be | What's your name? | Let me introduce… |\n|---|---|---|---|\n| **tú** | eres | ¿Cómo **te llamas**? | **Te** presento a… |\n| **usted** | es | ¿Cómo **se llama**? | **Le** presento a… |\n| **vosotros** | sois | ¿Cómo **os llamáis**? | **Os** presento a… |\n| **ustedes** | son | ¿Cómo **se llaman**? | **Les** presento a… |\n\n- Use **a** before the person you introduce: *Te presento **a** Lucía.* With *el*, remember **al** (Día 5): *Te presento **al** profesor.*\n- People often leave out *tú, usted…* Learn the sentences in the table as whole phrases for now.\n- **tú** (with an accent) = you. **tu** (no accent) = your. You'll study *mi, tu, su* on Día 8."
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Javier, te presento a Lucía. — Encantado.",
+       "Javier, this is Lucía. — Pleased to meet you."
+      ],
+      [
+       "Señora Romero, le presento a mi amigo Rafael. — Mucho gusto.",
+       "Mrs Romero, this is my friend Rafael. — Nice to meet you."
+      ],
+      [
+       "Chicos, os presento a Yuki.",
+       "Guys, this is Yuki."
+      ],
+      [
+       "Perdone, ¿es usted la profesora de español?",
+       "Excuse me, are you the Spanish teacher?"
+      ],
+      [
+       "¿De dónde sois? — Somos de Manila.",
+       "Where are you (all) from? — We're from Manila."
+      ],
+      [
+       "Lo siento mucho. — No pasa nada.",
+       "I'm very sorry. — It's all right."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "dialogue",
+     "title": "El primer día",
+     "lines": [
+      {
+       "who": "F",
+       "name": "Carmen",
+       "text": "Buenos días. Soy Carmen, la profesora de español. ¿Cómo te llamas?"
+      },
+      {
+       "who": "F",
+       "name": "Yuki",
+       "text": "Hola, me llamo Yuki. Encantada."
+      },
+      {
+       "who": "F",
+       "name": "Carmen",
+       "text": "Encantada, Yuki. Mira, te presento a Omar. Es de Dubái."
+      },
+      {
+       "who": "M",
+       "name": "Omar",
+       "text": "Hola, Yuki. Mucho gusto."
+      },
+      {
+       "who": "F",
+       "name": "Yuki",
+       "text": "Igualmente. ¡Ay, perdona! ¿Es tuyo este cuaderno?"
+      },
+      {
+       "who": "M",
+       "name": "Omar",
+       "text": "Sí, es mío. Gracias."
+      },
+      {
+       "who": "F",
+       "name": "Yuki",
+       "text": "De nada."
+      },
+      {
+       "who": "F",
+       "name": "Carmen",
+       "text": "Señor Díaz, le presento a dos estudiantes nuevos: Yuki y Omar. Chicos, el señor Díaz es el director de la academia."
+      },
+      {
+       "who": "M",
+       "name": "Señor Díaz",
+       "text": "Mucho gusto. Bienvenidos a la academia."
+      },
+      {
+       "who": "F",
+       "name": "Yuki y Omar",
+       "text": "¡Muchas gracias!"
+      }
+     ],
+     "gloss": "*el primer día* = the first day · *mira* = look · *nuevos* = new · *el director* = the head, director"
+    },
+    {
+     "type": "quiz",
+     "title": "¿Qué pasa en la conversación?",
+     "skill": "reading",
+     "items": [
+      {
+       "q": "¿Quién es Carmen?",
+       "accept": [
+        "La profesora de español",
+        "la profesora",
+        "es la profesora",
+        "es la profesora de español",
+        "carmen es la profesora",
+        "carmen es la profesora de español",
+        "profesora",
+        "profesora de español"
+       ],
+       "why": "“Soy Carmen, la profesora de español.”",
+       "loose": true
+      },
+      {
+       "q": "¿De dónde es Omar?",
+       "accept": [
+        "De Dubái",
+        "es de dubái",
+        "dubái",
+        "omar es de dubái"
+       ],
+       "why": "Carmen says “Es de Dubái” when she introduces him."
+      },
+      {
+       "q": "¿De quién es el cuaderno?",
+       "accept": [
+        "De Omar",
+        "es de omar",
+        "omar",
+        "el cuaderno es de omar"
+       ],
+       "why": "Yuki finds it and asks “¿Es tuyo?”. Omar answers “Sí, es mío” (it's mine)."
+      },
+      {
+       "q": "Carmen says “te presento” to Yuki, but “le presento” to señor Díaz. Why?",
+       "options": [
+        "Yuki is a woman and señor Díaz is a man.",
+        "She uses tú with Yuki and usted with señor Díaz.",
+        "Yuki is one person and señor Díaz is with a group."
+       ],
+       "answer": 1,
+       "why": "Te is for tú (a student), and le is for usted (the director). It doesn't change for a man or a woman."
+      },
+      {
+       "q": "¿Quién es el señor Díaz?",
+       "accept": [
+        "El director de la academia",
+        "el director",
+        "es el director",
+        "es el director de la academia",
+        "el señor díaz es el director",
+        "el señor díaz es el director de la academia",
+        "director",
+        "director de la academia"
+       ],
+       "why": "“El señor Díaz es el director de la academia.”",
+       "loose": true
+      },
+      {
+       "q": "¿Qué dicen Yuki y Omar al final? (What do they say at the end?)",
+       "accept": [
+        "Muchas gracias",
+        "gracias",
+        "dicen muchas gracias"
+       ],
+       "why": "Señor Díaz welcomes them, and they answer “¡Muchas gracias!”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Te presento a mi amiga Lucía.",
+       "tip": "pre-SEN-to, lu-THI-a: in Spain, c before i sounds like “th” in “think”"
+      },
+      {
+       "es": "Encantado. Encantada.",
+       "tip": "en-kan-TA-do, en-kan-TA-da"
+      },
+      {
+       "es": "Le presento al señor Díaz.",
+       "tip": "se-ÑOR DI-ath"
+      },
+      {
+       "es": "Igualmente.",
+       "tip": "i-gwal-MEN-te"
+      },
+      {
+       "es": "Perdone, ¿es usted el profesor?",
+       "tip": "per-DO-ne, us-TED"
+      },
+      {
+       "es": "Lo siento mucho. — No pasa nada.",
+       "tip": "SYEN-to, PA-sa NA-da"
+      },
+      {
+       "es": "Hasta mañana.",
+       "tip": "AS-ta ma-ÑA-na: the h is silent"
+      },
+      {
+       "es": "¡Buen fin de semana!",
+       "tip": "bwen fin de se-MA-na"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Introduce a friend",
+     "instructionsEn": "You are with a real friend. Hear each person, then answer aloud. Think first: tú, usted or vosotros?",
+     "examiner": [
+      [
+       "Buenos días. ¿Quién es esta persona?",
+       "Your teacher, an older man you don't know well: Good morning. Who is this person?"
+      ],
+      [
+       "¡Hola! ¿Quién es?",
+       "Two classmates: Hi! Who's this?"
+      ],
+      [
+       "¡Hola! Encantada.",
+       "A classmate to your friend: Hi! Nice to meet you. (Now answer as your friend.)"
+      ]
+     ],
+     "bank": [
+      [
+       "Le presento a mi amigo… / a mi amiga…",
+       "Let me introduce my friend… (to one person, formal)"
+      ],
+      [
+       "Os presento a…",
+       "This is… (to two or more friends)"
+      ],
+      [
+       "Es de…",
+       "He is from… / She is from…"
+      ],
+      [
+       "Encantado. / Encantada.",
+       "Pleased to meet you. (a man says / a woman says)"
+      ],
+      [
+       "Igualmente.",
+       "You too."
+      ]
+     ],
+     "cards": [
+      "Profesor = usted: le presento a…",
+      "Dos compañeros = vosotros: os presento a…",
+      "Amigo: nombre + de dónde es",
+      "Mi amigo contesta: igualmente, encantado/a"
+     ],
+     "model": "Señor García, le presento a mi amiga Ana. Es de Cebú. Chicos, os presento a Ana. Hola, igualmente. Encantada.",
+     "gloss": "The first sentence is for the teacher (*usted*), the next for the classmates (*vosotros*), and the last words are Ana's. If your friend is a man, he says *Encantado*. · *contesta* = answers"
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "Meet my boss",
+     "instructionsEn": "Write a short dialogue of 4 lines. You introduce a friend to your boss.",
+     "points": [
+      "you introduce a friend to your boss (*el jefe / la jefa*), formally",
+      "your boss answers",
+      "your friend answers",
+      "you say goodbye and wish your boss a good weekend"
+     ],
+     "template": "Yo: Señor / Señora ____, ____ presento a mi amigo / amiga ____. — Jefe / Jefa: ____. — Amigo / Amiga: ____. — Yo: ____, señor / señora ____. ¡____!",
+     "models": [
+      {
+       "level": 0,
+       "text": "Yo: Señora Santos, le presento a mi amigo Marco. — Jefa: Encantada, Marco. — Marco: Igualmente. Mucho gusto. — Yo: Hasta el lunes, señora Santos. ¡Buen fin de semana!",
+       "note": "*Hasta el lunes* = See you on Monday. The boss is a woman, so she says *Encantada*. Check yours: *le* (not *te*) with your boss, *Encantado* or *Encantada* for the right speaker, and ¡…! at both ends."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "un diario",
+       "en": "a diary"
+      },
+      {
+       "es": "Conteste a las preguntas",
+       "en": "Answer the questions"
+      },
+      {
+       "es": "Imagine que…",
+       "en": "Imagine that…"
+      },
+      {
+       "es": "la situación",
+       "en": "the situation"
+      },
+      {
+       "es": "Usted tiene que…",
+       "en": "You have to…"
+      },
+      {
+       "es": "el examinador / la examinadora",
+       "en": "the examiner"
+      },
+      {
+       "es": "saludar",
+       "en": "to greet"
+      },
+      {
+       "es": "despedirse",
+       "en": "to say goodbye"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "exam": "R4",
+     "skill": "reading",
+     "title": "Reading · Tarea 4",
+     "instructions": "Usted va a leer una página del diario de Yuki. Lea el texto y conteste a las preguntas. Elija la opción correcta.",
+     "instructionsEn": "You are going to read a page from Yuki's diary. Read the text and answer the questions. Choose the correct option.",
+     "note": "Short version. The real text has 375–425 words, with 6 questions.",
+     "texts": [
+      {
+       "title": "El diario de Yuki",
+       "text": "Hoy es mi primer día en la academia de español, en el centro de Madrid. La profesora se llama Carmen. Es de Toledo y es muy simpática. En mi clase somos ocho estudiantes de seis países.\n\nMi compañero de mesa es Omar. Es ingeniero, es de Dubái y habla árabe, inglés y un poco de español. También tengo una compañera de Lisboa: se llama Sara y es muy divertida.\n\nEl director de la academia es el señor Díaz. Es un hombre mayor y muy serio, y hablamos con él de usted. Con Carmen hablamos de tú. Al final de la clase, Omar dice: «¡Hasta mañana, Yuki!». ¡Qué buen día!",
+       "gloss": "*simpática* = friendly, nice · *compañero de mesa* = the classmate who shares my table · *divertida* = fun · *mayor* = older · *serio* = serious · *hablamos con él de usted* = we use “usted” with him · *dice* = says · *¡Qué buen día!* = What a good day!"
+      }
+     ],
+     "items": [
+      {
+       "q": "Carmen, la profesora, es de…",
+       "options": [
+        "Madrid.",
+        "Toledo.",
+        "Lisboa."
+       ],
+       "answer": 1,
+       "why": "“Es de Toledo.” Madrid is the trap: the academy is there, but it is not Carmen's home town. Lisboa is where Sara is from."
+      },
+      {
+       "q": "En la clase de Yuki son…",
+       "options": [
+        "seis estudiantes de ocho países.",
+        "ocho estudiantes de ocho países.",
+        "ocho estudiantes de seis países."
+       ],
+       "answer": 2,
+       "why": "“Somos ocho estudiantes de seis países.” The wrong options mix up the numbers. Always check which number goes with which word."
+      },
+      {
+       "q": "Omar…",
+       "options": [
+        "es profesor de árabe.",
+        "habla tres idiomas.",
+        "es el director de la academia."
+       ],
+       "answer": 1,
+       "why": "“Habla árabe, inglés y un poco de español”: three languages. He speaks Arabic, but he is an engineer. The director is señor Díaz."
+      },
+      {
+       "q": "Sara es…",
+       "options": [
+        "divertida.",
+        "seria.",
+        "mayor."
+       ],
+       "answer": 0,
+       "why": "“Se llama Sara y es muy divertida.” Serio and mayor describe señor Díaz."
+      },
+      {
+       "q": "Los estudiantes hablan de usted con…",
+       "options": [
+        "Carmen.",
+        "Omar.",
+        "el señor Díaz."
+       ],
+       "answer": 2,
+       "why": "“Hablamos con él de usted.” With Carmen they use tú. Omar is a classmate, and the text never says they use usted with him."
+      }
+     ],
+     "lesson": "In Reading 4, the options often use **true words about the wrong person**. Before you choose, check who the sentence is about."
+    },
+    {
+     "type": "tip",
+     "md": "**Speaking 3: decide *tú* or *usted* before you start, and keep it.** Look at who the examiner is playing. A friend or classmate is *tú*. A director, doctor, shop assistant or older person you don't know is *usted*. Don't change from one to the other in the middle.\n\nIf you don't understand, say *Perdone, ¿puede repetir, por favor?* (Día 5). That is a natural part of a conversation, not a failure."
+    },
+    {
+     "type": "speak",
+     "exam": "S3",
+     "title": "Speaking · Tarea 3",
+     "instructions": "Imagine que usted está en la fiesta de bienvenida de una academia de español. Usted habla con el director de la academia. Tiene que hacer estas cosas:",
+     "instructionsEn": "Imagine that you are at the welcome party of a Spanish school. You are talking to the head of the school (the examiner). You have to do these things:",
+     "note": "Short version, 1–2 minutes. The real role play lasts 3–4 minutes and is linked to the photo from Tarea 2.",
+     "prep": 180,
+     "talk": 90,
+     "image": {
+      "src": "images/day-006-party.svg",
+      "alt": "A party in a language school. An older man in a suit and tie smiles and shakes hands with a young man with a bag. Behind them, a woman and a man hold drinks. There are balloons and a sign that says ¡Bienvenidos!"
+     },
+     "points": [
+      "saludar y decir su nombre y de dónde es (greet, say your name and where you are from)",
+      "presentar a un amigo o a una amiga (introduce a friend)",
+      "dar las gracias por la fiesta (say thank you for the party)",
+      "despedirse (say goodbye)"
+     ],
+     "bank": [
+      [
+       "Buenas tardes, señor director.",
+       "Good afternoon, sir. (to the head of the school)"
+      ],
+      [
+       "Le presento a mi amigo… / a mi amiga…",
+       "Let me introduce my friend…"
+      ],
+      [
+       "Muchas gracias por la fiesta.",
+       "Thank you very much for the party."
+      ],
+      [
+       "¡Es muy divertida!",
+       "It's great fun! (la fiesta)"
+      ],
+      [
+       "Hasta mañana. ¡Buenas noches!",
+       "See you tomorrow. Good night!"
+      ]
+     ],
+     "examiner": [
+      [
+       "Buenas tardes. Soy el director de la academia. ¿Cómo se llama usted?",
+       "Good afternoon. I'm the head of the school. What's your name?"
+      ],
+      [
+       "Mucho gusto. ¿Y de dónde es?",
+       "Nice to meet you. And where are you from?"
+      ],
+      [
+       "¡Qué interesante! ¿Quién es su amigo?",
+       "How interesting! Who is your friend? (su = your, formal)"
+      ],
+      [
+       "Encantado. Bienvenidos a la academia. ¿Qué tal la fiesta?",
+       "Pleased to meet you. Welcome to the school. How is the party?"
+      ],
+      [
+       "Bueno, hasta mañana.",
+       "Well, see you tomorrow."
+      ]
+     ],
+     "cards": [
+      "usted: es, le presento a…",
+      "nombre, de dónde",
+      "amigo: nombre, país, profesión",
+      "gracias por la fiesta",
+      "hasta mañana, buenas noches"
+     ],
+     "model": "Buenas tardes, señor director. Me llamo {name}. Soy de Filipinas, pero vivo en {city}. Le presento a mi amigo Marco. Es italiano y es cocinero. ¡Muy bien! Muchas gracias por la fiesta. Es muy divertida. Hasta mañana. ¡Buenas noches y muchas gracias!",
+     "gloss": "Each part answers one of the director's lines. It covers all four points and uses *usted* from start to finish."
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Tú, usted, vosotros or ustedes? (in Spain)",
+     "items": [
+      {
+       "q": "You ask an older woman you don't know a question in the street.",
+       "options": [
+        "tú",
+        "usted",
+        "vosotros",
+        "ustedes"
+       ],
+       "answer": 1,
+       "why": "One older person you don't know: usted."
+      },
+      {
+       "q": "You talk to two classmates.",
+       "options": [
+        "tú",
+        "usted",
+        "vosotros",
+        "ustedes"
+       ],
+       "answer": 2,
+       "why": "Classmates, more than one, in Spain: vosotros."
+      },
+      {
+       "q": "You talk to a friend's little brother.",
+       "options": [
+        "tú",
+        "usted",
+        "vosotros",
+        "ustedes"
+       ],
+       "answer": 0,
+       "why": "One child: tú."
+      },
+      {
+       "q": "You talk to two police officers at the airport.",
+       "options": [
+        "tú",
+        "usted",
+        "vosotros",
+        "ustedes"
+       ],
+       "answer": 3,
+       "why": "Officials, more than one: ustedes."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Te, le, os or les?",
+     "items": [
+      {
+       "q": "Javier, ____ presento a mi amiga Lucía. (Javier is your friend)",
+       "accept": [
+        "te"
+       ],
+       "why": "You talk to one friend, tú: te."
+      },
+      {
+       "q": "Señora Romero, ____ presento a mi amigo Rafael.",
+       "accept": [
+        "le"
+       ],
+       "why": "With señora you use usted: le."
+      },
+      {
+       "q": "Chicos, ____ presento a Omar.",
+       "accept": [
+        "os"
+       ],
+       "why": "Chicos is a group of friends, vosotros: os."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Choose the best answer",
+     "items": [
+      {
+       "q": "—Muchas gracias. —____",
+       "options": [
+        "De nada.",
+        "No pasa nada.",
+        "Lo siento."
+       ],
+       "answer": 0,
+       "why": "De nada answers gracias."
+      },
+      {
+       "q": "—Lo siento mucho. —____",
+       "options": [
+        "De nada.",
+        "No pasa nada.",
+        "Encantado."
+       ],
+       "answer": 1,
+       "why": "No pasa nada answers an apology. De nada is only for gracias."
+      },
+      {
+       "q": "—Hola, soy Sara. Encantada. —____",
+       "options": [
+        "Hasta luego.",
+        "De nada.",
+        "Igualmente."
+       ],
+       "answer": 2,
+       "why": "Igualmente answers a greeting like encantada. Hasta luego is a goodbye."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

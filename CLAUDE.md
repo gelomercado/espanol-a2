@@ -49,7 +49,7 @@ Block types:
 - `write`: `points`, `models[]` (`level` 0, 2 or 3), optional `words` [min, max], `source`, `bank`, `template`, `mistakes`
 - `speak`: `examiner[]` of `[question, English]`, optional `points`, `bank`, `image`, `prep` and `talk` in seconds, `cards`, `model`
 
-Exam tasks add `exam` (R1, L1, W1, S1…), `instructions` in Spanish, `instructionsEn` and a `note` with the real size. An exam quiz shows its answers only after the whole task.
+Exam tasks add `exam` (R1, L1, W1, S1…), `instructions` in Spanish, `instructionsEn` and a `note` with the real size. An exam quiz shows its answers only after the whole task. `test: true` on a quiz (the weekly tests) does the same without counting as an exam task, and allows typed answers.
 
 Questions: `q`, `why`, and either `options` + `answer` (position from 0) or `accept[]` (typed; the first one is shown as the answer). Typed answers ignore capitals and punctuation, and a missing accent is accepted with a reminder. `strict: true` requires the right accents, capitals and marks. `loose: true` lets the learner count an answer that means the same. Options keep their order, so spread the right answers. Never mention option letters in `why`.
 

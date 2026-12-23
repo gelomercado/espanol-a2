@@ -437,12 +437,12 @@
      "cards": [
       "Bolso: móvil, cartera, llaves, gafas",
       "Mesa: ordenador, bolígrafos, cuaderno",
-      "DELE: pasaporte, lápiz n.º 2, goma, sacapuntas",
+      "DELE: pasaporte, bolígrafo, lápiz, goma, sacapuntas",
       "También tengo… / No tengo…",
       "un / una / unos / unas"
      ],
-     "model": "En mi bolso tengo el móvil, la cartera, las llaves de casa y las gafas. En mi mesa de trabajo tengo un ordenador, unos bolígrafos y un cuaderno. Para el examen DELE necesito el pasaporte, un lápiz, una goma y un sacapuntas.",
-     "gloss": "This is a real list for exam day: your passport (or the ID you registered with), a number 2 pencil, an eraser and a sharpener."
+     "model": "En mi bolso tengo el móvil, la cartera, las llaves de casa y las gafas. En mi mesa de trabajo tengo un ordenador, unos bolígrafos y un cuaderno. Para el examen DELE necesito el pasaporte, un bolígrafo, un lápiz, una goma y un sacapuntas.",
+     "gloss": "For the real exam day you must take three documents: your passport (or the ID you registered with), your registration receipt and the exam notice from your centre. Take a pen, a number 2 pencil, an eraser and a sharpener too, and check your centre's own list."
     }
    ]
   },
@@ -527,7 +527,7 @@
       },
       {
        "title": "Omar",
-       "text": "Me llamo Omar y soy de El Cairo. Para la clase tengo el ordenador portátil, un cuaderno y un estuche con lápices y una goma. No tengo diccionario en papel: tengo uno en el ordenador. Mi libro de español es nuevo.",
+       "text": "Me llamo Omar y soy de Dubái. Para la clase tengo el ordenador portátil, un cuaderno y un estuche con lápices y una goma. No tengo diccionario en papel: tengo uno en el ordenador. Mi libro de español es nuevo.",
        "gloss": "*uno* = one"
       },
       {
