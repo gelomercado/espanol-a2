@@ -1,0 +1,885 @@
+{
+ "day": 9,
+ "topic": "El aspecto físico",
+ "topicEn": "Physical appearance",
+ "minutes": 120,
+ "goals": [
+  "describe what a person looks like, as in Speaking 2",
+  "use *ser, tener* and *llevar* for descriptions, with *muy, bastante, un poco* and *poco*",
+  "pick the right person from three pictures, and describe myself in an email"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From earlier days",
+     "items": [
+      {
+       "q": "____ casa es pequeña. (nosotros)",
+       "accept": [
+        "nuestra"
+       ],
+       "why": "Casa is feminine: nuestra."
+      },
+      {
+       "q": "La hija de mi hermana es mi ____.",
+       "accept": [
+        "sobrina"
+       ],
+       "why": "Your sister's daughter is your niece."
+      },
+      {
+       "q": "Señora García, ____ presento a mi primo.",
+       "accept": [
+        "le"
+       ],
+       "why": "With señora García you use usted: le."
+      },
+      {
+       "q": "Write in words: 22",
+       "accept": [
+        "veintidós"
+       ],
+       "why": "One word, with an accent."
+      },
+      {
+       "q": "Write the sentence without its mistake: Mi hermana es una enfermera.",
+       "accept": [
+        "Mi hermana es enfermera"
+       ],
+       "why": "No article with jobs after ser."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "¿Cómo es? (What is he or she like?)",
+     "items": [
+      {
+       "es": "¿Cómo es?",
+       "en": "What is he / she like? What does he / she look like?"
+      },
+      {
+       "es": "alto / alta",
+       "en": "tall",
+       "say": "alto, alta"
+      },
+      {
+       "es": "bajo / baja",
+       "en": "short (a person's height)",
+       "say": "bajo, baja"
+      },
+      {
+       "es": "delgado / delgada",
+       "en": "slim",
+       "say": "delgado, delgada"
+      },
+      {
+       "es": "gordo / gorda",
+       "en": "fat",
+       "note": "It can sound rude about a person. *Un poco gordo* or *gordito* is softer.",
+       "say": "gordo, gorda"
+      },
+      {
+       "es": "joven",
+       "en": "young",
+       "note": "The same for a man or a woman. Plural: *jóvenes*."
+      },
+      {
+       "es": "mayor",
+       "en": "older, elderly",
+       "note": "More polite than *viejo* (old) for a person."
+      },
+      {
+       "es": "guapo / guapa",
+       "en": "good-looking",
+       "tl": "guwapo / guwapa",
+       "say": "guapo, guapa"
+      },
+      {
+       "es": "moreno / morena",
+       "en": "dark-haired, or dark-skinned",
+       "tl": "moreno / morena",
+       "say": "moreno, morena"
+      },
+      {
+       "es": "rubio / rubia",
+       "en": "blond",
+       "say": "rubio, rubia"
+      },
+      {
+       "es": "pelirrojo / pelirroja",
+       "en": "red-haired",
+       "say": "pelirrojo, pelirroja"
+      },
+      {
+       "es": "calvo / calva",
+       "en": "bald",
+       "tl": "kalbo",
+       "say": "calvo, calva"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "El pelo, los ojos y la cara (hair, eyes and face)",
+     "items": [
+      {
+       "es": "el pelo largo",
+       "en": "long hair"
+      },
+      {
+       "es": "el pelo corto",
+       "en": "short hair"
+      },
+      {
+       "es": "el pelo liso",
+       "en": "straight hair"
+      },
+      {
+       "es": "el pelo rizado",
+       "en": "curly hair"
+      },
+      {
+       "es": "los ojos azules",
+       "en": "blue eyes"
+      },
+      {
+       "es": "los ojos verdes",
+       "en": "green eyes"
+      },
+      {
+       "es": "los ojos marrones",
+       "en": "brown eyes"
+      },
+      {
+       "es": "la barba",
+       "en": "beard",
+       "tl": "balbas"
+      },
+      {
+       "es": "el bigote",
+       "en": "moustache",
+       "tl": "bigote"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Colours you need today",
+     "items": [
+      {
+       "es": "negro / negra",
+       "en": "black",
+       "say": "negro, negra"
+      },
+      {
+       "es": "blanco / blanca",
+       "en": "white",
+       "say": "blanco, blanca"
+      },
+      {
+       "es": "rojo / roja",
+       "en": "red",
+       "say": "rojo, roja"
+      },
+      {
+       "es": "marrón",
+       "en": "brown"
+      },
+      {
+       "es": "azul",
+       "en": "blue",
+       "tl": "asul"
+      },
+      {
+       "es": "verde",
+       "en": "green",
+       "tl": "berde"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "*Marrón, azul* and *verde* are the same for masculine and feminine: *una mochila azul*. You already know *las gafas* (Día 5).\n\n**Watch out**\n\n- ***¿Cómo es?*** asks for a description. ***¿Cómo está?*** asks how someone is feeling.\n- ***Moreno***: in Filipino it is about skin. In Spain, *es moreno* very often means “he has dark hair”.\n- ***Bajo*** is for a person's height. ***Corto*** is for things, such as hair: *una chica **baja** con el pelo **corto***."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: tener, llevar, muy, bastante, poco",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**A. Two verbs**\n\n| | tener (to have) | llevar (to wear) |\n|---|---|---|\n| yo | **tengo** | **llevo** |\n| tú | **tienes** | **llevas** |\n| él, ella, usted | **tiene** | **lleva** |\n| nosotros, nosotras | **tenemos** | **llevamos** |\n| vosotros, vosotras | **tenéis** | **lleváis** |\n| ellos, ellas, ustedes | **tienen** | **llevan** |\n\n**B. Which verb do I use?**\n\n| Verb | Use it for | Examples |\n|---|---|---|\n| **ser** | height, body, age group, and *moreno, rubio, calvo* | **Es** alta. **Es** joven. **Es** rubio. |\n| **tener** | hair and eyes, beard, moustache | **Tiene** el pelo largo. **Tiene** los ojos verdes. |\n| **llevar** | glasses, clothes, beard, moustache | **Lleva** gafas. **Lleva** una camisa blanca. |\n\n- Use the article: *Tiene **los** ojos azules. Tiene **el** pelo corto.* Not ~~Tiene sus ojos azules~~.\n- With *barba* and *bigote*, both verbs are fine, usually with no article: *Tiene barba. Lleva barba.*\n- The adjective agrees with the **hair or eyes**, not with the person: *Ana tiene el pelo cort**o** y los ojos verd**es***.\n\n**C. How much?**\n\n| Word | English | Example |\n|---|---|---|\n| **muy** | very | Es **muy** alta. |\n| **bastante** | quite | Es **bastante** joven. |\n| **un poco** | a bit | Es **un poco** bajo. |\n| **poco** | not very | Es **poco** hablador. |\n\n*hablador* = talkative\n\n- These words **never change** before an adjective: *Ellas son **muy** alt**as***.\n- **muy** + adjective, but **mucho / mucha** + noun: *Es **muy** guapo. Tiene **mucho** pelo.*\n- *No es muy alto* = He's not very tall. It is a polite way to say *es bajo*."
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Mi hermano es alto y bastante delgado.",
+       "My brother is tall and quite slim."
+      ],
+      [
+       "Tenemos los ojos marrones.",
+       "We have brown eyes."
+      ],
+      [
+       "¿Llevas gafas? — No, no llevo gafas.",
+       "Do you wear glasses? — No, I don't."
+      ],
+      [
+       "Mis abuelos tienen el pelo blanco.",
+       "My grandparents have white hair."
+      ],
+      [
+       "Carla es muy pequeña y tiene el pelo rizado.",
+       "Carla is very little and has curly hair."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "Mis amigos de la academia",
+     "skill": "reading",
+     "texts": [
+      {
+       "text": "¡Hola! Soy Marco. En esta foto estoy con mis amigos de la academia. La chica alta y rubia es Anna. Tiene el pelo largo y liso, y los ojos azules.\n\nEl chico moreno con barba es Omar. Lleva gafas y una camisa blanca. La chica de pelo corto y negro es Yuki. Es bastante baja y muy joven.\n\nEl señor mayor es el señor Díaz, el director. Es muy alto, es calvo y tiene bigote. Y yo soy el chico delgado con el pelo rizado. No soy muy guapo, ¡pero soy simpático!",
+       "gloss": "*estoy con* = I'm with · *una camisa* = a shirt · *simpático* = friendly, nice · *¿De qué color…?* = What colour…?"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Quién es rubia?",
+       "accept": [
+        "Anna",
+        "ana",
+        "es anna",
+        "anna es rubia"
+       ],
+       "why": "“La chica alta y rubia es Anna.”"
+      },
+      {
+       "q": "¿De qué color son los ojos de Anna?",
+       "accept": [
+        "Azules",
+        "son azules",
+        "azul",
+        "los ojos de anna son azules"
+       ],
+       "why": "“Tiene… los ojos azules.” Ojos is plural: azules."
+      },
+      {
+       "q": "¿Quién lleva gafas?",
+       "accept": [
+        "Omar",
+        "es omar",
+        "omar lleva gafas"
+       ],
+       "why": "“Omar. Lleva gafas y una camisa blanca.”"
+      },
+      {
+       "q": "¿Cómo tiene el pelo Yuki?",
+       "accept": [
+        "Corto y negro",
+        "negro y corto",
+        "tiene el pelo corto y negro",
+        "tiene el pelo negro y corto",
+        "yuki tiene el pelo corto y negro",
+        "el pelo corto y negro"
+       ],
+       "why": "“La chica de pelo corto y negro es Yuki.”",
+       "loose": true
+      },
+      {
+       "q": "¿Quién no tiene pelo?",
+       "accept": [
+        "El señor Díaz",
+        "señor díaz",
+        "el director",
+        "es el señor díaz",
+        "el señor díaz no tiene pelo"
+       ],
+       "why": "“Es calvo.” Calvo means “bald”, so he has no hair."
+      },
+      {
+       "q": "¿Es bajo el señor Díaz?",
+       "options": [
+        "Sí",
+        "No"
+       ],
+       "answer": 1,
+       "why": "“Es muy alto.” Yuki is the one who is “bastante baja”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "¿Cómo es tu hermana?",
+       "tip": "KO-mo es tu er-MA-na: the h is silent"
+      },
+      {
+       "es": "Es alta y morena.",
+       "tip": "mo-RE-na: one quick tap of the r"
+      },
+      {
+       "es": "Mi primo es rubio.",
+       "tip": "RRU-byo: roll the first r"
+      },
+      {
+       "es": "Tiene el pelo largo y rizado.",
+       "tip": "PE-lo, rri-THA-do"
+      },
+      {
+       "es": "Tengo los ojos marrones.",
+       "tip": "O-hos: j is a strong h. ma-RRO-nes"
+      },
+      {
+       "es": "Mi padre lleva gafas y bigote.",
+       "tip": "YE-ba, GA-fas, bi-GO-te"
+      },
+      {
+       "es": "Es bastante joven.",
+       "tip": "bas-TAN-te, HO-ben: j is a strong h"
+      },
+      {
+       "es": "Sus ojos son azules.",
+       "tip": "a-THU-les"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "What do you look like?",
+     "instructionsEn": "Hear each question and answer aloud in full sentences, as in the exam.",
+     "examiner": [
+      [
+       "¿Cómo es usted?",
+       "What do you look like?"
+      ],
+      [
+       "¿De qué color tiene los ojos y el pelo?",
+       "What colour are your eyes and hair?"
+      ],
+      [
+       "¿Lleva gafas?",
+       "Do you wear glasses?"
+      ],
+      [
+       "¿Cómo es su mejor amigo o su mejor amiga?",
+       "What is your best friend like?"
+      ]
+     ],
+     "bank": [
+      [
+       "Soy… y bastante…",
+       "I'm… and quite…"
+      ],
+      [
+       "Tengo el pelo… y los ojos…",
+       "I have… hair and… eyes"
+      ],
+      [
+       "Llevo gafas. / No llevo gafas.",
+       "I wear glasses. / I don't wear glasses."
+      ],
+      [
+       "Mi mejor amigo se llama… Es… y tiene…",
+       "My best friend's name is… He is… and has…"
+      ]
+     ],
+     "model": "Soy bastante alto y delgado. Soy moreno: tengo el pelo negro y corto, y los ojos marrones. No llevo gafas. Mi mejor amigo se llama Marco. Es bajo y un poco gordito, tiene el pelo rizado y lleva barba. ¡Es muy simpático!",
+     "gloss": "A woman says *Soy bastante **alta** y **delgada**. Soy **morena**.*"
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "Who is it?",
+     "instructionsEn": "Write 3 sentences about a person in your family. Say who it is only at the end.",
+     "points": [
+      "height and body, with *muy* or *bastante*",
+      "hair and eyes",
+      "glasses, beard or clothes, and who the person is"
+     ],
+     "template": "Es ____ y bastante ____. Tiene el pelo ____ y los ojos ____. (No) lleva ____. ¡Es mi ____!",
+     "models": [
+      {
+       "level": 0,
+       "text": "Es baja y bastante delgada. Tiene el pelo blanco y corto, y los ojos marrones. Lleva gafas y siempre lleva un reloj. ¡Es mi abuela!",
+       "note": "*siempre* = always"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "la imagen",
+       "en": "the picture"
+      },
+      {
+       "es": "un diálogo",
+       "en": "a dialogue"
+      },
+      {
+       "es": "describir",
+       "en": "to describe"
+      },
+      {
+       "es": "su aspecto físico",
+       "en": "your physical appearance"
+      },
+      {
+       "es": "la ropa",
+       "en": "clothes"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "md": "**Listening 1: compare the pictures before the audio starts.** Give each picture two or three Spanish words in your head: *alta, rubia, pelo corto*. Then listen for the detail that separates them.\n\nBe careful with ***no***. The speakers often mention a detail first and then reject it: *¿Es la mujer rubia? — No…*"
+    },
+    {
+     "type": "listen",
+     "exam": "L1",
+     "title": "Listening · Tarea 1",
+     "instructions": "Usted va a escuchar cinco diálogos. Escuchará cada diálogo dos veces. Seleccione la imagen correcta (a, b o c).",
+     "instructionsEn": "You will hear five dialogues, each one twice. Select the correct picture.",
+     "note": "Short version. The real task has 6 conversations of 50–80 words, and the pictures have no text.",
+     "tracks": [
+      {
+       "label": "Diálogo 1",
+       "lines": [
+        {
+         "who": "M",
+         "text": "¿Quién es la profesora nueva? ¿Es la mujer rubia?"
+        },
+        {
+         "who": "F",
+         "text": "No, la profesora nueva es morena. Tiene el pelo largo."
+        },
+        {
+         "who": "M",
+         "text": "¿Es esa mujer baja?"
+        },
+        {
+         "who": "F",
+         "text": "No, no. Es bastante alta. Mira, es aquella."
+        }
+       ],
+       "gloss": "*mira* = look"
+      },
+      {
+       "label": "Diálogo 2",
+       "lines": [
+        {
+         "who": "M",
+         "text": "Sara, ¿tu novio es ese chico con gafas?"
+        },
+        {
+         "who": "F",
+         "text": "No, mi novio no lleva gafas."
+        },
+        {
+         "who": "M",
+         "text": "¿Y tiene barba?"
+        },
+        {
+         "who": "F",
+         "text": "Sí, tiene barba y el pelo corto. ¡Es muy guapo!"
+        }
+       ]
+      },
+      {
+       "label": "Diálogo 3",
+       "lines": [
+        {
+         "who": "F",
+         "text": "Pablo, ¿tienes hermanos?"
+        },
+        {
+         "who": "M",
+         "text": "Sí, tengo una hermana. ¿Y tú?"
+        },
+        {
+         "who": "F",
+         "text": "Yo tengo dos hermanos."
+        },
+        {
+         "who": "M",
+         "text": "En mi casa somos cuatro: mis padres, mi hermana y yo."
+        }
+       ]
+      },
+      {
+       "label": "Diálogo 4",
+       "lines": [
+        {
+         "who": "M",
+         "text": "Carmen, ¡qué guapa es tu hija! Tiene los ojos azules, como tú."
+        },
+        {
+         "who": "F",
+         "text": "No, no. Yo tengo los ojos azules, pero ella tiene los ojos verdes."
+        },
+        {
+         "who": "M",
+         "text": "¿Como su padre?"
+        },
+        {
+         "who": "F",
+         "text": "Sí, como su padre."
+        }
+       ],
+       "gloss": "*como tú* = like you"
+      },
+      {
+       "label": "Diálogo 5",
+       "lines": [
+        {
+         "who": "F",
+         "text": "Perdone, ¿es usted el señor Romero?"
+        },
+        {
+         "who": "M",
+         "text": "No, yo soy el señor Ruiz. El señor Romero es ese hombre mayor."
+        },
+        {
+         "who": "F",
+         "text": "¿El hombre con el pelo blanco?"
+        },
+        {
+         "who": "M",
+         "text": "No, el señor Romero es calvo y tiene bigote."
+        },
+        {
+         "who": "F",
+         "text": "Muchas gracias."
+        }
+       ]
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Quién es la profesora nueva?",
+       "options": [
+        "tall, short blond hair",
+        "short, long dark hair",
+        "tall, long dark hair"
+       ],
+       "answer": 2,
+       "why": "She is morena, has “el pelo largo” and is “bastante alta”. The man asks about the blond woman and the short woman first, and both times the answer is no.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 118\" style=\"width:104px;height:123px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"118\" rx=\"8\" fill=\"#f3ead9\"/><rect x=\"56\" y=\"14\" width=\"34\" height=\"98\" fill=\"#b98f5e\" stroke=\"#7a5a34\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"66\" r=\"2\" fill=\"#5a3f20\"/><path d=\"M0 112h100\" stroke=\"#7a5a34\" stroke-width=\"2\"/><path d=\"M21.4 77.3V112M34.6 77.3V112\" stroke=\"#39424e\" stroke-width=\"8.8\"/><path d=\"M16.3 74.3h23.3l7.3 15.6h-37.9z\" fill=\"#7a3b69\"/><path d=\"M13.4 52.8q0 -10.2 10.2 -10.2h8.8q10.2 0 10.2 10.2V77.3H13.4z\" fill=\"#7a3b69\"/><path d=\"M11.7 51.4V77.3M44.3 51.4V77.3\" stroke=\"#e8b98f\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"30.8\" r=\"10.8\" fill=\"#e8b98f\"/><path d=\"M16.3 30.8q-1.1 -13.5 11.7 -13.5t11.7 13.5q-4.3 -7.6 -11.7 -7.6t-11.7 7.6z\" fill=\"#e3b23c\"/><circle cx=\"23.9\" cy=\"32.1\" r=\"1.2\"/><circle cx=\"32.1\" cy=\"32.1\" r=\"1.2\"/><path d=\"M24.2 36.0q3.8 3.2 7.6 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 118\" style=\"width:104px;height:123px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"118\" rx=\"8\" fill=\"#f3ead9\"/><rect x=\"56\" y=\"14\" width=\"34\" height=\"98\" fill=\"#b98f5e\" stroke=\"#7a5a34\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"66\" r=\"2\" fill=\"#5a3f20\"/><path d=\"M0 112h100\" stroke=\"#7a5a34\" stroke-width=\"2\"/><path d=\"M17.9 52.0q0 -11.3 10.1 -11.3t10.1 11.3v16.9h-20.1z\" fill=\"#2a1a12\"/><path d=\"M23.1 86.5V112M32.9 86.5V112\" stroke=\"#39424e\" stroke-width=\"6.5\"/><path d=\"M19.3 83.5h17.4l5.4 11.5h-28.3z\" fill=\"#7a3b69\"/><path d=\"M17.1 68.7q0 -7.6 7.6 -7.6h6.5q7.6 0 7.6 7.6V86.5H17.1z\" fill=\"#7a3b69\"/><path d=\"M15.8 67.6V86.5M40.2 67.6V86.5\" stroke=\"#e8b98f\" stroke-width=\"4.1\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"52.0\" r=\"8.1\" fill=\"#e8b98f\"/><path d=\"M19.3 52.0q-0.8 -10.1 8.7 -10.1t8.7 10.1q-3.2 -5.6 -8.7 -5.6t-8.7 5.6z\" fill=\"#2a1a12\"/><circle cx=\"24.9\" cy=\"53.0\" r=\"0.9\"/><circle cx=\"31.1\" cy=\"53.0\" r=\"0.9\"/><path d=\"M25.2 55.9q2.8 2.4 5.6 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 118\" style=\"width:104px;height:123px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"118\" rx=\"8\" fill=\"#f3ead9\"/><rect x=\"56\" y=\"14\" width=\"34\" height=\"98\" fill=\"#b98f5e\" stroke=\"#7a5a34\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"66\" r=\"2\" fill=\"#5a3f20\"/><path d=\"M0 112h100\" stroke=\"#7a5a34\" stroke-width=\"2\"/><path d=\"M14.5 30.8q0 -15.1 13.5 -15.1t13.5 15.1v22.7h-27.0z\" fill=\"#2a1a12\"/><path d=\"M21.4 77.3V112M34.6 77.3V112\" stroke=\"#39424e\" stroke-width=\"8.8\"/><path d=\"M16.3 74.3h23.3l7.3 15.6h-37.9z\" fill=\"#7a3b69\"/><path d=\"M13.4 52.8q0 -10.2 10.2 -10.2h8.8q10.2 0 10.2 10.2V77.3H13.4z\" fill=\"#7a3b69\"/><path d=\"M11.7 51.4V77.3M44.3 51.4V77.3\" stroke=\"#e8b98f\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"30.8\" r=\"10.8\" fill=\"#e8b98f\"/><path d=\"M16.3 30.8q-1.1 -13.5 11.7 -13.5t11.7 13.5q-4.3 -7.6 -11.7 -7.6t-11.7 7.6z\" fill=\"#2a1a12\"/><circle cx=\"23.9\" cy=\"32.1\" r=\"1.2\"/><circle cx=\"32.1\" cy=\"32.1\" r=\"1.2\"/><path d=\"M24.2 36.0q3.8 3.2 7.6 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/></svg>"
+       ]
+      },
+      {
+       "q": "¿Cómo es el novio de Sara?",
+       "options": [
+        "beard, no glasses",
+        "beard and glasses",
+        "glasses, no beard"
+       ],
+       "answer": 0,
+       "why": "“Mi novio no lleva gafas” and “tiene barba”. The man with glasses is the one Sara rejects.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3f78b5\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M28 47q0 28 22 28t22-28q-3 11-10 12-12-5-24 0-7-1-10-12z\" fill=\"#2a1a12\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#2a1a12\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M43 63q7 5 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3f78b5\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M28 47q0 28 22 28t22-28q-3 11-10 12-12-5-24 0-7-1-10-12z\" fill=\"#2a1a12\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#2a1a12\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><g fill=\"none\" stroke=\"#111\" stroke-width=\"2.4\"><circle cx=\"41\" cy=\"46\" r=\"8.6\"/><circle cx=\"59\" cy=\"46\" r=\"8.6\"/><path d=\"M49.5 45h1M32 45l-5-2M68 45l5-2\"/></g><path d=\"M43 63q7 5 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3f78b5\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#2a1a12\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><g fill=\"none\" stroke=\"#111\" stroke-width=\"2.4\"><circle cx=\"41\" cy=\"46\" r=\"8.6\"/><circle cx=\"59\" cy=\"46\" r=\"8.6\"/><path d=\"M49.5 45h1M32 45l-5-2M68 45l5-2\"/></g><path d=\"M43 60q7 5 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>"
+       ]
+      },
+      {
+       "q": "¿Cuál es la familia de Pablo?",
+       "options": [
+        "parents and two girls",
+        "parents, a boy and a girl",
+        "parents and two boys"
+       ],
+       "answer": 1,
+       "why": "Pablo is a boy and has una hermana. The trap is who says it: the other speaker has dos hermanos.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 118\" style=\"width:150px;height:118px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"118\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 112h150\" stroke=\"#7a5a34\" stroke-width=\"2\"/><path d=\"M19.4 77.3V112M32.6 77.3V112\" stroke=\"#39424e\" stroke-width=\"8.8\"/><path d=\"M11.4 52.8q0 -10.2 10.2 -10.2h8.8q10.2 0 10.2 10.2V77.3H11.4z\" fill=\"#3f78b5\"/><path d=\"M9.7 51.4V77.3M42.3 51.4V77.3\" stroke=\"#e8b98f\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"30.8\" r=\"10.8\" fill=\"#e8b98f\"/><path d=\"M14.3 30.8q-1.1 -13.5 11.7 -13.5t11.7 13.5q-4.3 -7.6 -11.7 -7.6t-11.7 7.6z\" fill=\"#2a1a12\"/><circle cx=\"21.9\" cy=\"32.1\" r=\"1.2\"/><circle cx=\"30.1\" cy=\"32.1\" r=\"1.2\"/><path d=\"M22.2 36.0q3.8 3.2 7.6 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/><path d=\"M47.6 37.9q0 -13.8 12.4 -13.8t12.4 13.8v20.8h-24.7z\" fill=\"#2a1a12\"/><path d=\"M54.0 80.4V112M66.0 80.4V112\" stroke=\"#39424e\" stroke-width=\"8.0\"/><path d=\"M49.3 77.4h21.4l6.7 14.2h-34.7z\" fill=\"#7a3b69\"/><path d=\"M46.6 58.1q0 -9.3 9.3 -9.3h8.0q9.3 0 9.3 9.3V80.4H46.6z\" fill=\"#7a3b69\"/><path d=\"M45.0 56.8V80.4M75.0 56.8V80.4\" stroke=\"#e8b98f\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"37.9\" r=\"9.9\" fill=\"#e8b98f\"/><path d=\"M49.3 37.9q-1.0 -12.4 10.7 -12.4t10.7 12.4q-4.0 -6.9 -10.7 -6.9t-10.7 6.9z\" fill=\"#2a1a12\"/><circle cx=\"56.2\" cy=\"39.1\" r=\"1.1\"/><circle cx=\"63.8\" cy=\"39.1\" r=\"1.1\"/><path d=\"M56.5 42.6q3.5 3.0 6.9 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/><path d=\"M83.9 68.1q0 -11.3 10.1 -11.3t10.1 11.3v17.0h-20.2z\" fill=\"#2a1a12\"/><path d=\"M89.1 94.6V112M98.9 94.6V112\" stroke=\"#39424e\" stroke-width=\"6.6\"/><path d=\"M85.3 91.6h17.5l5.5 7.8h-28.4z\" fill=\"#d95d4e\"/><path d=\"M83.1 84.9q0 -7.7 7.7 -7.7h6.6q7.7 0 7.7 7.7V94.6H83.1z\" fill=\"#d95d4e\"/><path d=\"M81.8 83.8V94.6M106.2 83.8V94.6\" stroke=\"#e8b98f\" stroke-width=\"4.2\" stroke-linecap=\"round\"/><circle cx=\"94\" cy=\"68.1\" r=\"8.1\" fill=\"#e8b98f\"/><path d=\"M85.3 68.1q-0.8 -10.1 8.7 -10.1t8.7 10.1q-3.2 -5.7 -8.7 -5.7t-8.7 5.7z\" fill=\"#2a1a12\"/><circle cx=\"90.9\" cy=\"69.1\" r=\"0.9\"/><circle cx=\"97.1\" cy=\"69.1\" r=\"0.9\"/><path d=\"M91.2 72.0q2.8 2.4 5.7 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/><path d=\"M113.9 68.1q0 -11.3 10.1 -11.3t10.1 11.3v17.0h-20.2z\" fill=\"#2a1a12\"/><path d=\"M119.1 94.6V112M128.9 94.6V112\" stroke=\"#39424e\" stroke-width=\"6.6\"/><path d=\"M115.3 91.6h17.5l5.5 7.8h-28.4z\" fill=\"#d95d4e\"/><path d=\"M113.1 84.9q0 -7.7 7.7 -7.7h6.6q7.7 0 7.7 7.7V94.6H113.1z\" fill=\"#d95d4e\"/><path d=\"M111.8 83.8V94.6M136.2 83.8V94.6\" stroke=\"#e8b98f\" stroke-width=\"4.2\" stroke-linecap=\"round\"/><circle cx=\"124\" cy=\"68.1\" r=\"8.1\" fill=\"#e8b98f\"/><path d=\"M115.3 68.1q-0.8 -10.1 8.7 -10.1t8.7 10.1q-3.2 -5.7 -8.7 -5.7t-8.7 5.7z\" fill=\"#2a1a12\"/><circle cx=\"120.9\" cy=\"69.1\" r=\"0.9\"/><circle cx=\"127.1\" cy=\"69.1\" r=\"0.9\"/><path d=\"M121.2 72.0q2.8 2.4 5.7 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 118\" style=\"width:150px;height:118px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"118\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 112h150\" stroke=\"#7a5a34\" stroke-width=\"2\"/><path d=\"M19.4 77.3V112M32.6 77.3V112\" stroke=\"#39424e\" stroke-width=\"8.8\"/><path d=\"M11.4 52.8q0 -10.2 10.2 -10.2h8.8q10.2 0 10.2 10.2V77.3H11.4z\" fill=\"#3f78b5\"/><path d=\"M9.7 51.4V77.3M42.3 51.4V77.3\" stroke=\"#e8b98f\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"30.8\" r=\"10.8\" fill=\"#e8b98f\"/><path d=\"M14.3 30.8q-1.1 -13.5 11.7 -13.5t11.7 13.5q-4.3 -7.6 -11.7 -7.6t-11.7 7.6z\" fill=\"#2a1a12\"/><circle cx=\"21.9\" cy=\"32.1\" r=\"1.2\"/><circle cx=\"30.1\" cy=\"32.1\" r=\"1.2\"/><path d=\"M22.2 36.0q3.8 3.2 7.6 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/><path d=\"M47.6 37.9q0 -13.8 12.4 -13.8t12.4 13.8v20.8h-24.7z\" fill=\"#2a1a12\"/><path d=\"M54.0 80.4V112M66.0 80.4V112\" stroke=\"#39424e\" stroke-width=\"8.0\"/><path d=\"M49.3 77.4h21.4l6.7 14.2h-34.7z\" fill=\"#7a3b69\"/><path d=\"M46.6 58.1q0 -9.3 9.3 -9.3h8.0q9.3 0 9.3 9.3V80.4H46.6z\" fill=\"#7a3b69\"/><path d=\"M45.0 56.8V80.4M75.0 56.8V80.4\" stroke=\"#e8b98f\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"37.9\" r=\"9.9\" fill=\"#e8b98f\"/><path d=\"M49.3 37.9q-1.0 -12.4 10.7 -12.4t10.7 12.4q-4.0 -6.9 -10.7 -6.9t-10.7 6.9z\" fill=\"#2a1a12\"/><circle cx=\"56.2\" cy=\"39.1\" r=\"1.1\"/><circle cx=\"63.8\" cy=\"39.1\" r=\"1.1\"/><path d=\"M56.5 42.6q3.5 3.0 6.9 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/><path d=\"M89.1 94.6V112M98.9 94.6V112\" stroke=\"#39424e\" stroke-width=\"6.6\"/><path d=\"M83.1 84.9q0 -7.7 7.7 -7.7h6.6q7.7 0 7.7 7.7V94.6H83.1z\" fill=\"#3b9a7e\"/><path d=\"M81.8 83.8V94.6M106.2 83.8V94.6\" stroke=\"#e8b98f\" stroke-width=\"4.2\" stroke-linecap=\"round\"/><circle cx=\"94\" cy=\"68.1\" r=\"8.1\" fill=\"#e8b98f\"/><path d=\"M85.3 68.1q-0.8 -10.1 8.7 -10.1t8.7 10.1q-3.2 -5.7 -8.7 -5.7t-8.7 5.7z\" fill=\"#2a1a12\"/><circle cx=\"90.9\" cy=\"69.1\" r=\"0.9\"/><circle cx=\"97.1\" cy=\"69.1\" r=\"0.9\"/><path d=\"M91.2 72.0q2.8 2.4 5.7 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/><path d=\"M113.9 68.1q0 -11.3 10.1 -11.3t10.1 11.3v17.0h-20.2z\" fill=\"#2a1a12\"/><path d=\"M119.1 94.6V112M128.9 94.6V112\" stroke=\"#39424e\" stroke-width=\"6.6\"/><path d=\"M115.3 91.6h17.5l5.5 7.8h-28.4z\" fill=\"#d95d4e\"/><path d=\"M113.1 84.9q0 -7.7 7.7 -7.7h6.6q7.7 0 7.7 7.7V94.6H113.1z\" fill=\"#d95d4e\"/><path d=\"M111.8 83.8V94.6M136.2 83.8V94.6\" stroke=\"#e8b98f\" stroke-width=\"4.2\" stroke-linecap=\"round\"/><circle cx=\"124\" cy=\"68.1\" r=\"8.1\" fill=\"#e8b98f\"/><path d=\"M115.3 68.1q-0.8 -10.1 8.7 -10.1t8.7 10.1q-3.2 -5.7 -8.7 -5.7t-8.7 5.7z\" fill=\"#2a1a12\"/><circle cx=\"120.9\" cy=\"69.1\" r=\"0.9\"/><circle cx=\"127.1\" cy=\"69.1\" r=\"0.9\"/><path d=\"M121.2 72.0q2.8 2.4 5.7 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 118\" style=\"width:150px;height:118px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"118\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 112h150\" stroke=\"#7a5a34\" stroke-width=\"2\"/><path d=\"M19.4 77.3V112M32.6 77.3V112\" stroke=\"#39424e\" stroke-width=\"8.8\"/><path d=\"M11.4 52.8q0 -10.2 10.2 -10.2h8.8q10.2 0 10.2 10.2V77.3H11.4z\" fill=\"#3f78b5\"/><path d=\"M9.7 51.4V77.3M42.3 51.4V77.3\" stroke=\"#e8b98f\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"30.8\" r=\"10.8\" fill=\"#e8b98f\"/><path d=\"M14.3 30.8q-1.1 -13.5 11.7 -13.5t11.7 13.5q-4.3 -7.6 -11.7 -7.6t-11.7 7.6z\" fill=\"#2a1a12\"/><circle cx=\"21.9\" cy=\"32.1\" r=\"1.2\"/><circle cx=\"30.1\" cy=\"32.1\" r=\"1.2\"/><path d=\"M22.2 36.0q3.8 3.2 7.6 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/><path d=\"M47.6 37.9q0 -13.8 12.4 -13.8t12.4 13.8v20.8h-24.7z\" fill=\"#2a1a12\"/><path d=\"M54.0 80.4V112M66.0 80.4V112\" stroke=\"#39424e\" stroke-width=\"8.0\"/><path d=\"M49.3 77.4h21.4l6.7 14.2h-34.7z\" fill=\"#7a3b69\"/><path d=\"M46.6 58.1q0 -9.3 9.3 -9.3h8.0q9.3 0 9.3 9.3V80.4H46.6z\" fill=\"#7a3b69\"/><path d=\"M45.0 56.8V80.4M75.0 56.8V80.4\" stroke=\"#e8b98f\" stroke-width=\"5.1\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"37.9\" r=\"9.9\" fill=\"#e8b98f\"/><path d=\"M49.3 37.9q-1.0 -12.4 10.7 -12.4t10.7 12.4q-4.0 -6.9 -10.7 -6.9t-10.7 6.9z\" fill=\"#2a1a12\"/><circle cx=\"56.2\" cy=\"39.1\" r=\"1.1\"/><circle cx=\"63.8\" cy=\"39.1\" r=\"1.1\"/><path d=\"M56.5 42.6q3.5 3.0 6.9 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/><path d=\"M89.1 94.6V112M98.9 94.6V112\" stroke=\"#39424e\" stroke-width=\"6.6\"/><path d=\"M83.1 84.9q0 -7.7 7.7 -7.7h6.6q7.7 0 7.7 7.7V94.6H83.1z\" fill=\"#3b9a7e\"/><path d=\"M81.8 83.8V94.6M106.2 83.8V94.6\" stroke=\"#e8b98f\" stroke-width=\"4.2\" stroke-linecap=\"round\"/><circle cx=\"94\" cy=\"68.1\" r=\"8.1\" fill=\"#e8b98f\"/><path d=\"M85.3 68.1q-0.8 -10.1 8.7 -10.1t8.7 10.1q-3.2 -5.7 -8.7 -5.7t-8.7 5.7z\" fill=\"#2a1a12\"/><circle cx=\"90.9\" cy=\"69.1\" r=\"0.9\"/><circle cx=\"97.1\" cy=\"69.1\" r=\"0.9\"/><path d=\"M91.2 72.0q2.8 2.4 5.7 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/><path d=\"M119.1 94.6V112M128.9 94.6V112\" stroke=\"#39424e\" stroke-width=\"6.6\"/><path d=\"M113.1 84.9q0 -7.7 7.7 -7.7h6.6q7.7 0 7.7 7.7V94.6H113.1z\" fill=\"#3b9a7e\"/><path d=\"M111.8 83.8V94.6M136.2 83.8V94.6\" stroke=\"#e8b98f\" stroke-width=\"4.2\" stroke-linecap=\"round\"/><circle cx=\"124\" cy=\"68.1\" r=\"8.1\" fill=\"#e8b98f\"/><path d=\"M115.3 68.1q-0.8 -10.1 8.7 -10.1t8.7 10.1q-3.2 -5.7 -8.7 -5.7t-8.7 5.7z\" fill=\"#2a1a12\"/><circle cx=\"120.9\" cy=\"69.1\" r=\"0.9\"/><circle cx=\"127.1\" cy=\"69.1\" r=\"0.9\"/><path d=\"M121.2 72.0q2.8 2.4 5.7 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"1.2\"/></svg>"
+       ]
+      },
+      {
+       "q": "¿Cómo es la hija de Carmen?",
+       "options": [
+        "blue eyes",
+        "brown eyes",
+        "green eyes"
+       ],
+       "answer": 2,
+       "why": "“Ella tiene los ojos verdes.” Carmen has blue eyes, not her daughter. Nobody mentions brown eyes.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"6.2\" ry=\"5.0\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"4.5\" fill=\"#2f7fd6\"/><circle cx=\"41\" cy=\"46\" r=\"1.9\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"6.2\" ry=\"5.0\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"4.5\" fill=\"#2f7fd6\"/><circle cx=\"59\" cy=\"46\" r=\"1.9\" fill=\"#111\"/><path d=\"M43 60q7 5 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"6.2\" ry=\"5.0\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"4.5\" fill=\"#6b3f1d\"/><circle cx=\"41\" cy=\"46\" r=\"1.9\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"6.2\" ry=\"5.0\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"4.5\" fill=\"#6b3f1d\"/><circle cx=\"59\" cy=\"46\" r=\"1.9\" fill=\"#111\"/><path d=\"M43 60q7 5 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"6.2\" ry=\"5.0\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"4.5\" fill=\"#2e9e4f\"/><circle cx=\"41\" cy=\"46\" r=\"1.9\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"6.2\" ry=\"5.0\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"4.5\" fill=\"#2e9e4f\"/><circle cx=\"59\" cy=\"46\" r=\"1.9\" fill=\"#111\"/><path d=\"M43 60q7 5 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>"
+       ]
+      },
+      {
+       "q": "¿Quién es el señor Romero?",
+       "options": [
+        "older, bald, moustache",
+        "older, white hair, moustache",
+        "young, bald, beard"
+       ],
+       "answer": 0,
+       "why": "He is mayor, calvo and has bigote. The answer to “¿El hombre con el pelo blanco?” is no. The young man has a beard, not a moustache.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#39424e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><g fill=\"none\" stroke=\"#a9744c\" stroke-width=\"1.2\"><path d=\"M40 28q10-3 20 0M41 32q9-3 18 0M33 56l2 6M67 56l-2 6\"/></g><path d=\"M50 56q-6-3-13 4 8 3 13-1 5 4 13 1-7-7-13-4z\" fill=\"#8d9096\"/><path d=\"M43 63q7 5 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#39424e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#fff\" stroke=\"#a9adb3\" stroke-width=\"1.4\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M50 56q-6-3-13 4 8 3 13-1 5 4 13 1-7-7-13-4z\" fill=\"#fff\" stroke=\"#a9adb3\" stroke-width=\"1.4\"/><path d=\"M43 63q7 5 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M33 56l2 6M67 56l-2 6\" fill=\"none\" stroke=\"#a9744c\" stroke-width=\"1.2\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3b9a7e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M43 60q7 5 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M28 47q0 28 22 28t22-28q-3 11-10 12-12-5-24 0-7-1-10-12z\" fill=\"#2a1a12\"/><path d=\"M43 64q7 5 14 0\" fill=\"none\" stroke=\"#e08a7a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>"
+       ]
+      }
+     ],
+     "lesson": "In all five dialogues, you hear a detail that belongs to **another** person or that the speaker rejects. Wait for the end of the dialogue before you choose."
+    },
+    {
+     "type": "write",
+     "exam": "W1",
+     "title": "Writing · Tarea 1",
+     "instructions": "Usted ha recibido este correo de su amiga Lucía. Escriba un correo de respuesta.",
+     "instructionsEn": "You have received this email from your friend Lucía. Write a reply. In it you must cover every point.",
+     "note": "Short version. The real task asks for 60–70 words.",
+     "words": [
+      35,
+      45
+     ],
+     "source": {
+      "title": "Asunto: ¡Mañana en Madrid!",
+      "text": "¡Hola, {name}!\n\n¿Qué tal? Mañana estoy en el aeropuerto con mi hermano Diego. Pero Diego no te conoce. ¿Cómo eres? ¿Cómo tienes el pelo? ¿Llevas gafas? ¿Y qué ropa llevas mañana?\n\nDiego es alto y moreno, y tiene barba. ¡Yo llevo un abrigo rojo!\n\nUn abrazo,\nLucía",
+      "gloss": "*mañana* = tomorrow · *no te conoce* = doesn't know you · *un abrigo* = a coat"
+     },
+     "points": [
+      "saludar (greet)",
+      "describir su aspecto físico (describe what you look like)",
+      "decir cómo tiene el pelo y los ojos (hair and eyes)",
+      "decir qué ropa lleva mañana (your clothes tomorrow)",
+      "despedirse (say goodbye)"
+     ],
+     "bank": [
+      [
+       "Soy alto. / Soy alta.",
+       "I'm tall. (a man / a woman)"
+      ],
+      [
+       "Tengo el pelo corto y negro.",
+       "I have short black hair."
+      ],
+      [
+       "Tengo los ojos marrones.",
+       "I have brown eyes."
+      ],
+      [
+       "Llevo gafas. / No llevo gafas.",
+       "I wear glasses. / I don't wear glasses."
+      ],
+      [
+       "Mañana llevo una camisa azul.",
+       "Tomorrow I'm wearing a blue shirt."
+      ],
+      [
+       "una camiseta blanca · un abrigo negro",
+       "a white T-shirt · a black coat"
+      ],
+      [
+       "¡Hasta mañana!",
+       "See you tomorrow!"
+      ],
+      [
+       "Un abrazo,",
+       "a hug (friendly)"
+      ]
+     ],
+     "template": "¡Hola, Lucía! ¿Qué tal? Soy ____ y bastante ____. Tengo el pelo ____ y ____, y los ojos ____. (No) llevo gafas. Mañana llevo ____ y ____. ¡Hasta mañana! Un abrazo, ____",
+     "models": [
+      {
+       "level": 2,
+       "text": "¡Hola, Lucía! ¿Qué tal? Soy alto y moreno. Tengo el pelo corto y negro. Tengo los ojos marrones. No llevo gafas. Mañana llevo una camisa azul y una mochila negra. ¡Hasta mañana! Un abrazo, {name}",
+       "note": "Every point covered, simple sentences. A woman writes *Soy **alta** y **morena***."
+      },
+      {
+       "level": 3,
+       "text": "¡Hola, Lucía! ¡Gracias por tu correo! Soy moreno, bastante alto y muy delgado. Tengo el pelo corto y los ojos marrones. No tengo barba, pero llevo gafas. Mañana llevo un abrigo negro y también una mochila roja. ¡Hasta mañana! Un abrazo, {name}",
+       "note": "Sentences joined with *y*, *pero* and *también*, with *muy* and *bastante*."
+      }
+     ],
+     "mistakes": [
+      [
+       "Soy el pelo negro.",
+       "Tengo el pelo negro.",
+       "Hair and eyes use tener."
+      ],
+      [
+       "Tengo los ojos marrón.",
+       "Tengo los ojos marrones.",
+       "Ojos is plural."
+      ],
+      [
+       "Soy mucho alto.",
+       "Soy muy alto.",
+       "Before an adjective: muy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Write the right form of tener",
+     "items": [
+      {
+       "q": "Nosotros ____ dos hijos.",
+       "accept": [
+        "tenemos"
+       ],
+       "why": "Nosotros → tenemos."
+      },
+      {
+       "q": "Mis abuelos ____ los ojos azules.",
+       "accept": [
+        "tienen"
+       ],
+       "why": "Mis abuelos = ellos: tienen."
+      },
+      {
+       "q": "¿Vosotros ____ hermanos?",
+       "accept": [
+        "tenéis"
+       ],
+       "why": "Vosotros → tenéis, with an accent."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Write es, tiene or lleva (use each verb once)",
+     "items": [
+      {
+       "q": "Omar ____ gafas.",
+       "accept": [
+        "lleva"
+       ],
+       "why": "For glasses and clothes, use llevar."
+      },
+      {
+       "q": "Anna ____ los ojos azules.",
+       "accept": [
+        "tiene"
+       ],
+       "why": "For eyes and hair, use tener."
+      },
+      {
+       "q": "Mi padre ____ muy alto.",
+       "accept": [
+        "es"
+       ],
+       "why": "For height, use ser."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Choose the correct option",
+     "items": [
+      {
+       "q": "Mi hermana es ____ guapa.",
+       "options": [
+        "mucho",
+        "mucha",
+        "muy"
+       ],
+       "answer": 2,
+       "why": "Before an adjective, use muy. It never changes."
+      },
+      {
+       "q": "El señor Díaz no tiene pelo. Es ____.",
+       "options": [
+        "calvo",
+        "rubio",
+        "moreno"
+       ],
+       "answer": 0,
+       "why": "Calvo = bald. Rubio and moreno are about the colour of the hair."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "D. Agreement",
+     "items": [
+      {
+       "q": "Write the two right forms: Mis primas son ____ (alto) y ____ (delgado).",
+       "accept": [
+        "altas, delgadas",
+        "altas y delgadas",
+        "mis primas son altas y delgadas"
+       ],
+       "why": "Primas is feminine plural."
+      },
+      {
+       "q": "Write the sentence without its mistake: Yuki tiene los ojos marrón.",
+       "accept": [
+        "Yuki tiene los ojos marrones"
+       ],
+       "why": "Ojos is plural. The accent disappears: marrón → marrones.",
+       "strict": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

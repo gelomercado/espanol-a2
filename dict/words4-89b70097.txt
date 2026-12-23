@@ -3647,7 +3647,7 @@ pegmatítico			[["adjective","|feminine pegmatítica, masculine plural pegmatít
 pejelagarto			[["noun","m|plural pejelagartos",[["gar; garfish (fish of the family Lepisosteidae)","chiefly Mexico and Central America"]]]]
 pelapatatas			[["noun","m|plural pelapatatas",[["potato peeler",""]]]]
 pelirrojita			[["noun","f|plural pelirrojitas",[["female equivalent of pelirrojito",""]]]]
-pelirrojito			[["noun","m|plural pelirrojitos, feminine pelirrojita, feminine plural pelirrojitas",[["diminutive of pelirrojo (“red-haired; redhead”)",""]]]]
+pelirrojito			[["noun","m|plural pelirrojitos, feminine pelirrojita, feminine plural pelirrojitas",[["diminutive of pelirrojo (“red-haired; red-haired man”)",""]]]]
 pellizquito			[["noun","m|plural pellizquitos",[["diminutive of pellizco (“pinch (act of pinching)”)",""]]]]
 peloponesia			[["noun","f|plural peloponesias",[["female equivalent of peloponesio (“Peloponnesian”)",""]]]]
 peloponesio			[["adjective","|feminine peloponesia, masculine plural peloponesios, feminine plural peloponesias",[["Peloponnesian",""]]],["noun","m|plural peloponesios, feminine peloponesia, feminine plural peloponesias",[["Peloponnesian",""]]]]
