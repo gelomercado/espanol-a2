@@ -246,7 +246,7 @@ const BLOCK = {
   speak: (b, k, rec) => `${intro(b)}${b.image ? `<img class="photo" src="${esc(b.image.src)}" alt="${esc(b.image.alt)}">` : ''}
     ${b.points ? `<ul>${b.points.map(p => `<li>${inline(p)}</li>`).join('')}</ul>` : ''}${bankHtml(b)}
     ${b.prep ? `<div class="row"><button type="button" data-do="timer" data-x="${b.prep}">Prepare: ${clock(b.prep)}</button><button type="button" data-do="timer" data-x="${b.talk}">Speak: ${clock(b.talk)}</button></div>` : ''}${b.prep ? RECORD : ''}
-    ${b.examiner ? `<h3>${b.prep ? "Then answer the examiner's questions" : 'The questions'}</h3>` + b.examiner.map(pairRow).join('') : ''}${b.prep ? '' : RECORD}
+    ${b.examiner ? `<h3>${b.exam === 'S3' ? "The role play: hear each line, then answer" : b.prep ? "Then answer the examiner's questions" : 'The questions'}</h3>` + b.examiner.map(pairRow).join('') : ''}${b.prep ? '' : RECORD}
     ${b.cards ? reveal('Example note card', `<ol>${b.cards.map(c => `<li lang="es">${esc(c)}</li>`).join('')}</ol>`) : ''}
     ${b.model ? reveal('Compare with a model answer', `<div class="text" lang="es">${esc(b.model)}<button type="button" class="mini" data-do="say" data-x="${esc(b.model)}">${ICON.sound} Hear it</button></div>${gloss(b.gloss)}`) : ''}${markHtml(b, k, rec)}`,
 };
@@ -1156,7 +1156,7 @@ function tellOffline() { const p = $('offline'); if (p) p.textContent = offlineT
 async function saveOffline() {
   const c = await savedCache(); if (!c) return;
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-  const stamp = `${dubaiDate()} ${config.daysReady}`, fresh = state.fresh !== stamp;
+  const stamp = `${dubaiDate()} ${config.daysReady} ${config.version}`, fresh = state.fresh !== stamp;
   const files = ['./', 'main.css', 'main.js', 'config.json', 'curriculum.json', 'plan.json', 'manifest.json'];
   for (let n = 1; n <= config.daysReady; n++) files.push(dayUrl(n));
   for (let n = 1; n <= config.lessonsReady; n++) files.push(lessonUrl(n));
@@ -1173,7 +1173,7 @@ async function saveOffline() {
     await keep(f, fresh && /^(days|lessons)/.test(f));
     if (f.startsWith('days/')) try { // pictures of the day
       const pics = []; eachBlock(await getDay(+f.slice(9, 12)), b => { if (b.image) pics.push(b.image.src); });
-      offline.total += pics.length; for (const p of pics) await keep(p);
+      offline.total += pics.length; for (const p of pics) await keep(p, fresh);
     } catch (e) { offline.failed = true; }
   }
   for (const f of parts) await keep(f);

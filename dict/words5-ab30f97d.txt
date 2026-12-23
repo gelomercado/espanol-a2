@@ -1,3 +1,5 @@
+a tenor de			[["phrase","|",[["according to","formal"]]]]
+a tocateja			[["adverb","|",[["cash, in cash, cash on the barrelhead",""]]]]
 a toda ley			[["adverb","|",[["by the book",""]]]]
 a toda luz			[["adverb","|",[["by any reckoning",""]]]]
 a todo dar			[["adjective","|",[["really great, the best","Mexico, informal"]]]]

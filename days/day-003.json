@@ -377,7 +377,7 @@
       },
       {
        "es": "Inglés, inglesa, ingleses.",
-       "tip": "the stress stays on the same part: in-GLÉS, in-GLE-sa"
+       "tip": "the stress stays on GLE, only the written accent disappears: in-GLÉS, in-GLE-sa"
       },
       {
        "es": "Alemán, alemana, alemanes."
@@ -709,9 +709,10 @@
       {
        "q": "Kate es de Inglaterra. Es ____.",
        "accept": [
-        "inglesa"
+        "inglesa",
+        "británica"
        ],
-       "why": "No accent in the feminine."
+       "why": "No accent in the feminine: inglesa. Británica (British) is also correct."
       },
       {
        "q": "Ahmed es de los Emiratos Árabes Unidos. Es ____.",

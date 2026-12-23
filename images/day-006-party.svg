@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img">
+<rect width="680" height="430" fill="#f3ead9"/><rect y="340" width="680" height="90" fill="#c9a77c"/>
+<!-- banner -->
+<path d="M110 30v22M570 30v22" stroke="#8a6a44" stroke-width="4"/>
+<rect x="90" y="48" width="500" height="76" rx="6" fill="#2f5d4c" stroke="#8a6a44" stroke-width="5"/>
+<text x="340" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="46" fill="#fff">¡Bienvenidos!</text>
+<!-- balloons -->
+<g stroke="#8a6a44" stroke-width="2" fill="none"><path d="M44 92q8 50-4 100M632 92q-8 50 4 100"/></g>
+<ellipse cx="44" cy="66" rx="22" ry="28" fill="#d95d4e"/><ellipse cx="634" cy="66" rx="22" ry="28" fill="#3f78b5"/>
+<!-- guest with a drink, left -->
+<g><path d="M48 350v-84q0-32 38-32t38 32v84z" fill="#3b9a7e"/><path d="M56 206q-2-42 30-42t30 42q6 22-2 32H58q-8-10-2-32z" fill="#7a4a28"/><circle cx="86" cy="206" r="24" fill="#e9bd94"/><path d="M62 201q6-22 24-22t24 22q-13-9-24-9t-24 9z" fill="#7a4a28"/><circle cx="78" cy="208" r="2.5"/><circle cx="95" cy="208" r="2.5"/><path d="M79 217q8 6 16 0" fill="none" stroke="#7a2e22" stroke-width="2.5"/>
+<path d="M118 268l24 20 4-22" fill="none" stroke="#3b9a7e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M137 232h20l-3 32h-14z" fill="#e0a32e" stroke="#0003"/><circle cx="147" cy="262" r="8" fill="#e9bd94"/></g>
+<!-- guest with a drink, right -->
+<g><path d="M556 350v-84q0-32 38-32t38 32v84z" fill="#7a3b69"/><circle cx="594" cy="206" r="24" fill="#c98f62"/><path d="M569 202q-4-31 25-31t25 31q-6-12-25-12t-25 12z" fill="#17120f"/><circle cx="585" cy="208" r="2.5"/><circle cx="602" cy="208" r="2.5"/><path d="M585 217q9 7 17 0" fill="none" stroke="#6b2418" stroke-width="2.5"/>
+<path d="M562 268l-24 20-4-22" fill="none" stroke="#7a3b69" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M523 232h20l-3 32h-14z" fill="#d95d4e" stroke="#0003"/><circle cx="533" cy="262" r="8" fill="#c98f62"/></g>
+<!-- director: grey hair, suit and tie -->
+<g><path d="M196 400V240q0-40 48-40t48 40v160z" fill="#39424e"/><path d="M230 202l14 44 14-44z" fill="#fff"/><path d="M240 208h8l4 30-8 12-8-12z" fill="#b5342b"/><path d="M230 201l14 45-22-22zM258 201l-14 45 22-22z" fill="#2a313a"/>
+<circle cx="244" cy="168" r="30" fill="#ecc19a"/><path d="M213 168q-4-22 8-30 22-14 46 0 12 8 8 30-4-14-10-18-20-6-42 0-6 4-10 18z" fill="#c9ccd1"/><path d="M228 158h10M250 158h10" stroke="#9a9da3" stroke-width="3"/><circle cx="234" cy="167" r="2.8"/><circle cx="255" cy="167" r="2.8"/><path d="M233 181q11 9 22 0" fill="none" stroke="#7a2e22" stroke-width="3"/>
+<path d="M284 250l46 46" stroke="#39424e" stroke-width="24" stroke-linecap="round"/><path d="M244 252v148" stroke="#2a313a" stroke-width="2"/></g>
+<!-- student -->
+<g><path d="M390 400V252q0-38 44-38t44 38v148z" fill="#e0a32e"/><circle cx="434" cy="182" r="28" fill="#c98f62"/><path d="M405 178q-4-36 29-36t29 36q-7-14-29-14t-29 14z" fill="#17120f"/><circle cx="424" cy="183" r="2.8"/><circle cx="444" cy="183" r="2.8"/><path d="M424 194q10 9 20 0" fill="none" stroke="#6b2418" stroke-width="3"/>
+<path d="M398 260l-46 38" stroke="#e0a32e" stroke-width="22" stroke-linecap="round"/><path d="M462 218l-8 60" stroke="#7a4a28" stroke-width="7"/></g>
+<!-- handshake -->
+<ellipse cx="336" cy="302" rx="15" ry="11" fill="#ecc19a"/><ellipse cx="347" cy="302" rx="13" ry="10" fill="#c98f62"/><path d="M338 297q8 3 8 10" fill="none" stroke="#0004" stroke-width="2"/>
+</svg>

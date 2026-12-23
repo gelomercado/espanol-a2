@@ -1,3 +1,6 @@
+chamamecero			[["noun","m|plural chamameceros",[["chamamé dancer",""]]]]
+chamarilear			[["verb","",[["to deal in second-hand goods",""]]]]
+chamarilera			[["noun","f|plural chamarileras",[["female equivalent of chamarilero (“second-hand dealer”)",""]]]]
 chamarilero			[["noun","m|plural chamarileros, feminine chamarilera, feminine plural chamarileras",[["second-hand dealer",""]]]]
 chamarreada			[["noun","f|plural chamarreadas",[["a rebuke; a harsh criticism","Honduras, El Salvador"],["a defeat; a thrashing","Guatemala"]]]]
 chambeadora			[["noun","f|plural chambeadoras",[["female equivalent of chambeador (“worker”)",""]]]]
@@ -22793,5 +22796,3 @@ a remolque			[["adverb","|",[["on tow",""],["by force",""],["going along (with) 
 a su salvo			[["adverb","|",[["swimmingly",""]]]]
 a sus pies			[["phrase","|",[["at one's feet",""]]]]
 a sí mismo			[["adverb","|",[["nonstandard form of asimismo (“likewise, also, as well (expressing continuity or similarity)”)",""]]]]
-a tenor de			[["phrase","|",[["according to","formal"]]]]
-a tocateja			[["adverb","|",[["cash, in cash, cash on the barrelhead",""]]]]
