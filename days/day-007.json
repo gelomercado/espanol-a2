@@ -1,0 +1,748 @@
+{
+ "day": 7,
+ "topic": "Repaso y examen de la semana 1",
+ "topicEn": "Week 1 review and test",
+ "minutes": 115,
+ "goals": [
+  "use everything from Días 1–6 without looking at my notes",
+  "match short voice messages to the right statement",
+  "see exactly which points I need to study again before Week 2"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From Días 1 to 6",
+     "items": [
+      {
+       "q": "You talk to two friends: ¿Cómo ____ llamáis?",
+       "accept": [
+        "os"
+       ],
+       "why": "Two friends are vosotros: ¿Cómo os llamáis?"
+      },
+      {
+       "q": "Sara meets a new classmate. What does she say?",
+       "options": [
+        "Encantado.",
+        "Encantada."
+       ],
+       "answer": 1,
+       "why": "Sara is a woman, and the word agrees with the person who speaks."
+      },
+      {
+       "q": "Hablo español ____ inglés.",
+       "options": [
+        "e",
+        "y"
+       ],
+       "answer": 0,
+       "why": "Y changes to e before a word that starts with an i sound: español e inglés."
+      },
+      {
+       "q": "You want someone to spell a surname. What do you ask?",
+       "accept": [
+        "¿Cómo se escribe?",
+        "cómo se escribe su apellido",
+        "cómo se escribe tu apellido",
+        "cómo se escribe el apellido"
+       ],
+       "why": "¿Cómo se escribe? = How do you spell it?",
+       "loose": true
+      },
+      {
+       "q": "Omar y Leila ____ de Dubái.",
+       "accept": [
+        "son"
+       ],
+       "why": "Omar y Leila = ellos: son."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weekwords",
+   "title": "The week's words",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Cover the English column with your hand and say each meaning aloud. Then cover the Spanish column and do it the other way round. Tap a Spanish word to hear it. Study again only the words you miss."
+    },
+    {
+     "type": "table",
+     "title": "Key words from Días 1 to 6",
+     "head": [
+      "Día",
+      "Español",
+      "English"
+     ],
+     "say": 1,
+     "rows": [
+      [
+       "1",
+       "hasta luego",
+       "see you later, bye"
+      ],
+      [
+       "1",
+       "mucho gusto",
+       "nice to meet you"
+      ],
+      [
+       "1",
+       "el apellido",
+       "surname"
+      ],
+      [
+       "2",
+       "la dirección",
+       "address"
+      ],
+      [
+       "2",
+       "la fecha de nacimiento",
+       "date of birth"
+      ],
+      [
+       "2",
+       "la firma",
+       "signature"
+      ],
+      [
+       "3",
+       "el país",
+       "country"
+      ],
+      [
+       "3",
+       "el idioma",
+       "language"
+      ],
+      [
+       "3",
+       "un poco de",
+       "a little"
+      ],
+      [
+       "4",
+       "¿A qué te dedicas?",
+       "What do you do (for a living)?"
+      ],
+      [
+       "4",
+       "el dependiente",
+       "shop assistant (man)"
+      ],
+      [
+       "4",
+       "la dependienta",
+       "shop assistant (woman)"
+      ],
+      [
+       "4",
+       "la fábrica",
+       "factory"
+      ],
+      [
+       "5",
+       "las llaves",
+       "keys"
+      ],
+      [
+       "5",
+       "la cartera",
+       "wallet"
+      ],
+      [
+       "5",
+       "la carpeta",
+       "folder"
+      ],
+      [
+       "6",
+       "te presento a",
+       "let me introduce you to (informal)"
+      ],
+      [
+       "6",
+       "le presento a",
+       "let me introduce you to (formal)"
+      ],
+      [
+       "6",
+       "no pasa nada",
+       "it's all right"
+      ],
+      [
+       "6",
+       "lo siento",
+       "I'm sorry"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Four false friends from this week**\n\n- *la carpeta* = folder, not carpet\n- *la librería* = bookshop, not library\n- *la fábrica* = factory, not fabric\n- *el idioma* = language, not idiom\n\n🇵🇭 **Did you know?** In Spain, 24 December is *Nochebuena*, and families have a big dinner together. You already know the word: *Noche Buena* in Filipino comes from Spanish."
+    }
+   ]
+  },
+  {
+   "id": "weekgrammar",
+   "title": "The week's grammar",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "| Día | Rule | Example |\n|---|---|---|\n| 1 | *ser*: soy, eres, es, somos, sois, son | Somos de Manila. |\n| 2 | *¿Cuál es…?* for personal details | ¿Cuál es tu dirección? |\n| 2 | *tener* for age | Tengo treinta años. |\n| 3 | Nationalities agree, with a small letter | Ana es español**a**. Son español**es**. |\n| 4 | No article with jobs after *ser* | Soy enfermera. |\n| 4 | *-ción* and *-dad* are feminine | **la** profesión, **la** ciudad |\n| 4 | Exceptions: masculine in *-a* | **el** problema, **el** idioma, **el** día |\n| 5 | Plurals: -s, -es, z → -ces | libros, papeles, lápices |\n| 5 | a + el = al, de + el = del | el libro **del** profesor |\n| 5 | *este, ese, aquel* agree with the noun | **estas** llaves, **ese** móvil |\n| 6 | *tú, usted, vosotros, ustedes* | ¿Eres…? ¿Es usted…? ¿Sois…? ¿Son ustedes…? |\n\n**Mistakes to stop making this week**\n\n| Wrong | Right | Why |\n|---|---|---|\n| ~~Soy treinta años.~~ | Tengo treinta años. | Age uses *tener*. |\n| ~~Soy una enfermera.~~ | Soy enfermera. | No article with jobs. |\n| ~~Soy Filipino.~~ | Soy filipino. | Small letter for nationalities. |\n| ~~¿Qué es tu nombre?~~ | ¿Cuál es tu nombre? | *Cuál* for personal details. |\n| ~~esto libro~~ | este libro | Before a noun: *este*. |\n| ~~el libro de el profesor~~ | el libro del profesor | de + el = del |"
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "Un mensaje de Priya",
+     "skill": "reading",
+     "texts": [
+      {
+       "text": "¡Hola, Lucía!\n\n¿Qué tal? Soy Priya, la amiga de Javier. Tengo veintinueve años, soy india y vivo en Madrid. Soy ingeniera y trabajo en una oficina en el centro.\n\nMis compañeros de trabajo son de muchos países: Thomas es alemán, Chiara es italiana, y Luis y Elena son españoles. En la oficina hablo inglés y un poco de español.\n\nEste es mi número de móvil: 633 14 25 16. ¡Y muchas gracias por el libro de español! Es muy interesante.\n\nUn abrazo,\nPriya",
+       "gloss": "*el centro* = the city centre · *da las gracias* = he, she says thank you"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Cuántos años tiene Priya?",
+       "accept": [
+        "Veintinueve",
+        "29",
+        "veintinueve años",
+        "29 años",
+        "tiene veintinueve años",
+        "tiene 29 años",
+        "priya tiene veintinueve años"
+       ],
+       "why": "“Tengo veintinueve años.”"
+      },
+      {
+       "q": "¿Dónde trabaja?",
+       "accept": [
+        "En una oficina",
+        "trabaja en una oficina",
+        "en una oficina en el centro",
+        "en una oficina en el centro de madrid",
+        "en una oficina en madrid",
+        "trabaja en una oficina en el centro",
+        "trabaja en una oficina en el centro de madrid",
+        "priya trabaja en una oficina",
+        "en la oficina"
+       ],
+       "why": "“Trabajo en una oficina en el centro.”",
+       "loose": true
+      },
+      {
+       "q": "¿De dónde es Chiara?",
+       "accept": [
+        "De Italia",
+        "es de italia",
+        "italia",
+        "chiara es de italia",
+        "es italiana",
+        "chiara es italiana",
+        "italiana"
+       ],
+       "why": "“Chiara es italiana”, so she is from Italia."
+      },
+      {
+       "q": "¿Qué idiomas habla Priya en la oficina?",
+       "accept": [
+        "Inglés y un poco de español",
+        "inglés y español",
+        "habla inglés y un poco de español",
+        "habla inglés y español",
+        "priya habla inglés y un poco de español"
+       ],
+       "why": "“En la oficina hablo inglés y un poco de español.”",
+       "loose": true
+      },
+      {
+       "q": "¿Por qué da las gracias a Lucía?",
+       "accept": [
+        "Por el libro de español",
+        "por el libro",
+        "por un libro",
+        "por un libro de español",
+        "da las gracias por el libro",
+        "da las gracias por el libro de español"
+       ],
+       "why": "“¡Muchas gracias por el libro de español!”",
+       "loose": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "¿Cuál es su apellido? — Es García.",
+       "tip": "a-pe-YI-do, gar-THI-a"
+      },
+      {
+       "es": "Tengo veintinueve años.",
+       "tip": "beyn-ti-NWE-be A-nyos"
+      },
+      {
+       "es": "Soy filipina y hablo inglés.",
+       "tip": "A man says filipino. in-GLÉS"
+      },
+      {
+       "es": "Trabajo en una oficina.",
+       "tip": "tra-BA-ho, o-fi-THI-na: j is a strong h"
+      },
+      {
+       "es": "Estas llaves son del profesor.",
+       "tip": "YA-bes, pro-fe-SOR"
+      },
+      {
+       "es": "Señora García, le presento a mi amigo Omar.",
+       "tip": "se-ÑO-ra, pre-SEN-to"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "A complete interview",
+     "instructionsEn": "This is how the speaking test could begin. Answer aloud in full sentences, without notes. Use usted with the examiner.",
+     "examiner": [
+      [
+       "Buenos días. ¿Cómo se llama usted?",
+       "Good morning. What's your name?"
+      ],
+      [
+       "¿Cómo se escribe su apellido?",
+       "How do you spell your surname?"
+      ],
+      [
+       "¿De dónde es y dónde vive?",
+       "Where are you from, and where do you live?"
+      ],
+      [
+       "¿A qué se dedica?",
+       "What do you do for a living?"
+      ],
+      [
+       "¿Qué idiomas habla?",
+       "What languages do you speak?"
+      ],
+      [
+       "Muchas gracias. Hasta luego.",
+       "Thank you very much. Goodbye."
+      ]
+     ],
+     "model": "Buenos días. Me llamo {name} Santos. Se escribe ese, a, ene, te, o, ese. Soy de Filipinas y vivo en {city}. Soy recepcionista. Hablo tagalo, inglés y un poco de español. Muchas gracias a usted. ¡Hasta luego!",
+     "gloss": "*Santos* and *recepcionista* are examples. *Muchas gracias a usted* = Thank **you**. Listen to your recording and check three things: *soy* or *tengo*, no article before your job, and the ending of your nationality (*-o* or *-a*)."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "A message to Marta",
+     "instructionsEn": "Write a message to Marta, a new Spanish friend. Close your notes first. Then use the grammar step to check your message before you look at the model.",
+     "words": [
+      30,
+      40
+     ],
+     "points": [
+      "greet Marta and say your name",
+      "your nationality and where you live",
+      "your job or studies",
+      "the languages you speak",
+      "say goodbye"
+     ],
+     "models": [
+      {
+       "level": 2,
+       "text": "¡Hola, Marta! Me llamo {name}. Soy de Filipinas. Soy filipino y vivo en {city}. Soy recepcionista en un hotel. Hablo tagalo, inglés y un poco de español. ¡Hasta luego! {name}",
+       "note": "Every point covered, simple sentences. A woman writes *soy filipina*."
+      },
+      {
+       "level": 3,
+       "text": "¡Hola, Marta! ¿Qué tal? Me llamo {name} y soy filipino, pero vivo en {city}. Soy recepcionista y trabajo en un hotel. Hablo tagalo e inglés, y también un poco de español. ¿Y tú? ¡Hasta pronto! Un abrazo, {name}",
+       "note": "Sentences joined with *y*, *pero* and *también*, and a question for the reader. *Tagalo **e** inglés*: *y* changes to *e* before *inglés*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "un mensaje",
+       "en": "a message"
+      },
+      {
+       "es": "el enunciado",
+       "en": "the statement"
+      },
+      {
+       "es": "corresponde a…",
+       "en": "matches…, goes with…"
+      },
+      {
+       "es": "cada",
+       "en": "each"
+      },
+      {
+       "es": "Hay seis enunciados",
+       "en": "There are six statements"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "md": "**Listening 4: some statements are extra, so don't force them.** In the real exam you hear seven messages and choose from ten statements, so three are never used.\n\nRead all the statements before the audio starts, and ask: “What is this person **doing** with the message?” The message often doesn't use the same words as the statement."
+    },
+    {
+     "type": "listen",
+     "exam": "L4",
+     "title": "Listening · Tarea 4",
+     "instructions": "Usted va a escuchar cuatro mensajes. Escuchará cada mensaje dos veces. Seleccione el enunciado que corresponde a cada mensaje. Hay seis enunciados. Seleccione cuatro.",
+     "instructionsEn": "You will hear four messages, each one twice. Choose the statement that goes with each message. There are six statements: use four of them, once each.",
+     "note": "Short version. The real task has 7 messages of 30–50 words and 10 statements. Words to know: presenta = he, she introduces · da = he, she gives · otra persona = another person · otro día = another day.",
+     "tracks": [
+      {
+       "label": "Mensaje 1",
+       "lines": [
+        {
+         "who": "F",
+         "name": "Sara",
+         "text": "Hola, Omar. Soy Sara, tu compañera de clase. Mira, tu cuaderno de español está en mi mochila. ¡Lo siento mucho! Hasta mañana, en la academia."
+        }
+       ]
+      },
+      {
+       "label": "Mensaje 2",
+       "lines": [
+        {
+         "who": "M",
+         "name": "Pablo",
+         "text": "Buenos días, señora Romero. Soy Pablo Ruiz, de la Academia Sol. Su clase de inglés no es hoy. Es mañana, en la clase número doce. Hasta mañana."
+        }
+       ],
+       "gloss": "*hoy* = today"
+      },
+      {
+       "label": "Mensaje 3",
+       "lines": [
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "¡Hola, Lucía! Soy Javier. Tengo un móvil nuevo y también un número nuevo: es el seis, dos, dos, quince, treinta, dieciocho. Mi correo electrónico es el mismo. ¡Un abrazo!"
+        }
+       ],
+       "gloss": "*el mismo* = the same"
+      },
+      {
+       "label": "Mensaje 4",
+       "lines": [
+        {
+         "who": "M",
+         "name": "Marco",
+         "text": "Hola, Carmen. Soy Marco, tu estudiante italiano. Muchas gracias por el diccionario. Es perfecto para mí y para mi amigo Luca. ¡Hasta el lunes!"
+        }
+       ],
+       "gloss": "*para mí* = for me · *hasta el lunes* = see you on Monday"
+      }
+     ],
+     "items": [
+      {
+       "q": "Mensaje 1: ¿qué enunciado corresponde?",
+       "options": [
+        "Presenta a un amigo nuevo.",
+        "Tiene un objeto de otra persona.",
+        "Da las gracias por un objeto.",
+        "Da su correo electrónico.",
+        "Da su número de teléfono.",
+        "La clase es otro día."
+       ],
+       "answer": 1,
+       "why": "“Tu cuaderno de español está en mi mochila.” Sara has Omar's notebook. She never says objeto: you have to understand that a cuaderno is one."
+      },
+      {
+       "q": "Mensaje 2: ¿qué enunciado corresponde?",
+       "options": [
+        "Presenta a un amigo nuevo.",
+        "Tiene un objeto de otra persona.",
+        "Da las gracias por un objeto.",
+        "Da su correo electrónico.",
+        "Da su número de teléfono.",
+        "La clase es otro día."
+       ],
+       "answer": 5,
+       "why": "“Su clase de inglés no es hoy. Es mañana.” Doce is the number of the classroom, not a phone number."
+      },
+      {
+       "q": "Mensaje 3: ¿qué enunciado corresponde?",
+       "options": [
+        "Presenta a un amigo nuevo.",
+        "Tiene un objeto de otra persona.",
+        "Da las gracias por un objeto.",
+        "Da su correo electrónico.",
+        "Da su número de teléfono.",
+        "La clase es otro día."
+       ],
+       "answer": 4,
+       "why": "“Un número nuevo: es el seis, dos, dos…” The trap is the email: Javier mentions it, but only says it is el mismo (the same). He doesn't give it."
+      },
+      {
+       "q": "Mensaje 4: ¿qué enunciado corresponde?",
+       "options": [
+        "Presenta a un amigo nuevo.",
+        "Tiene un objeto de otra persona.",
+        "Da las gracias por un objeto.",
+        "Da su correo electrónico.",
+        "Da su número de teléfono.",
+        "La clase es otro día."
+       ],
+       "answer": 2,
+       "why": "“Muchas gracias por el diccionario.” The trap is his friend Luca: Marco mentions him, but doesn't introduce him."
+      }
+     ],
+     "lesson": "Hearing a word from the statement (*correo electrónico, amigo, nuevo*) doesn't make it the answer. Ask what the person is **doing** with the message."
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "title": "Weekly test",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "quiz",
+     "test": true,
+     "title": "20 questions",
+     "instructionsEn": "About 20 minutes, no notes. The target is 14 or more. You see the answers after the whole test.",
+     "items": [
+      {
+       "q": "—¿Vosotras ____ de Bilbao? —No, somos de Sevilla.",
+       "options": [
+        "son",
+        "sois",
+        "somos"
+       ],
+       "answer": 1,
+       "why": "Vosotras → sois. Somos is “we are”. Study again: Día 1."
+      },
+      {
+       "q": "¿____ es tu correo electrónico?",
+       "options": [
+        "Qué",
+        "Quién",
+        "Cuál"
+       ],
+       "answer": 2,
+       "why": "¿Cuál es…? asks for personal details. Study again: Día 2."
+      },
+      {
+       "q": "¿____ años tiene Pablo?",
+       "options": [
+        "Cuántos",
+        "Cuántas",
+        "Cuánto"
+       ],
+       "answer": 0,
+       "why": "Años is masculine plural: cuántos. Study again: Día 2."
+      },
+      {
+       "q": "Mis compañeras de clase son ____.",
+       "options": [
+        "alemanes",
+        "alemanas",
+        "alemánas"
+       ],
+       "answer": 1,
+       "why": "Compañeras is feminine plural: alemanas, without an accent. Study again: Día 3."
+      },
+      {
+       "q": "Ana trabaja en un hospital. Es ____.",
+       "options": [
+        "enfermera",
+        "una enfermera",
+        "enfermero"
+       ],
+       "answer": 0,
+       "why": "No article with jobs, and Ana is a woman. Study again: Día 4."
+      },
+      {
+       "q": "____ problema es muy grande.",
+       "options": [
+        "La",
+        "Los",
+        "El"
+       ],
+       "answer": 2,
+       "why": "Problema ends in -ma and is masculine. Study again: Día 4."
+      },
+      {
+       "q": "En el estuche tengo tres ____.",
+       "options": [
+        "lápizes",
+        "lápices",
+        "lápiz"
+       ],
+       "answer": 1,
+       "why": "Z changes to c before -es. Study again: Día 5."
+      },
+      {
+       "q": "Esta es la mochila ____ profesor.",
+       "options": [
+        "del",
+        "de el",
+        "de la"
+       ],
+       "answer": 0,
+       "why": "de + el = del. Study again: Día 5."
+      },
+      {
+       "q": "____ llaves son de Rafael. (near me)",
+       "options": [
+        "Estes",
+        "Esta",
+        "Estas"
+       ],
+       "answer": 2,
+       "why": "Llaves is feminine plural: estas. The word “estes” doesn't exist: the plural of este is estos. Study again: Día 5."
+      },
+      {
+       "q": "Señor Díaz, ____ presento a mi amiga Sara.",
+       "options": [
+        "te",
+        "le",
+        "os"
+       ],
+       "answer": 1,
+       "why": "Señor Díaz = usted: le. Study again: Día 6."
+      },
+      {
+       "q": "It's 10 p.m. You arrive at a restaurant. You say:",
+       "options": [
+        "¡Buenas tardes!",
+        "¡Buenos días!",
+        "¡Buenas noches!"
+       ],
+       "answer": 2,
+       "why": "Buenas noches is also a greeting when it is dark, not only a goodbye. Study again: Día 1."
+      },
+      {
+       "q": "—¡Ay, lo siento mucho! —____",
+       "options": [
+        "No pasa nada.",
+        "De nada.",
+        "Igualmente."
+       ],
+       "answer": 0,
+       "why": "No pasa nada answers an apology. De nada answers gracias. Study again: Día 6."
+      },
+      {
+       "q": "Luis trabaja en una tienda. Es ____.",
+       "options": [
+        "conductor",
+        "dependiente",
+        "médico"
+       ],
+       "answer": 1,
+       "why": "A dependiente works in a shop. Study again: Día 4."
+      },
+      {
+       "q": "There is a mistake in your notebook, in pencil. You need ____.",
+       "options": [
+        "una carpeta",
+        "un estuche",
+        "una goma"
+       ],
+       "answer": 2,
+       "why": "Una goma is an eraser. Study again: Día 5."
+      },
+      {
+       "q": "En Estados Unidos y en el Reino Unido hablan ____.",
+       "options": [
+        "inglés",
+        "Inglés",
+        "estadounidense"
+       ],
+       "answer": 0,
+       "why": "Languages take a small letter. Estadounidense is a nationality, not a language. Study again: Día 3."
+      },
+      {
+       "q": "Write in words: 26",
+       "accept": [
+        "veintiséis"
+       ],
+       "why": "One word, with an accent on the last e. Study again: Día 2."
+      },
+      {
+       "q": "Omar y Leila son de los Emiratos Árabes Unidos. Son ____.",
+       "accept": [
+        "emiratíes"
+       ],
+       "why": "Emiratí → emiratíes. Study again: Día 3."
+      },
+      {
+       "q": "Write the plural, with the article: el ordenador → ____",
+       "accept": [
+        "los ordenadores"
+       ],
+       "why": "It ends in a consonant, so add -es, and el becomes los. Study again: Día 5."
+      },
+      {
+       "q": "Introduce Omar to two classmates. Write the two missing words: Chicos, ____ ____ a Omar.",
+       "accept": [
+        "os presento",
+        "chicos, os presento a omar"
+       ],
+       "why": "Two classmates are vosotros: os presento. Study again: Día 6."
+      },
+      {
+       "q": "Write the sentence without its two mistakes: Soy un recepcionista y hablo Inglés.",
+       "accept": [
+        "Soy recepcionista y hablo inglés",
+        "Yo soy recepcionista y hablo inglés"
+       ],
+       "why": "No article with jobs (Día 4), and a small letter for languages (Día 3).",
+       "strict": true
+      }
+     ],
+     "lesson": "| Your score | What to do |\n|---|---|\n| **17–20** | Excellent. Go on to Week 2. |\n| **14–16** | On track. Study again the days you missed. |\n| **12–13** | Close. Repeat the grammar step of the days you missed before Día 9. |\n| **0–11** | Copy your results on the next page and paste them in your DELE A2 project, so the next lessons can bring back your weak points. |"
+    }
+   ]
+  }
+ ]
+}

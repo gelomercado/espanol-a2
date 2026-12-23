@@ -185,6 +185,8 @@ function itemHtml(item, key, rec, shown, exam) {
       const pic = item.pics && item.pics[i] ? `<span class="pic" aria-hidden="true">${item.pics[i]}</span>` : '';
       return `<button type="button" class="opt${cls}${item.pics ? ' card-opt' : ''}" data-do="pick" data-x="${i}" ${shown ? 'disabled' : ''} ${exam ? `aria-pressed="${i === v}"` : ''}><span class="abc">${item.options.length > 2 ? 'abc'[i] || 'defghijk'[i - 3] : ''}</span>${pic}<span>${esc(o)}</span></button>`;
     }).join('');
+  } else if (!shown && exam) {
+    h += `<div class="typed"><div class="line"><input type="text" lang="es" aria-label="Your answer" data-do="answer" value="${esc(v || '')}" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false"></div>${ACCENTS}</div>`;
   } else if (!shown) {
     h += `<form class="typed" data-do="type"><div class="line"><input type="text" lang="es" aria-label="Your answer" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="done"><button class="primary">Check</button></div>${ACCENTS}</form>`;
   } else h += `<p class="given ${right ? 'yes' : 'no'}" lang="es">${esc(v || '(blank)')}</p>`;
@@ -251,7 +253,7 @@ const BLOCK = {
     ${b.model ? reveal('Compare with a model answer', `<div class="text" lang="es">${esc(b.model)}<button type="button" class="mini" data-do="say" data-x="${esc(b.model)}">${ICON.sound} Hear it</button></div>${gloss(b.gloss)}`) : ''}${markHtml(b, k, rec)}`,
 };
 const plays = {}; // how often each recording was played since the app opened
-const isExam = b => !!b.exam || b.type === 'listen';
+const isExam = b => !!b.exam || !!b.test || b.type === 'listen'; // answers are shown only after the whole block
 const items = (b, k, rec) => b.items.map((it, i) => itemHtml(it, `${k}.${i}`, rec, isExam(b) ? !!rec.c[k] : rec.a[`${k}.${i}`] !== undefined, isExam(b))).join('');
 function blockScore(b, k, rec) {
   if (!b.items || (b.type !== 'quiz' && b.type !== 'listen')) return null;
@@ -263,7 +265,7 @@ function checkRow(b, k, rec) {
   if (isExam(b) && !rec.c[k]) return '<button type="button" class="primary wide" data-do="check">Check my answers</button>';
   if (s.seen < s.total) return '';
   return `<div class="result"><b>${s.got} / ${s.total}</b> ${s.got === s.total ? '¡Perfecto!' : s.got / s.total >= PASS ? '¡Muy bien!' : 'Read the explanations, then try again.'}
-    <button type="button" data-do="again">Try again</button></div>${b.lesson ? `<div class="tip"><p class="tag">Exam lesson</p>${md(b.lesson)}</div>` : ''}`;
+    <button type="button" data-do="again">Try again</button></div>${b.lesson ? `<div class="tip"><p class="tag">${b.test ? 'What your score means' : 'Exam lesson'}</p>${md(b.lesson)}</div>` : ''}`;
 }
 const wordCount = s => ((s || '').replace(/\d[\d ]*\d/g, '0').match(/[\p{L}\p{N}@][^\s]*/gu) || []).length;
 function counted(s, want) {
@@ -1109,7 +1111,7 @@ document.addEventListener('click', e => {
   if (here[0] !== 'day' && here[0] !== 'short' && !session) return;
   const tapped = wordAt(e.clientX, e.clientY); if (!tapped) return;
   const s = e.target.closest('[data-b]'), at = s && blockAt(s);
-  if (at && at.b.exam && at.b.items && !peek(day.day).c[at.k]) return toast('This is exam practice. Check your answers first, then tap any word to see its meaning.');
+  if (at && (at.b.exam || at.b.test) && at.b.items && !peek(day.day).c[at.k]) return toast('This is a test. Check your answers first, then tap any word to see its meaning.');
   peekWord(tapped);
 });
 // Tapping an accent key must not take the keyboard away from the text box.
@@ -1131,7 +1133,8 @@ app.addEventListener('submit', e => {
 let askTimer;
 app.addEventListener('input', async e => {
   const el = e.target, k = el.dataset.do;
-  if (k === 'write') { const at = blockAt(el); record(day.day).t[at.k] = el.value; studied(); at.el.querySelector('.count').textContent = counted(el.value, at.b.words); }
+  if (k === 'answer') { const r = record(day.day), q = el.closest('.q').dataset.k, v = el.value.trim(); if (v) r.a[q] = v; else delete r.a[q]; save(); }
+  else if (k === 'write') { const at = blockAt(el); record(day.day).t[at.k] = el.value; studied(); at.el.querySelector('.count').textContent = counted(el.value, at.b.words); }
   else if (k === 'point') { const at = blockAt(el), r = record(day.day); if (el.checked) r.p[at.k + '.' + el.dataset.x] = 1; else delete r.p[at.k + '.' + el.dataset.x]; save(); }
   else if (k === 'shortWrite') { state.texts[lesson.day + '-' + el.dataset.x] = el.value; save(); el.closest('.task').querySelector('.count').textContent = counted(el.value, lesson.exam[el.dataset.x].words); }
   else if (k === 'ask') {

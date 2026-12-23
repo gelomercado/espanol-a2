@@ -1,0 +1,1059 @@
+{
+ "day": 8,
+ "topic": "La familia",
+ "topicEn": "Family",
+ "minutes": 165,
+ "goals": [
+  "say who is in my family, where they live and what they do",
+  "use *mi, tu, su, nuestro, vuestro* correctly",
+  "read an email about a family and keep the people apart",
+  "remember the words and grammar of Días 1–7"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From Días 1 to 6",
+     "items": [
+      {
+       "q": "—Muchas gracias. —____",
+       "accept": [
+        "De nada"
+       ],
+       "why": "De nada answers gracias.",
+       "loose": true
+      },
+      {
+       "q": "____ reloj es nuevo. (this, near me)",
+       "accept": [
+        "este"
+       ],
+       "why": "Reloj is masculine singular: este, not esto."
+      },
+      {
+       "q": "Write the feminine: el conductor → la ____",
+       "accept": [
+        "conductora"
+       ],
+       "why": "Jobs in -or add -a."
+      },
+      {
+       "q": "Write in words: 29",
+       "accept": [
+        "veintinueve"
+       ],
+       "why": "One word: veintinueve."
+      },
+      {
+       "q": "¿De dónde ____ tú?",
+       "accept": [
+        "eres"
+       ],
+       "why": "Tú → eres."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "review",
+   "title": "Review of the week",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "What you know now:\n\n| Día | Topic | Key words | Grammar |\n|---|---|---|---|\n| 1 | Greetings, 0–10 | buenos días, ¿qué tal?, me llamo | *ser* |\n| 2 | Personal details, 11–30 | la edad, la dirección, ¿cómo se escribe? | question words, *tener* for age |\n| 3 | Countries, languages | el país, el idioma, hablo | filipino, -a, -os, -as |\n| 4 | Jobs | ¿a qué te dedicas?, trabajo en | *el* or *la*, no article with jobs |\n| 5 | Objects | las llaves, el lápiz, ¿de quién es? | plurals, *al / del*, *este / ese / aquel* |\n| 6 | Introductions, thanks | te presento a, de nada, no pasa nada | *tú, usted, vosotros, ustedes* |\n\nIs something in the table not clear? Open that day again before you go on."
+    },
+    {
+     "type": "quiz",
+     "title": "One task from each day",
+     "items": [
+      {
+       "q": "Día 1. Two forms of ser: Nosotros ____ de Manila y ellos ____ de Cebú.",
+       "accept": [
+        "somos, son",
+        "somos y son",
+        "nosotros somos de manila y ellos son de cebú"
+       ],
+       "why": "Nosotros somos, ellos son."
+      },
+      {
+       "q": "Día 2. Write the question to a friend: —¿____? —Tengo veintisiete años.",
+       "accept": [
+        "¿Cuántos años tienes?",
+        "cuántos años tienes tú"
+       ],
+       "why": "To ask for an age: ¿Cuántos años tienes?"
+      },
+      {
+       "q": "Día 3. Write the sentence without its two mistakes: Yuki es Japonésa.",
+       "accept": [
+        "Yuki es japonesa"
+       ],
+       "why": "A small letter, and no accent in the feminine.",
+       "strict": true
+      },
+      {
+       "q": "Día 4. El or la? ____ ciudad, ____ mapa",
+       "accept": [
+        "la, el",
+        "la y el",
+        "la ciudad, el mapa",
+        "la ciudad y el mapa"
+       ],
+       "why": "Words in -dad are feminine. Mapa is an exception: masculine."
+      },
+      {
+       "q": "Día 5. Write in the plural: Este lápiz es nuevo.",
+       "accept": [
+        "Estos lápices son nuevos"
+       ],
+       "why": "All four words change."
+      },
+      {
+       "q": "Día 6. Introduce Marco to your boss. Three words: Señora García, ____ ____ ____ Marco.",
+       "accept": [
+        "le presento a",
+        "señora garcía, le presento a marco"
+       ],
+       "why": "Your boss is usted: le. And use a before the person."
+      },
+      {
+       "q": "Día 7. You hear: “Mi correo electrónico es el mismo.” Does the person give an email address?",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": 1,
+       "why": "El mismo means “the same”, so there is no new address in the message."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "La familia",
+     "items": [
+      {
+       "es": "el padre / la madre",
+       "en": "father / mother",
+       "note": "At home: *papá* and *mamá*, with the stress on the last syllable.",
+       "say": "el padre, la madre"
+      },
+      {
+       "es": "los padres",
+       "en": "parents",
+       "note": "Not only “fathers”."
+      },
+      {
+       "es": "el hermano / la hermana",
+       "en": "brother / sister",
+       "say": "el hermano, la hermana"
+      },
+      {
+       "es": "los hermanos",
+       "en": "brothers, or brothers and sisters"
+      },
+      {
+       "es": "el hijo / la hija",
+       "en": "son / daughter",
+       "say": "el hijo, la hija"
+      },
+      {
+       "es": "los hijos",
+       "en": "children (sons and daughters)"
+      },
+      {
+       "es": "el marido / la mujer",
+       "en": "husband / wife",
+       "note": "*La mujer* is also “woman”.",
+       "say": "el marido, la mujer"
+      },
+      {
+       "es": "el abuelo / la abuela",
+       "en": "grandfather / grandmother",
+       "say": "el abuelo, la abuela"
+      },
+      {
+       "es": "los abuelos",
+       "en": "grandparents"
+      },
+      {
+       "es": "el nieto / la nieta",
+       "en": "grandson / granddaughter",
+       "say": "el nieto, la nieta"
+      },
+      {
+       "es": "el tío / la tía",
+       "en": "uncle / aunt",
+       "tl": "tiyo / tiya",
+       "say": "el tío, la tía"
+      },
+      {
+       "es": "el primo / la prima",
+       "en": "cousin (male / female)",
+       "say": "el primo, la prima"
+      },
+      {
+       "es": "el sobrino / la sobrina",
+       "en": "nephew / niece",
+       "say": "el sobrino, la sobrina"
+      },
+      {
+       "es": "el novio / la novia",
+       "en": "boyfriend / girlfriend",
+       "tl": "nobyo / nobya",
+       "say": "el novio, la novia"
+      },
+      {
+       "es": "el niño / la niña",
+       "en": "child: boy / girl",
+       "say": "el niño, la niña"
+      },
+      {
+       "es": "mi hermano mayor",
+       "en": "my older brother",
+       "note": "A sister: *mi hermana mayor*."
+      },
+      {
+       "es": "mi hermana pequeña",
+       "en": "my younger sister",
+       "note": "A brother: *mi hermano pequeño*."
+      },
+      {
+       "es": "hijo único / hija única",
+       "en": "only child (male / female)",
+       "say": "hijo único, hija única"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Useful verbs (learn them as they are)",
+     "items": [
+      {
+       "es": "tengo, tienes, tiene",
+       "en": "I have, you have, he / she has"
+      },
+      {
+       "es": "vivo, vive, viven",
+       "en": "I live, he / she lives, they live"
+      },
+      {
+       "es": "se llama / se llaman",
+       "en": "his, her name is / their names are",
+       "say": "se llama, se llaman"
+      },
+      {
+       "es": "está casado / está casada",
+       "en": "he is married / she is married",
+       "say": "está casado, está casada"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Watch out**\n\n- ***Los padres*** means “parents”. In Tagalog *padre* is a priest. In Spanish, *el padre* is first of all “father”.\n- ***Los hermanos*** can be only brothers, or brothers **and** sisters. The question *¿Tienes hermanos?* asks about both.\n- ***Los parientes*** means “relatives”, not “parents”.\n- In Spain, *mi mujer* and *mi marido* are the normal words for “my wife” and “my husband”. *Mi esposa* and *mi esposo* are more formal.\n\n🇵🇭 *Pamilya* comes from *familia*.\n\n**Christmas in Spain:** *¡Feliz Navidad!* = Merry Christmas! The big family dinner is on 24 December, *Nochebuena*. Many children get their presents on 6 January from *los Reyes Magos* (the Three Wise Men)."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: mi, tu, su, nuestro, vuestro",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "| Owner | One | More than one | English |\n|---|---|---|---|\n| yo | **mi** hermano, **mi** hermana | **mis** hermanos | my |\n| tú | **tu** hermano, **tu** hermana | **tus** hermanos | your |\n| él, ella, usted | **su** hermano, **su** hermana | **sus** hermanos | his, her, your (formal) |\n| nosotros | **nuestro** hermano, **nuestra** hermana | **nuestros** hermanos, **nuestras** hermanas | our |\n| vosotros | **vuestro** hermano, **vuestra** hermana | **vuestros** hermanos, **vuestras** hermanas | your (to a group) |\n| ellos, ellas, ustedes | **su** hermano, **su** hermana | **sus** hermanos | their, your (formal, to a group) |\n\n**Four rules**\n\n- The word agrees with **the person or thing that follows**, not with the owner. Lucía has two brothers: ***sus** hermanos*. Lucía and Diego have one mother: ***su** madre*.\n- Only **nuestro** and **vuestro** have a feminine form: *nuestr**a** casa, vuestr**a** hija*.\n- **No article** before them: *mi madre*, not ~~la mi madre~~.\n- **tu** (no accent) = your. **tú** (accent) = you: *¿**Tú** vives con **tu** hermana?*\n\n**The problem with *su***\n\n*Su hermano* can mean his, her, their or your (formal) brother. If it isn't clear, say *el hermano **de Lucía***."
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Mi madre es profesora.",
+       "My mother is a teacher."
+      ],
+      [
+       "¿Cómo se llaman tus hijos?",
+       "What are your children's names?"
+      ],
+      [
+       "Omar vive con sus padres.",
+       "Omar lives with his parents."
+      ],
+      [
+       "Nuestra abuela vive en Sevilla.",
+       "Our grandmother lives in Seville."
+      ],
+      [
+       "¿Vuestros primos son de Valencia?",
+       "Are your cousins from Valencia?"
+      ],
+      [
+       "Señor Díaz, ¿cómo se llama su mujer?",
+       "Mr Díaz, what's your wife's name?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "La familia de Lucía",
+     "skill": "reading",
+     "texts": [
+      {
+       "text": "¡Hola! Soy Lucía y esta es mi familia. Mis padres se llaman Antonio y Rosa, y viven en Sevilla. Mi padre es conductor y mi madre es profesora en un colegio.\n\nTengo dos hermanos: Diego e Irene. Diego es mi hermano mayor. Tiene treinta años y está casado. Su mujer se llama Ana y es enfermera. Tienen una hija, Carla. Mi sobrina tiene tres años y es muy divertida.\n\nIrene es mi hermana pequeña. Tiene veintidós años y es estudiante. Vive con mis padres.\n\nNuestros abuelos también viven en Sevilla. Su casa es pequeña, pero tienen dos gatos: Sol y Luna.",
+       "gloss": "*tienen* = they have · *divertida* = fun · *gatos* = cats"
+      }
+     ],
+     "items": [
+      {
+       "q": "Los padres de Lucía viven en Madrid.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 1,
+       "why": "“Viven en Sevilla.” Lucía is the one who lives in Madrid (Día 1)."
+      },
+      {
+       "q": "La madre de Lucía es profesora.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 0,
+       "why": "“Mi madre es profesora en un colegio.”"
+      },
+      {
+       "q": "Ana es la hermana de Diego.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 1,
+       "why": "Ana is his wife: “Su mujer se llama Ana.”"
+      },
+      {
+       "q": "Carla es la sobrina de Lucía.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 0,
+       "why": "Diego and Ana “tienen una hija, Carla”, and Lucía calls her “mi sobrina”."
+      },
+      {
+       "q": "Irene tiene treinta años.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 1,
+       "why": "Irene “tiene veintidós años”. Diego is thirty."
+      },
+      {
+       "q": "Los abuelos de Lucía tienen dos gatos.",
+       "options": [
+        "Verdadero",
+        "Falso"
+       ],
+       "answer": 0,
+       "why": "“Tienen dos gatos: Sol y Luna.”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Esta es mi familia.",
+       "tip": "fa-MI-lya"
+      },
+      {
+       "es": "Mis padres viven en Manila.",
+       "tip": "PA-dres, BI-ben: v sounds like b"
+      },
+      {
+       "es": "Tengo un hermano y una hermana.",
+       "tip": "er-MA-no: the h is silent"
+      },
+      {
+       "es": "Mi hija tiene cinco años.",
+       "tip": "I-ha: silent h, then j as a strong h. THIN-ko"
+      },
+      {
+       "es": "Mi mujer es médica.",
+       "tip": "mu-HER: j is a strong h"
+      },
+      {
+       "es": "Nuestros abuelos son de Cebú.",
+       "tip": "NWES-tros, a-BWE-los"
+      },
+      {
+       "es": "Mi tío y mi tía tienen un hijo.",
+       "tip": "TI-o, TI-a, I-ho"
+      },
+      {
+       "es": "¿Cómo se llaman vuestros primos?",
+       "tip": "BWES-tros"
+      }
+     ]
+    },
+    {
+     "type": "listen",
+     "title": "Una foto de familia",
+     "instructionsEn": "Javier shows Priya a photo. Listen twice, then answer the questions.",
+     "tracks": [
+      {
+       "label": "Conversación",
+       "gloss": "*¡Qué bonita!* = How lovely! · *¡Qué familia tan grande!* = What a big family!",
+       "lines": [
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "Mira, Priya, esta es una foto de mi familia."
+        },
+        {
+         "who": "F",
+         "name": "Priya",
+         "text": "¡Qué bonita! ¿Quién es este señor?"
+        },
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "Es mi abuelo Manuel. Y esta es mi abuela Pilar."
+        },
+        {
+         "who": "F",
+         "name": "Priya",
+         "text": "¿Y estos son tus padres?"
+        },
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "No, son mis tíos. Mis padres son estos: Julia y Ramón."
+        },
+        {
+         "who": "F",
+         "name": "Priya",
+         "text": "¿Tienes hermanos?"
+        },
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "Sí, tengo una hermana, Marina. Es esta. Tiene diecinueve años y es estudiante."
+        },
+        {
+         "who": "F",
+         "name": "Priya",
+         "text": "¿Y este niño? ¿Es tu hijo?"
+        },
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "¡No, no! Es mi primo Hugo. Tiene ocho años. Y tú, Priya, ¿tienes hermanos?"
+        },
+        {
+         "who": "F",
+         "name": "Priya",
+         "text": "No, soy hija única. Pero tengo quince primos."
+        },
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "¿Quince? ¡Qué familia tan grande!"
+        },
+        {
+         "who": "F",
+         "name": "Priya",
+         "text": "Sí, ¡y nuestra casa es muy pequeña!"
+        }
+       ]
+      }
+     ],
+     "items": [
+      {
+       "q": "Manuel es…",
+       "options": [
+        "el padre de Javier.",
+        "el tío de Javier.",
+        "el abuelo de Javier."
+       ],
+       "answer": 2,
+       "why": "“Es mi abuelo Manuel.” The tíos are two other people in the photo, and his father is Ramón."
+      },
+      {
+       "q": "Marina, la hermana de Javier, tiene…",
+       "options": [
+        "diecinueve años.",
+        "ocho años.",
+        "quince años."
+       ],
+       "answer": 0,
+       "why": "“Marina… Tiene diecinueve años.” Ocho is Hugo's age, and quince is the number of Priya's cousins."
+      },
+      {
+       "q": "Hugo es…",
+       "options": [
+        "el hijo de Javier.",
+        "el primo de Javier.",
+        "el hermano de Javier."
+       ],
+       "answer": 1,
+       "why": "“Es mi primo Hugo.” The trap: Priya asks “¿Es tu hijo?”, but Javier answers “¡No, no!”."
+      },
+      {
+       "q": "Priya tiene…",
+       "options": [
+        "una hermana.",
+        "quince hermanos.",
+        "quince primos."
+       ],
+       "answer": 2,
+       "why": "“Tengo quince primos.” She is hija única, so she has no brothers or sisters."
+      },
+      {
+       "q": "La casa de la familia de Priya es…",
+       "options": [
+        "grande.",
+        "pequeña.",
+        "nueva."
+       ],
+       "answer": 1,
+       "why": "“Nuestra casa es muy pequeña.” The trap: the family is grande, not the house."
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Questions about your family",
+     "instructionsEn": "Hear each question and answer aloud in a full sentence. You can choose who to talk about.",
+     "examiner": [
+      [
+       "¿Tiene usted hermanos?",
+       "Do you have brothers or sisters?"
+      ],
+      [
+       "¿Cómo se llaman sus padres?",
+       "What are your parents' names?"
+      ],
+      [
+       "¿Dónde vive su familia?",
+       "Where does your family live?"
+      ],
+      [
+       "¿A qué se dedica su padre, su madre o su hermano?",
+       "What does your father, mother or brother do?"
+      ]
+     ],
+     "bank": [
+      [
+       "Tengo un hermano. / Tengo dos hermanos.",
+       "I have a brother. / I have two brothers (or a brother and a sister)."
+      ],
+      [
+       "No tengo hermanos: soy hijo único.",
+       "I don't have brothers or sisters: I'm an only child. (a woman: hija única)"
+      ],
+      [
+       "Mi padre se llama…",
+       "My father's name is…"
+      ],
+      [
+       "Mi familia vive en…",
+       "My family lives in…"
+      ],
+      [
+       "Mi hermana es…",
+       "My sister is… (a job, with no article)"
+      ]
+     ],
+     "model": "Sí, tengo un hermano y una hermana. Mi padre se llama Ramón y mi madre se llama Teresa. Mi familia vive en Filipinas, en Manila. Mi madre es profesora y mi hermano es cocinero.",
+     "gloss": "In the exam you may invent details: the examiner marks your Spanish, not your life."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "An email to Sara",
+     "instructionsEn": "Sara sent you a photo of her family (you will read her email in the next step). Write an email back.",
+     "words": [
+      40,
+      50
+     ],
+     "points": [
+      "greet Sara and thank her for the photo",
+      "introduce **two** people from your family (name and who they are)",
+      "say where they live",
+      "say what one of them does",
+      "wish her a Merry Christmas and say goodbye"
+     ],
+     "bank": [
+      [
+       "Gracias por la foto de tu familia.",
+       "Thank you for the photo of your family."
+      ],
+      [
+       "Mi familia es grande. / Mi familia es pequeña.",
+       "My family is big. / My family is small."
+      ],
+      [
+       "Mi hermano mayor… / Mi hermano pequeño…",
+       "My older brother… / My younger brother…"
+      ],
+      [
+       "Viven en…",
+       "They live in…"
+      ],
+      [
+       "pero · también",
+       "but · also"
+      ],
+      [
+       "¡Feliz Navidad!",
+       "Merry Christmas!"
+      ],
+      [
+       "Un abrazo,",
+       "a hug (friendly)"
+      ]
+     ],
+     "template": "¡Hola, Sara! Muchas gracias por la foto. Mi familia ____ en ____. Mi ____ se llama ____ y es ____. También tengo ____. Se llama ____ y tiene ____ años. ¡Feliz Navidad! Un abrazo, ____",
+     "models": [
+      {
+       "level": 2,
+       "text": "¡Hola, Sara! Muchas gracias por la foto. Mi familia vive en Manila. Mi madre se llama Teresa. Es profesora. También tengo un hermano. Se llama Mark y tiene treinta años. Mi familia es muy grande. ¡Feliz Navidad! Un abrazo, {name}",
+       "note": "Every point covered, simple sentences."
+      },
+      {
+       "level": 3,
+       "text": "¡Hola, Sara! Muchas gracias por la foto. ¡Tus primos son divertidos! Mi familia vive en Manila, pero yo vivo en {city}. Mi madre se llama Teresa y es profesora. También tengo un hermano mayor. Se llama Mark y es cocinero. ¡Feliz Navidad a tu familia! Un abrazo, {name}",
+       "note": "Sentences joined with *y*, *pero* and *también*, and a reaction to Sara's email."
+      }
+     ],
+     "mistakes": [
+      [
+       "Mi padres viven en Manila.",
+       "Mis padres viven en Manila.",
+       "More than one person: mis."
+      ],
+      [
+       "Mi hermana es una enfermera.",
+       "Mi hermana es enfermera.",
+       "No article with jobs."
+      ],
+      [
+       "Mi hermano es treinta años.",
+       "Mi hermano tiene treinta años.",
+       "Age uses tener."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "un correo electrónico",
+       "en": "an email"
+      },
+      {
+       "es": "la opción correcta",
+       "en": "the correct option"
+      },
+      {
+       "es": "Hable durante…",
+       "en": "Talk for…"
+      },
+      {
+       "es": "un tema",
+       "en": "a topic"
+      },
+      {
+       "es": "a qué se dedican",
+       "en": "what they do (for a living)"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "md": "**Reading 1: draw a quick map of the people.** Emails in this task often mention several people, and the wrong options mix them up. While you read, write each name with one or two words beside it: *Diego: hermano, 30, casado*. Then answer from your map.\n\nBe careful with phrases like *la hermana **de mi madre***: that person is the **aunt**, not the sister or the mother."
+    },
+    {
+     "type": "quiz",
+     "exam": "R1",
+     "skill": "reading",
+     "title": "Reading · Tarea 1",
+     "instructions": "Usted va a leer un correo electrónico de Sara. Lea el texto y conteste a las preguntas. Elija la opción correcta (a, b o c).",
+     "instructionsEn": "You are going to read an email from Sara. Read the text and answer the questions. Choose the correct option.",
+     "note": "Longer than on Día 1. The real email has 250–300 words, with 5 questions.",
+     "texts": [
+      {
+       "title": "Asunto: Una foto de mi familia",
+       "text": "¡Hola, {name}!\n\n¿Qué tal? ¡Feliz Navidad! Hoy estoy en Lisboa, en casa de mis abuelos, con toda mi familia. En este correo tienes una foto.\n\nEl señor mayor es mi abuelo João. La mujer con gafas es mi tía Rita, la hermana de mi madre. Es médica y trabaja en un hospital de Oporto. Los dos chicos son sus hijos, Tiago y Bruno. Tiago es cocinero en un restaurante y Bruno es estudiante. ¡Mis primos son muy divertidos!\n\nMi hermano Nuno no está en la foto. Vive en París con su mujer, Claire. Ella es francesa, pero es profesora de portugués y habla cuatro idiomas.\n\n¿Y tu familia? ¿Dónde vive? ¿Tienes hermanos?\n\nUn abrazo,\nSara",
+       "gloss": "*hoy* = today · *estoy en* = I'm in · *con toda mi familia* = with my whole family · *Oporto* = Porto · *está en la foto* = is in the photo"
+      }
+     ],
+     "items": [
+      {
+       "q": "Sara está en casa de…",
+       "options": [
+        "sus padres.",
+        "sus abuelos.",
+        "su tía."
+       ],
+       "answer": 1,
+       "why": "“En casa de mis abuelos.” Her aunt is there too, but it isn't her aunt's house. The email never mentions her parents' house."
+      },
+      {
+       "q": "Rita es…",
+       "options": [
+        "la tía de Sara.",
+        "la madre de Sara.",
+        "la hermana de Sara."
+       ],
+       "answer": 0,
+       "why": "“Mi tía Rita, la hermana de mi madre.” The other options use the words madre and hermana from the same sentence, but Rita is the mother's sister."
+      },
+      {
+       "q": "Tiago es…",
+       "options": [
+        "estudiante.",
+        "médico.",
+        "cocinero."
+       ],
+       "answer": 2,
+       "why": "“Tiago es cocinero en un restaurante.” Bruno is the student, and Rita is the doctor."
+      },
+      {
+       "q": "Nuno, el hermano de Sara, vive en…",
+       "options": [
+        "Lisboa.",
+        "Francia.",
+        "Oporto."
+       ],
+       "answer": 1,
+       "why": "“Vive en París.” You have to connect París with Francia. Sara is in Lisboa today, and Rita works in Oporto."
+      },
+      {
+       "q": "Claire es…",
+       "options": [
+        "profesora de francés.",
+        "portuguesa.",
+        "profesora de portugués."
+       ],
+       "answer": 2,
+       "why": "“Es francesa, pero es profesora de portugués.” The other options mix up her nationality and her job. A small pero often shows where the trap is."
+      }
+     ],
+     "lesson": "The answer isn't always the same word as in the text (París → Francia). Ask what the sentence **means**."
+    },
+    {
+     "type": "speak",
+     "exam": "S1",
+     "title": "Speaking · Tarea 1",
+     "instructions": "Hable durante 1 minuto sobre el tema «Mi familia». Hable de:",
+     "instructionsEn": "Talk for 1 minute about “My family”. Write a note card with 5 lines of key words only, then talk and record yourself.",
+     "note": "Longer than on Día 1. In the real exam you talk for 2–3 minutes. For ages above 30, leave the age out for now: you will learn those numbers on Día 13.",
+     "prep": 240,
+     "talk": 60,
+     "points": [
+      "quiénes son las personas de su familia (who the people in your family are)",
+      "cómo se llaman y cuántos años tienen (their names and ages)",
+      "dónde viven (where they live)",
+      "a qué se dedican (what they do)"
+     ],
+     "examiner": [
+      [
+       "¿Es grande su familia?",
+       "Is your family big?"
+      ],
+      [
+       "¿Tiene usted primos? ¿Dónde viven?",
+       "Do you have cousins? Where do they live?"
+      ],
+      [
+       "¿Quién es la persona más divertida de su familia?",
+       "Who is the funniest person in your family?"
+      ]
+     ],
+     "cards": [
+      "familia: grande, Manila",
+      "padre Ramón, conductor · madre Teresa, profesora",
+      "hermano Mark, 30, casado, 1 hijo",
+      "hermana Grace, 20, estudiante",
+      "primos, tíos: Estados Unidos"
+     ],
+     "model": "Buenos días. Hoy hablo de mi familia. Mi familia es grande y vive en Filipinas, en Manila. Mi padre se llama Ramón y es conductor. Mi madre se llama Teresa y es profesora en un colegio. Tengo dos hermanos. Mi hermano mayor se llama Mark, tiene treinta años y está casado. Su mujer es enfermera, y tienen un hijo. Mi sobrino tiene cuatro años y es muy divertido. Mi hermana pequeña se llama Grace, tiene veinte años y es estudiante. También tengo muchos primos. Nuestra familia es muy internacional: mis tíos viven en Estados Unidos y yo vivo en {city}. Muchas gracias.",
+     "gloss": "These people are examples. Use your own family. Answers to the questions: *Sí, mi familia es muy grande.* · *Sí, tengo diez primos. Viven en Cebú.* · *La persona más divertida es mi tía Rosa.*"
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Write the right word (mi, tu, su, nuestro, vuestro…)",
+     "items": [
+      {
+       "q": "____ padres viven en Manila. (yo)",
+       "accept": [
+        "mis"
+       ],
+       "why": "Padres is plural: mis."
+      },
+      {
+       "q": "¿Cómo se llama ____ hermana? (tú)",
+       "accept": [
+        "tu"
+       ],
+       "why": "Tu without an accent = your. Tú with an accent = you.",
+       "strict": true
+      },
+      {
+       "q": "Lucía y ____ hermanos son de Sevilla. (ella)",
+       "accept": [
+        "sus"
+       ],
+       "why": "One owner, but more than one brother or sister: sus."
+      },
+      {
+       "q": "____ abuela tiene dos gatos. (nosotros)",
+       "accept": [
+        "nuestra"
+       ],
+       "why": "Abuela is feminine: nuestra."
+      },
+      {
+       "q": "¿____ hijos son estudiantes? (vosotros)",
+       "accept": [
+        "vuestros"
+       ],
+       "why": "Hijos is masculine plural: vuestros."
+      },
+      {
+       "q": "Diego y Ana tienen una hija. ____ hija se llama Carla. (ellos)",
+       "accept": [
+        "su"
+       ],
+       "why": "Two owners, but only one daughter: su."
+      },
+      {
+       "q": "____ primos viven en Cebú. (nosotros)",
+       "accept": [
+        "nuestros"
+       ],
+       "why": "Primos is masculine plural: nuestros."
+      },
+      {
+       "q": "Señor Díaz, ¿cómo se llama ____ mujer? (usted)",
+       "accept": [
+        "su"
+       ],
+       "why": "With usted, “your” is su."
+      },
+      {
+       "q": "¿Es grande ____ casa? (vosotros)",
+       "accept": [
+        "vuestra"
+       ],
+       "why": "Casa is feminine: vuestra."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Who is it? Write the family word",
+     "items": [
+      {
+       "q": "La madre de mi padre es mi ____.",
+       "accept": [
+        "abuela"
+       ],
+       "why": "Your father's mother is your grandmother."
+      },
+      {
+       "q": "El hijo de mi tía es mi ____.",
+       "accept": [
+        "primo"
+       ],
+       "why": "Your aunt's son is your cousin."
+      },
+      {
+       "q": "La hermana de mi madre es mi ____.",
+       "accept": [
+        "tía"
+       ],
+       "why": "Your mother's sister is your aunt."
+      },
+      {
+       "q": "La hija de mi hermano es mi ____.",
+       "accept": [
+        "sobrina"
+       ],
+       "why": "Your brother's daughter is your niece."
+      },
+      {
+       "q": "Mi padre y mi madre son mis ____.",
+       "accept": [
+        "padres"
+       ],
+       "why": "Los padres = parents."
+      },
+      {
+       "q": "Marco no tiene hermanos. Es hijo ____.",
+       "accept": [
+        "único"
+       ],
+       "why": "An only child: hijo único."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Mixed review of Días 1 to 6",
+     "items": [
+      {
+       "q": "—¿____ vives? —En la calle Mayor.",
+       "options": [
+        "Cuándo",
+        "Dónde",
+        "Quién"
+       ],
+       "answer": 1,
+       "why": "The answer is a place: ¿Dónde?"
+      },
+      {
+       "q": "Claire es de París. Es ____.",
+       "options": [
+        "francesa",
+        "francésa",
+        "francés"
+       ],
+       "answer": 0,
+       "why": "Claire is a woman: francesa, without an accent."
+      },
+      {
+       "q": "Mi primo trabaja en un hospital. Es ____.",
+       "options": [
+        "un médico",
+        "médica",
+        "médico"
+       ],
+       "answer": 2,
+       "why": "No article with jobs, and primo is a man."
+      },
+      {
+       "q": "Este libro es ____ hermana de Omar.",
+       "options": [
+        "del",
+        "de la",
+        "al"
+       ],
+       "answer": 1,
+       "why": "Hermana is feminine: de la. Only de + el joins."
+      },
+      {
+       "q": "____ fotos son de mi familia. (near you)",
+       "options": [
+        "Esas",
+        "Esos",
+        "Estas"
+       ],
+       "answer": 0,
+       "why": "La foto is feminine: esas fotos. Estas is for things near me."
+      },
+      {
+       "q": "Chicos, ____ presento a mi hermano.",
+       "options": [
+        "le",
+        "te",
+        "os"
+       ],
+       "answer": 2,
+       "why": "Chicos = vosotros: os."
+      },
+      {
+       "q": "Usted ____ la madre de Sara, ¿verdad?",
+       "options": [
+        "eres",
+        "es",
+        "son"
+       ],
+       "answer": 1,
+       "why": "Usted takes the él / ella form: es. ¿Verdad? = Right?"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "D. Write the sentence without its mistake",
+     "items": [
+      {
+       "q": "Mi padres son de Sevilla.",
+       "accept": [
+        "Mis padres son de Sevilla"
+       ],
+       "why": "Padres is plural: mis."
+      },
+      {
+       "q": "Nuestro familia es muy grande.",
+       "accept": [
+        "Nuestra familia es muy grande"
+       ],
+       "why": "Familia is feminine: nuestra."
+      },
+      {
+       "q": "Tú hermano es muy divertido.",
+       "accept": [
+        "Tu hermano es muy divertido"
+       ],
+       "why": "Tu = your, without an accent.",
+       "strict": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
