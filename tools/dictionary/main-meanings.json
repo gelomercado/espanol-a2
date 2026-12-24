@@ -2661,5 +2661,18 @@
  "negro": "black",
  "verde": "green",
  "bigote": "moustache",
- "calvo": "bald"
+ "calvo": "bald",
+ "hablador": "talkative",
+ "habladora": "talkative (feminine)",
+ "vago": "lazy; vague",
+ "vaga": "lazy; vague (feminine)",
+ "tranquila": "calm, quiet (feminine)",
+ "primera": "first (feminine); first gear; first class",
+ "busca": "he/she looks for, look for! (from buscar); search",
+ "pero": "but",
+ "elena": "Elena (a woman’s name)",
+ "compañero de piso": "flatmate (male)",
+ "compañera de piso": "flatmate (female)",
+ "sensato": "sensible",
+ "perezoso": "lazy; (animal) sloth"
 }

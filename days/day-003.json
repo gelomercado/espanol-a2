@@ -586,18 +586,18 @@
        }
       },
       {
-       "q": "La familia busca una persona…",
+       "q": "Para este trabajo es necesario hablar…",
        "options": [
-        "que habla solo español.",
-        "que habla inglés y español.",
-        "de Valencia."
+        "solo español.",
+        "inglés y español.",
+        "valenciano."
        ],
        "answer": 1,
-       "why": "“Bilingüe (inglés-español).” Solo means “only”, and Valencia is where the family is from.",
+       "why": "“Bilingüe (inglés-español).” Solo means “only”. The family is from Valencia, but the notice never asks for valenciano, the language of Valencia.",
        "text": {
         "title": "Anuncio 4 · SE BUSCA AU PAIR",
         "text": "Familia española de Valencia busca chica o chico bilingüe (inglés-español) para dos niños de 5 y 7 años.",
-        "gloss": "*se busca* = wanted · *niños* = children · *que habla* = who speaks · *solo* = only"
+        "gloss": "*se busca* = wanted · *niños* = children · *es necesario* = it's necessary · *solo* = only · *valenciano* = the language of Valencia"
        }
       },
       {

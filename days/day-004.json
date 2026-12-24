@@ -543,8 +543,8 @@
       {
        "q": "El hospital San Juan necesita (needs)…",
        "options": [
-        "médicos que hablan inglés.",
-        "enfermeros que hablan inglés.",
+        "médicos con inglés.",
+        "enfermeros con inglés.",
         "recepcionistas."
        ],
        "answer": 1,
