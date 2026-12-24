@@ -1,3 +1,6 @@
+a poder de			[["preposition","|",[["synonym of a fuerza de (“as a result of (a repeated action)”)",""]]]]
+a poquitos			[["adverb","|",[["little by little",""]]]]
+a porrillo			[["adverb","|",[["galore; by the bucketload",""]]]]
 a primeros			[["adverb","|",[["at the beginning (of the month, week etc.)",""]]]]
 a punto de			[["adverb","|",[["about to, on the verge of","just","a punto de morir","about to die"]]]]
 a raudales			[["adverb","|",[["in spades; galore; by the ton",""]]]]

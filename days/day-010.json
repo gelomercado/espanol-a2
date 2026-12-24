@@ -1,0 +1,770 @@
+{
+ "day": 10,
+ "topic": "La personalidad y los valores",
+ "topicEn": "Personality and values",
+ "minutes": 120,
+ "goals": [
+  "say what a person is like, not only what they look like (Speaking 1 and 2)",
+  "join ideas with *y / e, o / u, pero* and *no… ni…*, so my Spanish sounds less like a list",
+  "find one exact detail in short notices (Reading 2)"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From earlier days",
+     "items": [
+      {
+       "q": "Write es, tiene or lleva: Mi tío ____ gafas.",
+       "accept": [
+        "lleva"
+       ],
+       "why": "For glasses, use llevar."
+      },
+      {
+       "q": "Tiene los ojos ____. (verde)",
+       "accept": [
+        "verdes"
+       ],
+       "why": "Ojos is plural: verdes."
+      },
+      {
+       "q": "¿____ hermana es enfermera? (vosotros)",
+       "accept": [
+        "vuestra"
+       ],
+       "why": "Hermana is feminine: vuestra."
+      },
+      {
+       "q": "Write del or de la: El bolso es ____ señora Romero.",
+       "accept": [
+        "de la"
+       ],
+       "why": "De + el becomes del, but de + la stays as two words."
+      },
+      {
+       "q": "Write the sentence without its mistake: Mis amigos son Filipinos.",
+       "accept": [
+        "Mis amigos son filipinos"
+       ],
+       "why": "Nationalities start with a small letter.",
+       "strict": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "La personalidad (personality): opposites",
+     "items": [
+      {
+       "es": "simpático / simpática",
+       "en": "friendly, nice",
+       "tl": "simpatiko",
+       "note": "Not “sympathetic”.",
+       "say": "simpático, simpática"
+      },
+      {
+       "es": "antipático / antipática",
+       "en": "unfriendly, not nice",
+       "say": "antipático, antipática"
+      },
+      {
+       "es": "divertido / divertida",
+       "en": "fun, funny",
+       "say": "divertido, divertida"
+      },
+      {
+       "es": "aburrido / aburrida",
+       "en": "boring",
+       "say": "aburrido, aburrida",
+       "note": "*Es aburrido* = he is boring. Being bored is different: you will learn it on Día 19."
+      },
+      {
+       "es": "alegre",
+       "en": "cheerful"
+      },
+      {
+       "es": "serio / seria",
+       "en": "serious",
+       "say": "serio, seria"
+      },
+      {
+       "es": "sociable",
+       "en": "sociable, outgoing"
+      },
+      {
+       "es": "tímido / tímida",
+       "en": "shy",
+       "say": "tímido, tímida"
+      },
+      {
+       "es": "hablador / habladora",
+       "en": "talkative",
+       "say": "hablador, habladora"
+      },
+      {
+       "es": "callado / callada",
+       "en": "quiet",
+       "say": "callado, callada"
+      },
+      {
+       "es": "trabajador / trabajadora",
+       "en": "hard-working",
+       "say": "trabajador, trabajadora"
+      },
+      {
+       "es": "vago / vaga",
+       "en": "lazy",
+       "say": "vago, vaga"
+      },
+      {
+       "es": "generoso / generosa",
+       "en": "generous",
+       "say": "generoso, generosa"
+      },
+      {
+       "es": "egoísta",
+       "en": "selfish",
+       "note": "The same for a man or a woman."
+      },
+      {
+       "es": "tranquilo / tranquila",
+       "en": "calm",
+       "say": "tranquilo, tranquila"
+      },
+      {
+       "es": "nervioso / nerviosa",
+       "en": "nervous",
+       "say": "nervioso, nerviosa"
+      },
+      {
+       "es": "optimista",
+       "en": "optimistic",
+       "note": "The same for a man or a woman."
+      },
+      {
+       "es": "pesimista",
+       "en": "pessimistic",
+       "note": "The same for a man or a woman."
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "More about personality",
+     "items": [
+      {
+       "es": "amable",
+       "en": "kind"
+      },
+      {
+       "es": "inteligente",
+       "en": "intelligent"
+      },
+      {
+       "es": "responsable",
+       "en": "responsible"
+      },
+      {
+       "es": "puntual",
+       "en": "punctual"
+      },
+      {
+       "es": "sincero / sincera",
+       "en": "sincere, honest",
+       "tl": "sinsero",
+       "say": "sincero, sincera"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Los valores (values)",
+     "items": [
+      {
+       "es": "la amistad",
+       "en": "friendship"
+      },
+      {
+       "es": "el respeto",
+       "en": "respect",
+       "tl": "respeto"
+      },
+      {
+       "es": "la sinceridad",
+       "en": "sincerity, honesty"
+      },
+      {
+       "es": "la paciencia",
+       "en": "patience",
+       "tl": "pasensya"
+      },
+      {
+       "es": "Para mí, … es muy importante.",
+       "en": "For me, … is very important.",
+       "say": "Para mí, la amistad es muy importante."
+      },
+      {
+       "es": "Creo que…",
+       "en": "I think that…",
+       "say": "Creo que"
+      },
+      {
+       "es": "Parece…",
+       "en": "He / she seems…",
+       "say": "Parece"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Watch out**\n\n- ***Educado*** means “polite, well-mannered”, not “educated”.\n- ***Sensible*** means “sensitive”. A “sensible” person is *sensato / sensata*.\n\n**Which adjectives change?**\n\n| Ending | Masculine / feminine | Example |\n|---|---|---|\n| -o | -o / -a | serio / seria |\n| -or | -or / **-ora** | trabajador / trabajadora |\n| -e, -ista, -al | **no change** | alegre · optimista · puntual |\n\nA man is *optimist**a*** too: *Mi padre es optimista.* The plural adds *-s* or *-es*: *alegres, optimistas, puntuales, trabajadores*."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: y / e, o / u, pero, ni",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "| Word | English | Example |\n|---|---|---|\n| **y** | and | Es alta **y** morena. |\n| **e** | and, before the sound *i* | Es simpática **e** inteligente. |\n| **o** | or | ¿Es alto **o** bajo? |\n| **u** | or, before the sound *o* | siete **u** ocho |\n| **pero** | but | Es tímido, **pero** es simpático. |\n| **no… ni…** | not… or… / neither… nor… | **No** es alto **ni** bajo. |\n\n**Key points**\n\n1. **y → e** before words that start with **i-** or **hi-**: *español **e** inglés, padre **e** hijo*. (Exception: words that start with *hie-*, such as *hielo*, ice: *agua **y** hielo*.)\n2. **o → u** before words that start with **o-** or **ho-**: *siete **u** ocho, mujer **u** hombre*.\n3. The sound of the **next word** decides, so the order matters: *inglés **y** español*, but *español **e** inglés*.\n4. In a list, use commas and put *y* only before the last word, with no comma before it: *Es alegre, sociable **y** muy divertida.*\n5. With two negatives, say **no** before the verb and **ni** before the second word: *No hablo francés **ni** alemán.*"
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Marta e Iván son muy trabajadores.",
+       "Marta and Iván are very hard-working."
+      ],
+      [
+       "¿Tu hermano es tranquilo o nervioso?",
+       "Is your brother calm or nervous?"
+      ],
+      [
+       "Es un poco callada, pero es muy amable.",
+       "She's a bit quiet, but she's very kind."
+      ],
+      [
+       "No soy vago ni pesimista.",
+       "I'm not lazy or pessimistic."
+      ],
+      [
+       "Para mí, la amistad y el respeto son muy importantes.",
+       "For me, friendship and respect are very important."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "Mis compañeras de piso",
+     "skill": "reading",
+     "texts": [
+      {
+       "text": "¡Hola! Soy Priya. Vivo en Madrid con dos amigas, Elena y Chiara. Somos muy diferentes, pero somos como una familia.\n\nElena es muy trabajadora y responsable. Es un poco seria y callada, pero es muy generosa. Chiara es alegre, habladora y muy sociable. No es tímida ni seria. ¡Pero no es muy puntual!\n\n¿Y yo? Yo soy tranquila e independiente. Tengo pocos amigos, pero son muy buenos amigos. Para nosotras, la sinceridad y el respeto son muy importantes.",
+       "gloss": "*compañeras de piso* = flatmates · *como* = like · *pocos* = few, not many"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Con quién vive Priya?",
+       "accept": [
+        "Con dos amigas, Elena y Chiara",
+        "con dos amigas",
+        "con elena y chiara",
+        "con sus amigas elena y chiara",
+        "con sus amigas",
+        "con dos amigas elena y chiara",
+        "vive con dos amigas",
+        "vive con elena y chiara",
+        "vive con dos amigas, elena y chiara",
+        "priya vive con dos amigas",
+        "priya vive con elena y chiara",
+        "elena y chiara"
+       ],
+       "why": "“Vivo en Madrid con dos amigas, Elena y Chiara.”",
+       "loose": true
+      },
+      {
+       "q": "¿Quién es generosa?",
+       "accept": [
+        "Elena",
+        "es elena",
+        "elena es generosa"
+       ],
+       "why": "“Es un poco seria y callada, pero es muy generosa.” This is about Elena."
+      },
+      {
+       "q": "¿Es Chiara tímida?",
+       "options": [
+        "Sí",
+        "No"
+       ],
+       "answer": 1,
+       "why": "“No es tímida ni seria.” Ni continues the negative, so she is not shy and not serious."
+      },
+      {
+       "q": "¿Quién no es muy puntual?",
+       "accept": [
+        "Chiara",
+        "es chiara",
+        "chiara no es muy puntual"
+       ],
+       "why": "“¡Pero no es muy puntual!” This is about Chiara."
+      },
+      {
+       "q": "¿Cómo es Priya?",
+       "accept": [
+        "Tranquila e independiente",
+        "es tranquila e independiente",
+        "priya es tranquila e independiente",
+        "independiente y tranquila",
+        "es independiente y tranquila"
+       ],
+       "why": "“Yo soy tranquila e independiente.” Y becomes e before the sound i.",
+       "loose": true
+      },
+      {
+       "q": "¿Qué valores son importantes para las tres?",
+       "accept": [
+        "La sinceridad y el respeto",
+        "el respeto y la sinceridad",
+        "sinceridad y respeto",
+        "respeto y sinceridad",
+        "la sinceridad y el respeto son importantes",
+        "la sinceridad y el respeto son muy importantes"
+       ],
+       "why": "“Para nosotras, la sinceridad y el respeto son muy importantes.”",
+       "loose": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Es muy simpática.",
+       "tip": "sim-PA-ti-ka"
+      },
+      {
+       "es": "Mi padre es trabajador y generoso.",
+       "tip": "tra-ba-ha-DOR, he-ne-RO-so: j and ge are a strong h"
+      },
+      {
+       "es": "Mi madre es amable e inteligente.",
+       "tip": "a-MA-ble, in-te-li-HEN-te"
+      },
+      {
+       "es": "Es un poco tímido y callado.",
+       "tip": "TEE-mi-do, ka-YA-do"
+      },
+      {
+       "es": "No es antipático ni egoísta.",
+       "tip": "an-ti-PA-ti-ko, e-go-IS-ta"
+      },
+      {
+       "es": "¿Son siete u ocho?",
+       "tip": "SYE-te u O-cho"
+      },
+      {
+       "es": "Creo que es muy sincera.",
+       "tip": "KRE-o, sin-THE-ra"
+      },
+      {
+       "es": "La amistad es muy importante.",
+       "tip": "a-mis-TAD"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "What are you like?",
+     "instructionsEn": "Hear each question and answer aloud in full sentences, as in the exam.",
+     "examiner": [
+      [
+       "¿Cómo es usted? Hable de su personalidad.",
+       "What are you like? Talk about your personality."
+      ],
+      [
+       "¿Cómo es su mejor amigo o su mejor amiga?",
+       "What is your best friend like?"
+      ],
+      [
+       "¿Qué valor es muy importante para usted?",
+       "Which value is very important for you?"
+      ]
+     ],
+     "bank": [
+      [
+       "Soy una persona…",
+       "I'm a… person"
+      ],
+      [
+       "Soy bastante…, pero…",
+       "I'm quite…, but…"
+      ],
+      [
+       "No soy… ni…",
+       "I'm not… or…"
+      ],
+      [
+       "Mi mejor amiga es… e…",
+       "My best friend is… and… (e before the sound i)"
+      ],
+      [
+       "Para mí, … es muy importante.",
+       "For me, … is very important."
+      ]
+     ],
+     "model": "Soy una persona tranquila y bastante trabajadora. Soy un poco tímido, pero soy amable con todos. No soy vago ni pesimista. Mi mejor amiga se llama Ana. Es alegre, habladora y muy divertida. Para mí, la sinceridad es muy importante en un amigo.",
+     "gloss": "*con todos* = with everybody · After ***una persona***, the adjective is always feminine, also for a man: *Soy una persona tranquil**a***. A woman says *Soy un poco tímid**a**… No soy vag**a**…*"
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "Someone important to you",
+     "instructionsEn": "Write 4 sentences about your best friend or someone in your family.",
+     "words": [
+      25,
+      35
+     ],
+     "points": [
+      "who the person is",
+      "two adjectives joined with *y* or *e*",
+      "a contrast with *pero*",
+      "something the person is not, with *no… ni…*"
+     ],
+     "template": "Mi mejor amigo / amiga se llama ____. Es ____ y ____. Es un poco ____, pero es ____. No es ____ ni ____.",
+     "models": [
+      {
+       "level": 0,
+       "text": "Mi mejor amigo se llama Marco y es italiano. Es simpático e inteligente. Es un poco nervioso, pero es muy generoso con sus amigos. No es egoísta ni antipático."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "un anuncio",
+       "en": "a notice, an advert"
+      },
+      {
+       "es": "se busca",
+       "en": "wanted"
+      },
+      {
+       "es": "buscamos",
+       "en": "we're looking for"
+      },
+      {
+       "es": "describa",
+       "en": "describe"
+      },
+      {
+       "es": "¿Cómo cree que son?",
+       "en": "What do you think they are like?"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "exam": "R2",
+     "skill": "reading",
+     "title": "Reading · Tarea 2",
+     "instructions": "Usted va a leer cinco anuncios. Lea las preguntas y elija la opción correcta (a, b o c).",
+     "instructionsEn": "You are going to read five notices. Read the questions and choose the correct option.",
+     "note": "Short version. The real task has 8 texts of 50–80 words.",
+     "items": [
+      {
+       "q": "En el piso de Marta…",
+       "options": [
+        "viven tres estudiantes.",
+        "no tienen animales.",
+        "tienen un gato."
+       ],
+       "answer": 1,
+       "why": "“No tenemos gatos ni perros.” The word gatos is there, but after no. And now they are two students: they are looking for one more person.",
+       "text": {
+        "title": "Anuncio 1 · SE BUSCA COMPAÑERO O COMPAÑERA DE PISO",
+        "text": "Somos dos estudiantes, Marta e Iván. Buscamos una persona tranquila y responsable para nuestro piso en el centro. No tenemos gatos ni perros. Contacto: marta.piso@correo.es",
+        "gloss": "*piso* = flat · *perros* = dogs"
+       }
+      },
+      {
+       "q": "Para este trabajo es necesario…",
+       "options": [
+        "tener experiencia.",
+        "trabajar todos los días.",
+        "hablar inglés."
+       ],
+       "answer": 2,
+       "why": "“Con buen nivel de inglés.” The notice says “No es necesario tener experiencia”, and the job is only for the weekends (los fines de semana).",
+       "text": {
+        "title": "Anuncio 2 · RESTAURANTE EL PUERTO",
+        "text": "Buscamos camarero o camarera para los fines de semana. Necesitamos una persona amable, puntual y con buen nivel de inglés. No es necesario tener experiencia.",
+        "gloss": "*necesitamos* = we need · *buen nivel* = a good level · *es necesario* = it's necessary · *todos los días* = every day"
+       }
+      },
+      {
+       "q": "La residencia busca…",
+       "options": [
+        "personas mayores.",
+        "personas jóvenes.",
+        "niños divertidos."
+       ],
+       "answer": 1,
+       "why": "“Voluntarios de dieciocho a treinta años.” The older people live there, and divertidos describes the grandparents. Children aren't mentioned.",
+       "text": {
+        "title": "Anuncio 3 · RESIDENCIA SANTA ANA",
+        "text": "¿Eres alegre y tienes paciencia? Buscamos voluntarios de dieciocho a treinta años para hablar con nuestras personas mayores, los sábados o los domingos. ¡Nuestros abuelos son muy divertidos!",
+        "gloss": "*residencia* = care home · *voluntarios* = volunteers · *sábados, domingos* = Saturdays, Sundays"
+       }
+      },
+      {
+       "q": "En el club de conversación…",
+       "options": [
+        "los grupos son pequeños.",
+        "todas las clases son gratis.",
+        "la profesora es tímida."
+       ],
+       "answer": 0,
+       "why": "“Grupos de siete u ocho personas.” Only the first class is free. The teacher is simpática: the word tímido is about you, the reader.",
+       "text": {
+        "title": "Anuncio 4 · CLUB DE CONVERSACIÓN",
+        "text": "¿Eres tímido? ¡No es un problema! Hablamos español en grupos de siete u ocho personas, con una profesora muy simpática. La primera clase es gratis.",
+        "gloss": "*gratis* = free"
+       }
+      },
+      {
+       "q": "Noelia…",
+       "options": [
+        "habla inglés y francés.",
+        "es bastante tímida.",
+        "estudia alemán."
+       ],
+       "answer": 2,
+       "why": "“Pero estudio alemán.” “No hablo inglés ni francés” means that she speaks neither. She is sociable and a bit talkative, the opposite of shy.",
+       "text": {
+        "title": "Anuncio 5 · AMIGOS POR CORREO",
+        "text": "Me llamo Noelia, soy de Bilbao y tengo veintitrés años. Soy optimista, sociable y un poco habladora. No hablo inglés ni francés, pero estudio alemán. ¡Escribe a noelia@correo.es!",
+        "gloss": "*estudio* = I'm studying · *escribe* = write"
+       }
+      }
+     ],
+     "lesson": "*Ni* continues a negative. When you see *no… ni…*, **both** things are false. And look for small limits such as *la primera* (only the first) or *los fines de semana* (not every day)."
+    },
+    {
+     "type": "tip",
+     "md": "**Speaking 2: say what you think, not only what you see.** You can't know who the people are, so use ***creo que…*** and ***parece…***: *Creo que es la abuela. Parece muy simpática.* These two phrases give you more to say, and they sound natural when you aren't sure. Go person by person: **who, looks, clothes, personality**."
+    },
+    {
+     "type": "speak",
+     "exam": "S2",
+     "title": "Speaking · Tarea 2",
+     "instructions": "Observe la fotografía y descríbala durante 1 minuto. Hable de las personas (cuántas son y quiénes cree que son), de su aspecto físico y su ropa, y de su personalidad: ¿cómo cree que son?",
+     "instructionsEn": "Look at the picture and describe it for 1 minute. Talk about the people (how many there are and who you think they are), what they look like and wear, and their personality: what do you think they are like?",
+     "note": "Short version. In the real exam you describe a photo for 2–3 minutes.",
+     "prep": 180,
+     "talk": 60,
+     "image": {
+      "src": "images/day-010-park.svg",
+      "alt": "Four people in a park. An older woman with white hair and glasses sits on a bench and laughs. Next to her sits a young man with dark hair and a beard, also laughing. In front of them is a little girl with curly hair and a red T-shirt. Beside the bench, a tall man in a blue shirt is talking on the phone and looks serious."
+     },
+     "bank": [
+      [
+       "En la foto veo a cuatro personas en un parque.",
+       "In the photo I see four people in a park."
+      ],
+      [
+       "Creo que es una familia.",
+       "I think it's a family."
+      ],
+      [
+       "La mujer mayor parece muy alegre.",
+       "The older woman seems very cheerful."
+      ],
+      [
+       "Lleva una camiseta roja.",
+       "He / she is wearing a red T-shirt."
+      ],
+      [
+       "Lleva una camisa azul.",
+       "He / she is wearing a blue shirt."
+      ],
+      [
+       "Habla por teléfono.",
+       "He / she is talking on the phone."
+      ]
+     ],
+     "examiner": [
+      [
+       "¿Quién cree que es el hombre alto?",
+       "Who do you think the tall man is?"
+      ],
+      [
+       "¿Cómo es su familia? ¿Es alegre o seria?",
+       "What is your family like? Is it cheerful or serious?"
+      ],
+      [
+       "¿Qué es importante para usted en un amigo?",
+       "What is important for you in a friend?"
+      ]
+     ],
+     "cards": [
+      "Parque, 4 personas → creo que: familia",
+      "Abuela: pelo blanco, gafas, alegre",
+      "Chico: moreno, barba, simpático",
+      "Niña: pelo rizado, camiseta roja",
+      "Hombre alto: camisa azul, teléfono, serio"
+     ],
+     "model": "En la foto veo a cuatro personas en un parque. Creo que es una familia. La mujer mayor tiene el pelo blanco y lleva gafas. Creo que es la abuela, y parece muy alegre. El chico joven es moreno y tiene barba. Parece simpático y divertido. La niña es muy pequeña. Tiene el pelo rizado y lleva una camiseta roja. El hombre alto lleva una camisa azul y habla por teléfono. Parece un poco serio, pero no parece antipático. Creo que es una familia muy feliz.",
+     "gloss": "*feliz* = happy · Answers to the examiner: *Creo que es el padre de la niña.* · *Mi familia es muy alegre, pero mi padre es un poco serio.* · *Para mí, la sinceridad es muy importante.*"
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Write y, e, o or u",
+     "items": [
+      {
+       "q": "Mi hermana es simpática ____ inteligente.",
+       "accept": [
+        "e"
+       ],
+       "why": "Inteligente starts with the sound i, so y becomes e."
+      },
+      {
+       "q": "Antonio y Diego son padre ____ hijo.",
+       "accept": [
+        "e"
+       ],
+       "why": "Hijo starts with the sound i, because the h is silent."
+      },
+      {
+       "q": "En el grupo son siete ____ ocho estudiantes.",
+       "accept": [
+        "u"
+       ],
+       "why": "Ocho starts with o, so o becomes u."
+      },
+      {
+       "q": "¿Tu primo es alto ____ bajo?",
+       "accept": [
+        "o"
+       ],
+       "why": "Two options in a question: o. Bajo doesn't start with the sound o."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Write pero or ni",
+     "items": [
+      {
+       "q": "No soy tímido ____ callado.",
+       "accept": [
+        "ni"
+       ],
+       "why": "After no, the second word takes ni."
+      },
+      {
+       "q": "Es muy serio, ____ es muy amable.",
+       "accept": [
+        "pero"
+       ],
+       "why": "The two ideas are a contrast: pero."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Write the opposite. Keep the same gender",
+     "items": [
+      {
+       "q": "simpático → ____",
+       "accept": [
+        "antipático"
+       ],
+       "why": "Friendly and unfriendly."
+      },
+      {
+       "q": "trabajadora → ____",
+       "accept": [
+        "vaga",
+        "perezosa"
+       ],
+       "why": "Hard-working and lazy. Perezosa is another word for lazy."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "D. Agreement",
+     "items": [
+      {
+       "q": "Mi madre es muy ____. (hablador)",
+       "accept": [
+        "habladora"
+       ],
+       "why": "Adjectives in -or add -a for a woman."
+      },
+      {
+       "q": "Write the sentence without its mistake: Mis hermanos son muy optimistos.",
+       "accept": [
+        "Mis hermanos son muy optimistas"
+       ],
+       "why": "Words in -ista are the same for men and women: optimista, optimistas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
