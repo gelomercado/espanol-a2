@@ -1,0 +1,843 @@
+{
+ "day": 11,
+ "topic": "Las actividades del trabajo",
+ "topicEn": "Work activities",
+ "minutes": 115,
+ "goals": [
+  "say what I do at work, not only what my job is (Speaking 1, Writing 2)",
+  "use any regular *-ar* verb with *yo, tú, él, nosotros, vosotros* and *ellos*",
+  "catch one exact detail in short radio adverts and news (Listening 2)"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From earlier days",
+     "items": [
+      {
+       "q": "Write y or e: Hablo español ____ inglés.",
+       "accept": [
+        "e"
+       ],
+       "why": "Inglés starts with the sound i, so y becomes e."
+      },
+      {
+       "q": "Write pero or ni: No soy tímido ____ serio.",
+       "accept": [
+        "ni"
+       ],
+       "why": "After no, a second “not” is ni: neither shy nor serious."
+      },
+      {
+       "q": "____ hijos son pequeños. (nosotros)",
+       "accept": [
+        "nuestros"
+       ],
+       "why": "Hijos is masculine plural: nuestros."
+      },
+      {
+       "q": "Write the plural: el lápiz → los ____",
+       "accept": [
+        "lápices",
+        "los lápices"
+       ],
+       "why": "In the plural, z changes to c."
+      },
+      {
+       "q": "Write the sentence without its mistake: Mi hermano es un cocinero.",
+       "accept": [
+        "Mi hermano es cocinero"
+       ],
+       "why": "No un or una before a job after ser."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "What people do at work",
+     "items": [
+      {
+       "es": "trabajar",
+       "en": "to work",
+       "tl": "trabaho (work)"
+      },
+      {
+       "es": "hablar con los clientes",
+       "en": "to talk to the customers",
+       "tl": "kliyente"
+      },
+      {
+       "es": "contestar el teléfono",
+       "en": "to answer the phone",
+       "note": "*Contestar* is “to answer”, not “to contest”."
+      },
+      {
+       "es": "llamar por teléfono",
+       "en": "to phone, to call"
+      },
+      {
+       "es": "mandar un correo",
+       "en": "to send an email"
+      },
+      {
+       "es": "usar el ordenador",
+       "en": "to use the computer"
+      },
+      {
+       "es": "organizar",
+       "en": "to organise"
+      },
+      {
+       "es": "preparar la comida",
+       "en": "to prepare the food"
+      },
+      {
+       "es": "cocinar",
+       "en": "to cook"
+      },
+      {
+       "es": "limpiar",
+       "en": "to clean"
+      },
+      {
+       "es": "ayudar a los compañeros",
+       "en": "to help your colleagues"
+      },
+      {
+       "es": "cuidar a los pacientes",
+       "en": "to look after the patients",
+       "tl": "pasyente"
+      },
+      {
+       "es": "enseñar",
+       "en": "to teach, to show"
+      },
+      {
+       "es": "buscar",
+       "en": "to look for",
+       "note": "“For” is already inside the verb: *Busco trabajo.* Don't add *por* or *para*."
+      },
+      {
+       "es": "necesitar",
+       "en": "to need"
+      },
+      {
+       "es": "ganar dinero",
+       "en": "to earn money",
+       "note": "*Ganar* also means “to win”."
+      },
+      {
+       "es": "viajar",
+       "en": "to travel"
+      },
+      {
+       "es": "descansar",
+       "en": "to rest"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "At work",
+     "items": [
+      {
+       "es": "el jefe / la jefa",
+       "en": "boss",
+       "say": "el jefe, la jefa"
+      },
+      {
+       "es": "la empresa",
+       "en": "company"
+      },
+      {
+       "es": "la reunión",
+       "en": "meeting",
+       "note": "Plural: *las reuniones*, without the accent."
+      },
+      {
+       "es": "el sueldo",
+       "en": "salary",
+       "tl": "sweldo"
+      },
+      {
+       "es": "el turno de noche",
+       "en": "night shift",
+       "note": "*el turno* = shift"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "When",
+     "items": [
+      {
+       "es": "por la mañana",
+       "en": "in the morning"
+      },
+      {
+       "es": "por la tarde",
+       "en": "in the afternoon, in the evening"
+      },
+      {
+       "es": "por la noche",
+       "en": "at night"
+      },
+      {
+       "es": "de lunes a viernes",
+       "en": "from Monday to Friday"
+      },
+      {
+       "es": "los fines de semana",
+       "en": "at weekends"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Los días de la semana (days of the week)",
+     "items": [
+      {
+       "es": "lunes",
+       "en": "Monday",
+       "tl": "Lunes"
+      },
+      {
+       "es": "martes",
+       "en": "Tuesday",
+       "tl": "Martes"
+      },
+      {
+       "es": "miércoles",
+       "en": "Wednesday",
+       "tl": "Miyerkules"
+      },
+      {
+       "es": "jueves",
+       "en": "Thursday",
+       "tl": "Huwebes"
+      },
+      {
+       "es": "viernes",
+       "en": "Friday",
+       "tl": "Biyernes"
+      },
+      {
+       "es": "sábado",
+       "en": "Saturday",
+       "tl": "Sabado"
+      },
+      {
+       "es": "domingo",
+       "en": "Sunday"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "The days start with a small letter, and there is no word for “on”: *Trabajo **los** lunes* = I work on Mondays."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: the present tense of -ar verbs",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Take away ***-ar*** and add the ending for the person.\n\n| Person | Ending | trabajar | hablar |\n|---|---|---|---|\n| yo | **-o** | trabaj**o** | habl**o** |\n| tú | **-as** | trabaj**as** | habl**as** |\n| él, ella, usted | **-a** | trabaj**a** | habl**a** |\n| nosotros, nosotras | **-amos** | trabaj**amos** | habl**amos** |\n| vosotros, vosotras | **-áis** | trabaj**áis** | habl**áis** |\n| ellos, ellas, ustedes | **-an** | trabaj**an** | habl**an** |\n\n**Key points**\n\n- **The ending tells you the person**, so you usually leave out *yo, tú…*: *Trabajo en un hotel.*\n- **Usted** uses the *él / ella* form: *¿Usted trabaja aquí?*\n- ***Mi amigo y yo*** = nosotros: *Mi amigo y yo trabaj**amos** en una tienda.*\n- **No “do” in Spanish.** For a question, change your voice: *¿Trabajas los sábados?* For a negative, put *no* before the verb: *No trabajo los sábados.*\n- **One form, two meanings:** *Trabajo* = I work, and often also “I'm working”.\n\n**The little word *a* before a person**\n\n- Use *a* before a person who receives the action: *Ayudo **a** Marta. Cuido **a** los pacientes.*\n- With things, there is no *a*: *Preparo la comida.*\n- After *buscar* and *necesitar*, there is also no *a* when it can be anybody: *Buscamos camareros.*"
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Contesto el teléfono y mando correos.",
+       "I answer the phone and send emails."
+      ],
+      [
+       "¿Hablas inglés en el trabajo?",
+       "Do you speak English at work?"
+      ],
+      [
+       "Mi jefa organiza las reuniones.",
+       "My boss organises the meetings."
+      ],
+      [
+       "Limpiamos la cocina por la noche.",
+       "We clean the kitchen at night."
+      ],
+      [
+       "¿Trabajáis los fines de semana?",
+       "Do you (all) work at weekends?"
+      ],
+      [
+       "Los camareros no descansan los domingos.",
+       "The waiters don't rest on Sundays."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "Mi trabajo y el trabajo de Luis",
+     "skill": "reading",
+     "texts": [
+      {
+       "text": "¡Hola! Me llamo Nuria y soy enfermera. Trabajo en un hospital de Valencia de lunes a viernes. Cuido a los pacientes y hablo con sus familias. Mi compañero Andrés prepara los medicamentos. Por la mañana, Andrés y yo tomamos un café y hablamos un poco. Nuestra jefa es muy amable y ayuda a todos.\n\nMi marido, Luis, no trabaja en el hospital. Es cocinero y cocina en un restaurante del centro. Trabaja los fines de semana y descansa los lunes. Los domingos, yo limpio la casa y preparo la comida.\n\nNo ganamos mucho dinero, pero nuestros trabajos son muy interesantes.",
+       "gloss": "*medicamentos* = medicines · *tomamos un café* = we have a coffee · *a todos* = everybody · *marido* = husband"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Dónde trabaja Nuria?",
+       "accept": [
+        "En un hospital",
+        "en un hospital de valencia",
+        "en el hospital",
+        "trabaja en un hospital",
+        "trabaja en un hospital de valencia",
+        "nuria trabaja en un hospital",
+        "nuria trabaja en un hospital de valencia"
+       ],
+       "why": "“Trabajo en un hospital de Valencia.” Nuria is the writer, so her verbs end in -o.",
+       "loose": true
+      },
+      {
+       "q": "¿Quién prepara los medicamentos?",
+       "accept": [
+        "Andrés",
+        "es andrés",
+        "andrés prepara los medicamentos",
+        "su compañero andrés",
+        "su compañero"
+       ],
+       "why": "“Mi compañero Andrés prepara los medicamentos.”"
+      },
+      {
+       "q": "¿Qué toman Nuria y Andrés por la mañana?",
+       "accept": [
+        "Un café",
+        "café",
+        "toman un café",
+        "nuria y andrés toman un café"
+       ],
+       "why": "“Andrés y yo tomamos un café.” Andrés y yo = nosotros."
+      },
+      {
+       "q": "¿Trabaja Luis en el hospital?",
+       "options": [
+        "Sí",
+        "No"
+       ],
+       "answer": 1,
+       "why": "“Luis no trabaja en el hospital.” He cooks in a restaurant."
+      },
+      {
+       "q": "¿Cuándo descansa Luis?",
+       "accept": [
+        "Los lunes",
+        "el lunes",
+        "lunes",
+        "descansa los lunes",
+        "luis descansa los lunes"
+       ],
+       "why": "“Trabaja los fines de semana y descansa los lunes.”"
+      },
+      {
+       "q": "¿Quién limpia la casa los domingos?",
+       "accept": [
+        "Nuria",
+        "es nuria",
+        "nuria limpia la casa"
+       ],
+       "why": "“Los domingos, yo limpio la casa.” Yo is the writer, Nuria. Luis works at weekends."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Trabajo en una oficina.",
+       "tip": "tra-BA-ho, o-fi-THEE-na"
+      },
+      {
+       "es": "¿Hablas inglés en el trabajo?",
+       "tip": "A-blas: the h is silent"
+      },
+      {
+       "es": "Contesto el teléfono.",
+       "tip": "kon-TES-to, te-LE-fo-no"
+      },
+      {
+       "es": "Mi jefa organiza las reuniones.",
+       "tip": "HE-fa: j is a strong h. or-ga-NEE-tha, rre-u-NYO-nes"
+      },
+      {
+       "es": "Ayudamos a los clientes.",
+       "tip": "a-yu-DA-mos, KLYEN-tes"
+      },
+      {
+       "es": "¿Trabajáis los sábados?",
+       "tip": "tra-ba-HAIS, SA-ba-dos"
+      },
+      {
+       "es": "Los cocineros preparan la comida.",
+       "tip": "ko-thi-NE-ros, pre-PA-ran, ko-MEE-da"
+      },
+      {
+       "es": "No trabajo los domingos.",
+       "tip": "do-MEEN-gos"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Hear the stress move",
+     "head": [
+      "Person",
+      "Verb",
+      "Stress"
+     ],
+     "say": 1,
+     "rows": [
+      [
+       "yo",
+       "trabajo",
+       "tra-BA-jo"
+      ],
+      [
+       "tú",
+       "trabajas",
+       "tra-BA-jas"
+      ],
+      [
+       "él, ella, usted",
+       "trabaja",
+       "tra-BA-ja"
+      ],
+      [
+       "nosotros",
+       "trabajamos",
+       "tra-ba-JA-mos"
+      ],
+      [
+       "vosotros",
+       "trabajáis",
+       "tra-ba-JÁIS"
+      ],
+      [
+       "ellos, ustedes",
+       "trabajan",
+       "tra-BA-jan"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "Only *nosotros* and *vosotros* have the stress on the ending."
+    },
+    {
+     "type": "speak",
+     "title": "What do you do at work?",
+     "instructionsEn": "Hear each question and answer aloud in full sentences, as in the exam. If you study, use estudiar: “Estudio en… Por la tarde preparo mis clases.”",
+     "examiner": [
+      [
+       "¿Dónde trabaja usted y cuándo trabaja?",
+       "Where do you work and when do you work?"
+      ],
+      [
+       "¿Cuáles son sus actividades en el trabajo?",
+       "What are your activities at work?"
+      ],
+      [
+       "¿Cómo son sus compañeros o su jefe?",
+       "What are your colleagues or your boss like?"
+      ]
+     ],
+     "bank": [
+      [
+       "Trabajo en… de lunes a…",
+       "I work in… from Monday to…"
+      ],
+      [
+       "En el trabajo hablo con…, contesto… y organizo…",
+       "At work I talk to…, answer… and organise…"
+      ],
+      [
+       "También…",
+       "Also…"
+      ],
+      [
+       "Mis compañeros son…, pero…",
+       "My colleagues are…, but…"
+      ]
+     ],
+     "model": "Trabajo en una oficina de lunes a viernes. En el trabajo contesto el teléfono, mando correos y ayudo a los clientes. También organizo reuniones. Mis compañeros son simpáticos y mi jefa es muy trabajadora. No trabajo los fines de semana: descanso o visito a mi familia.",
+     "gloss": "*visito a mi familia* = I visit my family. Family are people, so you need *a*."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "Someone's job",
+     "instructionsEn": "Write 4 sentences about someone in your family or a friend, and that person's job. Use the él / ella form of the verbs.",
+     "words": [
+      25,
+      35
+     ],
+     "points": [
+      "the person's job",
+      "where and when he or she works",
+      "two activities at work",
+      "one thing he or she doesn't do, with *no*"
+     ],
+     "template": "Mi ____ es ____. Trabaja en ____ de ____ a ____. En el trabajo ____ y ____. No trabaja ____.",
+     "models": [
+      {
+       "level": 0,
+       "text": "Mi hermana es profesora. Trabaja en un colegio de lunes a viernes. En el trabajo enseña inglés, prepara las clases y ayuda a los niños. No trabaja los fines de semana.",
+       "note": "Every verb ends in *-a*, because the text is about *ella*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "la noticia",
+       "en": "news item"
+      },
+      {
+       "es": "seleccione",
+       "en": "choose, select"
+      },
+      {
+       "es": "sus actividades",
+       "en": "your activities"
+      },
+      {
+       "es": "su opinión",
+       "en": "your opinion"
+      },
+      {
+       "es": "entre 30 y 40 palabras",
+       "en": "between 30 and 40 words",
+       "say": "entre treinta y cuarenta palabras"
+      }
+     ]
+    },
+    {
+     "type": "listen",
+     "exam": "L2",
+     "title": "Listening · Tarea 2",
+     "instructions": "Usted va a escuchar cuatro anuncios o noticias de radio. Escuchará cada audición dos veces. Lea las preguntas y seleccione la opción correcta (a, b o c).",
+     "instructionsEn": "You will hear four radio adverts or news items, each one twice. Read the questions and select the correct option.",
+     "note": "Short version. The real task has 6 adverts or news items of 40–60 words.",
+     "tracks": [
+      {
+       "label": "Anuncio 1",
+       "lines": [
+        {
+         "who": "F",
+         "text": "¿Necesita ayuda en casa? En la empresa Casa Limpia limpiamos pisos y oficinas de lunes a sábado. También cocinamos para personas mayores. Más información en nuestra página web."
+        }
+       ],
+       "gloss": "*¿Necesita ayuda?* = Do you need help? · *pisos* = flats"
+      },
+      {
+       "label": "Anuncio 2",
+       "lines": [
+        {
+         "who": "M",
+         "text": "¿Viaja mucho por su trabajo? En la Academia Puente enseñamos inglés y alemán a profesionales. Las clases son por la tarde y por internet, en grupos de cinco personas. ¡La primera semana es gratis!"
+        }
+       ],
+       "gloss": "*por su trabajo* = for your work · *la primera semana* = the first week"
+      },
+      {
+       "label": "Noticia 3",
+       "lines": [
+        {
+         "who": "F",
+         "text": "Noticias de Málaga. El hospital Santa Clara busca treinta enfermeros para el verano. El trabajo es en turno de mañana o de noche. El sueldo es bueno, y el hospital paga el piso a los enfermeros de otras ciudades."
+        }
+       ],
+       "gloss": "*el verano* = the summer"
+      },
+      {
+       "label": "Anuncio 4",
+       "lines": [
+        {
+         "who": "M",
+         "text": "La empresa Viajes Luna busca dos guías para su oficina de Granada. Nuestros guías visitan la ciudad con los turistas y hablan con ellos en inglés o en francés. No trabajan los lunes."
+        }
+       ],
+       "gloss": "*con ellos* = with them"
+      }
+     ],
+     "items": [
+      {
+       "q": "La empresa Casa Limpia…",
+       "options": [
+        "trabaja los domingos.",
+        "limpia casas y oficinas.",
+        "busca cocineros."
+       ],
+       "answer": 1,
+       "why": "“Limpiamos pisos y oficinas.” Piso and casa are both homes. They work de lunes a sábado, so not on Sundays. “Cocinamos” means that the company cooks, not that it is looking for cooks."
+      },
+      {
+       "q": "En la Academia Puente, las clases son…",
+       "options": [
+        "por la mañana.",
+        "para niños.",
+        "por internet."
+       ],
+       "answer": 2,
+       "why": "“Las clases son por la tarde y por internet.” So they are not in the morning, and they are for profesionales, not for children."
+      },
+      {
+       "q": "El hospital Santa Clara paga (pays) el piso…",
+       "options": [
+        "a personas de otras ciudades (other cities).",
+        "a todos los enfermeros.",
+        "a los pacientes."
+       ],
+       "answer": 0,
+       "why": "“Paga el piso a los enfermeros de otras ciudades.” The trap is todos: only the nurses from other cities get it. Patients are not mentioned."
+      },
+      {
+       "q": "Los guías (guides) de Viajes Luna…",
+       "options": [
+        "trabajan los lunes.",
+        "contestan el teléfono.",
+        "hablan con los turistas."
+       ],
+       "answer": 2,
+       "why": "“Hablan con ellos en inglés o en francés.” Ellos = los turistas. The advert says “No trabajan los lunes”, and it mentions an office but not the phone."
+      }
+     ],
+     "lesson": "The right option often uses **different words** from the recording: *pisos* → *casas*, *ellos* → *los turistas*. Be careful with ***todos***: one small limit in the recording makes it false."
+    },
+    {
+     "type": "tip",
+     "md": "**Writing: change “su” to “mi” and the verb to “yo”.** The instructions speak to you as *usted*: *dónde **trabaja**, **su** jefe*. Your answer is about you: ***trabajo**, **mi** jefe*.\n\nIf you copy *trabaja* from the instructions, you're writing about another person. When you check your text, look at every verb and ask: “Who does this?”"
+    },
+    {
+     "type": "write",
+     "exam": "W2",
+     "title": "Writing · Tarea 2",
+     "instructions": "Escriba un texto sobre su trabajo o sus estudios. En él debe hablar de todos los puntos. Número de palabras: entre 30 y 40.",
+     "instructionsEn": "Write a text about your work or your studies and cover every point, in 30 to 40 words.",
+     "note": "Longer than on Día 4. The real task asks for 70–80 words.",
+     "words": [
+      30,
+      40
+     ],
+     "points": [
+      "dónde y cuándo trabaja o estudia (where and when you work or study)",
+      "sus actividades, dos o más (your activities, two or more)",
+      "sus compañeros o su jefe (your colleagues or your boss)",
+      "su opinión: cómo es su trabajo (your opinion: what your work is like)"
+     ],
+     "bank": [
+      [
+       "Trabajo en… de lunes a viernes / por la tarde.",
+       "I work in… from Monday to Friday / in the afternoon."
+      ],
+      [
+       "Contesto el teléfono, hablo con… y organizo…",
+       "I answer the phone, talk to… and organise…"
+      ],
+      [
+       "Mis compañeros son…",
+       "My colleagues are…"
+      ],
+      [
+       "Mi jefe / Mi jefa es…",
+       "My boss is…"
+      ],
+      [
+       "Creo que mi trabajo es interesante / importante / difícil.",
+       "I think my work is interesting / important / difficult."
+      ],
+      [
+       "y · pero · también",
+       "and · but · also"
+      ]
+     ],
+     "template": "Trabajo en ____ de ____ a ____. En el trabajo ____, ____ y ____. Mis compañeros son ____ y mi jefe es ____. Creo que mi trabajo es ____, pero ____.",
+     "models": [
+      {
+       "level": 2,
+       "text": "Trabajo en una oficina de lunes a viernes. Contesto el teléfono, mando correos y ayudo a los clientes. Mis compañeros son simpáticos y mi jefa es muy trabajadora. Mi trabajo es interesante.",
+       "note": "Every point covered, simple sentences."
+      },
+      {
+       "level": 3,
+       "text": "Soy recepcionista y trabajo en un hotel por la tarde. Hablo con los clientes, contesto el teléfono y también organizo reuniones. Mis compañeros son muy divertidos, pero mi jefe es bastante serio. Creo que mi trabajo es importante.",
+       "note": "Sentences joined with *y*, *pero* and *también*, plus an opinion with *creo que*."
+      }
+     ],
+     "mistakes": [
+      [
+       "Yo trabaja en un hotel.",
+       "Yo trabajo en un hotel.",
+       "With yo, the verb ends in -o."
+      ],
+      [
+       "Ayudo los clientes.",
+       "Ayudo a los clientes.",
+       "Customers are people: use a."
+      ],
+      [
+       "Trabajo en lunes.",
+       "Trabajo los lunes.",
+       "With days, use los, not en."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Write the right form of the verb",
+     "items": [
+      {
+       "q": "Yo ____ en una tienda. (trabajar)",
+       "accept": [
+        "trabajo"
+       ],
+       "why": "Yo → -o."
+      },
+      {
+       "q": "Mi jefe ____ mucho. (viajar)",
+       "accept": [
+        "viaja"
+       ],
+       "why": "Mi jefe = él: -a."
+      },
+      {
+       "q": "Nosotros ____ la comida. (preparar)",
+       "accept": [
+        "preparamos"
+       ],
+       "why": "Nosotros → -amos."
+      },
+      {
+       "q": "¿Vosotros ____ inglés en la oficina? (hablar)",
+       "accept": [
+        "habláis"
+       ],
+       "why": "Vosotros → -áis, with an accent."
+      },
+      {
+       "q": "Las enfermeras ____ a los pacientes. (cuidar)",
+       "accept": [
+        "cuidan"
+       ],
+       "why": "Las enfermeras = ellas: -an."
+      },
+      {
+       "q": "¿Usted ____ ayuda? (necesitar)",
+       "accept": [
+        "necesita"
+       ],
+       "why": "Usted uses the él / ella form: -a."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Do you need the word a?",
+     "items": [
+      {
+       "q": "Ayudo ____ mis compañeros.",
+       "options": [
+        "a",
+        "nothing"
+       ],
+       "answer": 0,
+       "why": "Mis compañeros are people who receive the help: use a."
+      },
+      {
+       "q": "Busco ____ un trabajo nuevo.",
+       "options": [
+        "a",
+        "nothing"
+       ],
+       "answer": 1,
+       "why": "Un trabajo is a thing, and buscar already means “to look for”."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Questions and mistakes",
+     "items": [
+      {
+       "q": "Write the question with tú: ¿____? — Sí, trabajo los sábados.",
+       "accept": [
+        "¿Trabajas los sábados?",
+        "¿tú trabajas los sábados?",
+        "¿trabajas tú los sábados?"
+       ],
+       "why": "Tú → -as. Spanish has no word for “do” in questions."
+      },
+      {
+       "q": "Write the sentence without its mistake: Mi compañero y yo trabajan en un hospital.",
+       "accept": [
+        "Mi compañero y yo trabajamos en un hospital"
+       ],
+       "why": "Mi compañero y yo = nosotros: trabajamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
