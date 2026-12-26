@@ -1,0 +1,824 @@
+{
+ "day": 12,
+ "topic": "El colegio y los estudios",
+ "topicEn": "School and studies",
+ "minutes": 115,
+ "goals": [
+  "talk about my studies and how I learn Spanish (Speaking 1, Writing 2)",
+  "use regular *-er* and *-ir* verbs, so I now know all three groups of regular verbs",
+  "match a question to the right person in short texts and in a conversation (Reading 3, Listening 3)"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From earlier days",
+     "items": [
+      {
+       "q": "¿____ inglés? (hablar, vosotros)",
+       "accept": [
+        "habláis"
+       ],
+       "why": "Vosotros → -áis, with an accent."
+      },
+      {
+       "q": "Do you need the word a? Cuido ____ mi abuela.",
+       "options": [
+        "a",
+        "nothing"
+       ],
+       "answer": 0,
+       "why": "Mi abuela is a person who receives the action: use a."
+      },
+      {
+       "q": "Write es, tiene or lleva: Mi profesora ____ muy alta.",
+       "accept": [
+        "es"
+       ],
+       "why": "Height goes with ser."
+      },
+      {
+       "q": "Write del or de la: Es el ordenador ____ hotel.",
+       "accept": [
+        "del"
+       ],
+       "why": "Hotel is masculine: de + el = del."
+      },
+      {
+       "q": "Write the sentence without its mistake: Soy treinta años.",
+       "accept": [
+        "Tengo treinta años"
+       ],
+       "why": "Age goes with tener: in Spanish you “have” years."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "Places",
+     "items": [
+      {
+       "es": "el colegio",
+       "en": "school",
+       "note": "Often for children up to 12. It is not a “college”: that is usually *la universidad*.",
+       "tl": "eskwela (from escuela, another word for school)"
+      },
+      {
+       "es": "el instituto",
+       "en": "secondary school"
+      },
+      {
+       "es": "la universidad",
+       "en": "university",
+       "tl": "unibersidad"
+      },
+      {
+       "es": "la biblioteca",
+       "en": "library",
+       "note": "You read books there. *La librería* is a bookshop."
+      },
+      {
+       "es": "la clase",
+       "en": "class, lesson",
+       "tl": "klase"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Studies",
+     "items": [
+      {
+       "es": "la asignatura",
+       "en": "(school) subject"
+      },
+      {
+       "es": "la historia",
+       "en": "history",
+       "note": "It also means “story”."
+      },
+      {
+       "es": "las matemáticas",
+       "en": "maths"
+      },
+      {
+       "es": "el curso",
+       "en": "course, school year"
+      },
+      {
+       "es": "los deberes",
+       "en": "homework"
+      },
+      {
+       "es": "el examen",
+       "en": "exam",
+       "tl": "eksamen",
+       "note": "No accent here, but the plural has one: *los exámenes*."
+      },
+      {
+       "es": "la nota",
+       "en": "mark, grade"
+      },
+      {
+       "es": "la respuesta",
+       "en": "answer",
+       "note": "*la pregunta* = question"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "What students do",
+     "items": [
+      {
+       "es": "estudiar",
+       "en": "to study"
+      },
+      {
+       "es": "aprender",
+       "en": "to learn"
+      },
+      {
+       "es": "leer",
+       "en": "to read"
+      },
+      {
+       "es": "comprender",
+       "en": "to understand"
+      },
+      {
+       "es": "responder",
+       "en": "to answer"
+      },
+      {
+       "es": "comer",
+       "en": "to eat"
+      },
+      {
+       "es": "escribir",
+       "en": "to write"
+      },
+      {
+       "es": "vivir",
+       "en": "to live"
+      },
+      {
+       "es": "asistir a clase",
+       "en": "to attend class",
+       "note": "Not “to assist”. “To help” is *ayudar*."
+      },
+      {
+       "es": "abrir",
+       "en": "to open"
+      },
+      {
+       "es": "compartir",
+       "en": "to share"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: the present tense of -er and -ir verbs",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Take away ***-er*** or ***-ir*** and add the ending for the person.\n\n| Person | aprender | escribir |\n|---|---|---|\n| yo | aprend**o** | escrib**o** |\n| tú | aprend**es** | escrib**es** |\n| él, ella, usted | aprend**e** | escrib**e** |\n| nosotros, nosotras | aprend**emos** | escrib**imos** |\n| vosotros, vosotras | aprend**éis** | escrib**ís** |\n| ellos, ellas, ustedes | aprend**en** | escrib**en** |\n\n**Key points**\n\n- **Only two forms are different:** *nosotros* (*-emos / -imos*) and *vosotros* (*-éis / -ís*). All the others are the same.\n- **Compare with *-ar*:** he or she *habl**a***, but *aprend**e*** and *escrib**e***. They *habl**an***, but *aprend**en*** and *escrib**en***.\n- ***Yo* ends in *-o*** in all three groups: *hablo, aprendo, escribo*.\n- ***Leer*** keeps both e's: *leo, lees, lee, leemos, leéis, leen*.\n- ***Aprender a*** + verb = to learn to do something: *Aprendo **a** cocinar.*\n- Some very common verbs, such as *tener*, are irregular. You know *tengo, tienes, tiene*, and you'll meet the others step by step."
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Aprendo español en casa.",
+       "I'm learning Spanish at home."
+      ],
+      [
+       "¿Comprendes la pregunta?",
+       "Do you understand the question?"
+      ],
+      [
+       "Mi hijo lee muy bien.",
+       "My son reads very well."
+      ],
+      [
+       "Vivimos en un piso pequeño.",
+       "We live in a small flat."
+      ],
+      [
+       "¿Escribís los correos en español?",
+       "Do you (all) write your emails in Spanish?"
+      ],
+      [
+       "Los estudiantes no comen en clase.",
+       "The students don't eat in class."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "Adrián y Paula",
+     "skill": "reading",
+     "texts": [
+      {
+       "text": "¡Hola! Me llamo Adrián, tengo diecinueve años y estudio en la universidad, en Salamanca. Vivo en una residencia y comparto habitación con Gonzalo, un chico de Vigo. Por la mañana asistimos a clase. Por la tarde leo y escribo en la biblioteca, pero Gonzalo estudia en la habitación, con música.\n\nMi hermana Paula tiene quince años y vive con nuestros padres. Estudia en un instituto. Su asignatura favorita es la historia, pero no comprende bien las matemáticas. Por la noche, Paula llama por teléfono y yo respondo a sus preguntas.\n\nLos viernes no abrimos los libros. ¡Gonzalo y yo comemos pizza con los compañeros!",
+       "gloss": "*residencia* = here, student residence · *habitación* = room · *favorita* = favourite"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Con quién comparte habitación Adrián?",
+       "accept": [
+        "Con Gonzalo",
+        "gonzalo",
+        "con gonzalo, un chico de vigo",
+        "con un chico de vigo",
+        "comparte habitación con gonzalo",
+        "adrián comparte habitación con gonzalo"
+       ],
+       "why": "“Comparto habitación con Gonzalo, un chico de Vigo.” Adrián is the writer, so his verbs end in -o."
+      },
+      {
+       "q": "¿Dónde lee y escribe Adrián por la tarde?",
+       "accept": [
+        "En la biblioteca",
+        "la biblioteca",
+        "lee y escribe en la biblioteca",
+        "adrián lee y escribe en la biblioteca"
+       ],
+       "why": "“Por la tarde leo y escribo en la biblioteca.” It is Gonzalo who studies in the room."
+      },
+      {
+       "q": "¿Con quién vive Paula?",
+       "accept": [
+        "Con sus padres",
+        "sus padres",
+        "vive con sus padres",
+        "paula vive con sus padres",
+        "con los padres"
+       ],
+       "why": "“Vive con nuestros padres.” In your answer, nuestros changes to sus.",
+       "loose": true
+      },
+      {
+       "q": "¿Cuál es la asignatura favorita de Paula?",
+       "accept": [
+        "La historia",
+        "historia",
+        "es la historia",
+        "su asignatura favorita es la historia",
+        "la asignatura favorita de paula es la historia"
+       ],
+       "why": "“Su asignatura favorita es la historia.” She finds maths difficult."
+      },
+      {
+       "q": "¿Quién responde a las preguntas de Paula?",
+       "accept": [
+        "Adrián",
+        "es adrián",
+        "su hermano",
+        "su hermano adrián",
+        "adrián responde a las preguntas de paula",
+        "adrián responde a sus preguntas"
+       ],
+       "why": "“Yo respondo a sus preguntas.” Yo is the writer, Adrián."
+      },
+      {
+       "q": "¿Qué comen Adrián y Gonzalo los viernes?",
+       "accept": [
+        "Pizza",
+        "comen pizza",
+        "adrián y gonzalo comen pizza",
+        "los viernes comen pizza"
+       ],
+       "why": "“Gonzalo y yo comemos pizza con los compañeros.” Gonzalo y yo = nosotros: -emos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Aprendo español en casa.",
+       "tip": "a-PREN-do, es-pa-NYOL"
+      },
+      {
+       "es": "¿Comprendes la pregunta?",
+       "tip": "kom-PREN-des, pre-GOON-ta"
+      },
+      {
+       "es": "Leemos un libro en clase.",
+       "tip": "le-E-mos: say both e's"
+      },
+      {
+       "es": "Escribo un correo a mi profesora.",
+       "tip": "es-KREE-bo, ko-RRE-o"
+      },
+      {
+       "es": "¿Dónde vivís?",
+       "tip": "bee-BEES: v sounds like b"
+      },
+      {
+       "es": "Los niños comen en el colegio.",
+       "tip": "KO-men, ko-LE-hyo: the g is a strong h"
+      },
+      {
+       "es": "La biblioteca abre por la mañana.",
+       "tip": "bee-blyo-TE-ka, A-bre"
+      },
+      {
+       "es": "Mis hermanos viven en Filipinas.",
+       "tip": "BEE-ben, fee-lee-PEE-nas"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Hear the stress move",
+     "head": [
+      "Person",
+      "Verb",
+      "Stress"
+     ],
+     "say": 1,
+     "rows": [
+      [
+       "yo",
+       "aprendo",
+       "a-PREN-do"
+      ],
+      [
+       "tú",
+       "aprendes",
+       "a-PREN-des"
+      ],
+      [
+       "él, ella, usted",
+       "aprende",
+       "a-PREN-de"
+      ],
+      [
+       "nosotros",
+       "aprendemos",
+       "a-pren-DE-mos"
+      ],
+      [
+       "vosotros",
+       "aprendéis",
+       "a-pren-DÉIS"
+      ],
+      [
+       "ellos, ustedes",
+       "aprenden",
+       "a-PREN-den"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "It's the same pattern as yesterday: only *nosotros* and *vosotros* have the stress on the ending."
+    },
+    {
+     "type": "speak",
+     "title": "What do you study?",
+     "instructionsEn": "Hear each question and answer aloud in full sentences, as in the exam.",
+     "examiner": [
+      [
+       "¿Qué estudia usted ahora? ¿Dónde y cuándo estudia?",
+       "What are you studying now? Where and when do you study?"
+      ],
+      [
+       "¿Cómo aprende español? ¿Lee? ¿Escribe?",
+       "How do you learn Spanish? Do you read? Do you write?"
+      ],
+      [
+       "¿Qué asignatura es importante para usted?",
+       "Which subject is important for you?"
+      ]
+     ],
+     "bank": [
+      [
+       "Ahora estudio…",
+       "Now I'm studying…"
+      ],
+      [
+       "Aprendo español en… por la…",
+       "I learn Spanish at… in the…"
+      ],
+      [
+       "Leo…, escribo… y…",
+       "I read…, write… and…"
+      ],
+      [
+       "Comprendo…, pero no comprendo…",
+       "I understand…, but I don't understand…"
+      ],
+      [
+       "Creo que… es importante.",
+       "I think that… is important."
+      ]
+     ],
+     "model": "Ahora estudio español. Aprendo en casa, por la noche. Leo textos, escribo correos y escucho conversaciones. Comprendo bastante, pero no comprendo todo. Los viernes estudio mucho. Para mí, el inglés también es muy importante, porque hablo inglés en el trabajo.",
+     "gloss": "*escucho* = I listen to · *porque* = because"
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "How you learn Spanish",
+     "instructionsEn": "Write 4 sentences about how you learn Spanish.",
+     "words": [
+      25,
+      35
+     ],
+     "points": [
+      "where and when you study",
+      "two activities, with *leer*, *escribir* or *aprender*",
+      "something you don't understand well, with *pero*",
+      "your opinion, with *creo que*"
+     ],
+     "template": "Estudio español en ____ por la ____. ____ textos y ____ correos. Comprendo ____, pero no comprendo bien ____. Creo que el español es ____.",
+     "models": [
+      {
+       "level": 0,
+       "text": "Estudio español en casa por la noche. Leo textos cortos y escribo correos. Comprendo las palabras, pero no comprendo bien las conversaciones rápidas. Creo que el español es difícil, pero muy interesante.",
+       "note": "*rápidas* = fast. Every verb about *yo* ends in *-o*: *estudio, leo, escribo, comprendo, creo*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "tres personas hablan de…",
+       "en": "three people talk about…",
+       "say": "tres personas hablan de"
+      },
+      {
+       "es": "cada texto",
+       "en": "each text"
+      },
+      {
+       "es": "corresponde a",
+       "en": "matches"
+      },
+      {
+       "es": "¿Quién…?",
+       "en": "Who…?",
+       "say": "¿Quién?"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "exam": "R3",
+     "skill": "reading",
+     "title": "Reading · Tarea 3",
+     "instructions": "Usted va a leer tres textos. Tres personas hablan de sus clases de alemán. Relacione las preguntas con los textos. Un texto puede corresponder a más de una pregunta.",
+     "instructionsEn": "You are going to read three texts. Three people talk about their German classes. Match the questions with the texts. One text can match more than one question.",
+     "note": "Short version. The real task has 3 texts of 100–120 words and 6 questions.",
+     "texts": [
+      {
+       "title": "Silvia",
+       "text": "Soy profesora de inglés y estudio alemán en una academia. Asisto a clase los martes y los jueves por la tarde. En mi grupo somos ocho personas. Trabajo mucho y no tengo mucho tiempo, pero todos los días leo un poco de alemán en el autobús.",
+       "gloss": "*tiempo* = time · *autobús* = bus"
+      },
+      {
+       "title": "Tomás",
+       "text": "Vivo en un pueblo pequeño y aprendo alemán en casa, por internet. No tengo profesor ni compañeros: leo textos y escribo mensajes a una amiga de Berlín. Ella responde siempre en alemán. Los fines de semana trabajo en el restaurante de mis padres.",
+       "gloss": "*pueblo* = village · *siempre* = always"
+      },
+      {
+       "title": "Beatriz",
+       "text": "Estudio medicina en la universidad y también aprendo alemán. Las clases son por la mañana y somos treinta estudiantes. La profesora es muy simpática, pero habla rápido y no comprendo todo. Por la noche leo mis apuntes en la biblioteca.",
+       "gloss": "*rápido* = fast · *apuntes* = class notes"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Quién trabaja con su familia?",
+       "options": [
+        "Silvia",
+        "Tomás",
+        "Beatriz"
+       ],
+       "answer": 1,
+       "why": "“Trabajo en el restaurante de mis padres.” Mis padres = su familia. Silvia is the trap: she says “trabajo mucho”, but not with her family."
+      },
+      {
+       "q": "¿Quién enseña un idioma?",
+       "options": [
+        "Silvia",
+        "Tomás",
+        "Beatriz"
+       ],
+       "answer": 0,
+       "why": "“Soy profesora de inglés.” A profesora appears in Beatriz's text too, but she is Beatriz's teacher."
+      },
+      {
+       "q": "¿Quién no asiste a clase?",
+       "options": [
+        "Silvia",
+        "Tomás",
+        "Beatriz"
+       ],
+       "answer": 1,
+       "why": "Tomás learns “en casa, por internet” and has no teacher and no classmates. Silvia and Beatriz both go to class."
+      },
+      {
+       "q": "¿Quién tiene muchos compañeros de clase?",
+       "options": [
+        "Silvia",
+        "Tomás",
+        "Beatriz"
+       ],
+       "answer": 2,
+       "why": "“Somos treinta estudiantes.” Silvia's group is small, with ocho personas, and Tomás has no classmates."
+      },
+      {
+       "q": "¿Quién lee en el autobús?",
+       "options": [
+        "Silvia",
+        "Tomás",
+        "Beatriz"
+       ],
+       "answer": 0,
+       "why": "“Leo un poco de alemán en el autobús.” Tomás learns at home, and Beatriz reads in the library."
+      }
+     ],
+     "lesson": "The three texts repeat the same words (*trabajo, profesora, leo*). The word alone isn't enough: check **who** does it, **where** and **with whom**."
+    },
+    {
+     "type": "tip",
+     "md": "**Reading 3: start with the questions, not the texts.** Read the questions and mark one key word in each (*familia, enseña, no asiste…*). Then read the first text and look for **the same idea in other words**: *mis padres* = *su familia*, *soy profesora* = *enseña*. Write your answers for that text, and go on to the next one. If two texts seem right, look for the small detail that is different."
+    },
+    {
+     "type": "listen",
+     "exam": "L3",
+     "title": "Listening · Tarea 3",
+     "instructions": "Usted va a escuchar una conversación entre dos estudiantes, Mateo y Raquel. Escuchará la conversación dos veces. Indique si los enunciados se refieren a Mateo, a Raquel o a ninguno de los dos.",
+     "instructionsEn": "You will hear a conversation between two students, Mateo and Raquel, twice. Say whether each statement is about Mateo, Raquel or neither of them.",
+     "note": "Short version. The real conversation has 225–275 words, with 6 statements.",
+     "tracks": [
+      {
+       "label": "Conversación",
+       "gloss": "*¡Qué difícil!* = How difficult! · *Oye* = Hey · *entonces* = so, then",
+       "lines": [
+        {
+         "who": "F",
+         "name": "Raquel",
+         "text": "¡Hola, Mateo! ¿Qué lees?"
+        },
+        {
+         "who": "M",
+         "name": "Mateo",
+         "text": "Hola, Raquel. Es un libro de historia. El lunes tengo un examen."
+        },
+        {
+         "who": "F",
+         "name": "Raquel",
+         "text": "¡Qué difícil! Yo estudio matemáticas. Oye, ¿vives en la residencia?"
+        },
+        {
+         "who": "M",
+         "name": "Mateo",
+         "text": "No, comparto un piso con dos amigos. ¿Y tú?"
+        },
+        {
+         "who": "F",
+         "name": "Raquel",
+         "text": "Yo vivo con mis padres y mi hermano."
+        },
+        {
+         "who": "M",
+         "name": "Mateo",
+         "text": "¿Y trabajas?"
+        },
+        {
+         "who": "F",
+         "name": "Raquel",
+         "text": "Sí, los sábados trabajo en una academia. Enseño inglés a niños. ¿Y tú?"
+        },
+        {
+         "who": "M",
+         "name": "Mateo",
+         "text": "Yo no, pero mi hermana trabaja en la biblioteca de la universidad."
+        },
+        {
+         "who": "F",
+         "name": "Raquel",
+         "text": "¡Qué bien! Entonces tienes muchos libros para el examen."
+        }
+       ]
+      }
+     ],
+     "items": [
+      {
+       "q": "Tiene un examen el lunes.",
+       "options": [
+        "Mateo",
+        "Raquel",
+        "Ninguno de los dos"
+       ],
+       "answer": 0,
+       "why": "Mateo says “El lunes tengo un examen”. Raquel only says that it's difficult."
+      },
+      {
+       "q": "Vive con su familia.",
+       "options": [
+        "Mateo",
+        "Raquel",
+        "Ninguno de los dos"
+       ],
+       "answer": 1,
+       "why": "Raquel says “Yo vivo con mis padres y mi hermano”. Mateo lives with two friends."
+      },
+      {
+       "q": "Trabaja en la biblioteca.",
+       "options": [
+        "Mateo",
+        "Raquel",
+        "Ninguno de los dos"
+       ],
+       "answer": 2,
+       "why": "It's Mateo's sister who works in the library. Raquel works in an academia."
+      },
+      {
+       "q": "Enseña inglés.",
+       "options": [
+        "Mateo",
+        "Raquel",
+        "Ninguno de los dos"
+       ],
+       "answer": 1,
+       "why": "Raquel says “Enseño inglés a niños”."
+      },
+      {
+       "q": "Vive en la residencia.",
+       "options": [
+        "Mateo",
+        "Raquel",
+        "Ninguno de los dos"
+       ],
+       "answer": 2,
+       "why": "Raquel asks about the residencia, but Mateo says “No, comparto un piso”, and she lives with her parents."
+      }
+     ],
+     "lesson": "A word from the statement can be in the conversation and still be about **another person**: *mi hermana trabaja en la biblioteca*. Always ask who does it."
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Write the right form of the verb",
+     "items": [
+      {
+       "q": "Yo ____ español. (aprender)",
+       "accept": [
+        "aprendo"
+       ],
+       "why": "Yo → -o."
+      },
+      {
+       "q": "¿Tú ____ en el centro? (vivir)",
+       "accept": [
+        "vives"
+       ],
+       "why": "Tú → -es."
+      },
+      {
+       "q": "Mi hija ____ muchos libros. (leer)",
+       "accept": [
+        "lee"
+       ],
+       "why": "Mi hija = ella: -e. Leer keeps both e's."
+      },
+      {
+       "q": "Nosotros ____ las respuestas. (escribir)",
+       "accept": [
+        "escribimos"
+       ],
+       "why": "Escribir is an -ir verb: nosotros → -imos."
+      },
+      {
+       "q": "¿Vosotros ____ en el colegio? (comer)",
+       "accept": [
+        "coméis"
+       ],
+       "why": "Comer is an -er verb: vosotros → -éis, with an accent."
+      },
+      {
+       "q": "Los estudiantes ____ a clase por la tarde. (asistir)",
+       "accept": [
+        "asisten"
+       ],
+       "why": "Los estudiantes = ellos: -en."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Is it -ar, -er or -ir?",
+     "items": [
+      {
+       "q": "Paula ____ historia en el instituto. (estudiar)",
+       "accept": [
+        "estudia"
+       ],
+       "why": "Estudiar is an -ar verb: ella → -a."
+      },
+      {
+       "q": "Paula ____ en la biblioteca. (leer)",
+       "accept": [
+        "lee"
+       ],
+       "why": "Leer is an -er verb: ella → -e."
+      },
+      {
+       "q": "Nosotros ____ en Madrid. (vivir)",
+       "accept": [
+        "vivimos"
+       ],
+       "why": "Vivir is an -ir verb: nosotros → -imos."
+      },
+      {
+       "q": "Nosotros ____ en un hotel. (trabajar)",
+       "accept": [
+        "trabajamos"
+       ],
+       "why": "Trabajar is an -ar verb: nosotros → -amos."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Meaning and mistakes",
+     "items": [
+      {
+       "q": "Which sentence means “I attend class on Mondays”?",
+       "options": [
+        "Ayudo en clase los lunes.",
+        "Asisto a clase los lunes."
+       ],
+       "answer": 1,
+       "why": "Asistir a means “to attend”. Ayudo means “I help”."
+      },
+      {
+       "q": "Write the sentence without its mistake: Mi familia y yo vivemos en Manila.",
+       "accept": [
+        "Mi familia y yo vivimos en Manila"
+       ],
+       "why": "Vivir is an -ir verb: nosotros → -imos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
