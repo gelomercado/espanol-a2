@@ -1,3 +1,5 @@
+rebrotar			[["verb","",[["to resprout; reappear","botany"],["to reappear; come up again",""]]]]
+rebujato			[["noun","m|plural rebujatos",[["scribble, scratching (illegible writing)",""]]]]
 rebujito			[["noun","m|plural rebujitos",[["rebujito",""]]]]
 rebullir			[["verb","",[["to stir, begin to move","intransitive or reflexive"]]]]
 rebético			[["noun","m|plural rebéticos",[["rebetiko",""]]]]
@@ -20624,7 +20626,6 @@ volteretón			[["noun","m|plural volteretones",[["act of being thrown up into th
 volteriano			[["adjective","|feminine volteriana, masculine plural volterianos, feminine plural volterianas",[["of Voltaire; Voltaire's",""]]]]
 voltámetro			[["noun","m|plural voltámetros",[["voltameter",""]]]]
 voltímetro			[["noun","m|plural voltímetros",[["voltmeter (instrument for measuring electric potential)",""]]]]
-voluntaria			[["noun","f|plural voluntarias",[["female equivalent of voluntario (“voluntary”)",""]]]]
 vomitadora			[["noun","f|plural vomitadoras",[["female equivalent of vomitador (“puker; vomiter”)",""]]]]
 voquicillo			[["noun","m|plural voquicillos",[["any member of the genus Diplolepis of flowering plants",""]]]]
 voraginoso			[["adjective","|feminine voraginosa, masculine plural voraginosos, feminine plural voraginosas",[["voraginous",""]]]]
