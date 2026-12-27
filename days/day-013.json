@@ -1,0 +1,836 @@
+{
+ "day": 13,
+ "topic": "La edad y las etapas de la vida",
+ "topicEn": "Age and stages of life",
+ "minutes": 120,
+ "goals": [
+  "say and understand numbers up to 100, for ages and prices (all listening tasks)",
+  "answer yes/no questions and react with *yo también, yo tampoco, yo sí, yo no* (Speaking 3)",
+  "find details about several people in a news article (Reading 4)"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From earlier days",
+     "items": [
+      {
+       "q": "____ un libro en clase. (leer, nosotros)",
+       "accept": [
+        "leemos"
+       ],
+       "why": "Leer is an -er verb: nosotros → -emos. It keeps both e's."
+      },
+      {
+       "q": "¿Dónde ____? (vivir, vosotros)",
+       "accept": [
+        "vivís"
+       ],
+       "why": "Vivir is an -ir verb: vosotros → -ís, with an accent."
+      },
+      {
+       "q": "Mis hijas son muy ____. (responsable)",
+       "accept": [
+        "responsables"
+       ],
+       "why": "Adjectives in -e are the same for hijos and hijas. Only add -s for the plural."
+      },
+      {
+       "q": "Is this question for tú or for usted? ¿Cómo se llama?",
+       "options": [
+        "tú",
+        "usted"
+       ],
+       "answer": 1,
+       "why": "With tú, the question is ¿Cómo te llamas?"
+      },
+      {
+       "q": "Write the sentence without its mistake: Ayudo mis padres.",
+       "accept": [
+        "Ayudo a mis padres",
+        "yo ayudo a mis padres"
+       ],
+       "why": "Use a before a person who receives the action."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "Stages of life",
+     "items": [
+      {
+       "es": "las etapas de la vida",
+       "en": "the stages of life"
+      },
+      {
+       "es": "el bebé",
+       "en": "baby",
+       "note": "*El bebé* is used for a baby boy or a baby girl."
+      },
+      {
+       "es": "el niño / la niña",
+       "en": "child, boy / girl"
+      },
+      {
+       "es": "el adolescente / la adolescente",
+       "en": "teenager"
+      },
+      {
+       "es": "el joven / la joven",
+       "en": "young person",
+       "note": "Plural: *los jóvenes*, with an accent."
+      },
+      {
+       "es": "el adulto / la adulta",
+       "en": "adult"
+      },
+      {
+       "es": "la persona mayor",
+       "en": "older person",
+       "note": "More polite than *viejo* (old)."
+      },
+      {
+       "es": "el jubilado / la jubilada",
+       "en": "retired person"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Age",
+     "items": [
+      {
+       "es": "la edad",
+       "en": "age",
+       "tl": "edad"
+      },
+      {
+       "es": "¿Cuántos años tiene usted?",
+       "en": "How old are you? (formal)",
+       "note": "With *tú*: *¿Cuántos años tienes?*"
+      },
+      {
+       "es": "Tengo treinta años.",
+       "en": "I'm thirty years old."
+      },
+      {
+       "es": "el cumpleaños",
+       "en": "birthday",
+       "note": "It ends in *-s* but it is singular: *Mi cumpleaños **es** hoy.*"
+      },
+      {
+       "es": "cumplir años",
+       "en": "to have a birthday, to turn (an age)"
+      },
+      {
+       "es": "Hoy cumplo treinta años.",
+       "en": "I turn thirty today."
+      },
+      {
+       "es": "¡Feliz cumpleaños!",
+       "en": "Happy birthday!"
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "title": "Numbers 31–100",
+     "items": [
+      [
+       "31",
+       "treinta y uno"
+      ],
+      [
+       "32",
+       "treinta y dos"
+      ],
+      [
+       "33",
+       "treinta y tres"
+      ],
+      [
+       "40",
+       "cuarenta"
+      ],
+      [
+       "41",
+       "cuarenta y uno"
+      ],
+      [
+       "50",
+       "cincuenta"
+      ],
+      [
+       "55",
+       "cincuenta y cinco"
+      ],
+      [
+       "60",
+       "sesenta"
+      ],
+      [
+       "66",
+       "sesenta y seis"
+      ],
+      [
+       "70",
+       "setenta"
+      ],
+      [
+       "77",
+       "setenta y siete"
+      ],
+      [
+       "80",
+       "ochenta"
+      ],
+      [
+       "88",
+       "ochenta y ocho"
+      ],
+      [
+       "90",
+       "noventa"
+      ],
+      [
+       "99",
+       "noventa y nueve"
+      ],
+      [
+       "100",
+       "cien"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Three rules**\n\n- **Use three words with *y*** for the numbers between the tens, from 31 to 99: *cuarenta y dos*. Up to 29 it's one word: *veintidós*.\n- ***Uno* changes before a noun:** *treinta y **un** años* (masculine), *treinta y **una** personas* (feminine).\n- **100 is *cien***, without *un*: *cien euros*.\n\n🇵🇭 You already use these numbers for prices and ages: *trenta, kuwarenta, singkuwenta, sisenta, sitenta, otsenta, nobenta*."
+    },
+    {
+     "type": "tip",
+     "md": "***Sesenta*** (60) goes with ***seis***, and ***setenta*** (70) goes with ***siete***. Listen for the **s** or the **t** in the middle: se-**S**EN-ta, se-**T**EN-ta."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: yes/no questions, también and tampoco",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**Yes/no questions**\n\nUse the same words as in the statement, and let your voice go up at the end. In writing, open with **¿**.\n\n| Question | Yes | No |\n|---|---|---|\n| ¿Tienes hijos? | **Sí**, tengo dos. | **No**, **no** tengo hijos. |\n| ¿Trabaja usted aquí? | **Sí**, trabajo aquí. | **No**, **no** trabajo aquí. |\n\n- In a full negative answer you need ***no* twice**: the first answers the question, and the second goes with the verb.\n- ***Sí*** with an accent means “yes”. ***Si*** without an accent means “if”.\n\n**Me too, me neither**\n\n| Someone says | You're the same | You're different |\n|---|---|---|\n| Trabajo los sábados. | Yo **también**. | Yo **no**. |\n| **No** trabajo los sábados. | Yo **tampoco**. | Yo **sí**. |\n\n- ***También*** agrees with a positive sentence, and ***tampoco*** agrees with a negative one.\n- You can change the person: *Mi hermano **también**. Ella **tampoco**. Nosotros **sí**.*\n- When *tampoco* goes **before** the verb, don't add *no*: *Yo **tampoco** hablo francés.*\n- To agree with a negative sentence, never say ~~yo no también~~. Say *yo tampoco*."
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Tengo treinta y dos años. / ¡Yo también!",
+       "I'm thirty-two. / Me too!"
+      ],
+      [
+       "No tengo hermanos. / Yo tampoco.",
+       "I don't have any brothers or sisters. / Me neither."
+      ],
+      [
+       "No como en el trabajo. / Yo sí.",
+       "I don't eat at work. / I do."
+      ],
+      [
+       "Mi abuelo es jubilado y mi abuela también.",
+       "My grandfather is retired and so is my grandmother."
+      ],
+      [
+       "Mi hijo no lee mucho, y mi hija tampoco.",
+       "My son doesn't read much, and neither does my daughter."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "El cumpleaños de la abuela",
+     "skill": "reading",
+     "instructionsEn": "Answer in Spanish, with a short answer. Write the numbers in words.",
+     "texts": [
+      {
+       "text": "¡Hola! Soy Eva, tengo treinta y dos años y vivo en Zaragoza. Hoy es el cumpleaños de mi abuela Amparo. ¡Cumple noventa años!\n\nSomos una familia de tres generaciones. Mi madre tiene sesenta y un años y es jubilada. Mi padre tiene setenta años y tampoco trabaja. Mi hermano Jaime tiene cuarenta años y dos hijos: una adolescente de catorce años y un bebé.\n\nMi hija Alba tiene siete años. Hoy comemos una tarta de chocolate, pero Alba no come tarta, y el bebé tampoco. ¡La abuela sí!",
+       "gloss": "*generaciones* = generations · *tarta* = cake"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Cuántos años tiene Eva?",
+       "accept": [
+        "Treinta y dos",
+        "treinta y dos años",
+        "tiene treinta y dos años",
+        "eva tiene treinta y dos años"
+       ],
+       "why": "“Soy Eva, tengo treinta y dos años.”"
+      },
+      {
+       "q": "¿Quién cumple años hoy?",
+       "accept": [
+        "La abuela Amparo",
+        "la abuela",
+        "amparo",
+        "la abuela de eva",
+        "su abuela",
+        "su abuela amparo",
+        "la abuela amparo cumple años hoy",
+        "la abuela cumple años hoy",
+        "amparo cumple años hoy"
+       ],
+       "why": "“Hoy es el cumpleaños de mi abuela Amparo.”",
+       "loose": true
+      },
+      {
+       "q": "¿Cuántos años tiene la madre de Eva?",
+       "accept": [
+        "Sesenta y un años",
+        "tiene sesenta y un años",
+        "la madre de eva tiene sesenta y un años",
+        "su madre tiene sesenta y un años",
+        "sesenta y uno"
+       ],
+       "why": "“Mi madre tiene sesenta y un años.” Before años, uno changes to un."
+      },
+      {
+       "q": "¿Trabaja el padre de Eva?",
+       "accept": [
+        "No, no trabaja",
+        "no",
+        "no trabaja",
+        "no, el padre de eva no trabaja",
+        "no, su padre no trabaja",
+        "no, tampoco trabaja"
+       ],
+       "why": "“Mi padre tiene setenta años y tampoco trabaja.” Tampoco repeats the negative idea: her mother is retired and doesn't work.",
+       "loose": true
+      },
+      {
+       "q": "¿Quién tiene dos hijos?",
+       "accept": [
+        "Jaime",
+        "el hermano de eva",
+        "su hermano",
+        "su hermano jaime",
+        "su hermano jaime tiene dos hijos",
+        "jaime, el hermano de eva",
+        "jaime tiene dos hijos",
+        "el hermano de eva tiene dos hijos"
+       ],
+       "why": "“Mi hermano Jaime tiene cuarenta años y dos hijos.” The verb tiene works for both: his age and his children.",
+       "loose": true
+      },
+      {
+       "q": "¿Come tarta Alba?",
+       "accept": [
+        "No, no come tarta",
+        "no",
+        "no come tarta",
+        "no, alba no come tarta",
+        "alba no come tarta",
+        "no, no come"
+       ],
+       "why": "“Alba no come tarta, y el bebé tampoco.”",
+       "loose": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Tengo treinta y cuatro años.",
+       "tip": "TREYN-tay-KWA-tro A-nyos: “treinta y” sounds like one word"
+      },
+      {
+       "es": "Mi madre tiene sesenta y siete años.",
+       "tip": "se-SEN-ta, SYE-te"
+      },
+      {
+       "es": "Mi padre tiene setenta y seis.",
+       "tip": "se-TEN-ta, seys"
+      },
+      {
+       "es": "¿Cuántos años tiene usted?",
+       "tip": "KWAN-tos, oos-TED"
+      },
+      {
+       "es": "Hoy es mi cumpleaños.",
+       "tip": "oy, koom-ple-A-nyos"
+      },
+      {
+       "es": "Hablo inglés. / Yo también.",
+       "tip": "een-GLES, tam-BYEN"
+      },
+      {
+       "es": "No tengo hijos. / Yo tampoco.",
+       "tip": "EE-hos, tam-PO-ko"
+      },
+      {
+       "es": "Mi abuela cumple noventa años.",
+       "tip": "a-BWE-la, KOOM-ple, no-BEN-ta"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "Number dictation",
+     "instructionsEn": "Play each number and write it in figures.",
+     "items": [
+      {
+       "q": "Number 1",
+       "accept": [
+        "45",
+        "cuarenta y cinco"
+       ],
+       "why": "45 = cuarenta y cinco",
+       "say": "cuarenta y cinco"
+      },
+      {
+       "q": "Number 2",
+       "accept": [
+        "67",
+        "sesenta y siete"
+       ],
+       "why": "67 = sesenta y siete",
+       "say": "sesenta y siete"
+      },
+      {
+       "q": "Number 3",
+       "accept": [
+        "76",
+        "setenta y seis"
+       ],
+       "why": "76 = setenta y seis",
+       "say": "setenta y seis"
+      },
+      {
+       "q": "Number 4",
+       "accept": [
+        "58",
+        "cincuenta y ocho"
+       ],
+       "why": "58 = cincuenta y ocho",
+       "say": "cincuenta y ocho"
+      },
+      {
+       "q": "Number 5",
+       "accept": [
+        "93",
+        "noventa y tres"
+       ],
+       "why": "93 = noventa y tres",
+       "say": "noventa y tres"
+      },
+      {
+       "q": "Number 6",
+       "accept": [
+        "100",
+        "cien"
+       ],
+       "why": "100 = cien",
+       "say": "cien"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Ages in your family",
+     "instructionsEn": "Hear each question and answer aloud in full sentences, as in the exam.",
+     "examiner": [
+      [
+       "¿Cuántos años tiene usted?",
+       "How old are you?"
+      ],
+      [
+       "¿Cuántos años tienen las personas de su familia?",
+       "How old are the people in your family?"
+      ],
+      [
+       "¿Vive usted con personas mayores o con niños?",
+       "Do you live with older people or with children?"
+      ]
+     ],
+     "bank": [
+      [
+       "Tengo… años.",
+       "I'm… years old."
+      ],
+      [
+       "Mi padre tiene… años y mi madre también.",
+       "My father is… and so is my mother."
+      ],
+      [
+       "Vivo con…",
+       "I live with…"
+      ],
+      [
+       "No vivo con niños, y con personas mayores tampoco.",
+       "I don't live with children, or with older people either."
+      ]
+     ],
+     "model": "Tengo treinta y tres años. Mi padre tiene sesenta y cinco años y mi madre también. Mi hermana tiene veintiocho años y mi hermano tiene cuarenta y uno. Vivo con dos amigos. No vivo con niños, y con personas mayores tampoco.",
+     "gloss": "The ages are only examples. Use your own."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "The ages in your family",
+     "instructionsEn": "Write 4 sentences about the ages in your family. Write the numbers in words.",
+     "words": [
+      25,
+      35
+     ],
+     "points": [
+      "your age",
+      "the ages of two people",
+      "something that is the same for two people, with *también*",
+      "something negative that is the same for two people, with *tampoco*"
+     ],
+     "template": "Tengo ____ años. Mi ____ tiene ____ años y mi ____ tiene ____. Mi ____ trabaja en ____, y mi ____ también. Mi ____ no ____, y mi ____ tampoco.",
+     "models": [
+      {
+       "level": 0,
+       "text": "Tengo treinta y tres años. Mi padre tiene sesenta y cinco y mi hermana tiene veintiocho. Mi hermana trabaja en un hospital, y yo también. Mi padre no trabaja, y mi madre tampoco.",
+       "note": "The first sentence says *años*, so you don't need to repeat it: *tiene sesenta y cinco*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "un artículo",
+       "en": "an article"
+      },
+      {
+       "es": "un periódico",
+       "en": "a newspaper"
+      },
+      {
+       "es": "haga una pregunta",
+       "en": "ask a question"
+      },
+      {
+       "es": "su edad",
+       "en": "your age (formal)"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "exam": "R4",
+     "skill": "reading",
+     "title": "Reading · Tarea 4",
+     "instructions": "Usted va a leer un artículo de un periódico. Lea el texto y conteste a las preguntas. Elija la opción correcta.",
+     "instructionsEn": "You are going to read a newspaper article. Read the text and answer the questions. Choose the correct option.",
+     "note": "Short version. The real text has 375–425 words, with 6 questions.",
+     "texts": [
+      {
+       "title": "Un club de lectura para todas las edades",
+       "text": "Todos los jueves por la tarde, treinta y cinco personas leen y hablan de libros en una biblioteca de Sevilla. Es un club de lectura muy especial, con adolescentes, adultos y personas mayores.\n\nDolores tiene ochenta y seis años. «Vivo sola, pero aquí tengo muchos amigos», explica. Su compañero de lectura es Nico, un estudiante de catorce años. Los dos leen un libro cada mes. «Yo aprendo de Nico, y él también aprende de mí», dice Dolores.\n\n«Mis amigos no leen mucho, y mi hermana tampoco», dice Nico. «Pero yo sí. Las personas del club son muy divertidas».\n\nLa directora se llama Inés y tiene cuarenta y un años. Es profesora en un instituto, y en el club es voluntaria: no gana dinero. «Necesitamos jóvenes», explica Inés. «Tenemos muchas personas mayores, pero solo seis adolescentes». El club es gratis.",
+       "gloss": "*club de lectura* = reading club · *sola* = alone · *cada mes* = every month · *de mí* = from me · *solo* = only"
+      }
+     ],
+     "items": [
+      {
+       "q": "El club es…",
+       "options": [
+        "los martes.",
+        "los jueves.",
+        "todos los días."
+       ],
+       "answer": 1,
+       "why": "“Todos los jueves por la tarde.” Todos los jueves means every Thursday, not every day."
+      },
+      {
+       "q": "Dolores tiene…",
+       "options": [
+        "68 años.",
+        "76 años.",
+        "86 años."
+       ],
+       "answer": 2,
+       "why": "“Ochenta y seis años.” 68 has the same two figures in the other order, and 76 is setenta y seis."
+      },
+      {
+       "q": "Dolores vive…",
+       "options": [
+        "sola.",
+        "con Nico.",
+        "con muchos amigos."
+       ],
+       "answer": 0,
+       "why": "“Vivo sola.” She has many friends in the club, not at home, and Nico is her reading partner."
+      },
+      {
+       "q": "La hermana de Nico…",
+       "options": [
+        "lee con Dolores.",
+        "no lee mucho.",
+        "es muy divertida."
+       ],
+       "answer": 1,
+       "why": "“Mis amigos no leen mucho, y mi hermana tampoco.” Tampoco repeats the negative idea. Nico is the one who reads with Dolores, and divertidas describes the people in the club."
+      },
+      {
+       "q": "Inés…",
+       "options": [
+        "trabaja en la biblioteca.",
+        "gana mucho dinero.",
+        "es profesora."
+       ],
+       "answer": 2,
+       "why": "“Es profesora en un instituto.” The club is in a library, but her job is in a school, and in the club “no gana dinero”."
+      },
+      {
+       "q": "El club necesita…",
+       "options": [
+        "adolescentes y jóvenes.",
+        "personas mayores.",
+        "profesores."
+       ],
+       "answer": 0,
+       "why": "“Necesitamos jóvenes… solo seis adolescentes.” They already have many older people. Inés is a teacher, but the club isn't looking for teachers."
+      }
+     ],
+     "lesson": "*También* and *tampoco* are small words that carry a whole sentence. When you see *tampoco*, go back and find the **negative** it repeats."
+    },
+    {
+     "type": "speak",
+     "exam": "S3",
+     "title": "Speaking · Tarea 3",
+     "instructions": "Imagine que usted está en una biblioteca y busca un club de lectura. Usted habla con el empleado de la biblioteca. Tiene que hacer estas cosas:",
+     "instructionsEn": "Imagine that you are in a library and you are looking for a reading club. You are talking to the library employee (the examiner). You have to do these things:",
+     "note": "Short version, 1–2 minutes. The real role play lasts 3–4 minutes and is linked to the photo from Tarea 2.",
+     "prep": 180,
+     "talk": 90,
+     "image": {
+      "src": "images/day-013-library.svg",
+      "alt": "The front desk of a library. A man with glasses sits behind the desk. A woman with a book in her hand is talking to him. There are shelves full of books, and a poster on the wall says Club de lectura."
+     },
+     "points": [
+      "saludar y decir qué busca (greet and say what you are looking for)",
+      "decir su nombre y su edad (say your name and your age)",
+      "decir qué lee y en qué idiomas (say what you read and in which languages)",
+      "hacer una pregunta sobre el club (ask a question about the club)",
+      "dar las gracias y despedirse (say thank you and goodbye)"
+     ],
+     "bank": [
+      [
+       "Busco el club de lectura.",
+       "I'm looking for the reading club."
+      ],
+      [
+       "Leo libros y periódicos.",
+       "I read books and newspapers."
+      ],
+      [
+       "Leo en inglés y un poco en español.",
+       "I read in English and a little in Spanish."
+      ],
+      [
+       "¿Cuándo es el club?",
+       "When is the club?"
+      ],
+      [
+       "¿Es gratis?",
+       "Is it free?"
+      ],
+      [
+       "¡Hasta el jueves!",
+       "See you on Thursday!"
+      ]
+     ],
+     "examiner": [
+      [
+       "Buenas tardes. ¿Necesita ayuda?",
+       "Good afternoon. Do you need help?"
+      ],
+      [
+       "Muy bien. ¿Cómo se llama y cuántos años tiene?",
+       "Very good. What's your name and how old are you?"
+      ],
+      [
+       "¿Y qué lee usted? ¿Libros? ¿Periódicos?",
+       "And what do you read? Books? Newspapers?"
+      ],
+      [
+       "Yo no leo en inglés. ¿Y usted?",
+       "I don't read in English. And you?"
+      ],
+      [
+       "¿Tiene alguna pregunta sobre el club?",
+       "Do you have any questions about the club? (alguna = any)"
+      ],
+      [
+       "Es los jueves por la tarde y es gratis. ¡Hasta el jueves!",
+       "It's on Thursday afternoons and it's free. See you on Thursday!"
+      ]
+     ],
+     "cards": [
+      "buenas tardes, busco: club de lectura",
+      "nombre, … años",
+      "leo: libros, periódicos, inglés, español",
+      "pregunta: ¿cuándo?, ¿gratis?",
+      "gracias, hasta el jueves"
+     ],
+     "model": "Buenas tardes. Sí, por favor. Busco el club de lectura. Me llamo {name} y tengo treinta y tres años. Leo libros y también leo periódicos en internet. Yo sí. Leo en inglés todos los días, y ahora también leo un poco en español. Sí. ¿Cuándo es el club? ¿Y es gratis? ¡Muy bien! Muchas gracias. ¡Hasta el jueves!",
+     "gloss": "The parts answer the employee's lines, one after another. *Yo sí* answers “Yo no leo en inglés”. Change the details to yours."
+    },
+    {
+     "type": "tip",
+     "md": "**Speaking 3: react, then add something.** It's a conversation, not a list of answers. When the examiner says something about himself or herself, react first with *Yo también*, *Yo tampoco*, *Yo sí* or *Yo no*, and then add one short sentence: *Yo sí. Leo en inglés todos los días.* Prepare **one question** to ask too. *¿Cuándo es?* and *¿Es gratis?* work in many situations."
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Write the numbers in words",
+     "items": [
+      {
+       "q": "47",
+       "accept": [
+        "cuarenta y siete"
+       ],
+       "why": "40 = cuarenta, 7 = siete, with y between them."
+      },
+      {
+       "q": "61 años = ____ años",
+       "accept": [
+        "sesenta y un"
+       ],
+       "why": "Before a masculine noun, uno changes to un."
+      },
+      {
+       "q": "78",
+       "accept": [
+        "setenta y ocho"
+       ],
+       "why": "70 is setenta, like siete. Sesenta is 60."
+      },
+      {
+       "q": "100 euros = ____ euros",
+       "accept": [
+        "cien"
+       ],
+       "why": "100 is cien, without un."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. You are the same: write “Yo también” or “Yo tampoco”",
+     "items": [
+      {
+       "q": "Vivo con mi familia.",
+       "accept": [
+        "Yo también"
+       ],
+       "why": "The sentence is positive: también."
+      },
+      {
+       "q": "No estudio por la mañana.",
+       "accept": [
+        "Yo tampoco"
+       ],
+       "why": "The sentence is negative: tampoco."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. You are different: write “Yo sí” or “Yo no”",
+     "items": [
+      {
+       "q": "No trabajo los lunes.",
+       "accept": [
+        "Yo sí"
+       ],
+       "why": "The sentence is negative and you are different: you do work on Mondays."
+      },
+      {
+       "q": "Hablo alemán.",
+       "accept": [
+        "Yo no"
+       ],
+       "why": "The sentence is positive and you are different: you don't speak German."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "D. Answers and mistakes",
+     "items": [
+      {
+       "q": "Complete the negative answer: ¿Tienes hermanos? — No, ____ hermanos.",
+       "accept": [
+        "no tengo",
+        "yo no tengo"
+       ],
+       "why": "You need no twice: the first answers the question, and the second goes with the verb."
+      },
+      {
+       "q": "Write the sentence without its mistake: Yo no también hablo francés.",
+       "accept": [
+        "Yo tampoco hablo francés",
+        "tampoco hablo francés",
+        "yo no hablo francés tampoco",
+        "no hablo francés tampoco"
+       ],
+       "why": "No también doesn't work here. Tampoco goes before the verb, without no."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
