@@ -1,0 +1,760 @@
+{
+ "day": 14,
+ "topic": "Repaso y examen de la semana 2",
+ "topicEn": "Week 2 review and test",
+ "minutes": 115,
+ "goals": [
+  "describe a person completely: family, looks, personality, job, studies and age",
+  "understand the purpose of short voice messages",
+  "see exactly which points I need to study again before Week 3"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From Días 2 to 13",
+     "items": [
+      {
+       "q": "Uno or un? Tengo treinta y ____ años.",
+       "accept": [
+        "un"
+       ],
+       "why": "Uno becomes un before a masculine noun: treinta y un años."
+      },
+      {
+       "q": "You're different: —No trabajo los sábados. —Yo ____.",
+       "options": [
+        "también",
+        "tampoco",
+        "sí"
+       ],
+       "answer": 2,
+       "why": "Yo sí = I do. Your friend doesn't work on Saturdays, but you do. Tampoco means that you don't work either."
+      },
+      {
+       "q": "O or u? Son siete ____ ocho estudiantes.",
+       "accept": [
+        "u"
+       ],
+       "why": "O changes to u before a word that starts with an o sound: siete u ocho."
+      },
+      {
+       "q": "Write the plural: el reloj → los ____",
+       "accept": [
+        "relojes"
+       ],
+       "why": "It ends in a consonant, so add -es: relojes."
+      },
+      {
+       "q": "Complete the question: ¿____ se escribe tu apellido?",
+       "accept": [
+        "Cómo"
+       ],
+       "why": "¿Cómo se escribe…? = How do you spell…?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weekwords",
+   "title": "The week's words",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Cover the English column with your hand and say each meaning aloud. Then cover the Spanish column and do it the other way round. Tap a Spanish word to hear it. Study again only the words you miss."
+    },
+    {
+     "type": "table",
+     "title": "Key words from Días 8 to 13",
+     "head": [
+      "Día",
+      "Español",
+      "English"
+     ],
+     "say": 1,
+     "rows": [
+      [
+       "8",
+       "los padres",
+       "parents"
+      ],
+      [
+       "8",
+       "el marido",
+       "husband"
+      ],
+      [
+       "8",
+       "la mujer",
+       "wife (also: woman)"
+      ],
+      [
+       "8",
+       "el primo / la prima",
+       "cousin"
+      ],
+      [
+       "9",
+       "el pelo rizado",
+       "curly hair"
+      ],
+      [
+       "9",
+       "calvo / calva",
+       "bald"
+      ],
+      [
+       "9",
+       "las gafas",
+       "glasses"
+      ],
+      [
+       "10",
+       "trabajador / trabajadora",
+       "hard-working"
+      ],
+      [
+       "10",
+       "callado / callada",
+       "quiet"
+      ],
+      [
+       "10",
+       "amable",
+       "kind"
+      ],
+      [
+       "11",
+       "contestar el teléfono",
+       "to answer the phone"
+      ],
+      [
+       "11",
+       "el jefe / la jefa",
+       "boss"
+      ],
+      [
+       "11",
+       "el sueldo",
+       "salary"
+      ],
+      [
+       "12",
+       "la biblioteca",
+       "library"
+      ],
+      [
+       "12",
+       "asistir a clase",
+       "to attend class"
+      ],
+      [
+       "12",
+       "la asignatura",
+       "(school) subject"
+      ],
+      [
+       "13",
+       "el jubilado / la jubilada",
+       "retired person"
+      ],
+      [
+       "13",
+       "el cumpleaños",
+       "birthday"
+      ],
+      [
+       "13",
+       "sesenta",
+       "60"
+      ],
+      [
+       "13",
+       "setenta",
+       "70"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Four false friends from this week**\n\n- *los parientes* = relatives, not parents\n- *simpático* = friendly, not sympathetic\n- *contestar* = to answer, not to contest\n- *asistir* = to attend, not to assist"
+    }
+   ]
+  },
+  {
+   "id": "weekgrammar",
+   "title": "The week's grammar",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "| Día | Rule | Example |\n|---|---|---|\n| 8 | *mi, tu, su, nuestro, vuestro* agree with what follows | **nuestra** abuela, **sus** hermanos |\n| 9 | *ser* + looks, *tener* + hair and eyes, *llevar* + glasses and clothes | **Es** alto, **tiene** los ojos verdes y **lleva** gafas. |\n| 9 | *muy* + adjective, *mucho/a* + noun | **muy** guapo, **mucho** pelo |\n| 10 | *y* → *e* before the sound *i*, *o* → *u* before the sound *o* | simpática **e** inteligente, siete **u** ocho |\n| 10 | *no… ni…* | **No** es alto **ni** bajo. |\n| 11–12 | *-ar*: -o, -as, -a, -amos, -áis, -an | trabaj**amos**, habl**áis** |\n| 11–12 | *-er*: -o, -es, -e, -emos, -éis, -en | le**emos**, com**éis** |\n| 11–12 | *-ir*: -o, -es, -e, -imos, -ís, -en | viv**imos**, escrib**ís** |\n| 11 | *a* before a person who receives the action | Ayudo **a** mi jefe. |\n| 13 | *también* (positive), *tampoco* (negative) | Yo **también**. Yo **tampoco**. |\n\n**Mistakes to stop making this week**\n\n| Wrong | Right | Why |\n|---|---|---|\n| ~~la mi madre~~ | mi madre | No article before *mi, tu, su*. |\n| ~~Es los ojos azules.~~ | Tiene los ojos azules. | Eyes and hair use *tener*. |\n| ~~Soy mucho alto.~~ | Soy muy alto. | *Muy* before an adjective. |\n| ~~Mi amigo y yo trabajan.~~ | Mi amigo y yo trabajamos. | *… y yo* = nosotros. |\n| ~~Nosotros vivemos.~~ | Nosotros vivimos. | -ir → -imos. |\n| ~~Yo no también.~~ | Yo tampoco. | Negative = *tampoco*. |"
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "Un correo de Rafael",
+     "skill": "reading",
+     "texts": [
+      {
+       "text": "¡Hola, Marta!\n\n¿Qué tal? Hoy es 31 de diciembre y no tenemos clase en la academia. Esta noche ceno con la familia de Javier.\n\nSus padres son muy simpáticos. Su madre, Julia, es alta y morena, y trabaja en un banco. Su padre, Ramón, tiene sesenta y cuatro años y es jubilado. No habla mucho, ¡pero cocina muy bien! Marina, la hermana de Javier, es alegre e inteligente. Estudia en la universidad y lee mucho.\n\nEn España coméis doce uvas a las doce de la noche. Yo no como uvas, y la abuela de Javier tampoco. ¡Nosotros comemos chocolate!\n\nUn abrazo,\nRafael",
+       "gloss": "*esta noche* = tonight · *ceno* = I have dinner · *un banco* = a bank · *a las doce* = at twelve o'clock · *uvas* = grapes"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Con quién cena Rafael esta noche?",
+       "accept": [
+        "Con la familia de Javier",
+        "cena con la familia de javier",
+        "rafael cena con la familia de javier",
+        "esta noche cena con la familia de javier",
+        "la familia de javier"
+       ],
+       "why": "“Esta noche ceno con la familia de Javier.”",
+       "loose": true
+      },
+      {
+       "q": "¿Dónde trabaja Julia?",
+       "accept": [
+        "En un banco",
+        "trabaja en un banco",
+        "julia trabaja en un banco"
+       ],
+       "why": "“Trabaja en un banco.”",
+       "loose": true
+      },
+      {
+       "q": "¿Cuántos años tiene Ramón? (Write the number in words.)",
+       "accept": [
+        "Sesenta y cuatro",
+        "sesenta y cuatro años",
+        "tiene sesenta y cuatro",
+        "tiene sesenta y cuatro años",
+        "ramón tiene sesenta y cuatro años"
+       ],
+       "why": "“Tiene sesenta y cuatro años.” Sesenta is 60: it has an s in the middle. Setenta is 70."
+      },
+      {
+       "q": "¿Cómo es Marina?",
+       "accept": [
+        "Alegre e inteligente",
+        "es alegre e inteligente",
+        "marina es alegre e inteligente",
+        "es inteligente y alegre",
+        "inteligente y alegre",
+        "marina es inteligente y alegre"
+       ],
+       "why": "“Es alegre e inteligente.” ¿Cómo es? asks for a description.",
+       "loose": true
+      },
+      {
+       "q": "¿Quién no come uvas?",
+       "accept": [
+        "Rafael y la abuela de Javier",
+        "rafael y la abuela de javier no comen uvas",
+        "la abuela de javier y rafael",
+        "la abuela de javier y rafael no comen uvas"
+       ],
+       "why": "“Yo no como uvas, y la abuela de Javier tampoco.” Tampoco tells you that she doesn't eat them either.",
+       "loose": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Did you know?** 31 December is *Nochevieja* (New Year's Eve). At midnight, people in Spain eat twelve grapes, *las doce uvas de la suerte* (the twelve lucky grapes), one for each stroke of the clock.\n\n🇵🇭 You already know the word for midnight: *Media Noche*, the Filipino New Year's Eve dinner, comes from Spanish *medianoche*."
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Nuestra hija tiene los ojos verdes.",
+       "tip": "NWES-tra EE-ha, O-hos BER-des"
+      },
+      {
+       "es": "Mi jefe es serio, pero muy amable.",
+       "tip": "HE-fe, SE-ryo, a-MA-ble"
+      },
+      {
+       "es": "Trabajamos y estudiamos mucho.",
+       "tip": "tra-ba-HA-mos, es-too-DYA-mos"
+      },
+      {
+       "es": "¿Vivís con vuestros padres?",
+       "tip": "bee-BEES, BWES-tros"
+      },
+      {
+       "es": "Mi abuelo tiene setenta y siete años.",
+       "tip": "a-BWE-lo, se-TEN-tay-SYE-te"
+      },
+      {
+       "es": "No leo en francés. — Yo tampoco.",
+       "tip": "LE-o, fran-THES, tam-PO-ko"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Describe one person completely",
+     "instructionsEn": "Choose someone in your family or a friend. Speak for one minute without notes, and answer the questions in this order. You can take one minute to prepare.",
+     "prep": 60,
+     "talk": 60,
+     "examiner": [
+      [
+       "¿Quién es y cuántos años tiene?",
+       "Who is it, and how old is he or she?"
+      ],
+      [
+       "¿Cómo es? (aspecto físico y personalidad)",
+       "What does the person look like, and what is he or she like?"
+      ],
+      [
+       "¿Dónde trabaja o estudia? ¿Cuáles son sus actividades?",
+       "Where does he or she work or study? What does he or she do?"
+      ],
+      [
+       "¿Con quién vive?",
+       "Who does he or she live with?"
+      ]
+     ],
+     "model": "Hablo de mi hermana. Se llama Joy y tiene veintiséis años. Es baja y morena, tiene el pelo largo y lleva gafas. Es muy trabajadora y un poco tímida, pero es muy amable. Trabaja en un hospital: ayuda a los médicos y cuida a los pacientes. También estudia inglés por la noche. Vive con mis padres en Manila. No come carne, y yo tampoco.",
+     "gloss": "*Joy* is an example. *carne* = meat. Listen to your recording and check three things: *es*, *tiene* or *lleva*; the endings *-o / -a*; and the verb endings for *él / ella* (*trabaj**a***, *viv**e***)."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "A person in your life",
+     "instructionsEn": "Write a message to Elena, a Spanish friend, about a person in your life. Close your notes first. Then use the grammar step to check your message before you look at the model.",
+     "words": [
+      35,
+      45
+     ],
+     "points": [
+      "greet your friend",
+      "who the person is, and his or her age",
+      "what the person looks like and is like",
+      "the person's job or studies",
+      "something you both do or don't do, with *también* or *tampoco*",
+      "say goodbye"
+     ],
+     "models": [
+      {
+       "level": 2,
+       "text": "¡Hola, Elena! ¿Qué tal? Mi amigo Ryan tiene treinta y cinco años. Es alto y moreno. Es muy simpático. Trabaja en un hotel. Yo trabajo en un hotel también. No hablamos francés. ¡Hasta luego! {name}",
+       "note": "Every point covered, simple sentences."
+      },
+      {
+       "level": 3,
+       "text": "¡Hola, Elena! Mi amigo Ryan tiene treinta y cinco años. Es alto, lleva gafas y es un poco callado, pero es muy generoso. Trabaja en un hotel, y yo también. Ryan no habla francés, y yo tampoco. ¿Y tu mejor amiga? Un abrazo, {name}",
+       "note": "Sentences joined with *y*, *pero*, *también* and *tampoco*, and a question for the reader. *Tu mejor amiga* = your best friend."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "la persona que habla",
+       "en": "the person who is speaking"
+      },
+      {
+       "es": "invita a",
+       "en": "invites (someone) to"
+      },
+      {
+       "es": "un día libre",
+       "en": "a day off"
+      },
+      {
+       "es": "un regalo",
+       "en": "a present"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "md": "**Listening 4: ask “Why is this person calling?”** People often start with other information (a job, a family, a day), and the reason comes in the middle or at the end.\n\nOn the first listening, write one word for the purpose: *cena, ayuda, trabajo…* On the second, choose the statement and check that no other one fits better."
+    },
+    {
+     "type": "listen",
+     "exam": "L4",
+     "title": "Listening · Tarea 4",
+     "instructions": "Usted va a escuchar cinco mensajes. Escuchará cada mensaje dos veces. Seleccione el enunciado que corresponde a cada mensaje. Hay siete enunciados. Seleccione cinco.",
+     "instructionsEn": "You will hear five messages, each one twice. Choose the statement that goes with each message. There are seven statements: use five of them, once each. Every statement is about the person who is speaking.",
+     "note": "Short version. The real task has 7 messages of 30–50 words and 10 statements. Words to know: describe a = he, she describes · da las gracias por = he, she says thank you for · busca a = he, she is looking for.",
+     "tracks": [
+      {
+       "label": "Mensaje 1",
+       "lines": [
+        {
+         "who": "M",
+         "name": "Javier",
+         "text": "¡Hola, Lucía! Soy Javier. El sábado cumplo veintinueve años y preparo una cena en casa con mi hermana y mis amigos. ¿Cenas con nosotros? ¡Un abrazo!"
+        }
+       ]
+      },
+      {
+       "label": "Mensaje 2",
+       "lines": [
+        {
+         "who": "F",
+         "name": "Carmen",
+         "text": "Buenas tardes, señor Díaz. Soy Carmen. Mañana llega la profesora nueva, Valeria. Es alta y pelirroja, tiene el pelo corto y lleva gafas. Es muy simpática. ¡Hasta mañana!"
+        }
+       ],
+       "gloss": "*llega* = arrives"
+      },
+      {
+       "label": "Mensaje 3",
+       "lines": [
+        {
+         "who": "F",
+         "name": "Sara",
+         "text": "Hola, Omar. Soy Sara. El lunes tengo un examen de matemáticas y no comprendo dos ejercicios. Tú eres ingeniero. ¿Estudiamos juntos mañana, en la biblioteca? ¡Muchas gracias!"
+        }
+       ],
+       "gloss": "*ejercicios* = exercises · *juntos* = together"
+      },
+      {
+       "label": "Mensaje 4",
+       "lines": [
+        {
+         "who": "M",
+         "name": "Luis",
+         "text": "Hola, Marco. Soy Luis, del restaurante. Buscamos una persona para los fines de semana, para ayudar a los camareros. Tu amigo Luca es muy trabajador, ¿no? El sueldo es de ochenta euros al día."
+        }
+       ],
+       "gloss": "*al día* = per day"
+      },
+      {
+       "label": "Mensaje 5",
+       "lines": [
+        {
+         "who": "F",
+         "name": "Cristina",
+         "text": "Buenos días, señora Romero. Soy Cristina, de la oficina. Mañana no trabajo: asisto a una fiesta en el colegio de mi hijo. Mi compañera Mónica contesta el teléfono. Gracias, y hasta el viernes."
+        }
+       ],
+       "gloss": "*hasta el viernes* = see you on Friday"
+      }
+     ],
+     "items": [
+      {
+       "q": "Mensaje 1: ¿qué enunciado corresponde?",
+       "options": [
+        "Necesita una persona para trabajar.",
+        "Describe a una persona.",
+        "Invita a una cena de cumpleaños.",
+        "Tiene un día libre.",
+        "Necesita ayuda con los estudios.",
+        "Da las gracias por un regalo.",
+        "Busca a su profesora."
+       ],
+       "answer": 2,
+       "why": "“Cumplo veintinueve años… ¿Cenas con nosotros?” Javier never says cumpleaños: cumplo … años gives you the same idea. He doesn't mention a present."
+      },
+      {
+       "q": "Mensaje 2: ¿qué enunciado corresponde?",
+       "options": [
+        "Necesita una persona para trabajar.",
+        "Describe a una persona.",
+        "Invita a una cena de cumpleaños.",
+        "Tiene un día libre.",
+        "Necesita ayuda con los estudios.",
+        "Da las gracias por un regalo.",
+        "Busca a su profesora."
+       ],
+       "answer": 1,
+       "why": "“Es alta y pelirroja, tiene el pelo corto y lleva gafas.” The trap is the word profesora: Carmen isn't looking for her. She tells the director what she looks like."
+      },
+      {
+       "q": "Mensaje 3: ¿qué enunciado corresponde?",
+       "options": [
+        "Necesita una persona para trabajar.",
+        "Describe a una persona.",
+        "Invita a una cena de cumpleaños.",
+        "Tiene un día libre.",
+        "Necesita ayuda con los estudios.",
+        "Da las gracias por un regalo.",
+        "Busca a su profesora."
+       ],
+       "answer": 4,
+       "why": "“No comprendo dos ejercicios… ¿Estudiamos juntos?” The trap is muchas gracias: Sara says it for the help, not for a present."
+      },
+      {
+       "q": "Mensaje 4: ¿qué enunciado corresponde?",
+       "options": [
+        "Necesita una persona para trabajar.",
+        "Describe a una persona.",
+        "Invita a una cena de cumpleaños.",
+        "Tiene un día libre.",
+        "Necesita ayuda con los estudios.",
+        "Da las gracias por un regalo.",
+        "Busca a su profesora."
+       ],
+       "answer": 0,
+       "why": "“Buscamos una persona… para ayudar a los camareros.” The trap is los fines de semana: here they are the days of work, not days off."
+      },
+      {
+       "q": "Mensaje 5: ¿qué enunciado corresponde?",
+       "options": [
+        "Necesita una persona para trabajar.",
+        "Describe a una persona.",
+        "Invita a una cena de cumpleaños.",
+        "Tiene un día libre.",
+        "Necesita ayuda con los estudios.",
+        "Da las gracias por un regalo.",
+        "Busca a su profesora."
+       ],
+       "answer": 3,
+       "why": "“Mañana no trabajo.” Cristina says gracias, but only to be polite: there is no present."
+      }
+     ],
+     "lesson": "*Gracias* appears in many messages, so it doesn't tell you the purpose. Look for the sentence that **asks, invites, describes or explains**."
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "title": "Weekly test",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "quiz",
+     "test": true,
+     "title": "20 questions",
+     "instructionsEn": "About 20 minutes, no notes. The target is 14 or more. You see the answers after the whole test.",
+     "items": [
+      {
+       "q": "(nosotros) ____ hija tiene cinco años.",
+       "options": [
+        "Nuestro",
+        "Nuestra",
+        "Nuestros"
+       ],
+       "answer": 1,
+       "why": "Hija is feminine singular: nuestra. Study again: Día 8."
+      },
+      {
+       "q": "Marina vive con ____ padres.",
+       "options": [
+        "sus",
+        "su",
+        "suyo"
+       ],
+       "answer": 0,
+       "why": "Padres is plural: sus. Study again: Día 8."
+      },
+      {
+       "q": "Mi prima ____ el pelo rizado.",
+       "options": [
+        "es",
+        "está",
+        "tiene"
+       ],
+       "answer": 2,
+       "why": "Hair and eyes use tener. Study again: Día 9."
+      },
+      {
+       "q": "Mi tío es ____ alto.",
+       "options": [
+        "mucho",
+        "muy",
+        "mucha"
+       ],
+       "answer": 1,
+       "why": "Muy goes before an adjective. Study again: Día 9."
+      },
+      {
+       "q": "Priya es amable ____ inteligente.",
+       "options": [
+        "y",
+        "u",
+        "e"
+       ],
+       "answer": 2,
+       "why": "Y changes to e before inteligente. Study again: Día 10."
+      },
+      {
+       "q": "El señor Díaz no es antipático ____ egoísta.",
+       "options": [
+        "ni",
+        "tampoco",
+        "pero"
+       ],
+       "answer": 0,
+       "why": "No… ni… = neither… nor… Tampoco is for a new sentence: Yo tampoco. Study again: Día 10."
+      },
+      {
+       "q": "Mi hermano y yo ____ en un hotel.",
+       "options": [
+        "trabajan",
+        "trabajo",
+        "trabajamos"
+       ],
+       "answer": 2,
+       "why": "Mi hermano y yo = nosotros. Study again: Día 11."
+      },
+      {
+       "q": "Los sábados ayudo ____ mi jefe.",
+       "options": [
+        "a",
+        "de",
+        "en"
+       ],
+       "answer": 0,
+       "why": "Use a before a person who receives the action. Study again: Día 11."
+      },
+      {
+       "q": "¿Vosotros ____ en la universidad?",
+       "options": [
+        "comen",
+        "coméis",
+        "comemos"
+       ],
+       "answer": 1,
+       "why": "Vosotros, -er verb: -éis. Study again: Día 12."
+      },
+      {
+       "q": "Los estudiantes ____ los correos en español.",
+       "options": [
+        "escribís",
+        "escribe",
+        "escriben"
+       ],
+       "answer": 2,
+       "why": "Los estudiantes = ellos: escriben. Study again: Día 12."
+      },
+      {
+       "q": "—No tengo hijos. —Yo ____. ¡Pero tengo cinco sobrinos!",
+       "options": [
+        "también",
+        "tampoco",
+        "sí"
+       ],
+       "answer": 1,
+       "why": "Tampoco agrees with a negative sentence. Pero tells you that this person has no children either. Study again: Día 13."
+      },
+      {
+       "q": "La hija de mi tío es mi ____.",
+       "options": [
+        "sobrina",
+        "nieta",
+        "prima"
+       ],
+       "answer": 2,
+       "why": "Your uncle's daughter is your cousin. Sobrina is your brother's or sister's daughter. Study again: Día 8."
+      },
+      {
+       "q": "Yuki no habla mucho. Es ____.",
+       "options": [
+        "callada",
+        "habladora",
+        "vaga"
+       ],
+       "answer": 0,
+       "why": "Callada = quiet. Habladora is the opposite, and vaga is lazy. Study again: Día 10."
+      },
+      {
+       "q": "Mi abuelo no tiene pelo. Es ____.",
+       "options": [
+        "rubio",
+        "calvo",
+        "moreno"
+       ],
+       "answer": 1,
+       "why": "Calvo = bald. The other two describe the colour of the hair. Study again: Día 9."
+      },
+      {
+       "q": "Omar es estudiante de español. Por la tarde ____ a clase.",
+       "options": [
+        "ayuda",
+        "contesta",
+        "asiste"
+       ],
+       "answer": 2,
+       "why": "Asistir a clase = to attend class. It is a false friend: it never means to help here. Study again: Día 12."
+      },
+      {
+       "q": "Cristina trabaja en una oficina y ____ el teléfono.",
+       "options": [
+        "contesta",
+        "gana",
+        "viaja"
+       ],
+       "answer": 0,
+       "why": "Contestar el teléfono = to answer the phone. Study again: Día 11."
+      },
+      {
+       "q": "Write in words: 76",
+       "accept": [
+        "setenta y seis"
+       ],
+       "why": "Three words, with y. 70 has a t in the middle: setenta. Study again: Día 13."
+      },
+      {
+       "q": "Write the feminine: un chico trabajador → una chica ____",
+       "accept": [
+        "trabajadora"
+       ],
+       "why": "Adjectives in -or add -a. Study again: Día 10."
+      },
+      {
+       "q": "Complete the negative answer with two words: ¿Lees en alemán? —No, ____ ____ en alemán.",
+       "accept": [
+        "no leo",
+        "no, no leo en alemán",
+        "no leo en alemán"
+       ],
+       "why": "A full negative answer has no twice: No, no leo… Study again: Días 12 and 13."
+      },
+      {
+       "q": "Write the sentence without its two mistakes: Mi madre es los ojos verdes y trabaja a un hospital.",
+       "accept": [
+        "Mi madre tiene los ojos verdes y trabaja en un hospital",
+        "mi madre tiene ojos verdes y trabaja en un hospital"
+       ],
+       "why": "Eyes use tener (Día 9), and the place where you work takes en (Día 4)."
+      }
+     ],
+     "lesson": "| Your score | What to do |\n|---|---|\n| **17–20** | Excellent. Go on to Week 3. |\n| **14–16** | On track. Study again the days you missed. |\n| **12–13** | Close. Repeat the grammar step of the days you missed before Día 16. |\n| **0–11** | Copy your results on the next page and paste them in your DELE A2 project, so the next lessons can bring back your weak points. |"
+    }
+   ]
+  }
+ ]
+}
