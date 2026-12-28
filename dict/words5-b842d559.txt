@@ -1,3 +1,7 @@
+a lo bonzo			[["adverb","|",[["by self-immolation",""]]]]
+a lo bruto			[["adverb","|",[["roughly; at a rough guess",""],["brutally; violently",""]]]]
+a lo largo			[["adverb","|",[["lengthwise (in the long direction)",""],["along (in a line with, moving forward)","","Andemos a lo largo de la calle.","Let's walk along the street."],["in the distance, far away",""]]]]
+a lo lejos			[["adverb","|",[["far away; yonder",""]]]]
 a lo mejor			[["adverb","|",[["maybe, perhaps",""]]]]
 a lo menos			[["adverb","|",[["alternative form of al menos (“at least, at minimum (at any rate)”)",""]]]]
 a lo pobre			[["phrase","|",[["served with fried eggs and French fries","Chile, Peru, Argentina"]]]]

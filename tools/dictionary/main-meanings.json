@@ -2574,7 +2574,7 @@
  "menudo": "small; (a menudo) often",
  "ocupado": "busy; occupied, taken",
  "fallar": "to fail, go wrong",
- "baja": "sick leave; low, short (feminine); drop",
+ "baja": "short, low (feminine); sick leave",
  "discurso": "speech",
  "disposición": "arrangement; (a su disposición) at your disposal",
  "tráfico": "traffic; trafficking",
@@ -2728,5 +2728,12 @@
  "voluntaria": "volunteer (female); voluntary",
  "voluntario": "volunteer; voluntary",
  "yo tampoco": "me neither",
- "adolescentes": "teenagers"
+ "adolescentes": "teenagers",
+ "al día": "per day, a day (“ochenta euros al día”); up to date",
+ "nochevieja": "New Year’s Eve",
+ "carne": "meat; flesh",
+ "contesta": "he/she answers (from contestar)",
+ "ramón": "Ramón (a man’s name)",
+ "libre": "free",
+ "un día libre": "a day off"
 }
