@@ -52,6 +52,16 @@ Source: [Instituto Cervantes Naples, DELE A2](https://napoles.cervantes.es/es/di
 - Group 1 = reading + writing. Group 2 = listening + speaking.
 - To pass (APTO) you need at least 30 of 50 points in **each** group, in the same exam.
 
+### How writing and speaking are marked
+
+Source: [official A2 exam guide, 2020 format](https://agenda.cervantes.es/sites/default/files/DELE_A2_v2020_Gu%C3%ADa_de_examen_0.pdf) (Instituto Cervantes, © 2022), read from a stored copy on 30 December 2026. The live exam website no longer shows it, so it may not be the newest version.
+
+- Both are marked 0 to 3 for use of language and for completing the task.
+- Band 3: every point, plus a relevant detail, comment, reason or opinion, in linked sentences. Mistakes are still possible. Band 2: basic mistakes that don't stop the reader from understanding, and at most one point missed. Band 1: two or more points missed, or mistakes that make the message hard to understand.
+- Writing: two raters, and each task is worth half (pages 12–14).
+- Speaking: the interviewer gives 40% of the mark, and a second examiner who only listens gives 60% (page 17).
+- Read twice, but not word for word (pages 25 and 26): use of language 66%, completing the task 34%. For the second examiner, tasks 1 and 2 count 25% each and task 3 counts 50%. A table on page 26 labels task 3 “25%”, but the text and the table's own figures give 50%.
+
 ## What to take on exam day
 
 Source: section 9 of the official DELE 2026 registration form ([copy at an exam centre](https://aabc.dk/wp-content/uploads/2026/01/formulario_inscripcion_DELE_2026.pdf)), read on 24 December 2026.
@@ -85,7 +95,7 @@ The curriculum follows the Plan Curricular del Instituto Cervantes (PCIC), level
 
 ## Not confirmed
 
-- **The official exam guide could not be opened.** The old exam website now redirects to a page that says a new one is being prepared. The format above comes from the official model exam instead.
+- **The newest exam guide.** The old exam website now redirects to a page that says a new one is being prepared. The format above comes from the official model exam, and the marking from a stored copy of the 2020-format guide.
 - **Speaking time.** The model exam and the official specifications say 12 minutes of preparation and 12 minutes of exam. The Naples page says 15 + 15. This plan uses 12 + 12.
 - **Where to sit the exam.** No official page that was checked confirms an A2 session in Dubai or elsewhere in the UAE. Ask the exam centre. The speaking test may be on a different day from the written tests.
 - **Reading time before each listening task.** The exam gives a short time to read the questions, but no official page that could be opened states the seconds. Do not give a number.

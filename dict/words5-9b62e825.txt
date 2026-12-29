@@ -1,4 +1,3 @@
-a la renta			[["adverb","|",[["rented; in a rental, for rent",""]]]]
 a la sazón			[["adverb","|",[["at that time; back then",""]]]]
 a la verga			[["phrase","|",[["damn, wow, holy shit","","¡A la verga, gané la lotería!","Holy shit, I won the lottery!"],["fuck(!)",""],["screw this, to hell with...",""]]]]
 a la vista			[["adverb","|",[["in sight",""],["in mind",""],["apparently; seemingly",""],["clear as mud",""]]]]

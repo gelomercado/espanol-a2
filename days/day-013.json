@@ -577,6 +577,16 @@
      ],
      "items": [
       {
+       "q": "El artículo habla de…",
+       "options": [
+        "una biblioteca nueva.",
+        "un instituto de Sevilla.",
+        "un club para personas de diferentes edades."
+       ],
+       "answer": 2,
+       "why": "The title says “para todas las edades”, and the first paragraph names “adolescentes, adultos y personas mayores”. The club meets in a library, but the text never says that it is new. Inés works in an instituto, but that is one detail, not the subject of the article."
+      },
+      {
        "q": "El club es…",
        "options": [
         "los martes.",
@@ -595,16 +605,6 @@
        ],
        "answer": 2,
        "why": "“Ochenta y seis años.” 68 has the same two figures in the other order, and 76 is setenta y seis."
-      },
-      {
-       "q": "Dolores vive…",
-       "options": [
-        "sola.",
-        "con Nico.",
-        "con muchos amigos."
-       ],
-       "answer": 0,
-       "why": "“Vivo sola.” She has many friends in the club, not at home, and Nico is her reading partner."
       },
       {
        "q": "La hermana de Nico…",
@@ -637,16 +637,16 @@
        "why": "“Necesitamos jóvenes… solo seis adolescentes.” They already have many older people. Inés is a teacher, but the club isn't looking for teachers."
       }
      ],
-     "lesson": "*También* and *tampoco* are small words that carry a whole sentence. When you see *tampoco*, go back and find the **negative** it repeats."
+     "lesson": "Question 1 asks for the **main idea**, as the real exam often does. Read the title and the first paragraph, and choose the option that fits the **whole** text, not one detail.\n\n*También* and *tampoco* are small words that carry a whole sentence. When you see *tampoco*, go back and find the **negative** it repeats."
     },
     {
      "type": "speak",
      "exam": "S3",
      "title": "Speaking · Tarea 3",
      "instructions": "Imagine que usted está en una biblioteca y busca un club de lectura. Usted habla con el empleado de la biblioteca. Tiene que hacer estas cosas:",
-     "instructionsEn": "Imagine that you are in a library and you are looking for a reading club. You are talking to the library employee (the examiner). You have to do these things:",
+     "instructionsEn": "Imagine that you are in a library and you are looking for a reading club. You are talking to the library employee (the examiner). First warm up: describe the picture aloud in 3 sentences. Then prepare a note card with 5 lines, and do the role play. You have to do these things:",
      "note": "Short version, 1–2 minutes. The real role play lasts 3–4 minutes and is linked to the photo from Tarea 2.",
-     "prep": 180,
+     "prep": 240,
      "talk": 90,
      "image": {
       "src": "images/day-013-library.svg",
@@ -719,11 +719,11 @@
       "gracias, hasta el jueves"
      ],
      "model": "Buenas tardes. Sí, por favor. Busco el club de lectura. Me llamo {name} y tengo treinta y tres años. Leo libros y también leo periódicos en internet. Yo sí. Leo en inglés todos los días, y ahora también leo un poco en español. Sí. ¿Cuándo es el club? ¿Y es gratis? ¡Muy bien! Muchas gracias. ¡Hasta el jueves!",
-     "gloss": "The parts answer the employee's lines, one after another. *Yo sí* answers “Yo no leo en inglés”. Change the details to yours."
+     "gloss": "The parts answer the employee's lines, one after another. *Yo sí* answers “Yo no leo en inglés”. Change the details to yours. · The picture in 3 sentences: *En la foto veo a un hombre y a una mujer en una biblioteca. El hombre lleva gafas, y la mujer tiene un libro. Creo que hablan del club de lectura.*"
     },
     {
      "type": "tip",
-     "md": "**Speaking 3: react, then add something.** It's a conversation, not a list of answers. When the examiner says something about himself or herself, react first with *Yo también*, *Yo tampoco*, *Yo sí* or *Yo no*, and then add one short sentence: *Yo sí. Leo en inglés todos los días.* Prepare **one question** to ask too. *¿Cuándo es?* and *¿Es gratis?* work in many situations."
+     "md": "**Speaking 3: react, then add something.** It's a conversation, not a list of answers. When the examiner says something about himself or herself, react first with *Yo también*, *Yo tampoco*, *Yo sí* or *Yo no*, and then add one short sentence: *Yo sí. Leo en inglés todos los días.* Prepare **one question** to ask too. *¿Cuándo es?* and *¿Es gratis?* work in many situations.\n\n**Why it matters:** two examiners mark you. One talks to you, and the other only listens. For the one who listens, Speaking 3 counts as much as Speaking 1 and 2 **together**. After you record yourself, check two things: did I do **every** point of the task, and did I add one detail of my own?"
     }
    ]
   },
