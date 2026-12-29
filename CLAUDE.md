@@ -48,7 +48,7 @@ Block types:
 - `quiz`: `items[]`, optional `texts[]` and `skill` (`reading`). Each answer is checked at once
 - `listen`: `tracks[]` with `label`, `lines[]`, optional `gloss`; `items[]`. Transcripts stay hidden until the answers are checked. With one track per question, each question shows under its track
 - `write`: `points`, `models[]` (`level` 0, 2 or 3), optional `words` [min, max], `source`, `bank`, `template`, `mistakes`
-- `speak`: `examiner[]` of `[question, English]`, optional `points`, `bank`, `image`, `prep` and `talk` in seconds, `cards`, `model`
+- `speak`: `examiner[]` of `[question, English]`, optional `points`, `bank`, `image`, `prep` and `talk` in seconds, `cards`, `model`. When the learner chooses a topic, `options[]` holds `title`, `points`, `cards`, `model` and `gloss` of each one
 
 Exam tasks add `exam` (R1, L1, W1, S1…), `instructions` in Spanish, `instructionsEn` and a `note` with the real size. An exam quiz shows its answers only after the whole task. `test: true` on a quiz (the weekly tests) does the same without counting as an exam task, and allows typed answers.
 

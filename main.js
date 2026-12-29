@@ -17,7 +17,7 @@ let config, plan, curriculum, openedOn;
             t = texts, p = ticked points, m = self-marks 0-3, done = date finished
    mine = words added from the dictionary, looked = last words looked up */
 const KEY = 'dele-a2-progress';
-const VERSION = 5; // the same number as "version" in config.json: see newVersion()
+const VERSION = 6; // the same number as "version" in config.json: see newVersion()
 let state = { done: {}, scores: {}, texts: {}, theme: 'dark', days: {}, srs: {}, miss: {}, active: {}, best: {}, mine: {}, looked: [], name: '', city: '', slow: false };
 try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* start fresh */ }
 function save() {
@@ -210,7 +210,7 @@ const pairRow = ([es, en]) => `<div class="word"><div><div class="es" lang="es">
 const reveal = (label, html) => `<details class="reveal"><summary>${label}</summary><div>${html}</div></details>`;
 const bankHtml = b => (b.bank ? reveal('Useful phrases', b.bank.map(pairRow).join('')) : '');
 const RECORD = '<div class="rec"><button type="button" data-do="record">● Record yourself</button><div class="tape"></div></div>';
-const MARKS = ["I couldn't do it yet", 'Parts are missing or hard to follow', 'All points covered, with basic mistakes (A2 level)', 'All points covered, clear, with few mistakes'];
+const MARKS = ["I couldn't do it yet", 'Two or more points missing, or hard to understand', 'Easy to understand, with basic mistakes. One point missing at most (A2 level)', 'Every point covered, plus an extra detail, reason or opinion, in joined sentences'];
 const markHtml = (b, k, rec) => (b.exam ? `<div class="marks"><p><b>Mark yourself like an examiner</b></p>${MARKS.map((m, i) => `<button type="button" class="opt${rec.m[k] === i ? ' chosen' : ''}" data-do="mark" data-x="${i}" aria-pressed="${rec.m[k] === i}"><span class="abc">${i}</span><span>${m}</span></button>`).join('')}</div>` : '');
 
 const BLOCK = {
@@ -246,11 +246,11 @@ const BLOCK = {
       (b.mistakes ? '<h3>Common mistakes</h3>' + b.mistakes.map(m => `<p><s class="no">${esc(m[0])}</s><br><span class="yes">${esc(m[1])}</span><br><span class="small soft">${esc(m[2])}</span></p>`).join('') : ''))}
     <button type="button" class="wide" data-do="copyText">Copy my text for marking</button>${markHtml(b, k, rec)}`,
   speak: (b, k, rec) => `${intro(b)}${b.image ? `<img class="photo" src="${esc(b.image.src)}" alt="${esc(b.image.alt)}">` : ''}
-    ${b.points ? `<ul>${b.points.map(p => `<li>${inline(p)}</li>`).join('')}</ul>` : ''}${bankHtml(b)}
+    ${(b.options || [b]).map(o => (b.options ? `<h3>${inline(o.title)}</h3>` : '') + (o.points ? `<ul>${o.points.map(p => `<li>${inline(p)}</li>`).join('')}</ul>` : '')).join('')}${bankHtml(b)}
     ${b.prep ? `<div class="row"><button type="button" data-do="timer" data-x="${b.prep}">Prepare: ${clock(b.prep)}</button><button type="button" data-do="timer" data-x="${b.talk}">Speak: ${clock(b.talk)}</button></div>` : ''}${b.prep ? RECORD : ''}
     ${b.examiner ? `<h3>${b.exam === 'S3' ? "The role play: hear each line, then answer" : b.prep ? "Then answer the examiner's questions" : 'The questions'}</h3>` + b.examiner.map(pairRow).join('') : ''}${b.prep ? '' : RECORD}
-    ${b.cards ? reveal('Example note card', `<ol>${b.cards.map(c => `<li lang="es">${esc(c)}</li>`).join('')}</ol>`) : ''}
-    ${b.model ? reveal('Compare with a model answer', `<div class="text" lang="es">${esc(b.model)}<button type="button" class="mini" data-do="say" data-x="${esc(b.model)}">${ICON.sound} Hear it</button></div>${gloss(b.gloss)}`) : ''}${markHtml(b, k, rec)}`,
+    ${(b.options || [b]).map((o, i) => { const n = b.options ? ` · Opción ${i + 1}` : ''; return (o.cards ? reveal('Example note card' + n, `<ol>${o.cards.map(c => `<li lang="es">${esc(c)}</li>`).join('')}</ol>`) : '') +
+      (o.model ? reveal('Compare with a model answer' + n, `<div class="text" lang="es">${esc(o.model)}<button type="button" class="mini" data-do="say" data-x="${esc(o.model)}">${ICON.sound} Hear it</button></div>${gloss(o.gloss)}`) : ''); }).join('')}${markHtml(b, k, rec)}`,
 };
 const plays = {}; // how often each recording was played since the app opened
 const isExam = b => !!b.exam || !!b.test || b.type === 'listen'; // answers are shown only after the whole block

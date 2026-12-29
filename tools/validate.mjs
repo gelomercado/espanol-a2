@@ -66,7 +66,7 @@ full.forEach((f, i) => {
         if (/\b(option|answer) [a-c]\b|\b[a-c]\)/i.test(q.why)) bad(qa, 'explain the words, not the option letter');
       });
       if (b.type === 'write' && b.words) b.models.forEach(m => { const c = count(m.text); if (c < b.words[0] || c > b.words[1]) bad(at, `model answer has ${c} words, should be ${b.words.join('-')}`); });
-      if (b.type === 'speak') { pairs(b.examiner, at); if (b.exam) need(b, ['prep', 'talk', 'cards', 'model'], at); if (b.image && !existsSync(join(root, b.image.src))) bad(at, `no file ${b.image.src}`); if (b.image) need(b.image, ['alt'], at); }
+      if (b.type === 'speak') { pairs(b.examiner, at); if (b.exam) need(b, ['prep', 'talk'], at); if (b.exam || b.options) (b.options || [b]).forEach(o => need(o, b.options ? ['title', 'points', 'cards', 'model'] : ['cards', 'model'], at)); if (b.image && !existsSync(join(root, b.image.src))) bad(at, `no file ${b.image.src}`); if (b.image) need(b.image, ['alt'], at); }
       pairs(b.bank, at);
     });
   }

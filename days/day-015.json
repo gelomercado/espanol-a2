@@ -765,6 +765,10 @@
        "No accent in the plural."
       ]
      ]
+    },
+    {
+     "type": "tip",
+     "md": "**Check it like an examiner:** did I cover **every** point (about one third of the mark)? Are my sentences joined with *y, pero, porque*, and is everything easy to understand (about two thirds)?"
     }
    ]
   },
@@ -807,11 +811,21 @@
      "texts": [
       {
        "title": "Asunto: ¡Mi piso nuevo!",
-       "text": "¡Hola, {name}!\n\n¿Qué tal? ¡Feliz Año Nuevo! Escribo este correo en mi piso nuevo. Es un piso de setenta metros cuadrados, en un barrio muy tranquilo de Madrid. No es el centro, pero hay metro y también hay muchas tiendas.\n\nComparto el piso con Sonia, una amiga de la universidad. Sonia es enfermera y trabaja por la noche. Yo estudio por la mañana. Hablamos poco de lunes a viernes, pero los domingos cocinamos y comemos juntas.\n\nEl piso tiene dos habitaciones, un salón con balcón, una cocina pequeña y un baño. Mi habitación no es muy grande, pero es luminosa. En el edificio hay ascensor y un jardín para los vecinos. No hay garaje, pero no es un problema, porque no tengo coche.\n\nSolo hay una cosa negativa: un vecino toca el piano por la noche. ¡Y no toca muy bien!\n\n¿Y tú? ¿Vives en una casa o en un piso? ¿Cuántas habitaciones hay?\n\nUn abrazo,\nLucía",
-       "gloss": "*metros cuadrados* = square metres · *metro* = underground · *juntas* = together · *cosa* = thing · *toca el piano* = plays the piano"
+       "text": "¡Hola, {name}!\n\n¿Qué tal? ¡Feliz Año Nuevo! Escribo este correo desde mi piso nuevo. Es un piso de setenta metros cuadrados, en un barrio muy tranquilo de Madrid. No es el centro, pero hay metro y también hay muchas tiendas.\n\nComparto el piso con Sonia, una amiga de la universidad. Sonia es enfermera y trabaja por la noche. Yo estudio por la mañana. Hablamos poco de lunes a viernes, pero los domingos cocinamos y comemos juntas.\n\nEl piso tiene dos habitaciones, un salón con balcón, una cocina pequeña y un baño. Mi habitación no es muy grande, pero es luminosa. En el edificio hay ascensor, y también hay un jardín para los vecinos. No hay garaje, pero no es un problema, porque no tengo coche.\n\nSolo hay una cosa negativa: un vecino toca el piano por la noche. ¡Y no toca muy bien!\n\n¿Y tú? ¿Vives en una casa o en un piso? ¿Cuántas habitaciones hay?\n\nUn abrazo,\nLucía",
+       "gloss": "*desde* = from · *metros cuadrados* = square metres · *metro* = underground · *juntas* = together · *cosa* = thing · *toca el piano* = plays the piano"
       }
      ],
      "items": [
+      {
+       "q": "Lucía escribe este correo para…",
+       "options": [
+        "hablar de su piso nuevo.",
+        "buscar una compañera de piso.",
+        "invitar a {name} a una fiesta."
+       ],
+       "answer": 0,
+       "why": "The subject line is “¡Mi piso nuevo!”, and almost every paragraph describes the flat. Lucía already shares with Sonia. She says “¡Feliz Año Nuevo!”, but there is no party in the email. (para + verb = in order to)"
+      },
       {
        "q": "El barrio de Lucía…",
        "options": [
@@ -851,19 +865,9 @@
        ],
        "answer": 2,
        "why": "“No hay garaje.” The building does have a lift and a garden."
-      },
-      {
-       "q": "Por la noche, un vecino…",
-       "options": [
-        "cocina.",
-        "toca el piano.",
-        "trabaja en un hospital."
-       ],
-       "answer": 1,
-       "why": "“Un vecino toca el piano por la noche.” Sonia is the person who works at night, and Lucía and Sonia are the ones who cook."
       }
      ],
-     "lesson": "The wrong options use real words from the email with the wrong person or place. Ask: **who** has it, and **where** is it?"
+     "lesson": "Question 1 asks **why** the person writes, as the real exam often does. Look at the subject line and at what most of the paragraphs are about.\n\nIn the other questions, the wrong options use real words from the email with the wrong person or place. Ask: **who** has it, and **where** is it?"
     },
     {
      "type": "tip",
@@ -873,17 +877,11 @@
      "type": "speak",
      "exam": "S1",
      "title": "Speaking · Tarea 1",
-     "instructions": "Hable durante 1 minuto y medio sobre el tema «Mi casa». Hable de:",
-     "instructionsEn": "Talk for a minute and a half about “My home”. Write a note card with 5 lines of key words only, then talk and record yourself.",
-     "note": "Longer than on Día 8. In the real exam you talk for 2–3 minutes.",
+     "instructions": "Elija una de las dos opciones y hable durante 1 minuto y medio.",
+     "instructionsEn": "Choose one of the two topics and talk for a minute and a half. Decide quickly: take the one you know more words for. Write a note card with 5 lines of key words only, then talk and record yourself.",
+     "note": "Longer than on Día 8. In the real exam you also choose one of two topics, and you talk for 2–3 minutes.",
      "prep": 240,
      "talk": 90,
-     "points": [
-      "dónde vive y con quién (where you live and who with)",
-      "cómo es su casa y qué habitaciones hay (what your home is like and what rooms there are)",
-      "su habitación favorita y por qué (your favourite room and why)",
-      "su barrio (your neighbourhood)"
-     ],
      "examiner": [
       [
        "¿Cuántas ventanas hay en su habitación?",
@@ -898,15 +896,44 @@
        "Is there a park in your neighbourhood?"
       ]
      ],
-     "cards": [
-      "piso, 2 compañeros · edificio: alto, moderno",
-      "2 habitaciones, salón, cocina, 2 baños · no terraza",
-      "mi habitación: tranquila, ventana",
-      "favorita: cocina, porque… comida filipina",
-      "barrio: ruidoso, tiendas, parque · cómoda"
-     ],
-     "model": "Buenos días. Hoy hablo de mi casa. Vivo en {city}, en un piso, con dos compañeros de trabajo. El edificio es alto y bastante moderno. Hay ascensor y también hay garaje, pero no tengo coche. El piso no es muy grande. Tiene dos habitaciones, un salón, una cocina y dos baños. No hay terraza, pero el salón tiene un balcón pequeño. Comparto mi habitación con un compañero. Es tranquila y tiene una ventana grande. Mi habitación favorita es la cocina, porque mis compañeros y yo cocinamos y comemos juntos los fines de semana. Cocinamos comida filipina. Mi barrio es un poco ruidoso, pero hay muchas tiendas, restaurantes y un parque. Mis vecinos son de muchos países y son muy amables. Creo que mi casa es pequeña, pero muy cómoda. Muchas gracias.",
-     "gloss": "This home is an example. Describe your own. *juntos* = together · *comida* = food. Answers to the questions: *En mi habitación hay una ventana.* · *Mis vecinos son muy amables, pero hablamos poco.* · *Sí, hay un parque pequeño.*"
+     "options": [
+      {
+       "title": "Opción 1. «Mi casa»",
+       "points": [
+        "dónde vive y con quién (where you live and who with)",
+        "cómo es su casa y qué habitaciones hay (what your home is like and what rooms there are)",
+        "su habitación favorita y por qué (your favourite room and why)",
+        "su barrio (your neighbourhood)"
+       ],
+       "cards": [
+        "piso, 2 compañeros · edificio: alto, moderno",
+        "2 habitaciones, salón, cocina, 2 baños · no terraza",
+        "mi habitación: tranquila, ventana",
+        "favorita: cocina, porque… comida filipina",
+        "barrio: ruidoso, tiendas, parque · cómoda"
+       ],
+       "model": "Buenos días. Hoy hablo de mi casa. Vivo en {city}, en un piso, con dos compañeros de trabajo. El edificio es alto y bastante moderno. Hay ascensor y también hay garaje, pero no tengo coche. El piso no es muy grande. Tiene dos habitaciones, un salón, una cocina y dos baños. No hay terraza, pero el salón tiene un balcón pequeño. Comparto mi habitación con un compañero. Es tranquila y tiene una ventana grande. Mi habitación favorita es la cocina, porque mis compañeros y yo cocinamos y comemos juntos los fines de semana. Cocinamos comida filipina. Mi barrio es un poco ruidoso, pero hay muchas tiendas, restaurantes y un parque. Mis vecinos son de muchos países y son muy amables. Creo que mi casa es pequeña, pero muy cómoda. Muchas gracias.",
+       "gloss": "This home is an example. Describe your own. *juntos* = together · *comida* = food · Answers to the questions: *En mi habitación hay una ventana.* · *Mis vecinos son muy amables, pero hablamos poco.* · *Sí, hay un parque pequeño.*"
+      },
+      {
+       "title": "Opción 2. «La casa de mi familia o de un amigo»",
+       "points": [
+        "en qué ciudad viven y cuántas personas hay en la casa (which city they live in and how many people there are in the house)",
+        "cómo es la casa y qué habitaciones hay (what the house is like and what rooms there are)",
+        "su habitación favorita y por qué (your favourite room and why)",
+        "el barrio (the neighbourhood)"
+       ],
+       "cards": [
+        "casa de mis padres, Manila · 4 personas",
+        "casa: antigua, grande, luminosa",
+        "4 habitaciones, salón, comedor, 2 baños · jardín, no garaje",
+        "favorita: comedor, porque… los domingos",
+        "barrio: ruidoso, tiendas, colegio · perfecta"
+       ],
+       "model": "Buenos días. Hoy hablo de la casa de mis padres. Mis padres viven en Manila, y en la casa hay cuatro personas: mis padres, mi abuela y mi hermana pequeña. Es una casa antigua, pero es bastante grande y muy luminosa. En la casa hay cuatro habitaciones, un salón, un comedor, una cocina y dos baños. También hay un jardín pequeño, pero no hay garaje. La habitación de mi abuela es muy tranquila y tiene una ventana grande. Mi habitación favorita es el comedor, porque los domingos comemos juntos y hablamos mucho. El barrio es un poco ruidoso, pero hay muchas tiendas y un colegio. Los vecinos son muy amables. Creo que es una casa perfecta para una familia. Muchas gracias.",
+       "gloss": "This family is an example. Talk about a home you know. *juntos* = together · Answers to the questions: *En mi habitación hay una ventana.* · *Mis vecinos son muy amables, pero hablamos poco.* · *Sí, hay un parque pequeño.*"
+      }
+     ]
     }
    ]
   },

@@ -535,8 +535,8 @@
      "texts": [
       {
        "title": "El diario de Yuki",
-       "text": "Hoy es mi primer día en la academia de español, en el centro de Madrid. La profesora se llama Carmen. Es de Toledo y es muy simpática. En mi clase somos ocho estudiantes de seis países.\n\nMi compañero de mesa es Omar. Es ingeniero, es de Dubái y habla árabe, inglés y un poco de español. También tengo una compañera de Lisboa: se llama Sara y es muy divertida.\n\nEl director de la academia es el señor Díaz. Es un hombre mayor y muy serio, y hablamos con él de usted. Con Carmen hablamos de tú. Al final de la clase, Omar dice: «¡Hasta mañana, Yuki!». ¡Qué buen día!",
-       "gloss": "*simpática* = friendly, nice · *compañero de mesa* = the classmate who shares my table · *divertida* = fun · *mayor* = older · *serio* = serious · *hablamos con él de usted* = we use “usted” with him · *dice* = says · *¡Qué buen día!* = What a good day!"
+       "text": "Hoy es mi primer día en la academia de español, en el centro de Madrid. La profesora se llama Carmen. Es de Toledo y es muy simpática. En mi clase somos ocho estudiantes de seis países.\n\nMi compañero de mesa es Omar. Es ingeniero, es de Dubái y habla árabe, inglés y un poco de español. También tengo una compañera de Lisboa: se llama Sara y es muy divertida.\n\nEl director de la academia es el señor Díaz. Es un hombre mayor y muy serio, y le hablamos de usted. A Carmen le hablamos de tú. Al final de la clase, Omar dice: «¡Hasta mañana, Yuki!». ¡Qué buen día!",
+       "gloss": "*simpática* = friendly, nice · *compañero de mesa* = the classmate who shares my table · *divertida* = fun · *mayor* = older · *serio* = serious · *le hablamos de usted* = we use “usted” with him · *dice* = says · *¡Qué buen día!* = What a good day!"
       }
      ],
      "items": [
@@ -581,14 +581,14 @@
        "why": "“Se llama Sara y es muy divertida.” Serio and mayor describe señor Díaz."
       },
       {
-       "q": "Los estudiantes hablan de usted con…",
+       "q": "¿A quién hablan de usted los estudiantes?",
        "options": [
-        "Carmen.",
-        "Omar.",
-        "el señor Díaz."
+        "A Carmen.",
+        "A Omar.",
+        "Al señor Díaz."
        ],
        "answer": 2,
-       "why": "“Hablamos con él de usted.” With Carmen they use tú. Omar is a classmate, and the text never says they use usted with him."
+       "why": "“Le hablamos de usted.” With Carmen they use tú. Omar is a classmate, and the text never says they use usted with him."
       }
      ],
      "lesson": "In Reading 4, the options often use **true words about the wrong person**. Before you choose, check who the sentence is about."
