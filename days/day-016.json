@@ -1,0 +1,1104 @@
+{
+ "day": 16,
+ "topic": "Los muebles y los objetos de la casa",
+ "topicEn": "Furniture and household objects",
+ "minutes": 120,
+ "goals": [
+  "name the furniture and objects in my home",
+  "say where things are with *estar* and place words like *encima de* and *al lado de*, as in Listening 1 and Speaking 2",
+  "answer every question in a friend's email, and ask two questions back, as in Writing 1"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From earlier days",
+     "items": [
+      {
+       "q": "¿Cuántos baños ____ en tu piso?",
+       "accept": [
+        "hay",
+        "cuántos baños hay en tu piso"
+       ],
+       "why": "Hay = there is, there are. It never changes."
+      },
+      {
+       "q": "Write the plural: la habitación → las ____",
+       "accept": [
+        "habitaciones",
+        "las habitaciones"
+       ],
+       "why": "Add -es. The plural has no accent: habitaciones.",
+       "strict": true
+      },
+      {
+       "q": "Write in words: 75 euros → ____ euros",
+       "accept": [
+        "setenta y cinco",
+        "setenta y cinco euros"
+       ],
+       "why": "From 31 on, three separate words: setenta y cinco."
+      },
+      {
+       "q": "Complete (tener, vosotros): ¿____ hermanos?",
+       "accept": [
+        "tenéis",
+        "tenéis hermanos"
+       ],
+       "why": "Vosotros → tenéis, with an accent."
+      },
+      {
+       "q": "Las llaves son ____ profesor.",
+       "options": [
+        "de",
+        "de la",
+        "del"
+       ],
+       "answer": 2,
+       "why": "Profesor is masculine: de + el = del."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "Los muebles y los objetos (furniture and objects)",
+     "items": [
+      {
+       "es": "el mueble",
+       "en": "piece of furniture",
+       "tl": "muwebles",
+       "note": "The plural *los muebles* means “furniture”."
+      },
+      {
+       "es": "la cama",
+       "en": "bed",
+       "tl": "kama"
+      },
+      {
+       "es": "el armario",
+       "en": "wardrobe, cupboard",
+       "note": "A wardrobe in the bedroom, and a cupboard in the kitchen."
+      },
+      {
+       "es": "la estantería",
+       "en": "shelves, bookcase",
+       "note": "One piece of furniture, so it's singular in Spanish."
+      },
+      {
+       "es": "el sofá",
+       "en": "sofa"
+      },
+      {
+       "es": "el sillón",
+       "en": "armchair"
+      },
+      {
+       "es": "la lámpara",
+       "en": "lamp",
+       "tl": "lampara"
+      },
+      {
+       "es": "el espejo",
+       "en": "mirror"
+      },
+      {
+       "es": "la alfombra",
+       "en": "rug, carpet",
+       "tl": "alpombra"
+      },
+      {
+       "es": "la televisión / la tele",
+       "en": "television / TV",
+       "say": "la televisión, la tele"
+      },
+      {
+       "es": "la nevera / el frigorífico",
+       "en": "fridge",
+       "note": "Two words for the same thing.",
+       "say": "la nevera, el frigorífico"
+      },
+      {
+       "es": "el horno",
+       "en": "oven",
+       "tl": "hurno"
+      },
+      {
+       "es": "el microondas",
+       "en": "microwave",
+       "note": "It ends in *-s*, but it's one thing: *el microondas nuevo*."
+      },
+      {
+       "es": "la lavadora",
+       "en": "washing machine"
+      },
+      {
+       "es": "la ducha",
+       "en": "shower"
+      },
+      {
+       "es": "el lavabo",
+       "en": "washbasin",
+       "tl": "lababo",
+       "note": "In a bar or a restaurant, *el lavabo* or *los lavabos* also means “the toilet”."
+      },
+      {
+       "es": "el plato",
+       "en": "plate",
+       "tl": "plato"
+      },
+      {
+       "es": "el vaso",
+       "en": "glass (for water)",
+       "tl": "baso",
+       "note": "Not a vase. A vase is *un jarrón*."
+      },
+      {
+       "es": "la taza",
+       "en": "cup",
+       "tl": "tasa"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "You already know *la mesa, la silla, la puerta* and *la ventana*."
+    },
+    {
+     "type": "words",
+     "title": "¿Dónde está el gato? (Where is the cat?)",
+     "items": [
+      {
+       "es": "en",
+       "en": "in, on, at",
+       "note": "El gato está **en** la silla."
+      },
+      {
+       "es": "encima de",
+       "en": "on top of",
+       "note": "El gato está **encima de** la mesa."
+      },
+      {
+       "es": "debajo de",
+       "en": "under",
+       "note": "El gato está **debajo de** la cama."
+      },
+      {
+       "es": "dentro de",
+       "en": "inside",
+       "note": "El gato está **dentro del** armario."
+      },
+      {
+       "es": "delante de",
+       "en": "in front of",
+       "note": "El gato está **delante de** la tele."
+      },
+      {
+       "es": "detrás de",
+       "en": "behind",
+       "note": "El gato está **detrás del** sofá."
+      },
+      {
+       "es": "al lado de",
+       "en": "next to",
+       "note": "El gato está **al lado de** la lámpara."
+      },
+      {
+       "es": "entre … y …",
+       "en": "between … and …",
+       "note": "El gato está **entre** la cama **y** la puerta.",
+       "say": "entre la cama y la puerta"
+      },
+      {
+       "es": "a la izquierda de",
+       "en": "to the left of",
+       "note": "El gato está **a la izquierda de** la silla."
+      },
+      {
+       "es": "a la derecha de",
+       "en": "to the right of",
+       "note": "El gato está **a la derecha del** sillón."
+      },
+      {
+       "es": "cerca de",
+       "en": "near",
+       "note": "El gato está **cerca de** la ventana."
+      },
+      {
+       "es": "lejos de",
+       "en": "far from",
+       "note": "El gato está **lejos de** la puerta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: estar for place",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Use ***estar*** to say **where** a person or a thing is.\n\n| Person | estar | Example |\n|---|---|---|\n| yo | **estoy** | Estoy en casa. |\n| tú | **estás** | ¿Dónde estás? |\n| él, ella, usted | **está** | La lámpara está en el salón. |\n| nosotros, nosotras | **estamos** | Estamos en la cocina. |\n| vosotros, vosotras | **estáis** | ¿Estáis cerca? |\n| ellos, ellas, ustedes | **están** | Las llaves están encima de la mesa. |\n\n**Six key points**\n\n- **Place = *estar*, never *ser***: *Mi casa **está** en Manila*, not ~~Mi casa es en Manila~~. It doesn't matter if it's for one minute or for ever. (Events, such as a party, are the exception. You'll see them on Día 19.)\n- Ask ***¿Dónde está…?*** for one thing and ***¿Dónde están…?*** for more than one.\n- **de + el = del**: *al lado **del** sofá*, but *al lado **de la** cama*.\n- When nothing follows, the place words with *de* lose it: *El metro está **cerca**.* *El baño está **al lado**.*\n- ***Está*** (is) has an accent. ***Esta*** (this) doesn't: ***Esta** silla **está** al lado de la puerta.*\n- “At home” is *en casa*, without *la*."
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "¿Dónde están los vasos? — Están en el armario de la cocina.",
+       "Where are the glasses? — They're in the kitchen cupboard."
+      ],
+      [
+       "Mi móvil está debajo del sofá.",
+       "My phone is under the sofa."
+      ],
+      [
+       "La nevera está entre la lavadora y la puerta.",
+       "The fridge is between the washing machine and the door."
+      ],
+      [
+       "No estoy en el trabajo. Estoy en casa.",
+       "I'm not at work. I'm at home."
+      ],
+      [
+       "Mi barrio está lejos del centro.",
+       "My neighbourhood is far from the centre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "La habitación de Yuki",
+     "skill": "reading",
+     "instructionsEn": "Read the text, then answer in Spanish with a short answer.",
+     "texts": [
+      {
+       "text": "¡Hola! Soy Yuki. Vivo en una residencia de estudiantes en Madrid. Mi habitación es pequeña, pero muy luminosa.\n\nLa cama está al lado de la ventana, y debajo de la cama hay dos maletas. La mesa está entre la cama y el armario. Encima de la mesa están mi ordenador, mi diccionario y la lámpara. Los libros están en la estantería, a la derecha de la puerta.\n\nEn mi habitación hay un baño con ducha, pero no hay cocina. La cocina está al final del pasillo y es para todos los estudiantes.\n\nMi gato vive en Japón con mis padres. ¡Está muy lejos! Pero su foto está aquí, delante del ordenador.",
+       "gloss": "*maletas* = suitcases · *al final de* = at the end of"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Dónde está la cama?",
+       "accept": [
+        "Al lado de la ventana",
+        "está al lado de la ventana",
+        "la cama está al lado de la ventana"
+       ],
+       "why": "“La cama está al lado de la ventana.”",
+       "loose": true
+      },
+      {
+       "q": "¿Qué hay debajo de la cama?",
+       "accept": [
+        "Dos maletas",
+        "hay dos maletas",
+        "debajo de la cama hay dos maletas",
+        "maletas",
+        "2 maletas"
+       ],
+       "why": "“Debajo de la cama hay dos maletas.”",
+       "loose": true
+      },
+      {
+       "q": "¿Qué mueble está entre la cama y el armario?",
+       "accept": [
+        "La mesa",
+        "mesa",
+        "una mesa",
+        "es la mesa",
+        "la mesa está entre la cama y el armario"
+       ],
+       "why": "“La mesa está entre la cama y el armario.”",
+       "loose": true
+      },
+      {
+       "q": "¿Dónde están los libros?",
+       "accept": [
+        "En la estantería",
+        "están en la estantería",
+        "los libros están en la estantería",
+        "en la estantería a la derecha de la puerta",
+        "están en la estantería a la derecha de la puerta",
+        "los libros están en la estantería a la derecha de la puerta",
+        "a la derecha de la puerta"
+       ],
+       "why": "“Los libros están en la estantería, a la derecha de la puerta.” The dictionary is on the table.",
+       "loose": true
+      },
+      {
+       "q": "¿Está la cocina en la habitación de Yuki?",
+       "options": [
+        "Sí",
+        "No"
+       ],
+       "answer": 1,
+       "why": "“No hay cocina. La cocina está al final del pasillo.” Only the bathroom is in Yuki's room."
+      },
+      {
+       "q": "¿Dónde está el gato de Yuki?",
+       "accept": [
+        "En Japón",
+        "está en japón",
+        "el gato está en japón",
+        "el gato de yuki está en japón",
+        "vive en japón",
+        "en japón con sus padres",
+        "está en japón con sus padres",
+        "vive en japón con sus padres",
+        "con sus padres"
+       ],
+       "why": "“Mi gato vive en Japón con mis padres.” Only his photo is in the room.",
+       "loose": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "¿Dónde está el baño?",
+       "tip": "DON-de es-TA el BA-nyo"
+      },
+      {
+       "es": "Está al lado de la cocina.",
+       "tip": "LA-do, ko-THEE-na: ci sounds like “thee”"
+      },
+      {
+       "es": "Las llaves están encima de la mesa.",
+       "tip": "YA-bes, es-TAN, en-THEE-ma"
+      },
+      {
+       "es": "El gato está debajo del sofá.",
+       "tip": "de-BA-ho, so-FA: j is a strong h"
+      },
+      {
+       "es": "La lámpara está detrás del sillón.",
+       "tip": "LAM-pa-ra, de-TRAS, see-YON"
+      },
+      {
+       "es": "Estoy en casa.",
+       "tip": "es-TOY"
+      },
+      {
+       "es": "¿Dónde estáis?",
+       "tip": "es-TAIS"
+      },
+      {
+       "es": "El espejo está entre la ducha y la puerta.",
+       "tip": "es-PE-ho, DOO-cha"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "Where is the cat?",
+     "instructionsEn": "Listen to each sentence and choose the picture. It is good practice for Listening 1.",
+     "items": [
+      {
+       "q": "Listen. Where is the cat?",
+       "options": [
+        "on top of the table",
+        "under the table",
+        "next to the table"
+       ],
+       "answer": 1,
+       "why": "“El gato está debajo de la mesa.” Debajo de = under. Encima de = on top of.",
+       "say": "El gato está debajo de la mesa.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"36\" y=\"50\" width=\"78\" height=\"6\" rx=\"2\" fill=\"#a9713f\"/><path d=\"M42 55V92M108 55V92\" stroke=\"#a9713f\" stroke-width=\"5\"/><g transform=\"translate(62 50) scale(0.95)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><g transform=\"translate(62 92) scale(0.95)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g><rect x=\"36\" y=\"50\" width=\"78\" height=\"6\" rx=\"2\" fill=\"#a9713f\"/><path d=\"M42 55V92M108 55V92\" stroke=\"#a9713f\" stroke-width=\"5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"20\" y=\"50\" width=\"74\" height=\"6\" rx=\"2\" fill=\"#a9713f\"/><path d=\"M26 55V92M88 55V92\" stroke=\"#a9713f\" stroke-width=\"5\"/><g transform=\"translate(106 92) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>"
+       ]
+      },
+      {
+       "q": "Listen. Where is the cat?",
+       "options": [
+        "inside the wardrobe",
+        "in front of the wardrobe",
+        "next to the wardrobe"
+       ],
+       "answer": 1,
+       "why": "“El gato está delante del armario.” Delante de = in front of. Dentro de = inside.",
+       "say": "El gato está delante del armario.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"52\" y=\"16\" width=\"46\" height=\"76\" fill=\"#4a3018\" stroke=\"#7a5230\" stroke-width=\"3\"/><path d=\"M52 16l-15 5v75l15-4zM98 16l15 5v75l-15-4z\" fill=\"#a9713f\" stroke=\"#7a5230\" stroke-width=\"2\"/><path d=\"M55 24h40\" stroke=\"#ccc\" stroke-width=\"2\"/><path d=\"M55.0 28l5-4 5 4v20h-10z\" fill=\"#d95d4e\"/><path d=\"M70.0 28l5-4 5 4v20h-10z\" fill=\"#3b9a7e\"/><path d=\"M85.0 28l5-4 5 4v20h-10z\" fill=\"#e8e1d0\"/><g transform=\"translate(63 89) scale(0.95)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"46\" y=\"16\" width=\"60\" height=\"76\" fill=\"#a9713f\" stroke=\"#7a5230\" stroke-width=\"3\"/><path d=\"M76.0 16v76\" stroke=\"#7a5230\" stroke-width=\"2.5\"/><circle cx=\"71.0\" cy=\"54.0\" r=\"2.2\" fill=\"#f0c95a\"/><circle cx=\"81.0\" cy=\"54.0\" r=\"2.2\" fill=\"#f0c95a\"/><g transform=\"translate(63 99) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"28\" y=\"16\" width=\"52\" height=\"76\" fill=\"#a9713f\" stroke=\"#7a5230\" stroke-width=\"3\"/><path d=\"M54.0 16v76\" stroke=\"#7a5230\" stroke-width=\"2.5\"/><circle cx=\"49.0\" cy=\"54.0\" r=\"2.2\" fill=\"#f0c95a\"/><circle cx=\"59.0\" cy=\"54.0\" r=\"2.2\" fill=\"#f0c95a\"/><g transform=\"translate(92 92) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>"
+       ]
+      },
+      {
+       "q": "Listen. Where is the cat?",
+       "options": [
+        "between the bed and the door",
+        "on the bed",
+        "under the bed"
+       ],
+       "answer": 0,
+       "why": "“El gato está entre la cama y la puerta.” Entre … y … = between … and …",
+       "say": "El gato está entre la cama y la puerta.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 104\" style=\"width:150px;height:87px;fill:#000;stroke:none;display:block\"><rect width=\"180\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h180v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"8\" y=\"28\" width=\"28\" height=\"64\" fill=\"#c99a63\" stroke=\"#7a5230\" stroke-width=\"3\"/><rect x=\"14\" y=\"35\" width=\"16\" height=\"20\" fill=\"none\" stroke=\"#7a5230\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"64.0\" r=\"2.4\" fill=\"#4a3018\"/><g transform=\"translate(50 92) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g><path d=\"M95 50V92M163 68V92\" stroke=\"#7a5230\" stroke-width=\"6\"/><rect x=\"95\" y=\"68\" width=\"68\" height=\"9\" fill=\"#fff\" stroke=\"#c9c9c9\"/><rect x=\"114\" y=\"62\" width=\"50\" height=\"15\" rx=\"4\" fill=\"#3f78b5\"/><rect x=\"98\" y=\"58\" width=\"17\" height=\"10\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b5b5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 104\" style=\"width:150px;height:87px;fill:#000;stroke:none;display:block\"><rect width=\"180\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h180v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"8\" y=\"28\" width=\"28\" height=\"64\" fill=\"#c99a63\" stroke=\"#7a5230\" stroke-width=\"3\"/><rect x=\"14\" y=\"35\" width=\"16\" height=\"20\" fill=\"none\" stroke=\"#7a5230\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"64.0\" r=\"2.4\" fill=\"#4a3018\"/><path d=\"M95 50V92M163 68V92\" stroke=\"#7a5230\" stroke-width=\"6\"/><rect x=\"95\" y=\"68\" width=\"68\" height=\"9\" fill=\"#fff\" stroke=\"#c9c9c9\"/><rect x=\"114\" y=\"62\" width=\"50\" height=\"15\" rx=\"4\" fill=\"#3f78b5\"/><rect x=\"98\" y=\"58\" width=\"17\" height=\"10\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b5b5\"/><g transform=\"translate(126 66) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 104\" style=\"width:150px;height:87px;fill:#000;stroke:none;display:block\"><rect width=\"180\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h180v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"8\" y=\"28\" width=\"28\" height=\"64\" fill=\"#c99a63\" stroke=\"#7a5230\" stroke-width=\"3\"/><rect x=\"14\" y=\"35\" width=\"16\" height=\"20\" fill=\"none\" stroke=\"#7a5230\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"64.0\" r=\"2.4\" fill=\"#4a3018\"/><path d=\"M95 50V92M163 68V92\" stroke=\"#7a5230\" stroke-width=\"6\"/><rect x=\"95\" y=\"68\" width=\"68\" height=\"9\" fill=\"#fff\" stroke=\"#c9c9c9\"/><rect x=\"114\" y=\"62\" width=\"50\" height=\"15\" rx=\"4\" fill=\"#3f78b5\"/><rect x=\"98\" y=\"58\" width=\"17\" height=\"10\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b5b5\"/><g transform=\"translate(112 92) scale(0.66)\"><path d=\"M36-4q9 0 7-9\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M6 0q2-14 18-14T39 0z\" fill=\"#6f6a72\"/><g transform=\"translate(-2 13) scale(.85)\"><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></g></svg>"
+       ]
+      },
+      {
+       "q": "Listen. Where is the cat?",
+       "options": [
+        "on the sofa",
+        "behind the sofa",
+        "in front of the sofa"
+       ],
+       "answer": 1,
+       "why": "“El gato está detrás del sofá.” Detrás de = behind. Delante de = in front of.",
+       "say": "El gato está detrás del sofá.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"39\" y=\"48\" width=\"72\" height=\"28\" rx=\"8\" fill=\"#3b9a7e\"/><rect x=\"41\" y=\"66\" width=\"68\" height=\"18\" fill=\"#58b498\"/><rect x=\"33\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#2f7f67\"/><rect x=\"104\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#2f7f67\"/><rect x=\"39\" y=\"78\" width=\"72\" height=\"10\" fill=\"#2f7f67\"/><path d=\"M40 87v5M110 87v5\" stroke=\"#5a3b20\" stroke-width=\"5\"/><g transform=\"translate(62 79) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><g transform=\"translate(62 64) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g><rect x=\"39\" y=\"48\" width=\"72\" height=\"28\" rx=\"8\" fill=\"#3b9a7e\"/><rect x=\"41\" y=\"66\" width=\"68\" height=\"18\" fill=\"#58b498\"/><rect x=\"33\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#2f7f67\"/><rect x=\"104\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#2f7f67\"/><rect x=\"39\" y=\"78\" width=\"72\" height=\"10\" fill=\"#2f7f67\"/><path d=\"M40 87v5M110 87v5\" stroke=\"#5a3b20\" stroke-width=\"5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"39\" y=\"48\" width=\"72\" height=\"28\" rx=\"8\" fill=\"#3b9a7e\"/><rect x=\"41\" y=\"66\" width=\"68\" height=\"18\" fill=\"#58b498\"/><rect x=\"33\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#2f7f67\"/><rect x=\"104\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#2f7f67\"/><rect x=\"39\" y=\"78\" width=\"72\" height=\"10\" fill=\"#2f7f67\"/><path d=\"M40 87v5M110 87v5\" stroke=\"#5a3b20\" stroke-width=\"5\"/><g transform=\"translate(62 101) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>"
+       ]
+      },
+      {
+       "q": "Listen. Where is the cat?",
+       "options": [
+        "to the left of the armchair",
+        "on the armchair",
+        "to the right of the armchair"
+       ],
+       "answer": 0,
+       "why": "“El gato está a la izquierda del sillón.” Izquierda = left. Derecha = right.",
+       "say": "El gato está a la izquierda del sillón.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><g transform=\"translate(20 92) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g><rect x=\"60\" y=\"48\" width=\"36\" height=\"28\" rx=\"8\" fill=\"#c9803a\"/><rect x=\"62\" y=\"66\" width=\"32\" height=\"18\" fill=\"#dd9a58\"/><rect x=\"54\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#a9652a\"/><rect x=\"89\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#a9652a\"/><rect x=\"60\" y=\"78\" width=\"36\" height=\"10\" fill=\"#a9652a\"/><path d=\"M61 87v5M95 87v5\" stroke=\"#5a3b20\" stroke-width=\"5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"60\" y=\"48\" width=\"36\" height=\"28\" rx=\"8\" fill=\"#c9803a\"/><rect x=\"62\" y=\"66\" width=\"32\" height=\"18\" fill=\"#dd9a58\"/><rect x=\"54\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#a9652a\"/><rect x=\"89\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#a9652a\"/><rect x=\"60\" y=\"78\" width=\"36\" height=\"10\" fill=\"#a9652a\"/><path d=\"M61 87v5M95 87v5\" stroke=\"#5a3b20\" stroke-width=\"5\"/><g transform=\"translate(63 79) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"60\" y=\"48\" width=\"36\" height=\"28\" rx=\"8\" fill=\"#c9803a\"/><rect x=\"62\" y=\"66\" width=\"32\" height=\"18\" fill=\"#dd9a58\"/><rect x=\"54\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#a9652a\"/><rect x=\"89\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#a9652a\"/><rect x=\"60\" y=\"78\" width=\"36\" height=\"10\" fill=\"#a9652a\"/><path d=\"M61 87v5M95 87v5\" stroke=\"#5a3b20\" stroke-width=\"5\"/><g transform=\"translate(110 92) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>"
+       ]
+      },
+      {
+       "q": "Listen. Where is the cat?",
+       "options": [
+        "next to the door",
+        "in front of the door",
+        "far from the door"
+       ],
+       "answer": 2,
+       "why": "“El gato está lejos de la puerta.” Lejos de = far from. Cerca de = near.",
+       "say": "El gato está lejos de la puerta.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 104\" style=\"width:150px;height:87px;fill:#000;stroke:none;display:block\"><rect width=\"180\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h180v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"8\" y=\"28\" width=\"28\" height=\"64\" fill=\"#c99a63\" stroke=\"#7a5230\" stroke-width=\"3\"/><rect x=\"14\" y=\"35\" width=\"16\" height=\"20\" fill=\"none\" stroke=\"#7a5230\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"64.0\" r=\"2.4\" fill=\"#4a3018\"/><g transform=\"translate(42 92) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 104\" style=\"width:150px;height:87px;fill:#000;stroke:none;display:block\"><rect width=\"180\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h180v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"8\" y=\"28\" width=\"28\" height=\"64\" fill=\"#c99a63\" stroke=\"#7a5230\" stroke-width=\"3\"/><rect x=\"14\" y=\"35\" width=\"16\" height=\"20\" fill=\"none\" stroke=\"#7a5230\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"64.0\" r=\"2.4\" fill=\"#4a3018\"/><g transform=\"translate(10 101) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 104\" style=\"width:150px;height:87px;fill:#000;stroke:none;display:block\"><rect width=\"180\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h180v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"8\" y=\"28\" width=\"28\" height=\"64\" fill=\"#c99a63\" stroke=\"#7a5230\" stroke-width=\"3\"/><rect x=\"14\" y=\"35\" width=\"16\" height=\"20\" fill=\"none\" stroke=\"#7a5230\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"64.0\" r=\"2.4\" fill=\"#4a3018\"/><g transform=\"translate(146 92) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Where is it?",
+     "instructionsEn": "Hear each question and answer aloud in full sentences. Look around your own room as you speak.",
+     "examiner": [
+      [
+       "¿Está su casa cerca o lejos de su trabajo?",
+       "Is your home near or far from your work?"
+      ],
+      [
+       "¿Qué muebles hay en su habitación?",
+       "What furniture is there in your room?"
+      ],
+      [
+       "¿Dónde está la cama? ¿Y el armario?",
+       "Where is the bed? And the wardrobe?"
+      ],
+      [
+       "¿Dónde están ahora sus llaves y su móvil?",
+       "Where are your keys and your phone now?"
+      ]
+     ],
+     "bank": [
+      [
+       "Mi casa está cerca de… / lejos de…",
+       "My home is near… / far from…"
+      ],
+      [
+       "En mi habitación hay…",
+       "In my room there is…"
+      ],
+      [
+       "La cama está al lado de…",
+       "The bed is next to…"
+      ],
+      [
+       "Mis llaves están…",
+       "My keys are…"
+      ]
+     ],
+     "model": "Mi casa está cerca de mi trabajo. En mi habitación hay una cama, un armario, una mesa y una lámpara. La cama está debajo de la ventana, y el armario está a la derecha de la puerta. Mis llaves están encima de la mesa, y mi móvil está aquí, en mi mochila."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "My favourite room",
+     "instructionsEn": "Write 3 sentences about your favourite room.",
+     "points": [
+      "which room it is, and what it's like",
+      "two pieces of furniture in it, with *hay*",
+      "where those two things are, with *estar*"
+     ],
+     "template": "Mi habitación favorita es ____, porque es ____. Hay ____ y ____. ____ está ____, y ____ está ____.",
+     "models": [
+      {
+       "level": 0,
+       "text": "Mi habitación favorita es el salón, porque es grande y luminoso. Hay un sofá y una televisión. El sofá está al lado de la ventana, y la televisión está delante del sofá.",
+       "note": "First *hay* + *un, una* for something new. Then *está* + place, with *el, la*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "un correo de respuesta",
+       "en": "a reply"
+      },
+      {
+       "es": "dónde está / dónde están",
+       "en": "where … is / are"
+      },
+      {
+       "es": "hacer dos preguntas",
+       "en": "to ask two questions"
+      },
+      {
+       "es": "cada diálogo",
+       "en": "each dialogue"
+      }
+     ]
+    },
+    {
+     "type": "listen",
+     "exam": "L1",
+     "title": "Listening · Tarea 1",
+     "instructions": "Usted va a escuchar seis diálogos. Escuchará cada diálogo dos veces. Seleccione la imagen correcta (a, b o c).",
+     "instructionsEn": "You will hear six dialogues, each one twice. Select the correct picture.",
+     "note": "Six dialogues, as in the real exam. There, each one is a little longer (50–80 words) and the pictures have no text.",
+     "tracks": [
+      {
+       "label": "Diálogo 1",
+       "lines": [
+        {
+         "who": "M",
+         "text": "Sonia, ¿dónde están las llaves? ¿Están en tu bolso?"
+        },
+        {
+         "who": "F",
+         "text": "No, en mi bolso no están. ¿Y encima de la mesa?"
+        },
+        {
+         "who": "M",
+         "text": "No, aquí solo están mis gafas."
+        },
+        {
+         "who": "F",
+         "text": "¡Ah, mira! Están al lado de la tele."
+        },
+        {
+         "who": "M",
+         "text": "¡Es verdad! Muchas gracias."
+        }
+       ],
+       "gloss": "*¡Es verdad!* = That's true!"
+      },
+      {
+       "label": "Diálogo 2",
+       "lines": [
+        {
+         "who": "F",
+         "text": "¿Cómo es tu habitación nueva?"
+        },
+        {
+         "who": "M",
+         "text": "Es pequeña, pero muy luminosa."
+        },
+        {
+         "who": "F",
+         "text": "¿Y dónde está la cama? ¿Al lado de la puerta?"
+        },
+        {
+         "who": "M",
+         "text": "No, al lado de la puerta está el armario. La cama está debajo de la ventana."
+        },
+        {
+         "who": "F",
+         "text": "¿Y tienes una mesa?"
+        },
+        {
+         "who": "M",
+         "text": "No, no hay mesa. Estudio en la cocina."
+        }
+       ]
+      },
+      {
+       "label": "Diálogo 3",
+       "lines": [
+        {
+         "who": "M",
+         "text": "Perdone, ¿las lámparas están aquí?"
+        },
+        {
+         "who": "F",
+         "text": "No, aquí están los espejos y las alfombras. Las lámparas están al lado de los sofás."
+        },
+        {
+         "who": "M",
+         "text": "Gracias. Necesito una lámpara pequeña para mi habitación."
+        },
+        {
+         "who": "F",
+         "text": "Muy bien. También tenemos mesas pequeñas."
+        },
+        {
+         "who": "M",
+         "text": "No, gracias. Tengo una mesa en casa."
+        }
+       ]
+      },
+      {
+       "label": "Diálogo 4",
+       "lines": [
+        {
+         "who": "M",
+         "text": "¡Abuela! ¿Dónde está la gata?"
+        },
+        {
+         "who": "F",
+         "text": "¿No está en el sofá?"
+        },
+        {
+         "who": "M",
+         "text": "No, y debajo de la cama tampoco está."
+        },
+        {
+         "who": "F",
+         "text": "¿Y en el armario?"
+        },
+        {
+         "who": "M",
+         "text": "¡Sí, aquí está! Está dentro del armario, encima de tu abrigo."
+        }
+       ],
+       "gloss": "*la gata* = female cat · *abrigo* = coat"
+      },
+      {
+       "label": "Diálogo 5",
+       "lines": [
+        {
+         "who": "F",
+         "text": "Perdone, busco el restaurante Sol. ¿Está cerca del hospital?"
+        },
+        {
+         "who": "M",
+         "text": "No, está bastante lejos del hospital. Está en la calle Mayor."
+        },
+        {
+         "who": "F",
+         "text": "¿Al lado del parque?"
+        },
+        {
+         "who": "M",
+         "text": "No. Está entre el hotel y la tienda de ropa."
+        },
+        {
+         "who": "F",
+         "text": "Muchas gracias."
+        }
+       ]
+      },
+      {
+       "label": "Diálogo 6",
+       "lines": [
+        {
+         "who": "M",
+         "text": "¿Cómo es la cocina de tu piso nuevo? ¿Hay horno?"
+        },
+        {
+         "who": "F",
+         "text": "No, no hay horno, pero hay un microondas."
+        },
+        {
+         "who": "M",
+         "text": "¿Y dónde está la lavadora?"
+        },
+        {
+         "who": "F",
+         "text": "Está en el baño, detrás de la puerta."
+        },
+        {
+         "who": "M",
+         "text": "¿Y la nevera?"
+        },
+        {
+         "who": "F",
+         "text": "La nevera está en la cocina, al lado del microondas."
+        }
+       ]
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Dónde están las llaves?",
+       "options": [
+        "on top of a table",
+        "inside a handbag",
+        "next to a television"
+       ],
+       "answer": 2,
+       "why": "“Están al lado de la tele.” She says “en mi bolso no están”, and on the table there are only his glasses: “aquí solo están mis gafas”.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"40\" y=\"56\" width=\"70\" height=\"6\" rx=\"2\" fill=\"#a9713f\"/><path d=\"M46 61V92M104 61V92\" stroke=\"#a9713f\" stroke-width=\"5\"/><circle cx=\"70\" cy=\"39\" r=\"5\" fill=\"none\" stroke=\"#666\" stroke-width=\"2\"/><g stroke=\"#c08a12\" stroke-width=\"3.2\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M74 42l13 5m-4-1.5l-1.5 4m6-2l-1.5 4\"/><path d=\"M71 44l5 12m-1.5-4l-4 1.5m5.5 2l-4 1.5\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><path d=\"M56 46q0-24 19-24t19 24\" fill=\"none\" stroke=\"#7a2f45\" stroke-width=\"5\"/><path d=\"M46 44h58l6 48H40z\" fill=\"#a84560\" stroke=\"#7a2f45\" stroke-width=\"2.5\"/><circle cx=\"75\" cy=\"68\" r=\"19\" fill=\"#fbf3e4\" stroke=\"#7a2f45\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"72\" cy=\"60\" r=\"5\" fill=\"none\" stroke=\"#666\" stroke-width=\"2\"/><g stroke=\"#c08a12\" stroke-width=\"3.2\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M76 63l13 5m-4-1.5l-1.5 4m6-2l-1.5 4\"/><path d=\"M73 65l5 12m-1.5-4l-4 1.5m5.5 2l-4 1.5\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"22\" y=\"74\" width=\"106\" height=\"18\" rx=\"2\" fill=\"#a9713f\"/><path d=\"M51 66v8M40 73h22\" stroke=\"#222\" stroke-width=\"4\"/><rect x=\"25\" y=\"32\" width=\"52\" height=\"35\" rx=\"3\" fill=\"#222\"/><rect x=\"29\" y=\"36\" width=\"44\" height=\"27\" fill=\"#6db3d8\"/><path d=\"M29 63l13-14 10 9 8-8 13 13z\" fill=\"#4c9a62\"/><circle cx=\"98\" cy=\"57\" r=\"5\" fill=\"none\" stroke=\"#666\" stroke-width=\"2\"/><g stroke=\"#c08a12\" stroke-width=\"3.2\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M102 60l13 5m-4-1.5l-1.5 4m6-2l-1.5 4\"/><path d=\"M99 62l5 12m-1.5-4l-4 1.5m5.5 2l-4 1.5\"/></g></svg>"
+       ]
+      },
+      {
+       "q": "¿Cómo es la habitación nueva?",
+       "options": [
+        "bed under the window, wardrobe by the door",
+        "wardrobe under the window, bed by the door",
+        "bed under the window, table by the door"
+       ],
+       "answer": 0,
+       "why": "“Al lado de la puerta está el armario. La cama está debajo de la ventana.” One picture has the two things the other way round, and the picture with a table is wrong because “no hay mesa”.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 104\" style=\"width:150px;height:87px;fill:#000;stroke:none;display:block\"><rect width=\"180\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h180v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"6\" y=\"28\" width=\"28\" height=\"64\" fill=\"#c99a63\" stroke=\"#7a5230\" stroke-width=\"3\"/><rect x=\"12\" y=\"35\" width=\"16\" height=\"20\" fill=\"none\" stroke=\"#7a5230\" stroke-width=\"1.6\"/><circle cx=\"28\" cy=\"64.0\" r=\"2.4\" fill=\"#4a3018\"/><rect x=\"42\" y=\"22\" width=\"40\" height=\"70\" fill=\"#a9713f\" stroke=\"#7a5230\" stroke-width=\"3\"/><path d=\"M62.0 22v70\" stroke=\"#7a5230\" stroke-width=\"2.5\"/><circle cx=\"57.0\" cy=\"57.0\" r=\"2.2\" fill=\"#f0c95a\"/><circle cx=\"67.0\" cy=\"57.0\" r=\"2.2\" fill=\"#f0c95a\"/><path d=\"M103 50V92M171 68V92\" stroke=\"#7a5230\" stroke-width=\"6\"/><rect x=\"103\" y=\"68\" width=\"68\" height=\"9\" fill=\"#fff\" stroke=\"#c9c9c9\"/><rect x=\"122\" y=\"62\" width=\"50\" height=\"15\" rx=\"4\" fill=\"#3f78b5\"/><rect x=\"106\" y=\"58\" width=\"17\" height=\"10\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b5b5\"/><rect x=\"118\" y=\"10\" width=\"38\" height=\"30\" fill=\"#9fd0e6\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M137.0 10v30M118 25.0h38\" stroke=\"#fff\" stroke-width=\"2.6\"/><rect x=\"115\" y=\"7\" width=\"44\" height=\"36\" fill=\"none\" stroke=\"#c9b48e\" stroke-width=\"1.6\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 104\" style=\"width:150px;height:87px;fill:#000;stroke:none;display:block\"><rect width=\"180\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h180v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"6\" y=\"28\" width=\"28\" height=\"64\" fill=\"#c99a63\" stroke=\"#7a5230\" stroke-width=\"3\"/><rect x=\"12\" y=\"35\" width=\"16\" height=\"20\" fill=\"none\" stroke=\"#7a5230\" stroke-width=\"1.6\"/><circle cx=\"28\" cy=\"64.0\" r=\"2.4\" fill=\"#4a3018\"/><path d=\"M41 50V92M103 68V92\" stroke=\"#7a5230\" stroke-width=\"6\"/><rect x=\"41\" y=\"68\" width=\"62\" height=\"9\" fill=\"#fff\" stroke=\"#c9c9c9\"/><rect x=\"60\" y=\"62\" width=\"44\" height=\"15\" rx=\"4\" fill=\"#3f78b5\"/><rect x=\"44\" y=\"58\" width=\"17\" height=\"10\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b5b5\"/><rect x=\"120\" y=\"46\" width=\"40\" height=\"46\" fill=\"#a9713f\" stroke=\"#7a5230\" stroke-width=\"3\"/><path d=\"M140.0 46v46\" stroke=\"#7a5230\" stroke-width=\"2.5\"/><circle cx=\"135.0\" cy=\"69.0\" r=\"2.2\" fill=\"#f0c95a\"/><circle cx=\"145.0\" cy=\"69.0\" r=\"2.2\" fill=\"#f0c95a\"/><rect x=\"121\" y=\"10\" width=\"38\" height=\"30\" fill=\"#9fd0e6\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M140.0 10v30M121 25.0h38\" stroke=\"#fff\" stroke-width=\"2.6\"/><rect x=\"118\" y=\"7\" width=\"44\" height=\"36\" fill=\"none\" stroke=\"#c9b48e\" stroke-width=\"1.6\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 104\" style=\"width:150px;height:87px;fill:#000;stroke:none;display:block\"><rect width=\"180\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h180v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"6\" y=\"28\" width=\"28\" height=\"64\" fill=\"#c99a63\" stroke=\"#7a5230\" stroke-width=\"3\"/><rect x=\"12\" y=\"35\" width=\"16\" height=\"20\" fill=\"none\" stroke=\"#7a5230\" stroke-width=\"1.6\"/><circle cx=\"28\" cy=\"64.0\" r=\"2.4\" fill=\"#4a3018\"/><rect x=\"42\" y=\"56\" width=\"48\" height=\"6\" rx=\"2\" fill=\"#a9713f\"/><path d=\"M48 61V92M84 61V92\" stroke=\"#a9713f\" stroke-width=\"5\"/><path d=\"M103 50V92M171 68V92\" stroke=\"#7a5230\" stroke-width=\"6\"/><rect x=\"103\" y=\"68\" width=\"68\" height=\"9\" fill=\"#fff\" stroke=\"#c9c9c9\"/><rect x=\"122\" y=\"62\" width=\"50\" height=\"15\" rx=\"4\" fill=\"#3f78b5\"/><rect x=\"106\" y=\"58\" width=\"17\" height=\"10\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b5b5\"/><rect x=\"118\" y=\"10\" width=\"38\" height=\"30\" fill=\"#9fd0e6\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M137.0 10v30M118 25.0h38\" stroke=\"#fff\" stroke-width=\"2.6\"/><rect x=\"115\" y=\"7\" width=\"44\" height=\"36\" fill=\"none\" stroke=\"#c9b48e\" stroke-width=\"1.6\"/></svg>"
+       ]
+      },
+      {
+       "q": "¿Qué busca el cliente?",
+       "options": [
+        "a small table",
+        "a small lamp",
+        "a mirror"
+       ],
+       "answer": 1,
+       "why": "“Necesito una lámpara pequeña.” The shop assistant offers small tables, but the customer says “No, gracias”. The mirrors are only mentioned to say where they are.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"52\" y=\"62\" width=\"46\" height=\"6\" rx=\"2\" fill=\"#a9713f\"/><path d=\"M58 67V92M92 67V92\" stroke=\"#a9713f\" stroke-width=\"5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><path d=\"M64 18h22l12 30H52z\" fill=\"#f0b93a\"/><path d=\"M75 48v34\" stroke=\"#555\" stroke-width=\"5\"/><ellipse cx=\"75\" cy=\"84\" rx=\"17\" ry=\"5\" fill=\"#555\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><ellipse cx=\"75\" cy=\"46\" rx=\"25\" ry=\"36\" fill=\"#b98a3a\"/><ellipse cx=\"75\" cy=\"46\" rx=\"20\" ry=\"31\" fill=\"#cfe9f3\"/><path d=\"M64 50l18-24M71 60l18-24\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+       ]
+      },
+      {
+       "q": "¿Dónde está la gata?",
+       "options": [
+        "on a sofa",
+        "under a bed",
+        "inside a wardrobe"
+       ],
+       "answer": 2,
+       "why": "“Está dentro del armario.” They look on the sofa and under the bed first, but she isn't there: “debajo de la cama tampoco está”.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"39\" y=\"48\" width=\"72\" height=\"28\" rx=\"8\" fill=\"#3b9a7e\"/><rect x=\"41\" y=\"66\" width=\"68\" height=\"18\" fill=\"#58b498\"/><rect x=\"33\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#2f7f67\"/><rect x=\"104\" y=\"58\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#2f7f67\"/><rect x=\"39\" y=\"78\" width=\"72\" height=\"10\" fill=\"#2f7f67\"/><path d=\"M40 87v5M110 87v5\" stroke=\"#5a3b20\" stroke-width=\"5\"/><g transform=\"translate(62 79) scale(1.0)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><path d=\"M43 50V92M107 68V92\" stroke=\"#7a5230\" stroke-width=\"6\"/><rect x=\"43\" y=\"68\" width=\"64\" height=\"9\" fill=\"#fff\" stroke=\"#c9c9c9\"/><rect x=\"62\" y=\"62\" width=\"46\" height=\"15\" rx=\"4\" fill=\"#3f78b5\"/><rect x=\"46\" y=\"58\" width=\"17\" height=\"10\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b5b5\"/><g transform=\"translate(58 92) scale(0.66)\"><path d=\"M36-4q9 0 7-9\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M6 0q2-14 18-14T39 0z\" fill=\"#6f6a72\"/><g transform=\"translate(-2 13) scale(.85)\"><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"52\" y=\"16\" width=\"46\" height=\"76\" fill=\"#4a3018\" stroke=\"#7a5230\" stroke-width=\"3\"/><path d=\"M52 16l-15 5v75l15-4zM98 16l15 5v75l-15-4z\" fill=\"#a9713f\" stroke=\"#7a5230\" stroke-width=\"2\"/><path d=\"M55 24h40\" stroke=\"#ccc\" stroke-width=\"2\"/><path d=\"M55.0 28l5-4 5 4v20h-10z\" fill=\"#d95d4e\"/><path d=\"M70.0 28l5-4 5 4v20h-10z\" fill=\"#3b9a7e\"/><path d=\"M85.0 28l5-4 5 4v20h-10z\" fill=\"#e8e1d0\"/><g transform=\"translate(63 89) scale(0.95)\"><path d=\"M21-5q10 1 8-12\" fill=\"none\" stroke=\"#6f6a72\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M3 0q-1-19 10-19T23 0z\" fill=\"#6f6a72\"/><path d=\"M8 0q0-10 5-10t5 10z\" fill=\"#e9e4ea\"/><path d=\"M4-23l-1-12 7 5zM22-23l1-12-7 5z\" fill=\"#6f6a72\"/><circle cx=\"13\" cy=\"-24\" r=\"9.6\" fill=\"#6f6a72\"/><circle cx=\"9.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"16.5\" cy=\"-25\" r=\"2.2\" fill=\"#f7e36b\"/><circle cx=\"9.5\" cy=\"-25\" r=\"1\"/><circle cx=\"16.5\" cy=\"-25\" r=\"1\"/><path d=\"M11.7-21h2.6l-1.3 1.7z\" fill=\"#f2a0a8\"/><path d=\"M8-19.5l-7-1M8-18.5l-7 1.5M18-19.5l7-1M18-18.5l7 1.5\" stroke=\"#fff\" stroke-width=\".7\"/></g></svg>"
+       ]
+      },
+      {
+       "q": "¿Dónde está el restaurante?",
+       "options": [
+        "between a hotel and a clothes shop",
+        "next to a hospital",
+        "next to a park"
+       ],
+       "answer": 0,
+       "why": "“Está entre el hotel y la tienda de ropa.” It is “bastante lejos del hospital”, and the answer to “¿Al lado del parque?” is no.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#cfe6f2\"/><path d=\"M0 88h150v8q0 8-8 8H8q-8 0-8-8z\" fill=\"#9aa0a6\"/><rect x=\"4\" y=\"10\" width=\"44\" height=\"78\" fill=\"#5b6fa8\"/><rect x=\"7\" y=\"13\" width=\"38\" height=\"13\" rx=\"2\" fill=\"#27335e\"/><text x=\"10\" y=\"23.3\" textLength=\"32\" lengthAdjust=\"spacingAndGlyphs\" font-family=\"Arial,Helvetica,sans-serif\" font-weight=\"700\" font-size=\"10\" fill=\"#fff\">HOTEL</text><rect x=\"10\" y=\"31\" width=\"8\" height=\"9\" fill=\"#f7e9a8\"/><rect x=\"22\" y=\"31\" width=\"8\" height=\"9\" fill=\"#f7e9a8\"/><rect x=\"34\" y=\"31\" width=\"8\" height=\"9\" fill=\"#f7e9a8\"/><rect x=\"10\" y=\"45\" width=\"8\" height=\"9\" fill=\"#f7e9a8\"/><rect x=\"22\" y=\"45\" width=\"8\" height=\"9\" fill=\"#f7e9a8\"/><rect x=\"34\" y=\"45\" width=\"8\" height=\"9\" fill=\"#f7e9a8\"/><rect x=\"10\" y=\"59\" width=\"8\" height=\"9\" fill=\"#f7e9a8\"/><rect x=\"22\" y=\"59\" width=\"8\" height=\"9\" fill=\"#f7e9a8\"/><rect x=\"34\" y=\"59\" width=\"8\" height=\"9\" fill=\"#f7e9a8\"/><rect x=\"20\" y=\"73\" width=\"12\" height=\"15\" fill=\"#27335e\"/><rect x=\"52\" y=\"40\" width=\"46\" height=\"48\" fill=\"#e9c9a0\"/><path d=\"M50 40h50l-4 11H54z\" fill=\"#c0392b\"/><path d=\"M60 40h8l-1 11h-7zM76 40h8l1 11h-8z\" fill=\"#fff\"/><circle cx=\"75\" cy=\"25\" r=\"13\" fill=\"#fff\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><path d=\"M70 17v5M72.5 17v5M67.5 17v5M70 22v12\" stroke=\"#39424e\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><path d=\"M80 34V17q4 3 3 9h-3\" stroke=\"#39424e\" stroke-width=\"1.7\" fill=\"#39424e\"/><rect x=\"56\" y=\"57\" width=\"22\" height=\"18\" fill=\"#9fd0e6\" stroke=\"#8a5a34\" stroke-width=\"2\"/><rect x=\"83\" y=\"57\" width=\"11\" height=\"31\" fill=\"#8a5a34\"/><rect x=\"102\" y=\"34\" width=\"46\" height=\"54\" fill=\"#d9c4e6\"/><rect x=\"102\" y=\"34\" width=\"46\" height=\"15\" fill=\"#7a3b8f\"/><path d=\"M116 38l5-2q4 3 8 0l5 2 3 5-4 2-1.5-1v4h-13v-4l-1.5 1-4-2z\" fill=\"#fff\"/><rect x=\"106\" y=\"54\" width=\"26\" height=\"30\" fill=\"#fff\" stroke=\"#7a3b8f\" stroke-width=\"2\"/><path d=\"M114 57h3l2 2 2-2h3l-1.5 8 5 15h-17l5-15z\" fill=\"#d95d4e\"/><rect x=\"135\" y=\"56\" width=\"10\" height=\"32\" fill=\"#7a3b8f\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#cfe6f2\"/><path d=\"M0 88h150v8q0 8-8 8H8q-8 0-8-8z\" fill=\"#9aa0a6\"/><rect x=\"10\" y=\"14\" width=\"62\" height=\"74\" fill=\"#fbfbfb\" stroke=\"#9db4bb\" stroke-width=\"2\"/><rect x=\"14\" y=\"18\" width=\"54\" height=\"13\" rx=\"2\" fill=\"#2f6fb5\"/><text x=\"17\" y=\"28.2\" textLength=\"48\" lengthAdjust=\"spacingAndGlyphs\" font-family=\"Arial,Helvetica,sans-serif\" font-weight=\"700\" font-size=\"9.5\" fill=\"#fff\">HOSPITAL</text><rect x=\"17\" y=\"36\" width=\"8\" height=\"9\" fill=\"#9fd0e6\"/><rect x=\"30\" y=\"36\" width=\"8\" height=\"9\" fill=\"#9fd0e6\"/><rect x=\"43\" y=\"36\" width=\"8\" height=\"9\" fill=\"#9fd0e6\"/><rect x=\"56\" y=\"36\" width=\"8\" height=\"9\" fill=\"#9fd0e6\"/><rect x=\"17\" y=\"51\" width=\"8\" height=\"9\" fill=\"#9fd0e6\"/><rect x=\"30\" y=\"51\" width=\"8\" height=\"9\" fill=\"#9fd0e6\"/><rect x=\"43\" y=\"51\" width=\"8\" height=\"9\" fill=\"#9fd0e6\"/><rect x=\"56\" y=\"51\" width=\"8\" height=\"9\" fill=\"#9fd0e6\"/><rect x=\"30\" y=\"67\" width=\"22\" height=\"21\" fill=\"#9fd0e6\" stroke=\"#2f6fb5\" stroke-width=\"2\"/><path d=\"M41 67v21\" stroke=\"#2f6fb5\" stroke-width=\"2\"/><rect x=\"82\" y=\"40\" width=\"46\" height=\"48\" fill=\"#e9c9a0\"/><path d=\"M80 40h50l-4 11H84z\" fill=\"#c0392b\"/><path d=\"M90 40h8l-1 11h-7zM106 40h8l1 11h-8z\" fill=\"#fff\"/><circle cx=\"105\" cy=\"25\" r=\"13\" fill=\"#fff\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><path d=\"M100 17v5M102.5 17v5M97.5 17v5M100 22v12\" stroke=\"#39424e\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><path d=\"M110 34V17q4 3 3 9h-3\" stroke=\"#39424e\" stroke-width=\"1.7\" fill=\"#39424e\"/><rect x=\"86\" y=\"57\" width=\"22\" height=\"18\" fill=\"#9fd0e6\" stroke=\"#8a5a34\" stroke-width=\"2\"/><rect x=\"113\" y=\"57\" width=\"11\" height=\"31\" fill=\"#8a5a34\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#cfe6f2\"/><path d=\"M0 88h150v8q0 8-8 8H8q-8 0-8-8z\" fill=\"#9aa0a6\"/><path d=\"M4 78h70v11h-70z\" fill=\"#7fb86a\"/><rect x=\"16\" y=\"56\" width=\"6\" height=\"32\" fill=\"#7a5230\"/><circle cx=\"19\" cy=\"46\" r=\"15\" fill=\"#3f8a55\"/><circle cx=\"12\" cy=\"53\" r=\"9.3\" fill=\"#4c9a62\"/><rect x=\"58\" y=\"52\" width=\"6\" height=\"36\" fill=\"#7a5230\"/><circle cx=\"61\" cy=\"42\" r=\"14\" fill=\"#3f8a55\"/><circle cx=\"54\" cy=\"49\" r=\"8.7\" fill=\"#4c9a62\"/><path d=\"M29 74h21M29 79h21M32 79v9M47 79v9\" stroke=\"#a9713f\" stroke-width=\"3\"/><rect x=\"86\" y=\"40\" width=\"46\" height=\"48\" fill=\"#e9c9a0\"/><path d=\"M84 40h50l-4 11H88z\" fill=\"#c0392b\"/><path d=\"M94 40h8l-1 11h-7zM110 40h8l1 11h-8z\" fill=\"#fff\"/><circle cx=\"109\" cy=\"25\" r=\"13\" fill=\"#fff\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><path d=\"M104 17v5M106.5 17v5M101.5 17v5M104 22v12\" stroke=\"#39424e\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><path d=\"M114 34V17q4 3 3 9h-3\" stroke=\"#39424e\" stroke-width=\"1.7\" fill=\"#39424e\"/><rect x=\"90\" y=\"57\" width=\"22\" height=\"18\" fill=\"#9fd0e6\" stroke=\"#8a5a34\" stroke-width=\"2\"/><rect x=\"117\" y=\"57\" width=\"11\" height=\"31\" fill=\"#8a5a34\"/></svg>"
+       ]
+      },
+      {
+       "q": "¿Qué hay en la cocina?",
+       "options": [
+        "a fridge and a washing machine",
+        "a fridge and a microwave",
+        "an oven and a microwave"
+       ],
+       "answer": 1,
+       "why": "“Hay un microondas” and “la nevera está en la cocina”. The washing machine is in the bathroom, and “no hay horno”.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"28\" y=\"18\" width=\"38\" height=\"74\" rx=\"4\" fill=\"#fff\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><path d=\"M28 42h38\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><path d=\"M35 28v9M35 48v16\" stroke=\"#8d979c\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M48 50h10v9h-10z\" fill=\"#f0b93a\"/><rect x=\"80\" y=\"46\" width=\"42\" height=\"46\" rx=\"3\" fill=\"#fff\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><path d=\"M80 57h42\" stroke=\"#8d979c\" stroke-width=\"2\"/><rect x=\"85\" y=\"49.5\" width=\"13\" height=\"4.5\" fill=\"#c8d2d6\"/><circle cx=\"114\" cy=\"51.7\" r=\"2.6\" fill=\"#3f78b5\"/><circle cx=\"101\" cy=\"74\" r=\"13\" fill=\"#5d6a70\"/><circle cx=\"101\" cy=\"74\" r=\"9.5\" fill=\"#9fd0e6\"/><path d=\"M92 76q5-5 9 0t9 0q-1 7-9 7.4t-9-7.4z\" fill=\"#3f78b5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"22\" y=\"18\" width=\"38\" height=\"74\" rx=\"4\" fill=\"#fff\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><path d=\"M22 42h38\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><path d=\"M29 28v9M29 48v16\" stroke=\"#8d979c\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M42 50h10v9h-10z\" fill=\"#f0b93a\"/><rect x=\"78\" y=\"66\" width=\"54\" height=\"26\" fill=\"#a9713f\"/><rect x=\"75\" y=\"62\" width=\"60\" height=\"5\" rx=\"1.5\" fill=\"#5a5f63\"/><path d=\"M105 68v24\" stroke=\"#7a5230\" stroke-width=\"2\"/><rect x=\"82\" y=\"34\" width=\"46\" height=\"28\" rx=\"3\" fill=\"#dfe3e6\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><rect x=\"87\" y=\"39\" width=\"26\" height=\"18\" fill=\"#39424e\"/><path d=\"M91 53h18M95 52q5-9 10 0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"121\" cy=\"42\" r=\"2\" fill=\"#d95d4e\"/><path d=\"M118 48h6M118 52h6\" stroke=\"#39424e\" stroke-width=\"2\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"20\" y=\"44\" width=\"46\" height=\"48\" rx=\"3\" fill=\"#e9e9e9\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><path d=\"M24 42h14M47 42h14\" stroke=\"#222\" stroke-width=\"4\"/><circle cx=\"29.0\" cy=\"51\" r=\"2.6\" fill=\"#39424e\"/><circle cx=\"38.3\" cy=\"51\" r=\"2.6\" fill=\"#39424e\"/><circle cx=\"47.6\" cy=\"51\" r=\"2.6\" fill=\"#39424e\"/><circle cx=\"56.9\" cy=\"51\" r=\"2.6\" fill=\"#39424e\"/><path d=\"M27 60h32\" stroke=\"#8d979c\" stroke-width=\"3\"/><rect x=\"26\" y=\"64\" width=\"34\" height=\"22\" rx=\"3\" fill=\"#39424e\"/><path d=\"M34 82q3-5 0-9M43 82q3-5 0-9M52 82q3-5 0-9\" stroke=\"#f08a3a\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"82\" y=\"66\" width=\"54\" height=\"26\" fill=\"#a9713f\"/><rect x=\"79\" y=\"62\" width=\"60\" height=\"5\" rx=\"1.5\" fill=\"#5a5f63\"/><path d=\"M109 68v24\" stroke=\"#7a5230\" stroke-width=\"2\"/><rect x=\"86\" y=\"34\" width=\"46\" height=\"28\" rx=\"3\" fill=\"#dfe3e6\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><rect x=\"91\" y=\"39\" width=\"26\" height=\"18\" fill=\"#39424e\"/><path d=\"M95 53h18M99 52q5-9 10 0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"125\" cy=\"42\" r=\"2\" fill=\"#d95d4e\"/><path d=\"M122 48h6M122 52h6\" stroke=\"#39424e\" stroke-width=\"2\"/></svg>"
+       ]
+      }
+     ],
+     "lesson": "In five of these six dialogues, the speakers name the wrong place or thing **before** the right one. Don't choose the first word you recognise. Wait for the sentence with no *no* in it, and use the second listening to check the other two pictures."
+    },
+    {
+     "type": "tip",
+     "md": "**Writing 1: answer the email, question by question.** Before you write, underline every **¿…?** in your friend's message and number the points in the instructions. Write one or two sentences for each point, in the same order, and tick it. Then ask your own questions.\n\nThis last part is easy to forget, because it isn't in the friend's email: it's only in the instructions. To reach the top mark, add one small detail that nobody asked for, such as *Mi vecina es muy simpática.*"
+    },
+    {
+     "type": "write",
+     "exam": "W1",
+     "title": "Writing · Tarea 1",
+     "instructions": "Usted ha recibido este correo de su amigo Marco. Escriba un correo de respuesta.",
+     "instructionsEn": "You have received this email from your friend Marco. Write a reply. In it you must cover every point.",
+     "note": "Longer version. The real task asks for 60–70 words.",
+     "words": [
+      45,
+      55
+     ],
+     "source": {
+      "title": "Asunto: ¡Mañana llego!",
+      "text": "¡Hola, {name}!\n\n¡Mañana llego a {city}! Muchas gracias por la habitación. Tú trabajas por la mañana: ¿dónde están las llaves? ¿Dónde está mi habitación? ¿Hay armario?\n\nPor la noche preparo la cena. ¿Qué hay en la cocina?\n\nUn abrazo,\nMarco",
+      "gloss": "*mañana* = tomorrow · *llego* = I arrive · *la cena* = dinner"
+     },
+     "points": [
+      "saludar (greet)",
+      "decir dónde están las llaves (where the keys are)",
+      "decir dónde está la habitación de Marco y qué muebles hay (where Marco's room is and what furniture there is)",
+      "decir qué hay en la cocina (what there is in the kitchen)",
+      "hacer dos preguntas a Marco (ask Marco two questions)",
+      "despedirse (say goodbye)"
+     ],
+     "bank": [
+      [
+       "Las llaves están en casa de mi vecina.",
+       "The keys are at my neighbour's home."
+      ],
+      [
+       "Tu habitación está al lado de… / entre … y …",
+       "Your room is next to… / between … and …"
+      ],
+      [
+       "Hay una cama, un armario y…",
+       "There's a bed, a wardrobe and…"
+      ],
+      [
+       "En la nevera hay…",
+       "In the fridge there is…"
+      ],
+      [
+       "El arroz está en el armario.",
+       "The rice is in the cupboard."
+      ],
+      [
+       "¿Viajas solo?",
+       "Are you travelling alone? (to a man)"
+      ],
+      [
+       "¿Necesitas una toalla?",
+       "Do you need a towel?"
+      ],
+      [
+       "¿Qué preparas para la cena?",
+       "What are you making for dinner?"
+      ],
+      [
+       "¡Hasta mañana!",
+       "See you tomorrow!"
+      ],
+      [
+       "Un abrazo,",
+       "a hug (friendly)"
+      ]
+     ],
+     "template": "¡Hola, Marco! Las llaves están ____. Tu habitación está ____. Hay ____, ____ y ____. En la cocina hay ____ y ____. ¿____? ¿____? ¡Hasta mañana! Un abrazo, ____",
+     "models": [
+      {
+       "level": 2,
+       "text": "¡Hola, Marco! ¿Qué tal? Las llaves están en casa de mi vecina. Tu habitación está al lado del baño. Hay una cama, una mesa y un armario. En la cocina hay arroz y tomates. ¿Viajas solo? ¿Qué preparas para la cena? ¡Hasta mañana! Un abrazo, {name}",
+       "note": "Every point covered, simple sentences."
+      },
+      {
+       "level": 3,
+       "text": "¡Hola, Marco! Mañana trabajo, pero las llaves están en casa de mi vecina Alicia, porque siempre está en casa. Tu habitación está entre el baño y el salón. Es pequeña, pero hay una cama cómoda y un armario. En la nevera hay tomates y pescado. ¿Viajas solo? ¿Necesitas una toalla? ¡Hasta mañana! Un abrazo, {name}",
+       "note": "Sentences joined with *pero*, *y* and *porque*, and extra details. *siempre* = always · *cómoda* = comfortable · *pescado* = fish"
+      }
+     ],
+     "mistakes": [
+      [
+       "Las llaves son en la mesa.",
+       "Las llaves están en la mesa.",
+       "Place uses estar."
+      ],
+      [
+       "al lado de el baño",
+       "al lado del baño",
+       "De + el = del."
+      ],
+      [
+       "Tu habitación esta al lado.",
+       "Tu habitación está al lado.",
+       "Está (is) has an accent."
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "md": "**Check it like an examiner:** did I cover all six points, with **one extra detail**? Are my sentences joined with *y, pero, porque*, and does every *está* and *están* have its accent?"
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Write the right form of estar",
+     "items": [
+      {
+       "q": "¿Dónde ____ (tú)?",
+       "accept": [
+        "estás",
+        "dónde estás"
+       ],
+       "why": "Tú → estás, with an accent."
+      },
+      {
+       "q": "Los platos ____ en el armario.",
+       "accept": [
+        "están"
+       ],
+       "why": "Los platos = ellos: están, with an accent."
+      },
+      {
+       "q": "Mi mujer y yo ____ en el salón.",
+       "accept": [
+        "estamos"
+       ],
+       "why": "Mi mujer y yo = nosotros: estamos."
+      },
+      {
+       "q": "Yo no ____ en casa ahora.",
+       "accept": [
+        "estoy"
+       ],
+       "why": "Yo → estoy."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Choose the correct option",
+     "items": [
+      {
+       "q": "The backpack is under the chair: La mochila está ____ la silla.",
+       "options": [
+        "encima de",
+        "debajo de",
+        "dentro de"
+       ],
+       "answer": 1,
+       "why": "Debajo de = under. Encima de = on top of, dentro de = inside."
+      },
+      {
+       "q": "The mirror is between the door and the window: El espejo está ____ la puerta y la ventana.",
+       "options": [
+        "entre",
+        "detrás de",
+        "al lado de"
+       ],
+       "answer": 0,
+       "why": "Entre … y … = between … and …"
+      },
+      {
+       "q": "La nevera está al lado ____ horno.",
+       "options": [
+        "de",
+        "de la",
+        "del"
+       ],
+       "answer": 2,
+       "why": "Horno is masculine: de + el = del."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Choose the correct word",
+     "items": [
+      {
+       "q": "____ alfombra es nueva.",
+       "options": [
+        "Esta",
+        "Está"
+       ],
+       "answer": 0,
+       "why": "Esta = this, with no accent. Está = is."
+      },
+      {
+       "q": "El hotel ____ cerca del aeropuerto.",
+       "options": [
+        "es",
+        "está"
+       ],
+       "answer": 1,
+       "why": "Place uses estar: está."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "D. Correct the mistake",
+     "items": [
+      {
+       "q": "Write the sentence without its mistake: Mi casa es lejos del centro.",
+       "accept": [
+        "Mi casa está lejos del centro"
+       ],
+       "why": "Place uses estar, never ser: está."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
