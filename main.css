@@ -159,22 +159,34 @@ label { display: block; margin: 12px 0; }
 .line { display: flex; gap: 8px; }
 .line input { flex: 1; min-width: 0; }
 .keys { display: none; grid-template-columns: repeat(9, 1fr); gap: 4px; margin-top: 6px; }
-.typed:focus-within .keys, .typed.on .keys { display: grid; }
+.typed:focus-within .keys { display: grid; }
 .keys button { padding: 0; min-height: 44px; font-size: 20px; }
 .result { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; background: var(--card); border-radius: 12px; padding: 12px 14px; }
 .result b { font-size: 22px; }
 .result button { margin-left: auto; }
 .point { display: flex; align-items: center; gap: 12px; min-height: 44px; margin: 0; }
 .point input { width: 24px; height: 24px; accent-color: var(--accent); flex: none; margin: 0; }
-textarea { width: 100%; min-height: 170px; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
 .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
-.rec { margin: 14px 0; }
-.rec audio { width: 100%; margin-top: 10px; }
-.live { border-color: var(--bad); color: var(--bad); }
 .scene { font-size: 44px; text-align: center; line-height: 1.4; }
 s.no { color: var(--bad); }
 .no { color: var(--bad); }
 .yes { color: var(--good); }
+
+
+/* words to tap */
+.tiles, .built { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.tiles button, .built button { min-height: 46px; padding: 6px 14px; text-align: left; overflow-wrap: anywhere; }
+.tiles button:disabled { opacity: .3; }
+.built { align-items: center; min-height: 64px; padding: 8px; border: 1px dashed var(--soft); border-radius: 12px; }
+.built button { border-color: var(--accent); }
+.gaps { line-height: 2.5; }
+.gap { display: inline-block; max-width: 100%; text-align: left; min-width: 58px; min-height: 40px; padding: 2px 12px; line-height: 1.4; color: var(--soft); border-style: dashed; vertical-align: middle; }
+.gap.now { border: 2px solid var(--accent); color: var(--accent); }
+.gap.full { color: var(--text); border-style: solid; font-weight: 650; }
+.whys { padding-left: 26px; margin: 8px 0 14px; font-size: 17px; }
+.whys li { margin: 0 0 8px; }
+.whys .good > b { color: var(--good); }
+.whys .bad > b { color: var(--bad); }
 
 /* dictionary */
 .find { flex: 1; min-width: 0; text-decoration: none; }

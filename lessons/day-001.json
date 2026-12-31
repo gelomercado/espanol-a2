@@ -81,9 +81,13 @@
       "test": "speaking", "task": "Tarea 1",
       "instructions": "Preséntese. Hable de estos puntos:",
       "instructionsEn": "Introduce yourself. Talk about these points.",
-      "note": "In the real exam you speak alone for 2–3 minutes on a topic. Today, three sentences are enough. Say them aloud three times.",
+      "note": "In the real exam you speak alone for 2–3 minutes. Today three sentences are enough. Choose the best answers, then read the model text aloud.",
       "bullets": ["salude (say hello)", "diga su nombre (say your name)", "despídase (say goodbye)"],
-      "prep": 3, "talk": 1,
+      "items": [
+        {"q": "The examiner says “Buenas tardes.” What do you answer?", "options": ["Buenas tardes.", "De nada.", "Hasta luego."], "answer": 0, "why": "Give the same greeting back. “Hasta luego” is for the end."},
+        {"q": "The examiner asks: “¿Cómo se llama?” (What is your name?)", "options": ["Me llamo Rosa.", "Muy bien, gracias.", "Encantada."], "answer": 0, "why": "“Me llamo…” gives your name. “Muy bien, gracias” answers “¿Cómo está?”"},
+        {"q": "Your talk is finished. How do you end it?", "options": ["Muchas gracias y hasta luego.", "Hola, buenas tardes.", "Me llamo Rosa."], "answer": 0, "why": "Say thank you and goodbye. The other two belong at the start."}
+      ],
       "model": "Hola, buenas tardes. Me llamo Rosa. Encantada. Muchas gracias y hasta luego.",
       "modelEn": "Hello, good afternoon. My name is Rosa. Pleased to meet you. Thank you very much and see you later. (A man says “encantado”.)"
     }

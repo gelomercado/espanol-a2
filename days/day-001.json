@@ -806,11 +806,7 @@
     {
      "type": "write",
      "title": "Hello to your class group",
-     "instructionsEn": "Write 4–5 sentences to your new Spanish class WhatsApp group.",
-     "words": [
-      25,
-      40
-     ],
+     "instructionsEn": "No long writing today. This is a message to your new Spanish class WhatsApp group. First see the points. Then complete it with the words in the box. Use each word once.",
      "points": [
       "greet everyone",
       "say your name and surname",
@@ -818,15 +814,51 @@
       "say you are a Spanish student",
       "say goodbye"
      ],
-     "template": "¡Hola a todos! ¿Qué tal? Me llamo ____ y mi apellido es ____. Soy de ____, pero vivo en ____. Soy estudiante de español. ¡Hasta luego!",
+     "box": [
+      "apellido",
+      "de",
+      "llamo",
+      "pero",
+      "soy"
+     ],
+     "gaps": "¡Hola a todos! ¿Qué tal? Me ____ {name} y mi ____ es Santos. Soy ____ Filipinas, ____ vivo en {city}. ____ estudiante de español. ¡Encantado de estar aquí! ¡Hasta luego! Un abrazo, {name}",
+     "items": [
+      {
+       "q": "Me ____ {name}.",
+       "answer": 2,
+       "why": "*Me llamo* = my name is."
+      },
+      {
+       "q": "Mi ____ es Santos.",
+       "answer": 0,
+       "why": "*Santos* is a surname: *el apellido*."
+      },
+      {
+       "q": "Soy ____ Filipinas.",
+       "answer": 1,
+       "why": "*Ser de* = be from."
+      },
+      {
+       "q": "Soy de Filipinas, ____ vivo en {city}.",
+       "answer": 3,
+       "why": "From one place, **but** living in another: *pero*."
+      },
+      {
+       "q": "____ estudiante de español.",
+       "answer": 4,
+       "why": "*Ser* says who or what you are: *soy*."
+      }
+     ],
+     "models": [
+      {
+       "text": "¡Hola a todos! ¿Qué tal? Me llamo {name} y mi apellido es Santos. Soy de Filipinas, pero vivo en {city}. Soy estudiante de español. ¡Encantado de estar aquí! ¡Hasta luego! Un abrazo, {name}",
+       "note": "A top answer. Every point is covered, and the sentences are joined with *y* and *pero*. Find the five points. *Santos* is only an example surname, and a woman writes *¡Encantada de estar aquí!*"
+      }
+     ],
      "bank": [
       [
-       "¡Hola a todos!",
-       "Hi everyone!"
-      ],
-      [
-       "Mi apellido es…",
-       "My surname is…"
+       "a todos",
+       "everyone"
       ],
       [
        "pero",
@@ -837,24 +869,49 @@
        "I live in…"
       ],
       [
-       "y",
-       "and"
+       "¡Encantado de estar aquí!",
+       "Happy to be here! (a woman says ¡Encantada…!)"
       ],
       [
-       "Un abrazo",
-       "a hug (friendly sign-off)"
+       "un abrazo",
+       "a hug (a friendly goodbye)"
       ]
-     ],
-     "models": [
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Choose the right answer",
+     "items": [
       {
-       "level": 2,
-       "text": "¡Hola a todos! ¿Qué tal? Me llamo {name}. Mi apellido es Santos. Soy de Filipinas y vivo en {city}. Soy estudiante de español. ¡Hasta luego!",
-       "note": "Every point covered, simple sentences."
+       "q": "Which sentence says where you are **from**?",
+       "options": [
+        "Vivo en {city}.",
+        "Soy estudiante.",
+        "Soy de Filipinas."
+       ],
+       "answer": 2,
+       "why": "*Ser de* = be from. *Vivo en…* says where you live."
       },
       {
-       "level": 3,
-       "text": "¡Hola a todos! ¿Qué tal? Me llamo {name} y mi apellido es Santos. Soy de Filipinas, pero vivo en {city}. Soy estudiante de español. ¡Encantado de estar aquí! ¡Hasta luego! Un abrazo, {name}",
-       "note": "Sentences joined with *y* and *pero*, a friendly opening and sign-off. *Encantado de estar aquí* = happy to be here (a woman writes *Encantada*). *Santos* is only an example surname."
+       "q": "A woman writes “nice to meet you” to her new class.",
+       "options": [
+        "¡Encantado!",
+        "¡Encantada!",
+        "¡Hasta luego!"
+       ],
+       "answer": 1,
+       "why": "A woman says *encantada*, and a man says *encantado*. *¡Hasta luego!* means “bye”."
+      },
+      {
+       "q": "How do you finish a message to a friend?",
+       "options": [
+        "Un abrazo, {name}",
+        "¡Hola a todos!",
+        "¿Qué tal?"
+       ],
+       "answer": 0,
+       "why": "*Un abrazo* comes at the end. The other two are for the start of a message."
       }
      ]
     }
@@ -966,10 +1023,8 @@
      "exam": "S1",
      "title": "Speaking · Tarea 1",
      "instructions": "Prepare una presentación de 45 segundos sobre usted. Hable de su nombre, de dónde es y dónde vive. Salude al principio y despídase al final.",
-     "instructionsEn": "Prepare a 45-second talk about yourself. Say your name, where you are from and where you live. Greet at the start and say goodbye at the end.",
-     "note": "Short version. In the real exam you talk for 2–3 minutes.",
-     "prep": 180,
-     "talk": 45,
+     "instructionsEn": "Prepare a short talk about yourself: say your name, where you are from and where you live. Greet at the start and say goodbye at the end. Today you learn how a good talk is built. Start with the examiner’s questions: hear each one, choose the best answer and say it aloud. Then read the model answer aloud twice, first slowly and then at a normal speed. After that, look only at its note card and say as much as you remember.",
+     "note": "Short version. In the real exam you talk for 2–3 minutes. You prepare notes first, and you may look at them while you speak.",
      "points": [
       "saludo (greeting)",
       "nombre y apellido",
@@ -977,23 +1032,62 @@
       "dónde vive",
       "despedida (goodbye)"
      ],
-     "examiner": [
-      [
-       "¿Cómo se llama usted?",
-       "What's your name? (formal)"
-      ],
-      [
-       "¿De dónde es usted?",
-       "Where are you from?"
-      ],
-      [
-       "¿Dónde vive?",
-       "Where do you live?"
-      ],
-      [
-       "¿Es usted estudiante?",
-       "Are you a student?"
-      ]
+     "items": [
+      {
+       "q": "¿Cómo se llama usted?",
+       "options": [
+        "Soy de Filipinas.",
+        "Me llamo {name} Santos.",
+        "Muy bien, gracias."
+       ],
+       "answer": 1,
+       "why": "The question asks for your name. *Muy bien, gracias* answers *¿Qué tal?*",
+       "say": "¿Cómo se llama usted?"
+      },
+      {
+       "q": "¿De dónde es usted?",
+       "options": [
+        "Soy de Filipinas.",
+        "Soy {name}.",
+        "Soy estudiante."
+       ],
+       "answer": 0,
+       "why": "*¿De dónde?* = where from.",
+       "say": "¿De dónde es usted?"
+      },
+      {
+       "q": "¿Dónde vive?",
+       "options": [
+        "Mi apellido es Santos.",
+        "Soy de Manila.",
+        "Vivo en {city}."
+       ],
+       "answer": 2,
+       "why": "*¿Dónde vive?* asks where you live now. *Soy de Manila* says where you are **from**.",
+       "say": "¿Dónde vive?"
+      },
+      {
+       "q": "¿Es usted estudiante?",
+       "options": [
+        "Sí, eres estudiante de español.",
+        "Sí, soy estudiante de español.",
+        "Sí, es estudiante de español."
+       ],
+       "answer": 1,
+       "why": "You talk about yourself: *yo soy*. *Eres* is for *tú*, and *es* is for *él, ella* or *usted*.",
+       "say": "¿Es usted estudiante?"
+      },
+      {
+       "q": "Muchas gracias. ¡Adiós!",
+       "options": [
+        "¡Hola! ¿Qué tal?",
+        "Me llamo {name}.",
+        "Gracias. ¡Hasta luego!"
+       ],
+       "answer": 2,
+       "why": "The examiner says goodbye, so you say goodbye too.",
+       "say": "Muchas gracias. ¡Adiós!"
+      }
      ],
      "cards": [
       "Saludo: ¡Hola! Buenos días.",
@@ -1234,7 +1328,15 @@
         "¿De dónde eres?"
        ],
        "why": "Question words carry an accent, and questions open with ¿.",
-       "strict": true
+       "strict": true,
+       "tiles": [
+        "¿De",
+        "De",
+        "dónde",
+        "donde",
+        "eres?",
+        "eres"
+       ]
       },
       {
        "q": "tambien",

@@ -17,7 +17,7 @@ let config, plan, curriculum, openedOn;
             t = texts, p = ticked points, m = self-marks 0-3, done = date finished
    mine = words added from the dictionary, looked = last words looked up */
 const KEY = 'dele-a2-progress';
-const VERSION = 6; // the same number as "version" in config.json: see newVersion()
+const VERSION = 7; // the same number as "version" in config.json: see newVersion()
 let state = { done: {}, scores: {}, texts: {}, theme: 'dark', days: {}, srs: {}, miss: {}, active: {}, best: {}, mine: {}, looked: [], name: '', city: '', slow: false };
 try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* start fresh */ }
 function save() {
@@ -63,7 +63,11 @@ const personal = s => {
   return s.replace(/\{name\}/g, () => put(state.name || 'Alex')).replace(/\{city\}/g, () => put(state.city || 'Dubái'));
 };
 async function getDay(n) {
-  if (!days.has(n)) days.set(n, JSON.parse(personal(await getText(dayUrl(n)))));
+  if (!days.has(n)) {
+    const d = JSON.parse(personal(await getText(dayUrl(n))));
+    eachBlock(d, b => (b.items || []).forEach(it => { if (b.box) it.options = b.box; if (it.tiles) shuffle(it.tiles); }));
+    days.set(n, d);
+  }
   return days.get(n);
 }
 
@@ -170,6 +174,25 @@ const isRight = (item, rec, key) => {
   return item.options ? v === item.answer : !!rec.o[key] || typed(item, v) !== 'no';
 };
 
+/* ---------- words to tap ----------
+   The answer is kept as text, so it is compared like a typed one. */
+const drafts = new Map(); // answers being built, by question
+function laid(item, v) { // which tiles make up the text v
+  const on = [];
+  for (let rest = v || ''; rest;) {
+    const fit = item.tiles.map((t, i) => [t, i]).filter(([t, i]) => !on.includes(i) && (rest + ' ').startsWith(t + ' ')).sort((a, b) => b[0].length - a[0].length)[0];
+    if (!fit) break;
+    on.push(fit[1]); rest = rest.slice(fit[0].length + 1);
+  }
+  return on;
+}
+const upper = s => s.charAt(0).toUpperCase() + s.slice(1);
+const tilesHtml = (item, v) => {
+  const on = laid(item, v), tile = (i, act, off) => `<button type="button" lang="es" data-do="${act}" data-x="${i}" ${off ? 'disabled' : ''}>${esc(item.tiles[i])}</button>`;
+  return `<div class="built" role="group" aria-label="Your answer">${on.map(i => tile(i, 'untile')).join('') || '<span class="soft">Tap the words in order</span>'}</div>
+    <div class="tiles" role="group" aria-label="Words to use">${item.tiles.map((_, i) => tile(i, 'tile', on.includes(i))).join('')}</div>`;
+};
+
 /* ---------- one question ----------
    rec holds the answers. shown = the result is visible. exam = choose now, check later. */
 const ACCENTS = `<div class="keys" aria-label="Spanish letters">${[...'áéíóúüñ¿¡'].map(c => `<button type="button" data-do="key" data-x="${c}">${c}</button>`).join('')}</div>`;
@@ -185,11 +208,13 @@ function itemHtml(item, key, rec, shown, exam) {
       const pic = item.pics && item.pics[i] ? `<span class="pic" aria-hidden="true">${item.pics[i]}</span>` : '';
       return `<button type="button" class="opt${cls}${item.pics ? ' card-opt' : ''}" data-do="pick" data-x="${i}" ${shown ? 'disabled' : ''} ${exam ? `aria-pressed="${i === v}"` : ''}><span class="abc">${item.options.length > 2 ? 'abc'[i] || 'defghijk'[i - 3] : ''}</span>${pic}<span>${esc(o)}</span></button>`;
     }).join('');
+  } else if (item.tiles && !shown) {
+    h += tilesHtml(item, exam ? v : drafts.get(item)) + (exam ? '' : '<button type="button" class="primary wide" data-do="built">Check</button>');
   } else if (!shown && exam) {
     h += `<div class="typed"><div class="line"><input type="text" lang="es" aria-label="Your answer" data-do="answer" value="${esc(v || '')}" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false"></div>${ACCENTS}</div>`;
   } else if (!shown) {
     h += `<form class="typed" data-do="type"><div class="line"><input type="text" lang="es" aria-label="Your answer" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="done"><button class="primary">Check</button></div>${ACCENTS}</form>`;
-  } else h += `<p class="given ${right ? 'yes' : 'no'}" lang="es">${esc(v || '(blank)')}</p>`;
+  } else h += `<p class="given ${right ? 'yes' : 'no'}" lang="es">${esc(item.tiles ? upper(v || '(blank)') : v || '(blank)')}</p>`;
   if (shown) {
     const near = right && item.accept && !rec.o[key] && typed(item, v) === 'accent';
     const good = item.accept && (item.accept.find(a => bare(a) === bare(v || '')) || item.accept[0]);
@@ -200,7 +225,7 @@ function itemHtml(item, key, rec, shown, exam) {
   return h + '</div>';
 }
 const passage = t => `<div class="text" lang="es">${t.title ? `<b class="title">${esc(t.title)}</b>` : ''}${esc(t.text)}
-  <button type="button" class="mini" data-do="say" data-x="${esc(t.text)}">${ICON.sound} Hear it</button></div>${gloss(t.gloss)}`;
+  ${t.text.includes('____') ? '' : `<button type="button" class="mini" data-do="say" data-x="${esc(t.text)}">${ICON.sound} Hear it</button>`}</div>${gloss(t.gloss)}`;
 const gloss = g => (g ? `<p class="gloss">${inline(g)}</p>` : '');
 
 /* ---------- blocks of a day ---------- */
@@ -209,9 +234,24 @@ const intro = b => `${b.exam ? '<p class="tag">Exam task</p>' : ''}${head(b)}${b
 const pairRow = ([es, en]) => `<div class="word"><div><div class="es" lang="es">${esc(es)}</div><div class="soft">${esc(en)}</div></div>${sayBtn(es.replace(/[()]/g, ''))}</div>`;
 const reveal = (label, html) => `<details class="reveal"><summary>${label}</summary><div>${html}</div></details>`;
 const bankHtml = b => (b.bank ? reveal('Useful phrases', b.bank.map(pairRow).join('')) : '');
-const RECORD = '<div class="rec"><button type="button" data-do="record">● Record yourself</button><div class="tape"></div></div>';
-const MARKS = ["I couldn't do it yet", 'Two or more points missing, or hard to understand', 'Easy to understand, with basic mistakes. One point missing at most (A2 level)', 'Every point covered, plus an extra detail, reason or opinion, in joined sentences'];
-const markHtml = (b, k, rec) => (b.exam ? `<div class="marks"><p><b>Mark yourself like an examiner</b></p>${MARKS.map((m, i) => `<button type="button" class="opt${rec.m[k] === i ? ' chosen' : ''}" data-do="mark" data-x="${i}" aria-pressed="${rec.m[k] === i}"><span class="abc">${i}</span><span>${m}</span></button>`).join('')}</div>` : '');
+const work = (b, k, rec) => (b.items ? (b.box ? boxHtml(b, k, rec) : items(b, k, rec)) + checkRow(b, k, rec) : '');
+const ready = (b, k, rec) => !b.items || blockScore(b, k, rec).seen === b.items.length; // the model text gives answers away
+const oldText = t => (t ? reveal('The text you wrote before', `<p class="pre" lang="es">${esc(t)}</p>`) : '');
+let aim = ''; // the gap that the next word goes to
+function boxHtml(b, k, rec) { // a text with gaps and a box of words
+  const parts = b.gaps.split('____'), put = b.items.map((_, i) => rec.a[`${k}.${i}`]), shown = !!rec.c[k];
+  const now = put[+aim.split('.')[2]] === undefined && aim.startsWith(k + '.') ? +aim.split('.')[2] : put.indexOf(undefined);
+  const word = (i, w) => (/(^|[.!?¿¡\n]|\n\S+:)\s*$/.test(parts.slice(0, i + 1).join('x')) ? upper(b.box[w]) : b.box[w]);
+  const gap = (it, i) => {
+    const v = put[i], own = v === undefined ? '' : esc(word(i, v)), good = `<b class="yes">${esc(word(i, it.answer))}</b>`;
+    return shown ? (v === it.answer || !own ? good : `<s class="no">${own}</s> ${good}`)
+      : `<button type="button" class="gap${own ? ' full' : i === now ? ' now' : ''}" data-do="gap" data-x="${i}" aria-label="Gap ${i + 1}: ${own || 'empty'}">${own || i + 1}</button>`;
+  };
+  return `<div class="text${shown ? '' : ' gaps'}" lang="es">${parts.map((p, i) => esc(p) + (b.items[i] ? gap(b.items[i], i) : '')).join('')}</div>` + (shown
+    ? `<ol class="whys">${b.items.map((it, i) => `<li class="${put[i] === it.answer ? 'good' : 'bad'}"><b lang="es">${esc(word(i, it.answer))}</b>${/[.!?]$/.test(b.box[it.answer]) ? '' : ':'} ${inline(it.why)}</li>`).join('')}</ol>`
+    : `<div class="tiles" role="group" aria-label="Words to use">${b.box.map((w, i) => `<button type="button" lang="es" data-do="fill" data-x="${i}" ${put.includes(i) ? 'disabled' : ''}>${esc(w)}</button>`).join('')}</div>
+      <p class="soft small">Tap a word to put it in the next gap. Tap a gap to choose it or to empty it.</p>`);
+}
 
 const BLOCK = {
   text: b => head(b) + md(b.md),
@@ -224,10 +264,10 @@ const BLOCK = {
   table: b => head(b) + tableHtml(b.head.map(esc), b.rows.map(r => r.map((c, i) => (i === b.say ? `<button type="button" class="hear" lang="es" data-do="say" data-x="${esc(c)}">${ICON.sound}<span>${esc(c)}</span></button>` : esc(c))))),
   examples: b => '<h3>Examples</h3>' + b.items.map(pairRow).join(''),
   repeat: b => `<h3 class="big">Listen and repeat</h3><p class="soft small">Play each line, then say it aloud three times.</p>` + b.items.map(x => `<div class="word"><div><div class="es" lang="es">${esc(x.es)}</div>${x.tip ? `<div class="small soft">${esc(x.tip)}</div>` : ''}</div>
-      <button type="button" class="say slow" data-do="slow" data-x="${esc(x.es)}" aria-label="Hear slowly: ${esc(x.es)}">slow</button>${sayBtn(x.es)}</div>`).join('') + RECORD,
+      <button type="button" class="say slow" data-do="slow" data-x="${esc(x.es)}" aria-label="Hear slowly: ${esc(x.es)}">slow</button>${sayBtn(x.es)}</div>`).join(''),
   dialogue: (b, k) => head(b) + `<button type="button" class="wide" data-do="lines" data-k="${k}">${ICON.sound} Hear the conversation</button><div class="chat">` +
     b.lines.map(l => `<div class="bubble${l.who === 'M' ? ' m' : ''}">${l.name ? `<b>${esc(l.name)}</b>` : ''}<span lang="es">${esc(l.text)}</span></div>`).join('') + `</div>${gloss(b.gloss)}`,
-  quiz: (b, k, rec) => intro(b) + (b.texts || []).map(passage).join('') + items(b, k, rec) + checkRow(b, k, rec),
+  quiz: (b, k, rec) => intro(b) + (b.texts || []).map(passage).join('') + work(b, k, rec),
   listen: (b, k, rec) => {
     const paired = b.tracks.length === b.items.length && b.tracks.length > 1, shown = !!rec.c[k];
     const track = (t, i) => {
@@ -238,25 +278,27 @@ const BLOCK = {
     return intro(b) + (paired ? b.items.map((it, i) => track(b.tracks[i], i) + itemHtml(it, `${k}.${i}`, rec, shown, true)).join('')
       : b.tracks.map(track).join('') + items(b, k, rec)) + checkRow(b, k, rec);
   },
-  write: (b, k, rec) => `${intro(b)}${b.source ? passage(b.source) : ''}<p><b>Cover every point</b>${b.words ? ` in ${b.words[0]}–${b.words[1]} words` : ''}</p>
-    ${b.points.map((p, i) => `<label class="point"><input type="checkbox" data-do="point" data-x="${i}" ${rec.p[k + '.' + i] ? 'checked' : ''}><span>${inline(p)}</span></label>`).join('')}
-    ${bankHtml(b)}${b.template ? reveal('Fill-in template', `<p lang="es">${esc(b.template)}</p>`) : ''}
-    <div class="typed on"><textarea lang="es" aria-label="Your text" placeholder="Escribe aquí…" data-do="write" autocorrect="off" spellcheck="false">${esc(rec.t[k] || '')}</textarea>${ACCENTS}</div><p class="soft small count">${counted(rec.t[k], b.words)}</p>
-    ${reveal('Compare with a model answer', b.models.map(m => `<p class="tag">${m.level ? `Level ${m.level}${m.level === 2 ? ' · pass' : ' · top'} · ` : ''}${plural(wordCount(m.text), 'word')}</p><div class="text" lang="es">${esc(m.text)}<button type="button" class="mini" data-do="say" data-x="${esc(m.text)}">${ICON.sound} Hear it</button></div>${gloss(m.note)}`).join('') +
-      (b.mistakes ? '<h3>Common mistakes</h3>' + b.mistakes.map(m => `<p><s class="no">${esc(m[0])}</s><br><span class="yes">${esc(m[1])}</span><br><span class="small soft">${esc(m[2])}</span></p>`).join('') : ''))}
-    <button type="button" class="wide" data-do="copyText">Copy my text for marking</button>${markHtml(b, k, rec)}`,
-  speak: (b, k, rec) => `${intro(b)}${b.image ? `<img class="photo" src="${esc(b.image.src)}" alt="${esc(b.image.alt)}">` : ''}
-    ${(b.options || [b]).map(o => (b.options ? `<h3>${inline(o.title)}</h3>` : '') + (o.points ? `<ul>${o.points.map(p => `<li>${inline(p)}</li>`).join('')}</ul>` : '')).join('')}${bankHtml(b)}
-    ${b.prep ? `<div class="row"><button type="button" data-do="timer" data-x="${b.prep}">Prepare: ${clock(b.prep)}</button><button type="button" data-do="timer" data-x="${b.talk}">Speak: ${clock(b.talk)}</button></div>` : ''}${b.prep ? RECORD : ''}
-    ${b.examiner ? `<h3>${b.exam === 'S3' ? "The role play: hear each line, then answer" : b.prep ? "Then answer the examiner's questions" : 'The questions'}</h3>` + b.examiner.map(pairRow).join('') : ''}${b.prep ? '' : RECORD}
-    ${(b.options || [b]).map((o, i) => { const n = b.options ? ` · Opción ${i + 1}` : ''; return (o.cards ? reveal('Example note card' + n, `<ol>${o.cards.map(c => `<li lang="es">${esc(c)}</li>`).join('')}</ol>`) : '') +
-      (o.model ? reveal('Compare with a model answer' + n, `<div class="text" lang="es">${esc(o.model)}<button type="button" class="mini" data-do="say" data-x="${esc(o.model)}">${ICON.sound} Hear it</button></div>${gloss(o.gloss)}`) : ''); }).join('')}${markHtml(b, k, rec)}`,
+  write: (b, k, rec) => {
+    const texts = b.models.map(m => `<p class="tag">${plural(wordCount(m.text), 'word')}</p>${passage({ text: m.text, gloss: m.note })}`).join('') +
+      (b.mistakes ? '<h3>Common mistakes</h3>' + b.mistakes.map(m => `<p><s class="no">${esc(m[0])}</s><br><span class="yes">${esc(m[1])}</span><br><span class="small soft">${esc(m[2])}</span></p>`).join('') : '');
+    return `${intro(b)}${b.source ? passage(b.source) : ''}${b.points ? `<p><b>The text must cover every point</b>${b.words ? ` in ${b.words[0]}–${b.words[1]} words` : ''}</p><ul>${b.points.map(p => `<li>${inline(p)}</li>`).join('')}</ul>` : ''}${bankHtml(b)}${(b.texts || []).map(passage).join('')}${work(b, k, rec)}
+      ${!b.items ? reveal('Read a model text', texts) : ready(b, k, rec) ? '<h3>Read the complete text aloud</h3>' + texts : ''}${oldText(rec.t[k])}`;
+  },
+  speak: (b, k, rec) => {
+    const all = b.options || [b], n = i => (b.options ? ` · Opción ${i + 1}` : '');
+    const models = all.map((o, i) => (!o.model ? '' : (b.items && !b.options ? (l, h) => `<h3>${l}</h3>${h}` : reveal)('Read the model answer aloud' + n(i), passage({ text: o.model, gloss: o.gloss }))) +
+      (o.cards ? reveal('Note card: say what you remember' + n(i), `<ol>${o.cards.map(c => `<li lang="es">${esc(c)}</li>`).join('')}</ol>`) : '')).join('');
+    return `${intro(b)}${b.image ? `<img class="photo" src="${esc(b.image.src)}" alt="${esc(b.image.alt)}">` : ''}
+      ${all.map(o => (b.options ? `<h3>${inline(o.title)}</h3>` : '') + (o.points ? `<ul>${o.points.map(p => `<li>${inline(p)}</li>`).join('')}</ul>` : '')).join('')}${bankHtml(b)}
+      ${b.examiner ? `<h3>${b.exam === 'S3' ? 'The role play: hear each line, then answer' : 'The questions'}</h3>` + b.examiner.map(pairRow).join('') : ''}
+      ${b.options ? models + (b.items ? "<h3>Now answer the examiner's questions</h3>" : '') : ''}${work(b, k, rec)}${!b.options && ready(b, k, rec) ? models : ''}`;
+  },
 };
 const plays = {}; // how often each recording was played since the app opened
-const isExam = b => !!b.exam || !!b.test || b.type === 'listen'; // answers are shown only after the whole block
+const isExam = b => !!b.exam || !!b.test || !!b.box || b.type === 'listen'; // answers are shown only after the whole block
 const items = (b, k, rec) => b.items.map((it, i) => itemHtml(it, `${k}.${i}`, rec, isExam(b) ? !!rec.c[k] : rec.a[`${k}.${i}`] !== undefined, isExam(b))).join('');
 function blockScore(b, k, rec) {
-  if (!b.items || (b.type !== 'quiz' && b.type !== 'listen')) return null;
+  if (!b.items || !['quiz', 'listen', 'write', 'speak'].includes(b.type)) return null;
   const ks = b.items.map((_, i) => `${k}.${i}`), seen = isExam(b) ? (rec.c[k] ? ks.length : 0) : ks.filter(x => rec.a[x] !== undefined).length;
   return { total: ks.length, seen, got: seen ? ks.filter((x, i) => isRight(b.items[i], rec, x)).length : 0 };
 }
@@ -268,11 +310,6 @@ function checkRow(b, k, rec) {
     <button type="button" data-do="again">Try again</button></div>${b.lesson ? `<div class="tip"><p class="tag">${b.test ? 'What your score means' : 'Exam lesson'}</p>${md(b.lesson)}</div>` : ''}`;
 }
 const wordCount = s => ((s || '').replace(/\d[\d ]*\d/g, '0').match(/[\p{L}\p{N}@][^\s]*/gu) || []).length;
-function counted(s, want) {
-  const n = wordCount(s);
-  return plural(n, 'word') + (want && n ? (n < want[0] ? ` · ${want[0] - n} more to go` : n > want[1] ? ` · ${n - want[1]} over the limit` : ' · right length') : '');
-}
-const clock = s => (s % 60 ? (s < 60 ? `${s} seconds` : `${Math.floor(s / 60)}:${pad(s % 60).slice(1)}`) : plural(s / 60, 'minute'));
 
 /* ---------- day helpers ---------- */
 const eachBlock = (day, fn) => day.sections.forEach(s => s.blocks.forEach((b, i) => fn(b, `${s.id}.${i}`, s)));
@@ -296,7 +333,7 @@ let renderId = 0, here = [], day, sectionNow, session;
 
 async function render() {
   const id = ++renderId;
-  stopAll();
+  hush();
   closeSheet();
   const from = here[0]; if (from === 'dictionary') browse.y = scrollY;
   here = location.hash.slice(2).split('/').filter(Boolean).map(decodeURIComponent);
@@ -395,7 +432,7 @@ const blockHtml = (b, k, rec) => `<section class="block b-${b.type}" data-b="${k
 async function finishPage(n) {
   day = await getDay(n);
   const rec = peek(n), t = dayScore(day), part = t.total ? t.got / t.total : 0, need = Math.ceil(t.total * PASS), wrong = [];
-  eachBlock(day, (b, k, s) => (b.items && (b.type === 'quiz' || b.type === 'listen') ? b.items : []).forEach((it, i) => {
+  eachBlock(day, (b, k, s) => (blockScore(b, k, rec) ? b.items : []).forEach((it, i) => {
     const key = `${k}.${i}`, shown = isExam(b) ? rec.c[k] : rec.a[key] !== undefined;
     if (shown && !isRight(it, rec, key)) wrong.push([it, s]);
   }));
@@ -405,23 +442,21 @@ async function finishPage(n) {
       ${t.parts.map(p => `<div class="bar-row"><span>${esc(p.name)}</span><span class="soft">${p.seen ? `${p.got} / ${p.total}` : 'not done'}</span><div class="meter"><i style="width:${p.got / p.total * 100}%"></i></div></div>`).join('')}</section>
     <button type="button" class="${rec.done ? '' : 'primary '}wide" data-do="finish">${rec.done ? `Finished on ${niceDate(rec.done)} (tap to undo)` : `Mark Día ${n} as finished`}</button>
     ${rec.done && n < config.daysReady && !peek(n + 1).done ? link(`day/${n + 1}`, `Study ahead: Día ${n + 1}`, 'btn primary') : ''}
-    <section class="panel"><h2>Get your work marked</h2><p>Copy your results and texts, then paste them in your DELE A2 project. Claude marks them like an examiner and brings your mistakes back in later days.</p><button type="button" class="wide" data-do="copyDay">Copy my results</button></section>
+    <section class="panel"><h2>Share your results</h2><p>Copy your results, then paste them in your DELE A2 project. Claude brings your mistakes back in later days.</p><button type="button" class="wide" data-do="copyDay">Copy my results</button></section>
     ${wrong.length ? `<section class="panel"><h2>${plural(wrong.length, 'mistake')} to fix</h2>${wrong.slice(0, 8).map(([it, s]) => `<p><span lang="es">${inline(it.q)}</span><br><b class="yes" lang="es">${esc(it.options ? it.options[it.answer] : it.accept[0])}</b> <span class="soft small">${esc(s.title.split(':')[0])}</span></p>`).join('')}${wrong.length > 8 ? `<p class="soft">And ${wrong.length - 8} more.</p>` : ''}${link('words/fix', 'Fix my mistakes', 'btn')}</section>` : ''}`;
 }
 function resultsText() {
   const n = day.day, rec = peek(n), t = dayScore(day), out = [`Día ${n} · my results`, `Score: ${t.got}/${t.total}${t.seen < t.total ? ` (${t.total - t.seen} not answered)` : ''}`];
   out.push(t.parts.filter(p => p.seen).map(p => `${p.name} ${p.got}/${p.total}`).join(' · '));
-  const wrong = [], texts = [], marks = [];
+  const wrong = [], texts = [];
   eachBlock(day, (b, k) => {
     if (blockScore(b, k, rec)) b.items.forEach((it, i) => {
       const key = `${k}.${i}`, v = rec.a[key];
       if ((isExam(b) ? rec.c[k] : v !== undefined) && !isRight(it, rec, key)) wrong.push(`- ${it.q} | my answer: ${v === undefined ? '(blank)' : it.options ? it.options[v] : v} | right: ${it.options ? it.options[it.answer] : it.accept[0]}`);
     });
     if (b.type === 'write' && rec.t[k]) texts.push(`\n${b.title} (${plural(wordCount(rec.t[k]), 'word')}):\n${rec.t[k]}`);
-    if (rec.m[k] !== undefined) marks.push(`${b.title}: ${rec.m[k]}/3`);
   });
   if (wrong.length) out.push('\nMistakes:', ...wrong);
-  if (marks.length) out.push('\nMy own marks: ' + marks.join(' · '));
   return out.concat(texts, texts.length ? '\nPlease mark my writing like a DELE examiner.' : []).join('\n');
 }
 
@@ -526,9 +561,9 @@ async function progressPage() {
     const rec = peek(n), sc = dayScore(d);
     if (sc.seen) rows.push([n, d.topicEn, sc]);
     eachBlock(d, (b, k) => {
-      const skill = b.type === 'listen' ? 'listening' : b.skill, x = blockScore(b, k, rec);
-      if (skill && x) { sum[skill][0] += x.got; sum[skill][1] += x.seen; }
-      if (b.exam && rec.m[k] !== undefined) { const m = b.type === 'write' ? 'writing' : 'speaking'; sum[m][0] += rec.m[k]; sum[m][1] += 3; }
+      const skill = { listen: 'listening', write: 'writing', speak: 'speaking' }[b.type] || b.skill, x = blockScore(b, k, rec);
+      if (skill && x && x.seen) { sum[skill][0] += x.got; sum[skill][1] += x.seen; }
+      else if (b.exam && rec.m[k] !== undefined) { sum[skill][0] += rec.m[k]; sum[skill][1] += 3; } // own marks from before version 7
     });
   }
   const points = k => (sum[k][1] ? sum[k][0] / sum[k][1] * 25 : null);
@@ -539,7 +574,7 @@ async function progressPage() {
   };
   const doneDays = plan.days.filter(d => peek(d.day).done).length;
   return `<h1>Progress</h1><div class="stats"><div><b>${doneDays}</b><span>of 105 days</span></div><div><b>${streak()}</b><span>in a row</span></div><div><b>${studyDates().size}</b><span>days studied</span></div></div>
-    <p class="soft">In the exam you need 30 of 50 points in each group. These figures come from your short practice tasks and your own marks for writing and speaking, so treat them as a guide.</p>
+    <p class="soft">In the exam you need 30 of 50 points in each group. These figures come from your short practice tasks, so treat them as a guide. Writing and speaking count your answers to questions, and the exam is harder: there you write the text and speak yourself.</p>
     ${group('Reading + Writing', 'reading', 'writing')}${group('Listening + Speaking', 'listening', 'speaking')}
     ${rows.length ? `<section class="panel"><h2>Your days</h2>${rows.map(([n, t, s]) => link(`day/${n}/finish`, `<span class="num${peek(n).done ? ' ok' : ''}">${n}</span><span><b>${esc(t)}</b><small>${s.got} of ${s.seen} right</small></span>`, 'dayrow')).join('')}</section>` : ''}
     <form class="panel" data-do="who"><h2>Settings</h2><label>First name<input name="name" type="text" value="${esc(state.name)}" autocomplete="given-name"></label><label>City where you live<input name="city" type="text" value="${esc(state.city)}" placeholder="Dubái" autocomplete="off"></label>
@@ -575,13 +610,10 @@ function examHtml(t, i) {
   if (t.test === 'reading') h += t.texts.map(passage).join('');
   if (t.test === 'listening') h += t.tracks.map((x, n) => `<div class="track"><b>${esc(x.label)}</b><div class="row"><button type="button" class="primary" data-do="shortPlay" data-x="${i},${n}">▶ Play</button><button type="button" data-do="shortPlay" data-x="${i},${n},slow">Slow</button></div>
     ${reveal('Show transcript', `<div class="pre" lang="es">${x.lines.map(l => esc((l.name ? l.name + ': ' : '') + l.text)).join('\n')}</div>`)}</div>`).join('');
-  if (t.items) return h + t.items.map(q => question(q, 'exam', t.fixed)).join('') + '</section>';
+  if (t.items && !t.model) return h + t.items.map(q => question(q, 'exam', t.fixed)).join('') + '</section>';
   if (t.scene) h += `<div class="scene" role="img" aria-label="${esc(t.sceneEn)}">${esc(t.scene)}</div><p class="small soft">${esc(t.sceneEn)}</p>`;
   h += `<ul>${t.bullets.map(b => `<li lang="es">${esc(b)}</li>`).join('')}</ul>`;
-  if (t.test === 'writing') h += `<p><b>${t.words[0]}–${t.words[1]} words</b></p><div class="typed on"><textarea data-do="shortWrite" data-x="${i}" aria-label="Your text" lang="es" placeholder="Escribe aquí…">${esc(state.texts[lesson.day + '-' + i] || '')}</textarea>${ACCENTS}</div><p class="small soft count">${counted(state.texts[lesson.day + '-' + i], t.words)}</p>
-    <h3>Check your text</h3><ul>${t.checklist.map(c => `<li>${esc(c)}</li>`).join('')}</ul>`;
-  else h += `<div class="row"><button type="button" data-do="timer" data-x="${t.prep * 60}">Prepare: ${t.prep} min</button><button type="button" data-do="timer" data-x="${t.talk * 60}">Speak: ${t.talk} min</button></div>${RECORD}`;
-  return h + reveal('Compare with a model answer', `${passage({ text: t.model })}<p class="small soft">${esc(t.modelEn)}</p>`) + '</section>';
+  return h + t.items.map(q => question(q, 'exam')).join('') + reveal('Read the model text aloud', `${passage({ text: t.model })}<p class="small soft">${esc(t.modelEn)}</p>`) + oldText(state.texts[lesson.day + '-' + i]) + '</section>';
 }
 async function reviewHtml(l) {
   let h = '';
@@ -610,49 +642,6 @@ async function shortPage(n) {
     card('5. Quick quiz', `<p id="score" class="soft">${sc ? `Last score: ${sc.got} / ${sc.total}` : `${l.quiz.length} questions`}</p>` + l.quiz.map(q => question(q, 'quiz')).join('')) +
     card('6. Remember these?', review) +
     `<button type="button" class="wide ${state.done[n] ? '' : 'primary'}" data-do="shortDone">${state.done[n] ? 'Done (tap to undo)' : 'Mark as done'}</button>`;
-}
-
-/* ---------- timer and recorder ---------- */
-let ticking, timerBtn, recorder;
-function stopTimer() {
-  clearInterval(ticking);
-  if (timerBtn) timerBtn.textContent = timerBtn.dataset.label;
-  timerBtn = null;
-}
-function stopRecorder() { if (recorder && recorder.state !== 'inactive') recorder.stop(); recorder = null; }
-function stopAll() { stopTimer(); stopRecorder(); hush(); }
-function timer(btn) {
-  const same = btn === timerBtn;
-  stopTimer();
-  if (same) return;
-  timerBtn = btn; btn.dataset.label = btn.textContent;
-  const end = Date.now() + btn.dataset.x * 1000;
-  const tick = () => {
-    const s = Math.max(0, Math.ceil((end - Date.now()) / 1000));
-    btn.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')} · tap to stop`;
-    if (!s) { stopTimer(); toast('Time is up.'); }
-  };
-  tick(); ticking = setInterval(tick, 250);
-}
-async function recordVoice(btn) {
-  if (recorder) return stopRecorder();
-  hush();
-  if (!window.MediaRecorder || !navigator.mediaDevices) return toast('This phone cannot record here. Use the Voice Memos app instead.');
-  let stream;
-  try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { return toast('The microphone is off for this app. Allow it, or use the Voice Memos app.'); }
-  if (!btn.isConnected || recorder) return stream.getTracks().forEach(t => t.stop());
-  const bits = [], r = recorder = new MediaRecorder(stream);
-  r.ondataavailable = e => bits.push(e.data);
-  r.onstop = () => {
-    stream.getTracks().forEach(t => t.stop());
-    if (recorder === r) recorder = null;
-    if (!btn.isConnected) return;
-    btn.textContent = '● Record again'; btn.classList.remove('live');
-    const tape = btn.nextElementSibling, old = tape.querySelector('audio');
-    if (old) URL.revokeObjectURL(old.src);
-    tape.innerHTML = `<audio controls src="${URL.createObjectURL(new Blob(bits, { type: r.mimeType }))}"></audio><p class="soft small">Your recording is not saved. It goes when you leave this page.</p>`;
-  };
-  r.start(); btn.textContent = '■ Stop recording'; btn.classList.add('live');
 }
 
 async function copy(text, note) {
@@ -1006,6 +995,15 @@ function give(el, value) {
   if (!isExam(at.b)) judge(at.b, key, rec);
   studied(); redraw(at, key);
 }
+function lay(b, x, off) { // put a word tile in the answer, or take it out
+  const key = b.closest('.q').dataset.k, at = session ? null : blockAt(b), item = itemOf(b), rec = at && isExam(at.b) ? record(day.day) : null;
+  const on = laid(item, rec ? rec.a[key] : drafts.get(item));
+  if (off) on.splice(on.indexOf(+x), 1); else on.push(+x);
+  const v = on.map(i => item.tiles[i]).join(' ');
+  if (!rec) drafts.set(item, v); else if (v) rec.a[key] = v; else delete rec.a[key];
+  studied(); if (at) redraw(at, key); else drawSession();
+}
+const itemOf = b => (session ? session.list[session.i].item : blockAt(b).b.items[+b.closest('.q').dataset.k.split('.')[2]]);
 const DO = {
   say: (b, x) => say([{ text: x, who: 'F' }], rate(), b),
   slow: (b, x) => say([{ text: x, who: 'F' }], 0.5, b),
@@ -1018,6 +1016,15 @@ const DO = {
   },
   trackOf: b => say(session.list[session.i].track.lines, 0.9, b),
   pick: (b, x) => give(b, +x),
+  tile: (b, x) => lay(b, x),
+  untile: (b, x) => lay(b, x, true),
+  built: b => { const it = itemOf(b), v = drafts.get(it); if (!v) return toast('Tap the words first.'); drafts.delete(it); give(b, v); },
+  gap: (b, x) => { const at = blockAt(b); aim = `${at.k}.${x}`; delete record(day.day).a[aim]; save(); redraw(at); },
+  fill: (b, x) => {
+    const at = blockAt(b), rec = record(day.day), free = at.b.items.map((_, i) => `${at.k}.${i}`).filter(key => rec.a[key] === undefined);
+    if (!free.length) return toast('Every gap is full. Tap a word in the text to take it out.');
+    rec.a[free.includes(aim) ? aim : free[0]] = +x; aim = ''; studied(); redraw(at);
+  },
   mine: b => {
     const key = b.closest('.q').dataset.k;
     if (session) { session.rec.o[key] = 1; const m = session.list[session.i].miss; if (m) delete state.miss[m]; save(); return drawSession(); }
@@ -1034,8 +1041,6 @@ const DO = {
     at.b.items.forEach((_, i) => { delete rec.a[`${at.k}.${i}`]; delete rec.o[`${at.k}.${i}`]; }); delete rec.c[at.k];
     save(); redraw(at).scrollIntoView({ block: 'start' });
   },
-  mark: (b, x) => { const at = blockAt(b); record(day.day).m[at.k] = +x; studied(); redraw(at); },
-  copyText: b => { const at = blockAt(b), t = peek(day.day).t[at.k]; if (!t) return toast('Write your text first.'); copy(`Día ${day.day} · ${at.b.title}\n\n${t}\n\nPlease mark it like a DELE examiner.`, 'Copied. Paste it in your DELE A2 project.'); },
   copyDay: () => copy(resultsText(), 'Copied. Paste it in your DELE A2 project.'),
   step: (b, x) => { record(day.day).s[sectionNow.id] = 1; studied(); go(`day/${day.day}/${x}`); },
   finish: () => {
@@ -1077,10 +1082,8 @@ const DO = {
     }
   },
   nextQ: () => { session.i++; hush(); drawSession(); scrollTo(0, 0); },
-  record: b => recordVoice(b),
-  timer: b => timer(b),
   key: (b, x) => {
-    const el = b.closest('.typed').querySelector('input, textarea');
+    const el = b.closest('.typed').querySelector('input');
     el.setRangeText(x, el.selectionStart, el.selectionEnd, 'end'); el.focus(); el.dispatchEvent(new Event('input', { bubbles: true }));
   },
   theme: () => { state.theme = state.theme === 'dark' ? 'light' : 'dark'; setTheme(); save(); },
@@ -1134,9 +1137,6 @@ let askTimer;
 app.addEventListener('input', async e => {
   const el = e.target, k = el.dataset.do;
   if (k === 'answer') { const r = record(day.day), q = el.closest('.q').dataset.k, v = el.value.trim(); if (v) r.a[q] = v; else delete r.a[q]; save(); }
-  else if (k === 'write') { const at = blockAt(el); record(day.day).t[at.k] = el.value; studied(); at.el.querySelector('.count').textContent = counted(el.value, at.b.words); }
-  else if (k === 'point') { const at = blockAt(el), r = record(day.day); if (el.checked) r.p[at.k + '.' + el.dataset.x] = 1; else delete r.p[at.k + '.' + el.dataset.x]; save(); }
-  else if (k === 'shortWrite') { state.texts[lesson.day + '-' + el.dataset.x] = el.value; save(); el.closest('.task').querySelector('.count').textContent = counted(el.value, lesson.exam[el.dataset.x].words); }
   else if (k === 'ask') {
     asked = el.value; clearTimeout(askTimer);
     askTimer = setTimeout(async () => { const q = asked, d = await openDict(), h = await searchHtml(d, q); if (q === asked && $('found')) $('found').innerHTML = h; }, 150);

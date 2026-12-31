@@ -224,7 +224,17 @@
         "la familia de javier"
        ],
        "why": "“Esta noche ceno con la familia de Javier.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "con",
+        "en",
+        "la",
+        "familia",
+        "de",
+        "Javier",
+        "Marta",
+        "academia"
+       ]
       },
       {
        "q": "¿Dónde trabaja Julia?",
@@ -234,7 +244,15 @@
         "julia trabaja en un banco"
        ],
        "why": "“Trabaja en un banco.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "en",
+        "un",
+        "banco",
+        "la",
+        "universidad",
+        "con"
+       ]
       },
       {
        "q": "¿Cuántos años tiene Ramón? (Write the number in words.)",
@@ -258,7 +276,15 @@
         "marina es inteligente y alegre"
        ],
        "why": "“Es alegre e inteligente.” ¿Cómo es? asks for a description.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "alegre",
+        "e",
+        "y",
+        "inteligente",
+        "alta",
+        "morena"
+       ]
       },
       {
        "q": "¿Quién no come uvas?",
@@ -269,7 +295,17 @@
         "la abuela de javier y rafael no comen uvas"
        ],
        "why": "“Yo no como uvas, y la abuela de Javier tampoco.” Tampoco tells you that she doesn't eat them either.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "Rafael",
+        "y",
+        "la",
+        "abuela",
+        "madre",
+        "de",
+        "Javier",
+        "Marina"
+       ]
       }
      ]
     },
@@ -315,30 +351,74 @@
     },
     {
      "type": "speak",
-     "title": "Describe one person completely",
-     "instructionsEn": "Choose someone in your family or a friend. Speak for one minute without notes, and answer the questions in this order. You can take one minute to prepare.",
-     "prep": 60,
-     "talk": 60,
-     "examiner": [
-      [
-       "¿Quién es y cuántos años tiene?",
-       "Who is it, and how old is he or she?"
-      ],
-      [
-       "¿Cómo es? (aspecto físico y personalidad)",
-       "What does the person look like, and what is he or she like?"
-      ],
-      [
-       "¿Dónde trabaja o estudia? ¿Cuáles son sus actividades?",
-       "Where does he or she work or study? What does he or she do?"
-      ],
-      [
-       "¿Con quién vive?",
-       "Who does he or she live with?"
-      ]
+     "title": "Answer the examiner",
+     "instructionsEn": "The examiner asks about people in your life. Hear each question, choose the best answer and say it aloud. Then read the model answer aloud twice. It describes one person completely.",
+     "items": [
+      {
+       "q": "¿Cómo es su mejor amigo?",
+       "options": [
+        "Es alto y muy divertido.",
+        "Tiene treinta años.",
+        "Trabaja en un hotel."
+       ],
+       "answer": 0,
+       "why": "*¿Cómo es?* asks for a description. The other two give his age and his job.",
+       "say": "¿Cómo es su mejor amigo?"
+      },
+      {
+       "q": "¿A qué se dedica su hermana?",
+       "options": [
+        "Es muy trabajadora.",
+        "Es enfermera.",
+        "Vive con mis padres."
+       ],
+       "answer": 1,
+       "why": "*¿A qué se dedica?* asks about the job. *Trabajadora* is her personality.",
+       "say": "¿A qué se dedica su hermana?"
+      },
+      {
+       "q": "¿Cuántos años tiene su padre?",
+       "options": [
+        "Es mayor.",
+        "Es sesenta años.",
+        "Tiene sesenta años."
+       ],
+       "answer": 2,
+       "why": "Age uses *tener*. *Es mayor* is good Spanish, but it doesn’t give the age.",
+       "say": "¿Cuántos años tiene su padre?"
+      },
+      {
+       "q": "Yo no como carne. ¿Y usted? (carne = meat)",
+       "options": [
+        "Yo tampoco.",
+        "Yo también.",
+        "Yo no también."
+       ],
+       "answer": 0,
+       "why": "The sentence is negative: *tampoco*. *También* agrees only with a positive sentence, and *no también* isn’t Spanish.",
+       "say": "Yo no como carne. ¿Y usted?"
+      },
+      {
+       "q": "¿Con quién vive usted?",
+       "options": [
+        "Vivo en un piso.",
+        "Vivo con dos amigos.",
+        "Vivo en {city}."
+       ],
+       "answer": 1,
+       "why": "*¿Con quién?* = who with. The other two answer *¿Dónde?*",
+       "say": "¿Con quién vive usted?"
+      }
+     ],
+     "cards": [
+      "hermana, Joy, 26",
+      "baja, morena, pelo largo, gafas",
+      "trabajadora, un poco tímida, amable",
+      "hospital: médicos, pacientes · inglés por la noche",
+      "padres, Manila · no carne, yo tampoco"
      ],
      "model": "Hablo de mi hermana. Se llama Joy y tiene veintiséis años. Es baja y morena, tiene el pelo largo y lleva gafas. Es muy trabajadora y un poco tímida, pero es muy amable. Trabaja en un hospital: ayuda a los médicos y cuida a los pacientes. También estudia inglés por la noche. Vive con mis padres en Manila. No come carne, y yo tampoco.",
-     "gloss": "*Joy* is an example. *carne* = meat. Listen to your recording and check three things: *es*, *tiene* or *lleva*; the endings *-o / -a*; and the verb endings for *él / ella* (*trabaj**a***, *viv**e***)."
+     "gloss": "*Joy* is an example. *carne* = meat. The answer has everything: who, age, looks, personality, job and home. Then look only at the note card and say as much as you remember."
     }
    ]
   },
@@ -350,35 +430,111 @@
     {
      "type": "write",
      "title": "A person in your life",
-     "instructionsEn": "Write a message to Elena, a Spanish friend, about a person in your life. Close your notes first. Then use the grammar step to check your message before you look at the model.",
-     "words": [
-      35,
-      45
-     ],
+     "instructionsEn": "No long writing today. In the exam you could write to a friend about a person in your life. First see the points. Then complete the message with the words in the box. Use each word once.",
      "points": [
       "greet your friend",
-      "who the person is, and his or her age",
-      "what the person looks like and is like",
-      "the person's job or studies",
-      "something you both do or don't do, with *también* or *tampoco*",
+      "say who the person is, and his or her age",
+      "say what the person looks like and is like",
+      "say what the person’s job is",
+      "say something you both do or don’t do",
       "say goodbye"
+     ],
+     "box": [
+      "años",
+      "callado",
+      "es",
+      "lleva",
+      "pero",
+      "también",
+      "tampoco",
+      "trabaja"
+     ],
+     "gaps": "¡Hola, Elena! Mi amigo Ryan tiene treinta y cinco ____. ____ alto, ____ gafas y es un poco ____, ____ es muy generoso. ____ en un hotel, y yo ____. Ryan no habla francés, y yo ____. ¿Y tu mejor amiga? Un abrazo, {name}",
+     "items": [
+      {
+       "q": "Mi amigo Ryan tiene treinta y cinco ____.",
+       "answer": 0,
+       "why": "Age: *tener* + number + *años*."
+      },
+      {
+       "q": "Ryan ____ alto.",
+       "answer": 2,
+       "why": "*Ser* + what a person looks like."
+      },
+      {
+       "q": "Ryan ____ gafas.",
+       "answer": 3,
+       "why": "Glasses and clothes use *llevar*."
+      },
+      {
+       "q": "Es un poco ____.",
+       "answer": 1,
+       "why": "*Callado* = quiet, a word for his personality."
+      },
+      {
+       "q": "Es un poco callado, ____ es muy generoso.",
+       "answer": 4,
+       "why": "*Pero* joins two ideas that contrast."
+      },
+      {
+       "q": "Ryan ____ en un hotel.",
+       "answer": 7,
+       "why": "His job: *trabajar en* + place."
+      },
+      {
+       "q": "Ryan trabaja en un hotel, y yo ____.",
+       "answer": 5,
+       "why": "The first part is positive: *también*."
+      },
+      {
+       "q": "Ryan no habla francés, y yo ____.",
+       "answer": 6,
+       "why": "The first part is negative: *tampoco*."
+      }
      ],
      "models": [
       {
-       "level": 2,
-       "text": "¡Hola, Elena! ¿Qué tal? Mi amigo Ryan tiene treinta y cinco años. Es alto y moreno. Es muy simpático. Trabaja en un hotel. Yo trabajo en un hotel también. No hablamos francés. ¡Hasta luego! {name}",
-       "note": "Every point covered, simple sentences."
+       "text": "¡Hola, Elena! Mi amigo Ryan tiene treinta y cinco años. Es alto, lleva gafas y es un poco callado, pero es muy generoso. Trabaja en un hotel, y yo también. Ryan no habla francés, y yo tampoco. ¿Y tu mejor amiga? Un abrazo, {name}",
+       "note": "Find the six points, and see how *y*, *pero*, *también* and *tampoco* join the sentences. *Tu mejor amiga* = your best friend."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "You are the examiner",
+     "instructionsEn": "Another student wrote this message for the same task. One of the six points is missing.",
+     "texts": [
+      {
+       "text": "¡Hola, Elena! ¿Qué tal? Mi prima Ana tiene treinta años. Es baja y morena, y es muy alegre. Trabaja en una tienda. ¡Hasta luego!"
+      }
+     ],
+     "items": [
+      {
+       "q": "Which point is missing?",
+       "options": [
+        "who the person is, and her age",
+        "the person’s job",
+        "something you both do or don’t do"
+       ],
+       "answer": 2,
+       "why": "Ana is a cousin of thirty who works in a shop, so two of the points are there. Nothing says what the two of them have in common."
       },
       {
-       "level": 3,
-       "text": "¡Hola, Elena! Mi amigo Ryan tiene treinta y cinco años. Es alto, lleva gafas y es un poco callado, pero es muy generoso. Trabaja en un hotel, y yo también. Ryan no habla francés, y yo tampoco. ¿Y tu mejor amiga? Un abrazo, {name}",
-       "note": "Sentences joined with *y*, *pero*, *también* and *tampoco*, and a question for the reader. *Tu mejor amiga* = your best friend."
+       "q": "Which sentence covers that point?",
+       "options": [
+        "Ana no lee mucho, y yo tampoco.",
+        "Ana no lee mucho, y yo también.",
+        "Ana es muy simpática."
+       ],
+       "answer": 0,
+       "why": "After a negative you need *tampoco*. The sentence with *también* has a mistake, and the last one only adds more about her personality."
       }
      ]
     },
     {
      "type": "tip",
-     "md": "**Check it like an examiner**\n\n- **The task, about one third of the mark:** did I cover every point? Did I add one extra detail, reason or opinion?\n- **The language, about two thirds:** are my sentences joined with *y, pero, también*? Can a Spanish friend understand everything at the first reading?"
+     "md": "**How examiners mark writing**\n\n- **The task, about one third of the mark:** the text covers every point, and the best ones add an extra detail, reason or opinion.\n- **The language, about two thirds:** the sentences are joined with *y, pero, también*, and a Spanish friend understands everything at the first reading."
     }
    ]
   },
@@ -748,12 +904,18 @@
        "why": "A full negative answer has no twice: No, no leo… Study again: Días 12 and 13."
       },
       {
-       "q": "Write the sentence without its two mistakes: Mi madre es los ojos verdes y trabaja a un hospital.",
+       "q": "Two words are wrong. Type the two right words: Mi madre es los ojos verdes y trabaja a un hospital.",
        "accept": [
+        "tiene, en",
+        "tiene en",
+        "tiene y en",
+        "tiene / en",
+        "tiene - en",
+        "tiene · en",
         "Mi madre tiene los ojos verdes y trabaja en un hospital",
         "mi madre tiene ojos verdes y trabaja en un hospital"
        ],
-       "why": "Eyes use tener (Día 9), and the place where you work takes en (Día 4)."
+       "why": "Mi madre **tiene** los ojos verdes y trabaja **en** un hospital. Eyes use tener (Día 9), and the place where you work takes en (Día 4)."
       }
      ],
      "lesson": "| Your score | What to do |\n|---|---|\n| **17–20** | Excellent. Go on to Week 3. |\n| **14–16** | On track. Study again the days you missed. |\n| **12–13** | Close. Repeat the grammar step of the days you missed before Día 16. |\n| **0–11** | Copy your results on the next page and paste them in your DELE A2 project, so the next lessons can bring back your weak points. |"

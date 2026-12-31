@@ -60,9 +60,14 @@
       "test": "speaking", "task": "Tarea 1",
       "instructions": "Hable de usted y de un amigo o una amiga. Hable de estos puntos:",
       "instructionsEn": "Talk about yourself and a friend. Cover these points.",
-      "note": "The real task is 2–3 minutes with about 5 points. Today aim for 30–60 seconds.",
+      "note": "The real task is 2–3 minutes with about 5 points. Choose the best answer to each question, then read the model text aloud.",
       "bullets": ["cómo se llama usted", "de dónde es", "si es estudiante", "cómo se llama su amigo o amiga", "de dónde es su amigo o amiga"],
-      "prep": 3, "talk": 1,
+      "items": [
+        {"q": "¿De dónde es usted?", "options": ["Soy de Filipinas, de Manila.", "Soy estudiante de español.", "Es de Cebú."], "answer": 0, "why": "“¿De dónde?” asks where you are from, and “I am” is “soy”."},
+        {"q": "¿Es usted estudiante?", "options": ["Sí, soy estudiante de español.", "Sí, es estudiante de español.", "Sí, eres estudiante de español."], "answer": 0, "why": "You talk about yourself, so the verb is “soy”."},
+        {"q": "¿Cómo se llama su amiga?", "options": ["Mi amiga se llama Julia.", "Me llamo Julia.", "Mi amiga es de Cebú."], "answer": 0, "why": "“Se llama” is for another person. “Me llamo” is for you."},
+        {"q": "¿De dónde es su amiga?", "options": ["Es de Cebú.", "Soy de Cebú.", "Es profesora."], "answer": 0, "why": "For your friend, use “es”. “Es profesora” gives her job."}
+      ],
       "model": "Hola, buenas tardes. Me llamo Marco y mi apellido es Santos. Soy de Filipinas, de Manila. Soy estudiante de español. Mi amiga se llama Julia. Julia es de Cebú y es profesora. Es muy simpática. Muchas gracias.",
       "modelEn": "Hello, good afternoon. My name is Marco and my surname is Santos. I am from the Philippines, from Manila. I am a student of Spanish. My friend is called Julia. Julia is from Cebu and she is a teacher. She is very nice. Thank you very much."
     }

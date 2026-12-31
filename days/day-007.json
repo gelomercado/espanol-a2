@@ -52,7 +52,14 @@
         "cómo se escribe el apellido"
        ],
        "why": "¿Cómo se escribe? = How do you spell it?",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "cómo",
+        "qué",
+        "se",
+        "escribe",
+        "llama"
+       ]
       },
       {
        "q": "Omar y Leila ____ de Dubái.",
@@ -246,7 +253,15 @@
         "en la oficina"
        ],
        "why": "“Trabajo en una oficina en el centro.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "en",
+        "una",
+        "un",
+        "oficina",
+        "hospital",
+        "academia"
+       ]
       },
       {
        "q": "¿De dónde es Chiara?",
@@ -271,7 +286,16 @@
         "priya habla inglés y un poco de español"
        ],
        "why": "“En la oficina hablo inglés y un poco de español.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "inglés",
+        "alemán",
+        "español",
+        "y",
+        "un",
+        "poco",
+        "de"
+       ]
       },
       {
        "q": "¿Por qué da las gracias a Lucía?",
@@ -284,7 +308,16 @@
         "da las gracias por el libro de español"
        ],
        "why": "“¡Muchas gracias por el libro de español!”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "por",
+        "el",
+        "un",
+        "libro",
+        "móvil",
+        "de",
+        "español"
+       ]
       }
      ]
     }
@@ -355,7 +388,7 @@
       ]
      ],
      "model": "Buenos días. Me llamo {name} Santos. Se escribe ese, a, ene, te, o, ese. Soy de Filipinas y vivo en {city}. Soy recepcionista. Hablo tagalo, inglés y un poco de español. Muchas gracias a usted. ¡Hasta luego!",
-     "gloss": "*Santos* and *recepcionista* are examples. *Muchas gracias a usted* = Thank **you**. Listen to your recording and check three things: *soy* or *tengo*, no article before your job, and the ending of your nationality (*-o* or *-a*)."
+     "gloss": "*Santos* and *recepcionista* are examples. *Muchas gracias a usted* = Thank **you**. Read it aloud twice, and check three things in your own answers: *soy* or *tengo*, no article before your job, and the ending of your nationality (*-o* or *-a*)."
     }
    ]
   },
@@ -367,11 +400,7 @@
     {
      "type": "write",
      "title": "A message to Marta",
-     "instructionsEn": "Write a message to Marta, a new Spanish friend. Close your notes first. Then use the grammar step to check your message before you look at the model.",
-     "words": [
-      30,
-      40
-     ],
+     "instructionsEn": "No long writing today. This is a message to a new Spanish friend. Close your notes first. Then complete it with the words in the box. Use each word once.",
      "points": [
       "greet Marta and say your name",
       "your nationality and where you live",
@@ -379,16 +408,87 @@
       "the languages you speak",
       "say goodbye"
      ],
-     "models": [
+     "box": [
+      "e",
+      "hablo",
+      "pero",
+      "poco",
+      "pronto",
+      "soy",
+      "trabajo"
+     ],
+     "gaps": "¡Hola, Marta! ¿Qué tal? Me llamo {name} y ____ filipino, ____ vivo en {city}. Soy recepcionista y ____ en un hotel. ____ tagalo ____ inglés, y también un ____ de español. ¿Y tú? ¡Hasta ____! Un abrazo, {name}",
+     "items": [
       {
-       "level": 2,
-       "text": "¡Hola, Marta! Me llamo {name}. Soy de Filipinas. Soy filipino y vivo en {city}. Soy recepcionista en un hotel. Hablo tagalo, inglés y un poco de español. ¡Hasta luego! {name}",
-       "note": "Every point covered, simple sentences. A woman writes *soy filipina*."
+       "q": "Me llamo {name} y ____ filipino.",
+       "answer": 5,
+       "why": "*Ser* for nationality."
       },
       {
-       "level": 3,
+       "q": "Soy filipino, ____ vivo en {city}. (but)",
+       "answer": 2,
+       "why": "A contrast: from one place, living in another."
+      },
+      {
+       "q": "Soy recepcionista y ____ en un hotel. (I work)",
+       "answer": 6,
+       "why": "*Trabajo en* + place."
+      },
+      {
+       "q": "Yo ____ tagalo e inglés.",
+       "answer": 1,
+       "why": "*Hablar* for languages. With *yo*: *hablo*."
+      },
+      {
+       "q": "Hablo tagalo ____ inglés. (and)",
+       "answer": 0,
+       "why": "*Y* changes to *e* before *inglés*."
+      },
+      {
+       "q": "Hablo un ____ de español.",
+       "answer": 3,
+       "why": "*Un poco de* = a little."
+      },
+      {
+       "q": "See you soon: ¡Hasta ____!",
+       "answer": 4,
+       "why": "*Hasta pronto* = see you soon."
+      }
+     ],
+     "models": [
+      {
        "text": "¡Hola, Marta! ¿Qué tal? Me llamo {name} y soy filipino, pero vivo en {city}. Soy recepcionista y trabajo en un hotel. Hablo tagalo e inglés, y también un poco de español. ¿Y tú? ¡Hasta pronto! Un abrazo, {name}",
-       "note": "Sentences joined with *y*, *pero* and *también*, and a question for the reader. *Tagalo **e** inglés*: *y* changes to *e* before *inglés*."
+       "note": "A top answer. Find the five points, and the question for the reader. A woman writes *soy filipina*."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "You are the examiner",
+     "items": [
+      {
+       "q": "Another student wrote this message to Marta. Which of the five points is missing?",
+       "options": [
+        "her nationality and home",
+        "her job or studies",
+        "her languages"
+       ],
+       "answer": 1,
+       "why": "Nadia says where she’s from, where she lives and what she speaks, but not what she does. She needs, for example, *Soy estudiante.*",
+       "text": {
+        "text": "¡Hola, Marta! Me llamo Nadia. Soy italiana, pero vivo en Dubái. Hablo italiano, árabe y un poco de español. ¿Y tú? ¡Hasta luego! Un abrazo, Nadia"
+       }
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Soy una enfermera y hablo inglés.",
+        "Soy enfermera y hablo Inglés.",
+        "Soy enfermera y hablo inglés."
+       ],
+       "answer": 2,
+       "why": "No *una* before the job, and a small letter for the language."
       }
      ]
     }
@@ -731,13 +831,22 @@
        "why": "Two classmates are vosotros: os presento. Study again: Día 6."
       },
       {
-       "q": "Write the sentence without its two mistakes: Soy un recepcionista y hablo Inglés.",
+       "q": "Find the two mistakes and tap the correct sentence: Soy un recepcionista y hablo Inglés.",
        "accept": [
         "Soy recepcionista y hablo inglés",
         "Yo soy recepcionista y hablo inglés"
        ],
        "why": "No article with jobs (Día 4), and a small letter for languages (Día 3).",
-       "strict": true
+       "strict": true,
+       "tiles": [
+        "soy",
+        "un",
+        "recepcionista",
+        "y",
+        "hablo",
+        "Inglés",
+        "inglés"
+       ]
       }
      ],
      "lesson": "| Your score | What to do |\n|---|---|\n| **17–20** | Excellent. Go on to Week 2. |\n| **14–16** | On track. Study again the days you missed. |\n| **12–13** | Close. Repeat the grammar step of the days you missed before Día 9. |\n| **0–11** | Copy your results on the next page and paste them in your DELE A2 project, so the next lessons can bring back your weak points. |"

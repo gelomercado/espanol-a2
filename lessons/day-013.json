@@ -58,11 +58,16 @@
     {
       "test": "writing", "task": "Tarea 1",
       "instructions": "Lea el mensaje de su amigo Iván: «¡Hola! Mañana es el cumpleaños de Sara. ¿Qué compramos? ¿Dónde? ¿Cuánto dinero tienes? Un abrazo, Iván». Contéstele. En el mensaje tiene que:",
-      "instructionsEn": "Tomorrow is Sara's birthday and Iván asks what to buy. Answer him. You must:",
-      "note": "The real task asks for 60–70 words. Today write 35–45.",
+      "instructionsEn": "Tomorrow is Sara's birthday and Iván asks what to buy. The answer to his message must:",
+      "note": "In the real exam you write 60–70 words yourself. Today you complete the sentences of an answer, then read the whole message.",
       "bullets": ["saludar", "decir qué compra para Sara", "decir dónde está la tienda y el precio", "proponer una hora (suggest a time)", "despedirse"],
-      "words": [35, 45],
-      "checklist": ["Did you cover all 5 points?", "Is este, esta or ese right for the noun?", "Did you use está for where the shop is?", "Is the time written with a las?"],
+      "items": [
+        {"q": "Hay una tienda barata ____ la calle Mayor.", "options": ["en", "a", "con"], "answer": 0, "why": "Use “en” for a place in a street."},
+        {"q": "La tienda ____ al lado del banco.", "options": ["está", "es", "hay"], "answer": 0, "why": "Use “está” to say where something is."},
+        {"q": "Los bolsos ____ treinta euros.", "options": ["cuestan", "cuesta", "compran"], "answer": 0, "why": "“Los bolsos” is plural: cuestan."},
+        {"q": "¿Compramos el bolso mañana ____ diez?", "options": ["a las", "en las", "las"], "answer": 0, "why": "The time takes “a las”: a las diez."},
+        {"q": "Which point does this sentence cover? “¿Compramos el bolso mañana a las diez?”", "options": ["proponer una hora", "decir el precio", "decir dónde está la tienda"], "answer": 0, "why": "It suggests a time: tomorrow at ten."}
+      ],
       "model": "Hola, Iván:\nTengo una idea para Sara: un bolso. Hay una tienda barata en la calle Mayor. Está al lado del banco. Los bolsos cuestan treinta euros. Yo tengo quince. ¿Compramos el bolso mañana a las diez?\nUn abrazo,\nLeo",
       "modelEn": "Hi Iván, I have an idea for Sara: a handbag. There is a cheap shop in Mayor Street. It's next to the bank. The handbags cost thirty euros. I have fifteen. Shall we buy the bag tomorrow at ten? A hug, Leo"
     }

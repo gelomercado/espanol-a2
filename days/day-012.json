@@ -49,11 +49,18 @@
        "why": "Hotel is masculine: de + el = del."
       },
       {
-       "q": "Write the sentence without its mistake: Soy treinta años.",
+       "q": "Find the mistake and tap the correct sentence: Soy treinta años.",
        "accept": [
         "Tengo treinta años"
        ],
-       "why": "Age goes with tener: in Spanish you “have” years."
+       "why": "Age goes with tener: in Spanish you “have” years.",
+       "tiles": [
+        "soy",
+        "tengo",
+        "treinta",
+        "años",
+        "año"
+       ]
       }
      ]
     }
@@ -266,7 +273,15 @@
         "lee y escribe en la biblioteca",
         "adrián lee y escribe en la biblioteca"
        ],
-       "why": "“Por la tarde leo y escribo en la biblioteca.” It is Gonzalo who studies in the room."
+       "why": "“Por la tarde leo y escribo en la biblioteca.” It is Gonzalo who studies in the room.",
+       "tiles": [
+        "en",
+        "la",
+        "el",
+        "biblioteca",
+        "habitación",
+        "residencia"
+       ]
       },
       {
        "q": "¿Con quién vive Paula?",
@@ -278,7 +293,15 @@
         "con los padres"
        ],
        "why": "“Vive con nuestros padres.” In your answer, nuestros changes to sus.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "con",
+        "sus",
+        "su",
+        "padres",
+        "hermano",
+        "Gonzalo"
+       ]
       },
       {
        "q": "¿Cuál es la asignatura favorita de Paula?",
@@ -458,23 +481,99 @@
     {
      "type": "write",
      "title": "How you learn Spanish",
-     "instructionsEn": "Write 4 sentences about how you learn Spanish.",
-     "words": [
-      25,
-      35
-     ],
+     "instructionsEn": "No long writing today. Complete the text about learning Spanish with the words in the box. Use each word once.",
      "points": [
       "where and when you study",
       "two activities, with *leer*, *escribir* or *aprender*",
       "something you don't understand well, with *pero*",
       "your opinion, with *creo que*"
      ],
-     "template": "Estudio español en ____ por la ____. ____ textos y ____ correos. Comprendo ____, pero no comprendo bien ____. Creo que el español es ____.",
+     "box": [
+      "creo",
+      "escribo",
+      "estudio",
+      "pero",
+      "por"
+     ],
+     "gaps": "Ahora ____ español en casa, ____ la noche. Leo textos cortos y ____ correos a una amiga. Comprendo las palabras, ____ no comprendo bien las conversaciones rápidas. ____ que el español es difícil, pero muy interesante.",
+     "items": [
+      {
+       "q": "I study Spanish at home: Ahora ____ español en casa.",
+       "answer": 2,
+       "why": "*Estudiar* + a language. With *yo*: *estudio*."
+      },
+      {
+       "q": "Estudio en casa, ____ la noche.",
+       "answer": 4,
+       "why": "*Por la noche* = at night."
+      },
+      {
+       "q": "I write emails: ____ correos a una amiga.",
+       "answer": 1,
+       "why": "*Escribir un correo* = to write an email. With *yo*: *escribo*."
+      },
+      {
+       "q": "Comprendo las palabras, ____ no comprendo bien las conversaciones rápidas.",
+       "answer": 3,
+       "why": "A contrast: *pero*."
+      },
+      {
+       "q": "____ que el español es difícil, pero muy interesante.",
+       "answer": 0,
+       "why": "*Creo que* = I think that."
+      }
+     ],
      "models": [
       {
-       "level": 0,
-       "text": "Estudio español en casa por la noche. Leo textos cortos y escribo correos. Comprendo las palabras, pero no comprendo bien las conversaciones rápidas. Creo que el español es difícil, pero muy interesante.",
-       "note": "*rápidas* = fast. Every verb about *yo* ends in *-o*: *estudio, leo, escribo, comprendo, creo*."
+       "text": "Ahora estudio español en casa, por la noche. Leo textos cortos y escribo correos a una amiga. Comprendo las palabras, pero no comprendo bien las conversaciones rápidas. Creo que el español es difícil, pero muy interesante.",
+       "note": "The verbs about *yo* end in *-o*: *estudio, leo, escribo, comprendo, creo*. Now say it with your own details: *Estudio español en… por la… · Leo… y escribo… · Comprendo…, pero no comprendo bien… · Creo que el español es…*"
+      }
+     ],
+     "bank": [
+      [
+       "textos cortos",
+       "short texts"
+      ],
+      [
+       "conversaciones rápidas",
+       "fast conversations"
+      ]
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mi hermana leo muchos libros.",
+        "Mi hermana lees muchos libros.",
+        "Mi hermana lee muchos libros."
+       ],
+       "answer": 2,
+       "why": "*Mi hermana* = *ella*: *lee*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mi amigo y yo aprendo español.",
+        "Mi amigo y yo aprendemos español.",
+        "Mi amigo y yo aprenden español."
+       ],
+       "answer": 1,
+       "why": "*Mi amigo y yo* = *nosotros*: *aprendemos*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "¿Vosotros vivís en Madrid?",
+        "¿Vosotros vivéis en Madrid?",
+        "¿Vosotros viven en Madrid?"
+       ],
+       "answer": 0,
+       "why": "*Vivir* is an *-ir* verb, so *-ís*. The ending *-éis* is for *-er* verbs."
       }
      ]
     }
@@ -810,11 +909,21 @@
        "why": "Asistir a means “to attend”. Ayudo means “I help”."
       },
       {
-       "q": "Write the sentence without its mistake: Mi familia y yo vivemos en Manila.",
+       "q": "Find the mistake and tap the correct sentence: Mi familia y yo vivemos en Manila.",
        "accept": [
         "Mi familia y yo vivimos en Manila"
        ],
-       "why": "Vivir is an -ir verb: nosotros → -imos."
+       "why": "Vivir is an -ir verb: nosotros → -imos.",
+       "tiles": [
+        "mi",
+        "familia",
+        "y",
+        "yo",
+        "vivemos",
+        "vivimos",
+        "en",
+        "Manila"
+       ]
       }
      ]
     }
