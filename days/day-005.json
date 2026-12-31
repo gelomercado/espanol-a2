@@ -19,12 +19,18 @@
      "title": "From Días 1 to 4",
      "items": [
       {
-       "q": "Correct this sentence: Soy una enfermera.",
+       "q": "Find the mistake and tap the correct sentence: Soy una enfermera.",
        "accept": [
         "Soy enfermera",
         "Yo soy enfermera"
        ],
-       "why": "No article with jobs after ser."
+       "why": "No article with jobs after ser.",
+       "tiles": [
+        "soy",
+        "una",
+        "un",
+        "enfermera"
+       ]
       },
       {
        "q": "____ problema",
@@ -306,7 +312,16 @@
         "una academia de madrid"
        ],
        "why": "“Soy estudiante de español en una academia de Madrid.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "en",
+        "una",
+        "academia",
+        "universidad",
+        "de",
+        "Madrid",
+        "Manila"
+       ]
       },
       {
        "q": "¿Cuántos bolígrafos tiene?",
@@ -454,18 +469,98 @@
     {
      "type": "write",
      "title": "My things",
-     "instructionsEn": "Write 3 sentences.",
+     "instructionsEn": "No long writing today. Complete the text with the words in the box. Use each word once.",
      "points": [
-      "three or four things in your bag, with *un, una, unos* or *unas*",
-      "one thing that isn't yours, and whose it is",
-      "one thing you need for the DELE exam"
+      "things in your bag",
+      "one thing that isn’t yours, and whose it is",
+      "things you need for the DELE exam"
      ],
-     "template": "En mi mochila tengo ____, ____ y ____. Este / Esta ____ no es mío / mía: es de ____. Para el examen necesito ____.",
+     "box": [
+      "de",
+      "este",
+      "tengo",
+      "una",
+      "unos"
+     ],
+     "gaps": "En mi mochila ____ un libro, ____ bolígrafos y el móvil. ____ cuaderno no es mío: es ____ Lucía. Para el examen necesito un lápiz, ____ goma y un sacapuntas.",
+     "items": [
+      {
+       "q": "En mi mochila ____ un libro.",
+       "answer": 2,
+       "why": "*Tener* for what you have: *tengo*."
+      },
+      {
+       "q": "En mi mochila tengo ____ bolígrafos.",
+       "answer": 4,
+       "why": "*Bolígrafos* is masculine plural."
+      },
+      {
+       "q": "____ cuaderno no es mío. (this)",
+       "answer": 1,
+       "why": "*Cuaderno* is masculine singular, and it is near you."
+      },
+      {
+       "q": "El cuaderno no es mío: es ____ Lucía.",
+       "answer": 0,
+       "why": "*Es de Lucía* = it’s Lucía’s."
+      },
+      {
+       "q": "Para el examen necesito ____ goma.",
+       "answer": 3,
+       "why": "*Goma* is feminine singular."
+      }
+     ],
      "models": [
       {
-       "level": 0,
        "text": "En mi mochila tengo un libro, unos bolígrafos y el móvil. Este cuaderno no es mío: es de Lucía. Para el examen necesito un lápiz, una goma y un sacapuntas.",
-       "note": "*mío* goes with a masculine thing (*el cuaderno*) and *mía* with a feminine thing (*la goma*). Check yours: *este*, not *esto*, before a noun."
+       "note": "Now say it with your own things: *En mi mochila tengo… · Este… no es mío: es de… · Esta… no es mía: es de… · Para el examen necesito…*"
+      }
+     ],
+     "bank": [
+      [
+       "mío / mía",
+       "mine"
+      ],
+      [
+       "Para el examen necesito…",
+       "For the exam I need…"
+      ]
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Esto lápiz es del profesor.",
+        "Este lápiz es del profesor.",
+        "Este lápiz es de el profesor."
+       ],
+       "answer": 1,
+       "why": "Before a noun use *este*, not *esto*. And *de + el* becomes *del*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Tengo dos lápizes.",
+        "Tengo dos lápiz.",
+        "Tengo dos lápices."
+       ],
+       "answer": 2,
+       "why": "The *z* changes to *c* in the plural."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Esta goma no es mía.",
+        "Esta goma no es mío.",
+        "Este goma no es mía."
+       ],
+       "answer": 0,
+       "why": "*Goma* is feminine, so *esta* and *mía*. For a masculine thing: *Este cuaderno no es mío.*"
       }
      ]
     }

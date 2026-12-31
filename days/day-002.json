@@ -387,7 +387,15 @@
         "en calle mayor"
        ],
        "why": "En la calle Mayor.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "en",
+        "la",
+        "calle",
+        "plaza",
+        "Mayor",
+        "Sol"
+       ]
       },
       {
        "q": "¿Es soltera o casada?",
@@ -523,21 +531,80 @@
    "blocks": [
     {
      "type": "write",
-     "title": "Your registration form",
-     "instructionsEn": "Write 2–3 sentences about yourself, using the details you would put on a form.",
-     "points": [
-      "name",
-      "age",
-      "where you are from",
-      "where you live",
-      "email"
+     "title": "Fill in Paolo’s form",
+     "instructionsEn": "No long writing today. Read what Paolo says, and choose what goes in each box of his registration form.",
+     "texts": [
+      {
+       "text": "Me llamo Paolo Conti. Soy italiano, de Roma, y tengo veinticuatro años. Vivo en Madrid, en la calle Sol, doce. Mi número de móvil es el seis, dos, dos, catorce, treinta, quince.",
+       "gloss": "*italiano* = Italian"
+      }
      ],
-     "template": "Me llamo ____ y tengo ____ años. Soy de ____ y vivo en ____. Mi correo electrónico es ____.",
+     "items": [
+      {
+       "q": "Paolo’s form. **Apellido:**",
+       "options": [
+        "Paolo",
+        "Conti",
+        "Sol"
+       ],
+       "answer": 1,
+       "why": "*Paolo* is his first name: *el nombre*."
+      },
+      {
+       "q": "Paolo’s form. **Nacionalidad:**",
+       "options": [
+        "Madrid",
+        "Roma",
+        "italiano"
+       ],
+       "answer": 2,
+       "why": "*Soy italiano.* *Roma* is his city, not his nationality."
+      },
+      {
+       "q": "Paolo’s form. **Edad:**",
+       "options": [
+        "24",
+        "14",
+        "12"
+       ],
+       "answer": 0,
+       "why": "*Veinticuatro* = 24. And 14 is *catorce*."
+      },
+      {
+       "q": "Paolo’s form. **Dirección:**",
+       "options": [
+        "Roma",
+        "calle Sol, 12",
+        "calle Sol, 2"
+       ],
+       "answer": 1,
+       "why": "*Doce* = 12. And 2 is *dos*."
+      },
+      {
+       "q": "Paolo’s form. **Ciudad:**",
+       "options": [
+        "Italia",
+        "Roma",
+        "Madrid"
+       ],
+       "answer": 2,
+       "why": "*Vivo en Madrid.* He is **from** Roma, but the form asks where he lives now."
+      },
+      {
+       "q": "Paolo’s form. **Teléfono móvil:**",
+       "options": [
+        "622 14 30 15",
+        "622 14 13 15",
+        "622 15 30 14"
+       ],
+       "answer": 0,
+       "why": "*Catorce, treinta, quince*. The others have *trece* (13) or a different order."
+      }
+     ],
      "models": [
       {
-       "level": 0,
        "text": "Me llamo {name} y tengo treinta años. Soy de Filipinas y vivo en {city}. Mi correo electrónico es ana.santos@correo.com.",
-       "note": "An example. Use your own details, but remember *tengo* for age."
+       "note": "An example with other details. Now say your own aloud: *Me llamo… · Tengo… años. · Soy de… · Vivo en… · Mi correo electrónico es…* Remember *tengo* for age."
       }
      ]
     }
@@ -774,7 +841,7 @@
      "exam": "W1",
      "title": "Writing · Tarea 1",
      "instructions": "Usted ha recibido este correo de su compañera de intercambio, Lucía. Escriba un correo de respuesta.",
-     "instructionsEn": "You have received this email from your exchange partner, Lucía. Write a reply. In it you must cover every point.",
+     "instructionsEn": "You have received this email from your exchange partner, Lucía, and you have to answer it. Today you don’t write it yourself. You build it, so you learn how a top answer is made. The text must cover every point.",
      "note": "Short version. The real task asks for 60–70 words.",
      "words": [
       25,
@@ -826,17 +893,102 @@
        "Regards,"
       ]
      ],
-     "template": "¡Hola, Lucía! ¿Qué tal? Gracias por tu correo. Tengo ____ años. Mi correo electrónico es ____ y mi número de móvil es el ____. ¡Hasta pronto! Un abrazo, ____",
-     "models": [
+     "items": [
       {
-       "level": 2,
-       "text": "¡Hola, Lucía! ¿Qué tal? Yo tengo treinta años. Mi correo electrónico es ana.santos@correo.com. Mi número de móvil es el 050 123 45 67. ¡Hasta pronto! Un abrazo, {name}",
-       "note": "Every point covered, simple sentences."
+       "q": "(1) ____ por tu correo.",
+       "options": [
+        "Encantado",
+        "Adiós",
+        "Gracias"
+       ],
+       "answer": 2,
+       "why": "*Gracias por…* = thanks for…"
       },
       {
-       "level": 3,
+       "q": "(2) Yo ____ treinta años.",
+       "options": [
+        "tengo",
+        "soy",
+        "eres"
+       ],
+       "answer": 0,
+       "why": "Age uses *tener*."
+      },
+      {
+       "q": "(3) Mi correo electrónico ____ ana.santos@correo.com.",
+       "options": [
+        "soy",
+        "es",
+        "son"
+       ],
+       "answer": 1,
+       "why": "*Mi correo* is one thing, so *es*."
+      },
+      {
+       "q": "(4) Mi correo es ana.santos@correo.com ____ mi número de móvil es el 050 123 45 67.",
+       "options": [
+        "y",
+        "de",
+        "en"
+       ],
+       "answer": 0,
+       "why": "*Y* joins the two details."
+      },
+      {
+       "q": "(5) ¡____ pronto!",
+       "options": [
+        "Hola",
+        "Gracias",
+        "Hasta"
+       ],
+       "answer": 2,
+       "why": "*Hasta pronto* = see you soon."
+      },
+      {
+       "q": "You are the examiner. Another student wrote this reply. Which of the five points is missing?",
+       "options": [
+        "decir su edad",
+        "escribir su correo electrónico",
+        "decir su número de móvil"
+       ],
+       "answer": 1,
+       "why": "*Gracias por tu correo* thanks Lucía for **her** email. Olga doesn’t write her own address.",
+       "text": {
+        "text": "¡Hola, Lucía! ¿Qué tal? Gracias por tu correo. Tengo veintiún años. Mi número de móvil es el 622 18 13 27. ¡Hasta pronto! Un abrazo, Olga"
+       }
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Soy treinta años.",
+        "Tengo treinta anos.",
+        "Tengo treinta años."
+       ],
+       "answer": 2,
+       "why": "Age never uses *ser*. And *anos* has no **ñ**: it is a different word, and a rude mistake to make. Always write *años*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "¿Cuál es tu número de móvil?",
+        "¿Qué es tu número de móvil?",
+        "¿Cuántos es tu número de móvil?"
+       ],
+       "answer": 0,
+       "why": "For personal details, ask *¿Cuál es…?*"
+      }
+     ],
+     "texts": [
+      {
+       "title": "The text, with gaps",
+       "text": "¡Hola, Lucía! ¿Qué tal? (1) ____ por tu correo y por tus datos. Yo (2) ____ treinta años. Mi correo electrónico (3) ____ ana.santos@correo.com (4) ____ mi número de móvil es el 050 123 45 67. ¡(5) ____ pronto! Un abrazo, {name}",
+       "gloss": "*por tus datos* = for your details"
+      }
+     ],
+     "models": [
+      {
        "text": "¡Hola, Lucía! ¿Qué tal? Gracias por tu correo y por tus datos. Yo tengo treinta años. Mi correo electrónico es ana.santos@correo.com y mi número de móvil es el 050 123 45 67. ¡Hasta pronto! Un abrazo, {name}",
-       "note": "Joined with *y*, polite and natural. *por tus datos* = for your details · The phone number counts as one word here."
+       "note": "A top answer. Find the five points. Every point you leave out costs marks, even if your Spanish is perfect. The age, email and number are examples, and the phone number counts as one word here."
       }
      ],
      "mistakes": [

@@ -47,12 +47,13 @@ Block types:
 - `dialogue`: `lines[]` with `who` (M or F), `name`, `text`
 - `quiz`: `items[]`, optional `texts[]` and `skill` (`reading`). Each answer is checked at once
 - `listen`: `tracks[]` with `label`, `lines[]`, optional `gloss`; `items[]`. Transcripts stay hidden until the answers are checked. With one track per question, each question shows under its track
-- `write`: `points`, `models[]` (`level` 0, 2 or 3), optional `words` [min, max], `source`, `bank`, `template`, `mistakes`
-- `speak`: `examiner[]` of `[question, English]`, optional `points`, `bank`, `image`, `prep` and `talk` in seconds, `cards`, `model`. When the learner chooses a topic, `options[]` holds `title`, `points`, `cards`, `model` and `gloss` of each one
+- `write`: builds a finished text by tapping. `points`, `items[]` and `models[]` (the complete text to read aloud, with a `note`; shown after the questions), optional `words` [min, max] of the exam, `source`, `bank`, `texts[]`, `mistakes`. Use either a word box (below) or `texts[]` with numbered gaps `(1) ____` and one question for each gap, plus “which point is missing?” questions
+- `speak`: `examiner[]` of `[question, English]` to answer aloud, or `items[]` with `say` (what the examiner says, to hear and answer by choosing), optional `points`, `bank`, `image`, `model` (to read aloud) and `cards` (note card). When the learner chooses a topic, `options[]` holds `title`, `points`, `cards`, `model` and `gloss` of each one
+- Word box, in a `quiz` or `write`: `box[]` (words or whole sentences), `gaps` (the text with one `____` per question) and `items[]` with `q`, `answer` (position in the box) and `why`. Each `q` must also make sense alone, because missed questions come back in “Fix my mistakes”. Sentences to put in order are a box with one `____` per line
 
-Exam tasks add `exam` (R1, L1, W1, S1…), `instructions` in Spanish, `instructionsEn` and a `note` with the real size. An exam quiz shows its answers only after the whole task. `test: true` on a quiz (the weekly tests) does the same without counting as an exam task, and allows typed answers.
+Exam tasks add `exam` (R1, L1, W1, S1…), `items[]`, `instructions` in Spanish, `instructionsEn` and a `note` with the real size. An exam quiz shows its answers only after the whole task. `test: true` on a quiz (the weekly tests) does the same without counting as an exam task, and allows typed answers.
 
-Questions: `q`, `why`, and either `options` + `answer` (position from 0) or `accept[]` (typed; the first one is shown as the answer). Typed answers ignore capitals and punctuation, and a missing accent is accepted with a reminder. `strict: true` requires the right accents, capitals and marks. `loose: true` lets the learner count an answer that means the same. Options keep their order, so spread the right answers. Never mention option letters in `why`.
+Questions: `q`, `why`, and either `options` + `answer` (position from 0) or `accept[]` (typed; the first one is shown as the answer). Typed answers ignore capitals and punctuation, and a missing accent is accepted with a reminder. `strict: true` requires the right accents, capitals and marks. `tiles[]` turns a typed answer into words to tap in order: the right words plus tempting wrong ones, lower case except names (the app mixes them). Needed for every answer longer than two words. `loose: true` lets the learner count an answer that means the same. Options keep their order, so spread the right answers. Never mention option letters in `why`.
 
 ## Dictionary
 
@@ -70,6 +71,7 @@ Spanish to English and back, about 121,000 entries, for any word the learner mee
 - Teach only what the plan has reached. Grammar from later days appears only as a fixed phrase with its meaning.
 - Only real Tagalog cognates. If unsure, leave `tl` out. Point out differences in meaning.
 - Every question has exactly one defensible answer, proved by the text. Wrong options should be tempting, and `why` explains the trap.
+- No recording and no long typing, in any lesson: the learner asked for this. Typed answers have one or two words. Writing and speaking are practised by choosing, tapping and ordering, and then reading a finished text aloud. Say plainly that the real exam still asks the learner to write and speak alone.
 - All exam practice is original. Never copy official exam texts.
 - Early tasks are shortened. They grow to full length by weeks 9–12.
 - Check accents, gender, agreement and verb forms in every sentence, including the options.

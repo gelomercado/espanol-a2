@@ -100,11 +100,19 @@
        "why": "Muy goes before an adjective."
       },
       {
-       "q": "Día 10. Write the sentence without its mistake: Es callada y inteligente.",
+       "q": "Día 10. Find the mistake and tap the correct sentence: Es callada y inteligente.",
        "accept": [
         "Es callada e inteligente"
        ],
-       "why": "Y changes to e before a word that starts with the sound i."
+       "why": "Y changes to e before a word that starts with the sound i.",
+       "tiles": [
+        "es",
+        "callada",
+        "callado",
+        "y",
+        "e",
+        "inteligente"
+       ]
       },
       {
        "q": "Día 10. Mi jefe no es antipático ____ serio.",
@@ -700,52 +708,107 @@
     {
      "type": "write",
      "title": "An email to Priya",
-     "instructionsEn": "Priya wants to know what your home is like. Write her an email.",
-     "words": [
-      45,
-      55
-     ],
+     "instructionsEn": "No long writing today. Priya wants to know what your home is like. See the points that the exam would ask for. Then complete the email: choose the right word for each gap.",
      "points": [
       "greet Priya",
       "say where you live, and who with",
-      "describe the home: the rooms, with *hay* or *tiene*",
-      "say one thing there isn't, with *no hay*",
+      "describe the home: the rooms, and one thing there isn’t",
       "give your opinion of your home or your neighbourhood",
-      "ask her a question and say goodbye"
+      "ask her a question",
+      "say goodbye"
      ],
-     "bank": [
-      [
-       "Vivo en un piso con…",
-       "I live in a flat with…"
-      ],
-      [
-       "Es bastante grande. / Es bastante pequeño.",
-       "It's quite big. / It's quite small."
-      ],
-      [
-       "En mi edificio hay…",
-       "In my building there is…"
-      ],
-      [
-       "pero · también · porque",
-       "but · also · because"
-      ],
-      [
-       "Un abrazo,",
-       "a hug (friendly)"
-      ]
-     ],
-     "template": "¡Hola, Priya! ¿Qué tal? Vivo en ____ con ____. Es un piso ____ y ____. Hay ____, ____ y ____, pero no hay ____. Mi habitación es ____. Creo que mi barrio es ____, porque hay ____. ¿Y tú? ¿Hay ____ en tu barrio? Un abrazo, ____",
-     "models": [
+     "texts": [
       {
-       "level": 2,
-       "text": "¡Hola, Priya! ¿Qué tal? Vivo en un piso en {city} con dos amigos. El piso es pequeño. Hay dos habitaciones, una cocina y un baño. No hay balcón. Mi habitación es muy luminosa. Mi barrio es muy tranquilo. ¿Tu barrio es tranquilo? Un abrazo, {name}",
-       "note": "Every point covered, simple sentences."
+       "text": "¡Hola, Priya! Vivo (1) ____ {city} y comparto piso (2) ____ dos amigos. El piso (3) ____ dos habitaciones, una cocina moderna y un baño, pero no (4) ____ salón. Mi habitación es pequeña, (5) ____ muy luminosa. Creo que mi barrio es perfecto, (6) ____ hay tiendas y (7) ____ un parque. ¿Hay parques en (8) ____ barrio? Un abrazo, {name}",
+       "gloss": "*porque* = because"
+      }
+     ],
+     "items": [
+      {
+       "q": "(1) Vivo ____ {city}.",
+       "options": [
+        "en",
+        "a",
+        "de"
+       ],
+       "answer": 0,
+       "why": "*Vivir en* + city."
       },
       {
-       "level": 3,
+       "q": "(2) Comparto piso ____ dos amigos.",
+       "options": [
+        "de",
+        "con",
+        "por"
+       ],
+       "answer": 1,
+       "why": "*Con* = with."
+      },
+      {
+       "q": "(3) El piso ____ dos habitaciones.",
+       "options": [
+        "es",
+        "hay",
+        "tiene"
+       ],
+       "answer": 2,
+       "why": "*El piso tiene* = the flat has. *Hay* never has a subject like *el piso*."
+      },
+      {
+       "q": "(4) No ____ salón.",
+       "options": [
+        "hay",
+        "es",
+        "son"
+       ],
+       "answer": 0,
+       "why": "*No hay* = there isn’t."
+      },
+      {
+       "q": "(5) Mi habitación es pequeña, ____ muy luminosa.",
+       "options": [
+        "ni",
+        "o",
+        "pero"
+       ],
+       "answer": 2,
+       "why": "A contrast: small, but bright."
+      },
+      {
+       "q": "(6) Mi barrio es perfecto, ____ hay tiendas.",
+       "options": [
+        "o",
+        "porque",
+        "ni"
+       ],
+       "answer": 1,
+       "why": "*Porque* gives the reason."
+      },
+      {
+       "q": "(7) Hay tiendas y ____ un parque.",
+       "options": [
+        "tampoco",
+        "también",
+        "muy"
+       ],
+       "answer": 1,
+       "why": "One more good thing: *también*."
+      },
+      {
+       "q": "(8) ¿Hay parques en ____ barrio?",
+       "options": [
+        "tu",
+        "tú",
+        "yo"
+       ],
+       "answer": 0,
+       "why": "*Tu* = your, for a friend. *Tú* with an accent means “you”."
+      }
+     ],
+     "models": [
+      {
        "text": "¡Hola, Priya! Vivo en {city} y comparto piso con dos amigos. El piso tiene dos habitaciones, una cocina moderna y un baño, pero no hay salón. Mi habitación es pequeña, pero muy luminosa. Creo que mi barrio es perfecto, porque hay tiendas y también un parque. ¿Hay parques en tu barrio? Un abrazo, {name}",
-       "note": "Sentences joined with *y*, *pero*, *porque* and *también*, and different verbs: *hay*, *tiene*, *es*."
+       "note": "A top answer: every point is covered, the sentences are joined, and the verbs change (*vivo*, *comparto*, *tiene*, *hay*, *es*). Find the six points."
       }
      ],
      "mistakes": [
@@ -767,8 +830,56 @@
      ]
     },
     {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Put Omar’s email in order",
+     "instructionsEn": "Follow the six points above. Tap the sentences in the right order, from point 1 to point 6.",
+     "box": [
+      "Creo que es un piso muy cómodo, y el barrio es tranquilo.",
+      "¿Y tú? ¿Hay terraza en tu casa?",
+      "¡Hola, Priya! ¿Qué tal?",
+      "¡Hasta pronto! Un abrazo, Omar",
+      "Hay tres habitaciones y dos baños, pero no hay balcón.",
+      "Vivo en un piso en Madrid con mi hermano."
+     ],
+     "gaps": "____\n____\n____\n____\n____\n____",
+     "items": [
+      {
+       "q": "Omar’s email to Priya. Which sentence covers this point? 1: greet Priya",
+       "answer": 2,
+       "why": "The greeting comes first."
+      },
+      {
+       "q": "Omar’s email to Priya. Which sentence covers this point? 2: where he lives, and who with",
+       "answer": 5,
+       "why": "*Vivo en…* says where, and *con mi hermano* says who with."
+      },
+      {
+       "q": "Omar’s email to Priya. Which sentence covers this point? 3: the rooms, and one thing there isn’t",
+       "answer": 4,
+       "why": "It names the rooms and adds *no hay balcón*."
+      },
+      {
+       "q": "Omar’s email to Priya. Which sentence covers this point? 4: his opinion",
+       "answer": 0,
+       "why": "*Creo que…* gives an opinion."
+      },
+      {
+       "q": "Omar’s email to Priya. Which sentence covers this point? 5: a question for her",
+       "answer": 1,
+       "why": "It has question marks and asks about her home."
+      },
+      {
+       "q": "Omar’s email to Priya. Which sentence covers this point? 6: say goodbye",
+       "answer": 3,
+       "why": "*¡Hasta pronto!* and *Un abrazo* close the email."
+      }
+     ],
+     "lesson": "*cómodo* = comfortable. Read the email aloud from the first sentence to the last. It has every point, in the order of the task."
+    },
+    {
      "type": "tip",
-     "md": "**Check it like an examiner:** did I cover **every** point (about one third of the mark)? Are my sentences joined with *y, pero, porque*, and is everything easy to understand (about two thirds)?"
+     "md": "**What examiners look for:** every point covered (about one third of the mark), and clear sentences joined with *y, pero, porque* (about two thirds)."
     }
    ]
   },
@@ -878,24 +989,8 @@
      "exam": "S1",
      "title": "Speaking · Tarea 1",
      "instructions": "Elija una de las dos opciones y hable durante 1 minuto y medio.",
-     "instructionsEn": "Choose one of the two topics and talk for a minute and a half. Decide quickly: take the one you know more words for. Write a note card with 5 lines of key words only, then talk and record yourself.",
-     "note": "Longer than on Día 8. In the real exam you also choose one of two topics, and you talk for 2–3 minutes.",
-     "prep": 240,
-     "talk": 90,
-     "examiner": [
-      [
-       "¿Cuántas ventanas hay en su habitación?",
-       "How many windows are there in your room?"
-      ],
-      [
-       "¿Cómo son sus vecinos?",
-       "What are your neighbours like?"
-      ],
-      [
-       "¿Hay un parque en su barrio?",
-       "Is there a park in your neighbourhood?"
-      ]
-     ],
+     "instructionsEn": "Choose one of the two topics. Decide quickly: take the one you know more words for. You don’t have to prepare your own talk today. Learn how a good one is built: open its model answer and read it aloud twice, first slowly and then at a normal speed. Then look only at its note card and say as much as you remember.",
+     "note": "In the real exam you also choose one of two topics, and you talk for 2–3 minutes. After your talk, the examiner asks you questions.",
      "options": [
       {
        "title": "Opción 1. «Mi casa»",
@@ -906,14 +1001,14 @@
         "su barrio (your neighbourhood)"
        ],
        "cards": [
-        "piso, 2 compañeros · edificio: alto, moderno",
+        "piso, {city}, 2 compañeros · edificio: alto, moderno",
         "2 habitaciones, salón, cocina, 2 baños · no terraza",
         "mi habitación: tranquila, ventana",
         "favorita: cocina, porque… comida filipina",
         "barrio: ruidoso, tiendas, parque · cómoda"
        ],
        "model": "Buenos días. Hoy hablo de mi casa. Vivo en {city}, en un piso, con dos compañeros de trabajo. El edificio es alto y bastante moderno. Hay ascensor y también hay garaje, pero no tengo coche. El piso no es muy grande. Tiene dos habitaciones, un salón, una cocina y dos baños. No hay terraza, pero el salón tiene un balcón pequeño. Comparto mi habitación con un compañero. Es tranquila y tiene una ventana grande. Mi habitación favorita es la cocina, porque mis compañeros y yo cocinamos y comemos juntos los fines de semana. Cocinamos comida filipina. Mi barrio es un poco ruidoso, pero hay muchas tiendas, restaurantes y un parque. Mis vecinos son de muchos países y son muy amables. Creo que mi casa es pequeña, pero muy cómoda. Muchas gracias.",
-       "gloss": "This home is an example. Describe your own. *juntos* = together · *comida* = food · Answers to the questions: *En mi habitación hay una ventana.* · *Mis vecinos son muy amables, pero hablamos poco.* · *Sí, hay un parque pequeño.*"
+       "gloss": "This home is an example. Change the details to yours. *juntos* = together · *comida* = food"
       },
       {
        "title": "Opción 2. «La casa de mi familia o de un amigo»",
@@ -931,7 +1026,64 @@
         "barrio: ruidoso, tiendas, colegio · perfecta"
        ],
        "model": "Buenos días. Hoy hablo de la casa de mis padres. Mis padres viven en Manila, y en la casa hay cuatro personas: mis padres, mi abuela y mi hermana pequeña. Es una casa antigua, pero es bastante grande y muy luminosa. En la casa hay cuatro habitaciones, un salón, un comedor, una cocina y dos baños. También hay un jardín pequeño, pero no hay garaje. La habitación de mi abuela es muy tranquila y tiene una ventana grande. Mi habitación favorita es el comedor, porque los domingos comemos juntos y hablamos mucho. El barrio es un poco ruidoso, pero hay muchas tiendas y un colegio. Los vecinos son muy amables. Creo que es una casa perfecta para una familia. Muchas gracias.",
-       "gloss": "This family is an example. Talk about a home you know. *juntos* = together · Answers to the questions: *En mi habitación hay una ventana.* · *Mis vecinos son muy amables, pero hablamos poco.* · *Sí, hay un parque pequeño.*"
+       "gloss": "This family is an example. *juntos* = together"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Con quién vive usted?",
+       "options": [
+        "Vivo en un piso.",
+        "Vivo con dos compañeros de trabajo.",
+        "Mi piso tiene dos baños."
+       ],
+       "answer": 1,
+       "why": "*¿Con quién?* = who with. *Vivo en un piso* answers *¿Dónde?*",
+       "say": "¿Con quién vive usted?"
+      },
+      {
+       "q": "¿Cuántas ventanas hay en su habitación?",
+       "options": [
+        "Hay una ventana grande.",
+        "Mi habitación es luminosa.",
+        "No hay balcón."
+       ],
+       "answer": 0,
+       "why": "*¿Cuántas?* asks how many. *Luminosa* says what the room is like.",
+       "say": "¿Cuántas ventanas hay en su habitación?"
+      },
+      {
+       "q": "¿Cómo son sus vecinos?",
+       "options": [
+        "Tengo ocho vecinos.",
+        "Son de Madrid.",
+        "Son muy amables."
+       ],
+       "answer": 2,
+       "why": "*¿Cómo son?* asks what they are like. The other two answer *¿Cuántos?* and *¿De dónde son?*",
+       "say": "¿Cómo son sus vecinos?"
+      },
+      {
+       "q": "¿Cuál es su habitación favorita, y por qué?",
+       "options": [
+        "La cocina, porque comemos juntos.",
+        "La cocina es pequeña.",
+        "En mi casa hay una cocina."
+       ],
+       "answer": 0,
+       "why": "The question also asks why, so you need *porque*.",
+       "say": "¿Cuál es su habitación favorita, y por qué?"
+      },
+      {
+       "q": "¿Hay un parque en su barrio?",
+       "options": [
+        "Sí, mi barrio es tranquilo.",
+        "Sí, hay un parque pequeño.",
+        "No, mi casa es pequeña."
+       ],
+       "answer": 1,
+       "why": "It says yes and repeats *hay un parque*. The other two don’t talk about a park.",
+       "say": "¿Hay un parque en su barrio?"
       }
      ]
     }
@@ -1158,7 +1310,7 @@
     },
     {
      "type": "quiz",
-     "title": "E. Write the sentence without its mistake",
+     "title": "E. Find the mistake and tap the correct sentence",
      "items": [
       {
        "q": "En mi casa hay la cocina grande.",
@@ -1166,7 +1318,17 @@
         "En mi casa hay una cocina grande"
        ],
        "why": "Never use la after hay: hay una.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "en",
+        "mi",
+        "casa",
+        "hay",
+        "la",
+        "una",
+        "cocina",
+        "grande"
+       ]
       },
       {
        "q": "Mi piso tiene tres habitaciónes.",
@@ -1174,7 +1336,15 @@
         "Mi piso tiene tres habitaciones"
        ],
        "why": "Habitación has an accent, but the plural habitaciones doesn't.",
-       "strict": true
+       "strict": true,
+       "tiles": [
+        "mi",
+        "piso",
+        "tiene",
+        "tres",
+        "habitaciónes",
+        "habitaciones"
+       ]
       }
      ]
     }

@@ -82,20 +82,36 @@
        "why": "Nosotros somos, ellos son."
       },
       {
-       "q": "Día 2. Write the question to a friend: —¿____? —Tengo veintisiete años.",
+       "q": "Día 2. Tap the question to a friend: —¿____? —Tengo veintisiete años.",
        "accept": [
         "¿Cuántos años tienes?",
         "cuántos años tienes tú"
        ],
-       "why": "To ask for an age: ¿Cuántos años tienes?"
+       "why": "To ask for an age: ¿Cuántos años tienes?",
+       "tiles": [
+        "cuántos",
+        "cuántas",
+        "cómo",
+        "años",
+        "tienes",
+        "eres"
+       ]
       },
       {
-       "q": "Día 3. Write the sentence without its two mistakes: Yuki es Japonésa.",
+       "q": "Día 3. Find the two mistakes and tap the correct sentence: Yuki es Japonésa.",
        "accept": [
         "Yuki es japonesa"
        ],
        "why": "A small letter, and no accent in the feminine.",
-       "strict": true
+       "strict": true,
+       "tiles": [
+        "Yuki",
+        "es",
+        "Japonésa",
+        "Japonesa",
+        "japonésa",
+        "japonesa"
+       ]
       },
       {
        "q": "Día 4. El or la? ____ ciudad, ____ mapa",
@@ -108,11 +124,22 @@
        "why": "Words in -dad are feminine. Mapa is an exception: masculine."
       },
       {
-       "q": "Día 5. Write in the plural: Este lápiz es nuevo.",
+       "q": "Día 5. Tap the plural: Este lápiz es nuevo.",
        "accept": [
         "Estos lápices son nuevos"
        ],
-       "why": "All four words change."
+       "why": "All four words change.",
+       "tiles": [
+        "estos",
+        "estes",
+        "este",
+        "lápices",
+        "lápizes",
+        "son",
+        "es",
+        "nuevos",
+        "nuevo"
+       ]
       },
       {
        "q": "Día 6. Introduce Marco to your boss. Three words: Señora García, ____ ____ ____ Marco.",
@@ -120,7 +147,15 @@
         "le presento a",
         "señora garcía, le presento a marco"
        ],
-       "why": "Your boss is usted: le. And use a before the person."
+       "why": "Your boss is usted: le. And use a before the person.",
+       "tiles": [
+        "le",
+        "te",
+        "presento",
+        "presenta",
+        "a",
+        "al"
+       ]
       },
       {
        "q": "Día 7. You hear: “Mi correo electrónico es el mismo.” Does the person give an email address?",
@@ -605,11 +640,7 @@
     {
      "type": "write",
      "title": "An email to Sara",
-     "instructionsEn": "Sara sent you a photo of her family (you will read her email in the next step). Write an email back.",
-     "words": [
-      40,
-      50
-     ],
+     "instructionsEn": "No long writing today. Sara sent you a photo of her family (you will read her email in the next step). See the points for a good email back. Then complete it: choose the right word for each gap.",
      "points": [
       "greet Sara and thank her for the photo",
       "introduce **two** people from your family (name and who they are)",
@@ -647,17 +678,88 @@
        "a hug (friendly)"
       ]
      ],
-     "template": "¡Hola, Sara! Muchas gracias por la foto. Mi familia ____ en ____. Mi ____ se llama ____ y es ____. También tengo ____. Se llama ____ y tiene ____ años. ¡Feliz Navidad! Un abrazo, ____",
-     "models": [
+     "texts": [
       {
-       "level": 2,
-       "text": "¡Hola, Sara! Muchas gracias por la foto. Mi familia vive en Manila. Mi madre se llama Teresa. Es profesora. También tengo un hermano. Se llama Mark y tiene treinta años. Mi familia es muy grande. ¡Feliz Navidad! Un abrazo, {name}",
-       "note": "Every point covered, simple sentences."
+       "title": "The text, with gaps",
+       "text": "¡Hola, Sara! Muchas gracias (1) ____ la foto. ¡(2) ____ primos son divertidos! Mi familia vive en Manila, (3) ____ yo vivo en {city}. Mi madre se (4) ____ Teresa y (5) ____ profesora. También (6) ____ un hermano mayor. Se llama Mark y es cocinero. ¡Feliz Navidad a (7) ____ familia! Un abrazo, {name}"
+      }
+     ],
+     "items": [
+      {
+       "q": "(1) Muchas gracias ____ la foto.",
+       "options": [
+        "de",
+        "por",
+        "en"
+       ],
+       "answer": 1,
+       "why": "*Gracias por…* = thanks for…"
       },
       {
-       "level": 3,
+       "q": "(2) ¡____ primos son divertidos!",
+       "options": [
+        "Tu",
+        "Tú",
+        "Tus"
+       ],
+       "answer": 2,
+       "why": "*Primos* is plural, so *tus*."
+      },
+      {
+       "q": "(3) Mi familia vive en Manila, ____ yo vivo en {city}.",
+       "options": [
+        "pero",
+        "también",
+        "de"
+       ],
+       "answer": 0,
+       "why": "A contrast: your family lives in one place, and you live in another."
+      },
+      {
+       "q": "(4) Mi madre se ____ Teresa.",
+       "options": [
+        "llamo",
+        "llama",
+        "llaman"
+       ],
+       "answer": 1,
+       "why": "*Mi madre* = *ella*: *se llama*."
+      },
+      {
+       "q": "(5) Mi madre ____ profesora.",
+       "options": [
+        "es",
+        "es una",
+        "son"
+       ],
+       "answer": 0,
+       "why": "No *una* before a job."
+      },
+      {
+       "q": "(6) También ____ un hermano mayor. (I have)",
+       "options": [
+        "soy",
+        "tiene",
+        "tengo"
+       ],
+       "answer": 2,
+       "why": "With *yo*: *tengo*."
+      },
+      {
+       "q": "(7) ¡Feliz Navidad a ____ familia!",
+       "options": [
+        "tú",
+        "tu",
+        "tus"
+       ],
+       "answer": 1,
+       "why": "*Tu* = your, with no accent. *Familia* is singular."
+      }
+     ],
+     "models": [
+      {
        "text": "¡Hola, Sara! Muchas gracias por la foto. ¡Tus primos son divertidos! Mi familia vive en Manila, pero yo vivo en {city}. Mi madre se llama Teresa y es profesora. También tengo un hermano mayor. Se llama Mark y es cocinero. ¡Feliz Navidad a tu familia! Un abrazo, {name}",
-       "note": "Sentences joined with *y*, *pero* and *también*, and a reaction to Sara's email."
+       "note": "A top answer. Find the five points. The sentences are joined with *y*, *pero* and *también*."
       }
      ],
      "mistakes": [
@@ -676,6 +778,48 @@
        "Mi hermano tiene treinta años.",
        "Age uses tener."
       ]
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Put Paolo’s email in order",
+     "instructionsEn": "Paolo writes to Sara too. Tap his five sentences in the right order.",
+     "box": [
+      "Ella se llama Elisa y es estudiante.",
+      "¡Feliz Navidad! Un abrazo, Paolo",
+      "Mi familia es pequeña y vive en Roma: mis padres y mi hermana.",
+      "¡Hola, Sara! Gracias por la foto de tu familia.",
+      "Elisa tiene veinte años y vive con mis padres."
+     ],
+     "gaps": "____\n____\n____\n____\n____",
+     "lesson": "Words like *ella* and a name help you with the order: first you say who the person is, and then you use *ella* or the name. Now read the email aloud from the first sentence to the last.",
+     "items": [
+      {
+       "q": "Paolo writes an email to Sara. Which sentence comes first?",
+       "answer": 3,
+       "why": "It starts with the greeting and the thanks."
+      },
+      {
+       "q": "Paolo writes to Sara: “Gracias por la foto de tu familia.” Which sentence comes next?",
+       "answer": 2,
+       "why": "It introduces his family, so it comes before the details about one person."
+      },
+      {
+       "q": "“Mi familia es pequeña y vive en Roma: mis padres y mi hermana.” Which sentence comes next?",
+       "answer": 0,
+       "why": "*Ella* is *mi hermana*, so this sentence comes right after she is mentioned."
+      },
+      {
+       "q": "“Ella se llama Elisa y es estudiante.” Which sentence comes next?",
+       "answer": 4,
+       "why": "It uses the name *Elisa*, so you must know her name first."
+      },
+      {
+       "q": "Which sentence ends Paolo’s email to Sara?",
+       "answer": 1,
+       "why": "*¡Feliz Navidad!* and *Un abrazo* close the email."
+      }
      ]
     }
    ]
@@ -790,30 +934,72 @@
      "exam": "S1",
      "title": "Speaking · Tarea 1",
      "instructions": "Hable durante 1 minuto sobre el tema «Mi familia». Hable de:",
-     "instructionsEn": "Talk for 1 minute about “My family”. Write a note card with 5 lines of key words only, then talk and record yourself.",
+     "instructionsEn": "Talk for 1 minute about “My family”. Today you don’t have to prepare your own talk. Learn how a good one is built. Start with the examiner’s questions: hear each one, choose the best answer and say it aloud. Then read the model answer aloud twice, first slowly and then at a normal speed. After that, look only at its note card and say as much as you remember.",
      "note": "Longer than on Día 1. In the real exam you talk for 2–3 minutes. For ages above 30, leave the age out for now: you will learn those numbers on Día 13.",
-     "prep": 240,
-     "talk": 60,
      "points": [
       "quiénes son las personas de su familia (who the people in your family are)",
       "cómo se llaman y cuántos años tienen (their names and ages)",
       "dónde viven (where they live)",
       "a qué se dedican (what they do)"
      ],
-     "examiner": [
-      [
-       "¿Es grande su familia?",
-       "Is your family big?"
-      ],
-      [
-       "¿Tiene usted primos? ¿Dónde viven?",
-       "Do you have cousins? Where do they live?"
-      ],
-      [
-       "¿Quién es la persona más divertida de su familia?",
-       "Who is the funniest person in your family?"
-      ]
+     "items": [
+      {
+       "q": "¿Es grande su familia?",
+       "options": [
+        "Sí, mi familia es muy grande.",
+        "Sí, vive en Manila.",
+        "Sí, su familia es muy grande."
+       ],
+       "answer": 0,
+       "why": "You talk about **your** family: *mi*. *Vive en Manila* answers *¿Dónde?*",
+       "say": "¿Es grande su familia?"
+      },
+      {
+       "q": "¿Tiene usted primos? ¿Dónde viven?",
+       "options": [
+        "Sí, tiene diez primos. Viven en Cebú.",
+        "Sí, mis tíos viven en Cebú.",
+        "Sí, tengo diez primos. Viven en Cebú."
+       ],
+       "answer": 2,
+       "why": "It answers both questions with *tengo*. *Tiene* is for *él, ella* or *usted*, and *tíos* are uncles and aunts.",
+       "say": "¿Tiene usted primos? ¿Dónde viven?"
+      },
+      {
+       "q": "¿A qué se dedica su hermana?",
+       "options": [
+        "Tiene veinte años.",
+        "Es estudiante.",
+        "Se llama Grace."
+       ],
+       "answer": 1,
+       "why": "*¿A qué se dedica?* asks for the job or studies. The other two give her age and her name.",
+       "say": "¿A qué se dedica su hermana?"
+      },
+      {
+       "q": "¿Cuántos años tiene su sobrino?",
+       "options": [
+        "Es cuatro años.",
+        "Tengo cuatro años.",
+        "Tiene cuatro años."
+       ],
+       "answer": 2,
+       "why": "Age uses *tener*, and the question is about **him**.",
+       "say": "¿Cuántos años tiene su sobrino?"
+      },
+      {
+       "q": "¿Quién es la persona más divertida de su familia? (the funniest person)",
+       "options": [
+        "Mi familia es divertida.",
+        "Mi tía Rosa. ¡Es muy divertida!",
+        "Mi padre es muy serio."
+       ],
+       "answer": 1,
+       "why": "*¿Quién?* asks for one person. *Es muy serio* says the opposite of *divertida*.",
+       "say": "¿Quién es la persona más divertida de su familia?"
+      }
      ],
+     "gloss": "These people are examples. Change them to your own family if you like.",
      "cards": [
       "familia: grande, Manila",
       "padre Ramón, conductor · madre Teresa, profesora",
@@ -821,8 +1007,7 @@
       "hermana Grace, 20, estudiante",
       "primos, tíos: Estados Unidos"
      ],
-     "model": "Buenos días. Hoy hablo de mi familia. Mi familia es grande y vive en Filipinas, en Manila. Mi padre se llama Ramón y es conductor. Mi madre se llama Teresa y es profesora en un colegio. Tengo dos hermanos. Mi hermano mayor se llama Mark, tiene treinta años y está casado. Su mujer es enfermera, y tienen un hijo. Mi sobrino tiene cuatro años y es muy divertido. Mi hermana pequeña se llama Grace, tiene veinte años y es estudiante. También tengo muchos primos. Nuestra familia es muy internacional: mis tíos viven en Estados Unidos y yo vivo en {city}. Muchas gracias.",
-     "gloss": "These people are examples. Use your own family. Answers to the questions: *Sí, mi familia es muy grande.* · *Sí, tengo diez primos. Viven en Cebú.* · *La persona más divertida es mi tía Rosa.*"
+     "model": "Buenos días. Hoy hablo de mi familia. Mi familia es grande y vive en Filipinas, en Manila. Mi padre se llama Ramón y es conductor. Mi madre se llama Teresa y es profesora en un colegio. Tengo dos hermanos. Mi hermano mayor se llama Mark, tiene treinta años y está casado. Su mujer es enfermera, y tienen un hijo. Mi sobrino tiene cuatro años y es muy divertido. Mi hermana pequeña se llama Grace, tiene veinte años y es estudiante. También tengo muchos primos. Nuestra familia es muy internacional: mis tíos viven en Estados Unidos y yo vivo en {city}. Muchas gracias."
     }
    ]
   },
@@ -1027,21 +1212,39 @@
     },
     {
      "type": "quiz",
-     "title": "D. Write the sentence without its mistake",
+     "title": "D. Find the mistake and tap the correct sentence",
      "items": [
       {
        "q": "Mi padres son de Sevilla.",
        "accept": [
         "Mis padres son de Sevilla"
        ],
-       "why": "Padres is plural: mis."
+       "why": "Padres is plural: mis.",
+       "tiles": [
+        "mi",
+        "mis",
+        "padres",
+        "son",
+        "es",
+        "de",
+        "Sevilla"
+       ]
       },
       {
        "q": "Nuestro familia es muy grande.",
        "accept": [
         "Nuestra familia es muy grande"
        ],
-       "why": "Familia is feminine: nuestra."
+       "why": "Familia is feminine: nuestra.",
+       "tiles": [
+        "nuestro",
+        "nuestra",
+        "familia",
+        "es",
+        "muy",
+        "mucho",
+        "grande"
+       ]
       },
       {
        "q": "Tú hermano es muy divertido.",
@@ -1049,7 +1252,15 @@
         "Tu hermano es muy divertido"
        ],
        "why": "Tu = your, without an accent.",
-       "strict": true
+       "strict": true,
+       "tiles": [
+        "tú",
+        "tu",
+        "hermano",
+        "es",
+        "muy",
+        "divertido"
+       ]
       }
      ]
     }

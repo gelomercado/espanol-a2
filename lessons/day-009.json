@@ -60,7 +60,13 @@
       "scene": "🪟 🛋️ 👩‍💻 🐈 🚪",
       "sceneEn": "A living room: a woman sits on a sofa with her laptop. A cat is next to her. There is a window on the left and a door on the right.",
       "bullets": ["¿Dónde está la mujer?", "¿Cómo es la habitación?", "¿Qué objetos hay? ¿Dónde están?", "¿Quién es la mujer? ¿Cómo se llama? (use your imagination)", "¿Trabaja o estudia?"],
-      "prep": 4, "talk": 1,
+      "items": [
+        {"q": "¿Dónde está la mujer?", "options": ["Está en el sofá.", "Es en el sofá.", "Hay una mujer."], "answer": 0, "why": "Use “está” to say where somebody is."},
+        {"q": "¿Qué hay en la habitación?", "options": ["Hay un sofá, una ventana y una puerta.", "Hay una cama y un armario.", "Está un sofá."], "answer": 0, "why": "Use “hay” to say what there is. There is no bed in the picture."},
+        {"q": "¿Dónde está el gato?", "options": ["Está al lado de la mujer.", "Es un gato pequeño.", "Está en la puerta."], "answer": 0, "why": "The cat is next to the woman: “al lado de”."},
+        {"q": "¿Cómo es la habitación?", "options": ["Es grande y bonita.", "Está en el salón.", "Hay un gato."], "answer": 0, "why": "“¿Cómo es?” asks what it is like."},
+        {"q": "¿Trabaja o estudia la mujer?", "options": ["Creo que trabaja en casa.", "Creo que trabajo en casa.", "Creo que se llama Laura."], "answer": 0, "why": "You talk about her, so the verb is “trabaja”."}
+      ],
       "model": "En la foto hay una mujer. Está en el salón de su casa. El salón es grande y bonito. Hay un sofá, una ventana y una puerta. La mujer está en el sofá con su ordenador. Su gato está al lado. Creo que se llama Laura y tiene treinta años. Trabaja en casa para una empresa de informática. Está contenta.",
       "modelEn": "In the photo there is a woman. She is in the living room of her home. The living room is big and pretty. There is a sofa, a window and a door. The woman is on the sofa with her computer. Her cat is next to her. I think she is called Laura and is thirty. She works from home for an IT company. She is happy."
     }

@@ -47,12 +47,20 @@
        "why": "De + el becomes del, but de + la stays as two words."
       },
       {
-       "q": "Write the sentence without its mistake: Mis amigos son Filipinos.",
+       "q": "Find the mistake and tap the correct sentence: Mis amigos son Filipinos.",
        "accept": [
         "Mis amigos son filipinos"
        ],
        "why": "Nationalities start with a small letter.",
-       "strict": true
+       "strict": true,
+       "tiles": [
+        "mis",
+        "amigos",
+        "son",
+        "es",
+        "Filipinos",
+        "filipinos"
+       ]
       }
      ]
     }
@@ -302,7 +310,17 @@
         "elena y chiara"
        ],
        "why": "“Vivo en Madrid con dos amigas, Elena y Chiara.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "con",
+        "dos",
+        "amigas",
+        "amigos",
+        "Elena",
+        "y",
+        "Chiara",
+        "Marta"
+       ]
       },
       {
        "q": "¿Quién es generosa?",
@@ -341,7 +359,15 @@
         "es independiente y tranquila"
        ],
        "why": "“Yo soy tranquila e independiente.” Y becomes e before the sound i.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "tranquila",
+        "e",
+        "y",
+        "independiente",
+        "sociable",
+        "callada"
+       ]
       },
       {
        "q": "¿Qué valores son importantes para las tres?",
@@ -354,7 +380,15 @@
         "la sinceridad y el respeto son muy importantes"
        ],
        "why": "“Para nosotras, la sinceridad y el respeto son muy importantes.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "la",
+        "el",
+        "sinceridad",
+        "respeto",
+        "amistad",
+        "y"
+       ]
       }
      ]
     }
@@ -455,22 +489,89 @@
     {
      "type": "write",
      "title": "Someone important to you",
-     "instructionsEn": "Write 4 sentences about your best friend or someone in your family.",
-     "words": [
-      25,
-      35
-     ],
+     "instructionsEn": "No long writing today. This text is about a best friend. Complete it with the words in the box. Use each word once.",
      "points": [
       "who the person is",
       "two adjectives joined with *y* or *e*",
       "a contrast with *pero*",
       "something the person is not, with *no… ni…*"
      ],
-     "template": "Mi mejor amigo / amiga se llama ____. Es ____ y ____. Es un poco ____, pero es ____. No es ____ ni ____.",
+     "box": [
+      "e",
+      "ni",
+      "no",
+      "pero",
+      "poco"
+     ],
+     "gaps": "Mi mejor amigo se llama Marco y es italiano. Es simpático ____ inteligente. Es un ____ nervioso, ____ es muy generoso con sus amigos. ____ es egoísta ____ antipático.",
+     "items": [
+      {
+       "q": "Marco es simpático ____ inteligente. (and)",
+       "answer": 0,
+       "why": "*Y* changes to *e* because *inteligente* starts with *i*."
+      },
+      {
+       "q": "Marco es un ____ nervioso.",
+       "answer": 4,
+       "why": "*Un poco* = a bit."
+      },
+      {
+       "q": "Es un poco nervioso, ____ es muy generoso. (but)",
+       "answer": 3,
+       "why": "*Pero* joins two ideas that contrast."
+      },
+      {
+       "q": "____ es egoísta ni antipático.",
+       "answer": 2,
+       "why": "*No… ni…* = not… or…"
+      },
+      {
+       "q": "Marco no es egoísta ____ antipático.",
+       "answer": 1,
+       "why": "After *no*, the next negative word takes *ni*."
+      }
+     ],
      "models": [
       {
-       "level": 0,
-       "text": "Mi mejor amigo se llama Marco y es italiano. Es simpático e inteligente. Es un poco nervioso, pero es muy generoso con sus amigos. No es egoísta ni antipático."
+       "text": "Mi mejor amigo se llama Marco y es italiano. Es simpático e inteligente. Es un poco nervioso, pero es muy generoso con sus amigos. No es egoísta ni antipático.",
+       "note": "Now say it about your own best friend: *Mi mejor amigo / Mi mejor amiga se llama… · Es… y… · Es un poco…, pero es… · No es… ni…*"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mi madre es alegre y inteligente.",
+        "Mi madre es alegre e inteligente.",
+        "Mi madre es alegra e inteligente."
+       ],
+       "answer": 1,
+       "why": "*Y* changes to *e* before *i-*, and *alegre* is the same for a man or a woman."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mi padre es optimista.",
+        "Mi padre es optimisto.",
+        "Mi padre es optimistas."
+       ],
+       "answer": 0,
+       "why": "Words in *-ista* end in *-a* for men too."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Soy una persona tranquilo.",
+        "Soy un persona tranquilo.",
+        "Soy una persona tranquila."
+       ],
+       "answer": 2,
+       "why": "*Persona* is always feminine, also when a man is speaking."
       }
      ]
     }
@@ -604,10 +705,8 @@
      "exam": "S2",
      "title": "Speaking · Tarea 2",
      "instructions": "Observe la fotografía y descríbala durante 1 minuto. Hable de las personas (cuántas son y quiénes cree que son), de su aspecto físico y su ropa, y de su personalidad: ¿cómo cree que son?",
-     "instructionsEn": "Look at the picture and describe it for 1 minute. Talk about the people (how many there are and who you think they are), what they look like and wear, and their personality: what do you think they are like?",
+     "instructionsEn": "Look at the picture. In the exam you describe it: how many people there are and who you think they are, what they look like and wear, and what you think they are like. Today you learn how a good description is built. First hear each question, choose the best answer and say it aloud. Then read the model answer aloud twice, first slowly and then at a normal speed. After that, look only at its note card and say as much as you remember.",
      "note": "Short version. In the real exam you describe a photo for 2–3 minutes.",
-     "prep": 180,
-     "talk": 60,
      "image": {
       "src": "images/day-010-park.svg",
       "alt": "Four people in a park. An older woman with white hair and glasses sits on a bench and laughs. Next to her sits a young man with dark hair and a beard, also laughing. In front of them is a little girl with curly hair and a red T-shirt. Beside the bench, a tall man in a blue shirt is talking on the phone and looks serious."
@@ -638,20 +737,64 @@
        "He / she is talking on the phone."
       ]
      ],
-     "examiner": [
-      [
-       "¿Quién cree que es el hombre alto?",
-       "Who do you think the tall man is?"
-      ],
-      [
-       "¿Cómo es su familia? ¿Es alegre o seria?",
-       "What is your family like? Is it cheerful or serious?"
-      ],
-      [
-       "¿Qué es importante para usted en un amigo?",
-       "What is important for you in a friend?"
-      ]
+     "items": [
+      {
+       "q": "¿Cuántas personas ve usted en la foto?",
+       "options": [
+        "Veo a tres personas en un parque.",
+        "Veo a cuatro personas en un parque.",
+        "Veo a cuatro niños en un parque."
+       ],
+       "answer": 1,
+       "why": "An older woman, a young man, a little girl and a tall man. Only one of them is a child.",
+       "say": "¿Cuántas personas ve usted en la foto?"
+      },
+      {
+       "q": "¿Cómo es la mujer mayor?",
+       "options": [
+        "Tiene el pelo blanco y lleva gafas.",
+        "Tiene el pelo rizado y lleva una camiseta roja.",
+        "Es morena y parece muy seria."
+       ],
+       "answer": 0,
+       "why": "The curly hair and the red T-shirt are the little girl’s. And the older woman is laughing, so she isn’t serious.",
+       "say": "¿Cómo es la mujer mayor?"
+      },
+      {
+       "q": "¿Quién cree que es el hombre alto?",
+       "options": [
+        "Creo que es alto.",
+        "Creo que habla por teléfono.",
+        "Creo que es el padre de la niña."
+       ],
+       "answer": 2,
+       "why": "*¿Quién?* asks who he is. The other two say what he’s like and what he’s doing.",
+       "say": "¿Quién cree que es el hombre alto?"
+      },
+      {
+       "q": "Now about you. ¿Cómo es su familia? ¿Es alegre o seria?",
+       "options": [
+        "Mi familia vive en Manila.",
+        "Es muy alegre, pero mi padre es un poco serio.",
+        "Somos cuatro personas."
+       ],
+       "answer": 1,
+       "why": "It answers *alegre o seria* and adds a detail.",
+       "say": "¿Cómo es su familia? ¿Es alegre o seria?"
+      },
+      {
+       "q": "Now about you. ¿Qué es importante para usted en un amigo?",
+       "options": [
+        "Para mí, la sinceridad es muy importante.",
+        "Mi mejor amigo se llama Marco.",
+        "Mi amigo es alto y moreno."
+       ],
+       "answer": 0,
+       "why": "The question asks for a value. The other two talk about one friend.",
+       "say": "¿Qué es importante para usted en un amigo?"
+      }
      ],
+     "gloss": "*feliz* = happy",
      "cards": [
       "Parque, 4 personas → creo que: familia",
       "Abuela: pelo blanco, gafas, alegre",
@@ -659,8 +802,7 @@
       "Niña: pelo rizado, camiseta roja",
       "Hombre alto: camisa azul, teléfono, serio"
      ],
-     "model": "En la foto veo a cuatro personas en un parque. Creo que es una familia. La mujer mayor tiene el pelo blanco y lleva gafas. Creo que es la abuela, y parece muy alegre. El chico joven es moreno y tiene barba. Parece simpático y divertido. La niña es muy pequeña. Tiene el pelo rizado y lleva una camiseta roja. El hombre alto lleva una camisa azul y habla por teléfono. Parece un poco serio, pero no parece antipático. Creo que es una familia muy feliz.",
-     "gloss": "*feliz* = happy · Answers to the examiner: *Creo que es el padre de la niña.* · *Mi familia es muy alegre, pero mi padre es un poco serio.* · *Para mí, la sinceridad es muy importante.*"
+     "model": "En la foto veo a cuatro personas en un parque. Creo que es una familia. La mujer mayor tiene el pelo blanco y lleva gafas. Creo que es la abuela, y parece muy alegre. El chico joven es moreno y tiene barba. Parece simpático y divertido. La niña es muy pequeña. Tiene el pelo rizado y lleva una camiseta roja. El hombre alto lleva una camisa azul y habla por teléfono. Parece un poco serio, pero no parece antipático. Creo que es una familia muy feliz."
     }
    ]
   },
@@ -756,11 +898,19 @@
        "why": "Adjectives in -or add -a for a woman."
       },
       {
-       "q": "Write the sentence without its mistake: Mis hermanos son muy optimistos.",
+       "q": "Find the mistake and tap the correct sentence: Mis hermanos son muy optimistos.",
        "accept": [
         "Mis hermanos son muy optimistas"
        ],
-       "why": "Words in -ista are the same for men and women: optimista, optimistas."
+       "why": "Words in -ista are the same for men and women: optimista, optimistas.",
+       "tiles": [
+        "mis",
+        "hermanos",
+        "son",
+        "muy",
+        "optimistos",
+        "optimistas"
+       ]
       }
      ]
     }

@@ -47,11 +47,19 @@
        "why": "One word, with an accent."
       },
       {
-       "q": "Write the sentence without its mistake: Mi hermana es una enfermera.",
+       "q": "Find the mistake and tap the correct sentence: Mi hermana es una enfermera.",
        "accept": [
         "Mi hermana es enfermera"
        ],
-       "why": "No article with jobs after ser."
+       "why": "No article with jobs after ser.",
+       "tiles": [
+        "mi",
+        "hermana",
+        "es",
+        "una",
+        "un",
+        "enfermera"
+       ]
       }
      ]
     }
@@ -308,7 +316,15 @@
         "el pelo corto y negro"
        ],
        "why": "“La chica de pelo corto y negro es Yuki.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "corto",
+        "largo",
+        "y",
+        "negro",
+        "rubio",
+        "rizado"
+       ]
       },
       {
        "q": "¿Quién no tiene pelo?",
@@ -319,7 +335,15 @@
         "es el señor díaz",
         "el señor díaz no tiene pelo"
        ],
-       "why": "“Es calvo.” Calvo means “bald”, so he has no hair."
+       "why": "“Es calvo.” Calvo means “bald”, so he has no hair.",
+       "tiles": [
+        "el",
+        "la",
+        "señor",
+        "Díaz",
+        "Marco",
+        "Omar"
+       ]
       },
       {
        "q": "¿Es bajo el señor Díaz?",
@@ -429,18 +453,84 @@
     {
      "type": "write",
      "title": "Who is it?",
-     "instructionsEn": "Write 3 sentences about a person in your family. Say who it is only at the end.",
+     "instructionsEn": "No long writing today. Complete the riddle with the words in the box. Use each word once.",
      "points": [
       "height and body, with *muy* or *bastante*",
       "hair and eyes",
       "glasses, beard or clothes, and who the person is"
      ],
-     "template": "Es ____ y bastante ____. Tiene el pelo ____ y los ojos ____. (No) lleva ____. ¡Es mi ____!",
+     "box": [
+      "abuela",
+      "bastante",
+      "es",
+      "lleva",
+      "marrones",
+      "tiene"
+     ],
+     "gaps": "¿Quién es? ____ baja y ____ delgada. ____ el pelo blanco y corto, y los ojos ____. También ____ gafas y un reloj. ¡Es mi ____!",
+     "items": [
+      {
+       "q": "Mi abuela ____ baja.",
+       "answer": 2,
+       "why": "*Ser* for height."
+      },
+      {
+       "q": "Mi abuela es baja y ____ delgada. (quite)",
+       "answer": 1,
+       "why": "*Bastante* = quite."
+      },
+      {
+       "q": "Mi abuela ____ el pelo blanco y los ojos marrones.",
+       "answer": 5,
+       "why": "*Tener* for hair and eyes."
+      },
+      {
+       "q": "Mi abuela tiene los ojos ____.",
+       "answer": 4,
+       "why": "*Ojos* is plural: *marrones*."
+      },
+      {
+       "q": "My grandmother wears glasses and a watch: Mi abuela ____ gafas y un reloj.",
+       "answer": 3,
+       "why": "*Llevar* for glasses and what you wear."
+      },
+      {
+       "q": "Es baja y delgada, y tiene el pelo blanco. ¡Es mi ____!",
+       "answer": 0,
+       "why": "*Baja* and *delgada* are feminine, so it’s a woman."
+      }
+     ],
      "models": [
       {
-       "level": 0,
-       "text": "Es baja y bastante delgada. Tiene el pelo blanco y corto, y los ojos marrones. Lleva gafas y siempre lleva un reloj. ¡Es mi abuela!",
-       "note": "*siempre* = always"
+       "text": "¿Quién es? Es baja y bastante delgada. Tiene el pelo blanco y corto, y los ojos marrones. También lleva gafas y un reloj. ¡Es mi abuela!",
+       "note": "Now say a riddle about someone in your family. Say who it is only at the end: *Es… y bastante… · Tiene el pelo… y los ojos… · Lleva… · ¡Es mi…!*"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mi padre tiene alto.",
+        "Mi padre es alto.",
+        "Mi padre lleva alto."
+       ],
+       "answer": 1,
+       "why": "Height uses *ser*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mis hermanas son muy altas.",
+        "Mis hermanas son mucho altas.",
+        "Mis hermanas son muy alta."
+       ],
+       "answer": 0,
+       "why": "Before an adjective use *muy*, which never changes. *Hermanas* is feminine plural: *altas*."
       }
      ]
     }
@@ -686,7 +776,7 @@
      "exam": "W1",
      "title": "Writing · Tarea 1",
      "instructions": "Usted ha recibido este correo de su amiga Lucía. Escriba un correo de respuesta.",
-     "instructionsEn": "You have received this email from your friend Lucía. Write a reply. In it you must cover every point.",
+     "instructionsEn": "You have received this email from your friend Lucía, and you have to answer it. Today you don’t write it yourself. You build it, so you learn how a top answer is made. The text must cover every point.",
      "note": "Short version. The real task asks for 60–70 words.",
      "words": [
       35,
@@ -738,17 +828,101 @@
        "a hug (friendly)"
       ]
      ],
-     "template": "¡Hola, Lucía! ¿Qué tal? Soy ____ y bastante ____. Tengo el pelo ____ y ____, y los ojos ____. (No) llevo gafas. Mañana llevo ____ y ____. ¡Hasta mañana! Un abrazo, ____",
-     "models": [
+     "items": [
       {
-       "level": 2,
-       "text": "¡Hola, Lucía! ¿Qué tal? Soy alto y moreno. Tengo el pelo corto y negro. Tengo los ojos marrones. No llevo gafas. Mañana llevo una camisa azul y una mochila negra. ¡Hasta mañana! Un abrazo, {name}",
-       "note": "Every point covered, simple sentences. A woman writes *Soy **alta** y **morena***."
+       "q": "(1) ____ moreno, alto y delgado.",
+       "options": [
+        "Tengo",
+        "Soy",
+        "Llevo"
+       ],
+       "answer": 1,
+       "why": "*Ser* with *moreno, alto, delgado*."
       },
       {
-       "level": 3,
+       "q": "(2) Soy ____ alto.",
+       "options": [
+        "bastante",
+        "mucho",
+        "bastantes"
+       ],
+       "answer": 0,
+       "why": "Before an adjective, *bastante* never changes."
+      },
+      {
+       "q": "(3) ____ el pelo corto y los ojos marrones. (yo)",
+       "options": [
+        "Soy",
+        "Tiene",
+        "Tengo"
+       ],
+       "answer": 2,
+       "why": "With *yo*, for hair and eyes: *tengo*."
+      },
+      {
+       "q": "(4) Tengo los ojos ____.",
+       "options": [
+        "marrón",
+        "marrones",
+        "marrona"
+       ],
+       "answer": 1,
+       "why": "*Ojos* is plural, and the accent disappears."
+      },
+      {
+       "q": "(5) No tengo barba, ____ llevo gafas.",
+       "options": [
+        "pero",
+        "muy",
+        "con"
+       ],
+       "answer": 0,
+       "why": "A contrast: no beard, **but** glasses."
+      },
+      {
+       "q": "(6) Mañana yo ____ un abrigo negro.",
+       "options": [
+        "soy",
+        "lleva",
+        "llevo"
+       ],
+       "answer": 2,
+       "why": "With *yo*, for clothes: *llevo*."
+      },
+      {
+       "q": "The sentence comes from another text. Which point does it cover? Mañana llevo una camisa verde y un reloj negro.",
+       "options": [
+        "describir su aspecto físico",
+        "decir cómo tiene el pelo y los ojos",
+        "decir qué ropa lleva mañana"
+       ],
+       "answer": 2,
+       "why": "*Una camisa* is clothes, and *mañana* means tomorrow."
+      },
+      {
+       "q": "You are the examiner. Another student wrote this reply. Which of the five points is missing?",
+       "options": [
+        "describir su aspecto físico",
+        "decir cómo tiene el pelo y los ojos",
+        "decir qué ropa lleva mañana"
+       ],
+       "answer": 1,
+       "why": "Olga says her height, that she is young, her glasses and her clothes, but nothing about her hair or her eyes.",
+       "text": {
+        "text": "¡Hola, Lucía! ¿Qué tal? Soy baja y bastante joven, y llevo gafas. Mañana llevo un abrigo verde y una mochila negra. ¡Hasta mañana! Un abrazo, Olga"
+       }
+      }
+     ],
+     "texts": [
+      {
+       "title": "The text, with gaps",
+       "text": "¡Hola, Lucía! ¡Gracias por tu correo! (1) ____ moreno, (2) ____ alto y muy delgado. (3) ____ el pelo corto y los ojos (4) ____. No tengo barba, (5) ____ llevo gafas. Mañana (6) ____ un abrigo negro y también una mochila roja. ¡Hasta mañana! Un abrazo, {name}"
+      }
+     ],
+     "models": [
+      {
        "text": "¡Hola, Lucía! ¡Gracias por tu correo! Soy moreno, bastante alto y muy delgado. Tengo el pelo corto y los ojos marrones. No tengo barba, pero llevo gafas. Mañana llevo un abrigo negro y también una mochila roja. ¡Hasta mañana! Un abrazo, {name}",
-       "note": "Sentences joined with *y*, *pero* and *también*, with *muy* and *bastante*."
+       "note": "A top answer. Find the five points. The sentences are joined with *y*, *pero* and *también*. A woman writes *Soy moren**a**, bastante alt**a** y muy delgad**a***."
       }
      ],
      "mistakes": [
@@ -870,12 +1044,22 @@
        "why": "Primas is feminine plural."
       },
       {
-       "q": "Write the sentence without its mistake: Yuki tiene los ojos marrón.",
+       "q": "Find the mistake and tap the correct sentence: Yuki tiene los ojos marrón.",
        "accept": [
         "Yuki tiene los ojos marrones"
        ],
        "why": "Ojos is plural. The accent disappears: marrón → marrones.",
-       "strict": true
+       "strict": true,
+       "tiles": [
+        "Yuki",
+        "tiene",
+        "es",
+        "los",
+        "ojos",
+        "marrón",
+        "marrónes",
+        "marrones"
+       ]
       }
      ]
     }

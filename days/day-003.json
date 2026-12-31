@@ -48,13 +48,20 @@
        "why": "@ = arroba"
       },
       {
-       "q": "Correct this sentence: Soy treinta años.",
+       "q": "Find the mistake and tap the correct sentence: Soy treinta años.",
        "accept": [
         "tengo treinta años",
         "yo tengo treinta años",
         "tengo 30 años"
        ],
-       "why": "Spanish uses tener (to have) for age: Tengo treinta años."
+       "why": "Spanish uses tener (to have) for age: Tengo treinta años.",
+       "tiles": [
+        "soy",
+        "tengo",
+        "treinta",
+        "años",
+        "año"
+       ]
       }
      ]
     }
@@ -308,7 +315,14 @@
         "portugués, francés"
        ],
        "why": "Portugués y francés.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "portugués",
+        "francés",
+        "español",
+        "inglés",
+        "y"
+       ]
       },
       {
        "q": "¿Cuál es la nacionalidad de Omar y Leila?",
@@ -456,36 +470,84 @@
     {
      "type": "write",
      "title": "You, a friend and your languages",
-     "instructionsEn": "Write 3 sentences.",
+     "instructionsEn": "No long writing today. Complete the text with the words in the box. Use each word once.",
      "points": [
       "your nationality and where you live",
       "the languages you speak, and how well",
       "a friend's nationality and languages"
      ],
-     "template": "Soy ____ y vivo en ____. Hablo ____, ____ y un poco de ____. Mi amigo / amiga ____ es ____ y habla ____.",
-     "bank": [
-      [
-       "muy bien",
-       "very well"
-      ],
-      [
-       "bien",
-       "well"
-      ],
-      [
-       "un poco de",
-       "a little"
-      ],
-      [
-       "mi amigo / mi amiga",
-       "my friend"
-      ]
+     "box": [
+      "es",
+      "filipino",
+      "habla",
+      "hablo",
+      "un",
+      "vivo"
+     ],
+     "gaps": "Soy ____ y ____ en {city}. Yo ____ inglés, tagalo y ____ poco de español. Mi amiga Priya ____ india y ____ hindi e inglés.",
+     "items": [
+      {
+       "q": "Soy ____ y vivo en {city}.",
+       "answer": 1,
+       "why": "A nationality, with a small letter."
+      },
+      {
+       "q": "Soy filipino y ____ en {city}.",
+       "answer": 5,
+       "why": "*Vivo en* + city."
+      },
+      {
+       "q": "Yo ____ inglés, tagalo y un poco de español.",
+       "answer": 3,
+       "why": "With *yo*: *hablo*."
+      },
+      {
+       "q": "Hablo ____ poco de español.",
+       "answer": 4,
+       "why": "*Un poco de* = a little."
+      },
+      {
+       "q": "Mi amiga Priya ____ india.",
+       "answer": 0,
+       "why": "*Ser* for nationality."
+      },
+      {
+       "q": "Mi amiga Priya ____ hindi e inglés.",
+       "answer": 2,
+       "why": "With *ella*: *habla*."
+      }
      ],
      "models": [
       {
-       "level": 0,
-       "text": "Soy filipino y vivo en {city}. Hablo inglés, tagalo y un poco de español. Mi amiga Priya es india y habla hindi e inglés.",
-       "note": "A woman writes *Soy filipina*. The friend's nationality must agree too: *mi amigo es indio*, *mi amiga es india*."
+       "text": "Soy filipino y vivo en {city}. Yo hablo inglés, tagalo y un poco de español. Mi amiga Priya es india y habla hindi e inglés.",
+       "note": "A woman says *Soy filipina*. Now say it with your own details: *Soy… y vivo en… · Hablo…, … y un poco de… · Mi amigo / Mi amiga… es… y habla…*"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mi amiga Priya es indio.",
+        "Mi amiga Priya es India.",
+        "Mi amiga Priya es india."
+       ],
+       "answer": 2,
+       "why": "Priya is a woman, so *india*, with a small letter. *India* is the country."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Hablo inglés y tagalo.",
+        "Hablo Inglés y Tagalo.",
+        "Hablo inglesa y tagala."
+       ],
+       "answer": 0,
+       "why": "Languages take a small letter, and they don’t change to feminine."
       }
      ]
     }
@@ -623,10 +685,8 @@
      "exam": "S2",
      "title": "Speaking · Tarea 2",
      "instructions": "Observe la fotografía y descríbala durante 45 segundos. Hable de quiénes son las personas, de dónde son y qué idiomas hablan.",
-     "instructionsEn": "Look at the picture and describe it for 45 seconds. Say who the people are, where they are from and what languages they speak.",
+     "instructionsEn": "Look at the picture. In the exam you describe it: who the people are, where they are from and what languages they speak. Today you learn how a good description is built. First hear each question, choose the best answer and say it aloud. Then read the model answer aloud twice, first slowly and then at a normal speed. After that, look only at its note card and say as much as you remember.",
      "note": "Short version. In the real exam you describe a photo for 2–3 minutes.",
-     "prep": 180,
-     "talk": 45,
      "image": {
       "src": "images/day-003-class.svg",
       "alt": "A language class. Four students sit at a table with small flags in front of them: a woman with the flag of Japan, a man with the flag of Italy, a man with the flag of the Philippines and a woman with the flag of Spain. A female teacher stands by a board that says ¡Hola! There is a world map on the wall."
@@ -657,19 +717,62 @@
        "It's a… class"
       ]
      ],
-     "examiner": [
-      [
-       "¿Usted habla otros idiomas?",
-       "Do you speak other languages?"
-      ],
-      [
-       "¿De dónde son sus compañeros de clase?",
-       "Where are your classmates from?"
-      ],
-      [
-       "¿Es internacional su clase de español?",
-       "Is your Spanish class international?"
-      ]
+     "items": [
+      {
+       "q": "¿Qué ve usted en la foto? (What do you see?)",
+       "options": [
+        "Veo a cinco estudiantes.",
+        "Veo a cuatro estudiantes y a una profesora.",
+        "Veo a cuatro profesoras."
+       ],
+       "answer": 1,
+       "why": "Four students sit at the table, and the teacher stands next to the board.",
+       "say": "¿Qué ve usted en la foto?"
+      },
+      {
+       "q": "¿De dónde son las dos chicas de la mesa?",
+       "options": [
+        "Son italianas.",
+        "Son de Filipinas y de España.",
+        "Una es japonesa y la otra es española."
+       ],
+       "answer": 2,
+       "why": "The women have the flags of Japan and Spain. *La otra* = the other one.",
+       "say": "¿De dónde son las dos chicas de la mesa?"
+      },
+      {
+       "q": "¿Y los dos chicos?",
+       "options": [
+        "Un chico es italiano y el otro es filipino.",
+        "Un chico es italiana y el otro es filipina.",
+        "Los dos chicos son españoles."
+       ],
+       "answer": 0,
+       "why": "They are men, so *italiano* and *filipino*, not the feminine forms.",
+       "say": "¿Y los dos chicos?"
+      },
+      {
+       "q": "Now about you. ¿Usted habla otros idiomas? (otros = other)",
+       "options": [
+        "Sí, habla inglés.",
+        "Sí, hablo inglés, tagalo y un poco de español.",
+        "Sí, soy filipino."
+       ],
+       "answer": 1,
+       "why": "You talk about yourself: *hablo*. *Habla* is for *él, ella* or *usted*, and *soy filipino* doesn’t name a language.",
+       "say": "¿Usted habla otros idiomas?"
+      },
+      {
+       "q": "Now about you. ¿De dónde son sus compañeros de clase? (sus compañeros = your classmates)",
+       "options": [
+        "Son de muchos países.",
+        "Soy de Filipinas.",
+        "Hablan español."
+       ],
+       "answer": 0,
+       "why": "The question asks about **them**, so *son*. *Hablan español* says what they speak, not where they are from.",
+       "say": "¿De dónde son sus compañeros de clase?"
+      }
      ],
      "cards": [
       "Veo: 4 estudiantes + 1 profesora → clase de idiomas",
@@ -759,7 +862,7 @@
     },
     {
      "type": "quiz",
-     "title": "C. Each sentence has one mistake. Correct it.",
+     "title": "C. Find the mistake and tap the correct sentence",
      "items": [
       {
        "q": "Soy Española.",
@@ -768,7 +871,13 @@
         "Yo soy española"
        ],
        "why": "Nationalities are written in small letters.",
-       "strict": true
+       "strict": true,
+       "tiles": [
+        "soy",
+        "es",
+        "Española",
+        "española"
+       ]
       },
       {
        "q": "Ellas son inglésas.",
@@ -777,7 +886,14 @@
         "Son inglesas"
        ],
        "why": "In-GLE-sas ends in -s, so the stress already falls on the second-to-last syllable and needs no accent.",
-       "strict": true
+       "strict": true,
+       "tiles": [
+        "ellas",
+        "son",
+        "inglésas",
+        "inglesas",
+        "Inglesas"
+       ]
       }
      ]
     }

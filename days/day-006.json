@@ -301,7 +301,15 @@
         "profesora de español"
        ],
        "why": "“Soy Carmen, la profesora de español.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "la",
+        "el",
+        "profesora",
+        "estudiante",
+        "de",
+        "español"
+       ]
       },
       {
        "q": "¿De dónde es Omar?",
@@ -346,7 +354,16 @@
         "director de la academia"
        ],
        "why": "“El señor Díaz es el director de la academia.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "el",
+        "un",
+        "director",
+        "estudiante",
+        "de",
+        "la",
+        "academia"
+       ]
       },
       {
        "q": "¿Qué dicen Yuki y Omar al final? (What do they say at the end?)",
@@ -462,19 +479,95 @@
     {
      "type": "write",
      "title": "Meet my boss",
-     "instructionsEn": "Write a short dialogue of 4 lines. You introduce a friend to your boss.",
+     "instructionsEn": "No long writing today. You introduce your friend Marco to your boss, a woman (la jefa). Complete the dialogue with the words in the box. Use each word once.",
      "points": [
       "you introduce a friend to your boss (*el jefe / la jefa*), formally",
       "your boss answers",
       "your friend answers",
       "you say goodbye and wish your boss a good weekend"
      ],
-     "template": "Yo: Señor / Señora ____, ____ presento a mi amigo / amiga ____. — Jefe / Jefa: ____. — Amigo / Amiga: ____. — Yo: ____, señor / señora ____. ¡____!",
+     "box": [
+      "encantada",
+      "fin",
+      "igualmente",
+      "le",
+      "lunes"
+     ],
+     "gaps": "Yo: Señora García, ____ presento a mi amigo Marco.\nJefa: ____, Marco.\nMarco: ____. Mucho gusto.\nYo: Hasta el ____, señora García. ¡Buen ____ de semana!",
+     "items": [
+      {
+       "q": "You introduce Marco to your boss: Señora García, ____ presento a mi amigo Marco.",
+       "answer": 3,
+       "why": "Your boss is *usted*, so *le*."
+      },
+      {
+       "q": "You introduce Marco to your boss, señora García. She says: ____, Marco.",
+       "answer": 0,
+       "why": "The boss is a woman, so she says *encantada*."
+      },
+      {
+       "q": "Señora García says “Encantada, Marco.” Marco answers: ____. Mucho gusto.",
+       "answer": 2,
+       "why": "*Igualmente* = you too. Marco is a man, so he can’t say *encantada*."
+      },
+      {
+       "q": "See you on Monday: Hasta el ____.",
+       "answer": 4,
+       "why": "*Lunes* = Monday, the same as in Tagalog."
+      },
+      {
+       "q": "Have a good weekend: ¡Buen ____ de semana!",
+       "answer": 1,
+       "why": "*El fin de semana* = the weekend."
+      }
+     ],
      "models": [
       {
-       "level": 0,
-       "text": "Yo: Señora Santos, le presento a mi amigo Marco. — Jefa: Encantada, Marco. — Marco: Igualmente. Mucho gusto. — Yo: Hasta el lunes, señora Santos. ¡Buen fin de semana!",
-       "note": "*Hasta el lunes* = See you on Monday. The boss is a woman, so she says *Encantada*. Check yours: *le* (not *te*) with your boss, *Encantado* or *Encantada* for the right speaker, and ¡…! at both ends."
+       "text": "Yo: Señora García, le presento a mi amigo Marco.\nJefa: Encantada, Marco.\nMarco: Igualmente. Mucho gusto.\nYo: Hasta el lunes, señora García. ¡Buen fin de semana!",
+       "note": "Read it aloud twice, with a different voice for each person."
+      }
+     ],
+     "bank": [
+      [
+       "Hasta el…",
+       "See you on… (+ a day)"
+      ]
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Choose the right answer",
+     "items": [
+      {
+       "q": "You introduce Marco to **two classmates**.",
+       "options": [
+        "Le presento a Marco.",
+        "Te presento a Marco.",
+        "Os presento a Marco."
+       ],
+       "answer": 2,
+       "why": "Two classmates are *vosotros*, so *os*. *Le* is for *usted*, and *te* is for *tú*."
+      },
+      {
+       "q": "Marco is introduced to a new classmate. What does he say?",
+       "options": [
+        "Encantado.",
+        "Encantada.",
+        "Encantados."
+       ],
+       "answer": 0,
+       "why": "Marco is one man. *Encantada* is for a woman, and *encantados* is for a group."
+      },
+      {
+       "q": "Your boss says “Muchas gracias.” You answer:",
+       "options": [
+        "Lo siento.",
+        "De nada.",
+        "Hasta luego."
+       ],
+       "answer": 1,
+       "why": "*De nada* answers *gracias*. *Lo siento* is an apology."
       }
      ]
     }
@@ -602,10 +695,8 @@
      "exam": "S3",
      "title": "Speaking · Tarea 3",
      "instructions": "Imagine que usted está en la fiesta de bienvenida de una academia de español. Usted habla con el director de la academia. Tiene que hacer estas cosas:",
-     "instructionsEn": "Imagine that you are at the welcome party of a Spanish school. You are talking to the head of the school (the examiner). You have to do these things:",
+     "instructionsEn": "Imagine that you are at the welcome party of a Spanish school. You are talking to the head of the school (the examiner). Look at the picture first. Then hear each line of the director, choose the best answer and say it aloud. In the task you have to do these things:",
      "note": "Short version, 1–2 minutes. The real role play lasts 3–4 minutes and is linked to the photo from Tarea 2.",
-     "prep": 180,
-     "talk": 90,
      "image": {
       "src": "images/day-006-party.svg",
       "alt": "A party in a language school. An older man in a suit and tie smiles and shakes hands with a young man with a bag. Behind them, a woman and a man hold drinks. There are balloons and a sign that says ¡Bienvenidos!"
@@ -616,59 +707,82 @@
       "dar las gracias por la fiesta (say thank you for the party)",
       "despedirse (say goodbye)"
      ],
-     "bank": [
-      [
-       "Buenas tardes, señor director.",
-       "Good afternoon, sir. (to the head of the school)"
-      ],
-      [
-       "Le presento a mi amigo… / a mi amiga…",
-       "Let me introduce my friend…"
-      ],
-      [
-       "Muchas gracias por la fiesta.",
-       "Thank you very much for the party."
-      ],
-      [
-       "¡Es muy divertida!",
-       "It's great fun! (la fiesta)"
-      ],
-      [
-       "Hasta mañana. ¡Buenas noches!",
-       "See you tomorrow. Good night!"
-      ]
-     ],
-     "examiner": [
-      [
-       "Buenas tardes. Soy el director de la academia. ¿Cómo se llama usted?",
-       "Good afternoon. I'm the head of the school. What's your name?"
-      ],
-      [
-       "Mucho gusto. ¿Y de dónde es?",
-       "Nice to meet you. And where are you from?"
-      ],
-      [
-       "¡Qué interesante! ¿Quién es su amigo?",
-       "How interesting! Who is your friend? (su = your, formal)"
-      ],
-      [
-       "Encantado. Bienvenidos a la academia. ¿Qué tal la fiesta?",
-       "Pleased to meet you. Welcome to the school. How is the party?"
-      ],
-      [
-       "Bueno, hasta mañana.",
-       "Well, see you tomorrow."
-      ]
+     "items": [
+      {
+       "q": "The picture. Which sentence describes it?",
+       "options": [
+        "Veo a un hombre mayor y a un estudiante en una fiesta.",
+        "Veo a dos médicos en un hospital.",
+        "Veo a una profesora y a su clase."
+       ],
+       "answer": 0,
+       "why": "There are people with drinks, and a sign that says *¡Bienvenidos!*"
+      },
+      {
+       "q": "The director says: Buenas tardes. Soy el director de la academia. ¿Cómo se llama usted?",
+       "options": [
+        "Muy bien, gracias. ¿Y tú?",
+        "Buenas tardes, señor director. Me llamo {name}.",
+        "Soy de Filipinas."
+       ],
+       "answer": 1,
+       "why": "You greet him and say your name. *Muy bien, gracias. ¿Y tú?* answers *¿Qué tal?*, and it uses *tú*.",
+       "say": "Buenas tardes. Soy el director de la academia. ¿Cómo se llama usted?"
+      },
+      {
+       "q": "The director says: Mucho gusto. ¿Y de dónde es?",
+       "options": [
+        "Soy estudiante.",
+        "Vivo con un amigo.",
+        "Soy de Filipinas, pero vivo en {city}."
+       ],
+       "answer": 2,
+       "why": "*¿De dónde es?* asks where you’re from. *Pero vivo en…* is a good extra detail.",
+       "say": "Mucho gusto. ¿Y de dónde es?"
+      },
+      {
+       "q": "The director says: ¡Qué interesante! ¿Quién es su amigo? (su = your, formal)",
+       "options": [
+        "Le presento a mi amigo Marco. Es italiano y es cocinero.",
+        "Te presento a mi amigo Marco. Es italiano y es cocinero.",
+        "Mi amigo es muy divertido."
+       ],
+       "answer": 0,
+       "why": "The director is *usted*, so *le presento a…* *Te* is for *tú*. And *es muy divertido* doesn’t say who he is.",
+       "say": "¡Qué interesante! ¿Quién es su amigo?"
+      },
+      {
+       "q": "The director says: Encantado. Bienvenidos a la academia. ¿Qué tal la fiesta? (How is the party?)",
+       "options": [
+        "No pasa nada.",
+        "Lo siento mucho.",
+        "¡Muy bien! Muchas gracias por la fiesta."
+       ],
+       "answer": 2,
+       "why": "You **thank** him for the party, the third point of the task. The other two are for apologies.",
+       "say": "Encantado. Bienvenidos a la academia. ¿Qué tal la fiesta?"
+      },
+      {
+       "q": "The director says: Bueno, hasta mañana. (Bueno = Well)",
+       "options": [
+        "¡Hola! ¿Qué tal?",
+        "Hasta mañana, señor director. ¡Adiós y muchas gracias!",
+        "Me llamo Marco."
+       ],
+       "answer": 1,
+       "why": "He says goodbye, so you say goodbye too.",
+       "say": "Bueno, hasta mañana."
+      }
      ],
      "cards": [
       "usted: es, le presento a…",
       "nombre, de dónde",
       "amigo: nombre, país, profesión",
       "gracias por la fiesta",
-      "hasta mañana, buenas noches"
+      "hasta mañana, adiós"
      ],
-     "model": "Buenas tardes, señor director. Me llamo {name}. Soy de Filipinas, pero vivo en {city}. Le presento a mi amigo Marco. Es italiano y es cocinero. ¡Muy bien! Muchas gracias por la fiesta. Es muy divertida. Hasta mañana. ¡Buenas noches y muchas gracias!",
-     "gloss": "Each part answers one of the director's lines. It covers all four points and uses *usted* from start to finish."
+     "model": "—Buenas tardes. Soy el director de la academia. ¿Cómo se llama usted?\n—Buenas tardes, señor director. Me llamo {name}.\n—Mucho gusto. ¿Y de dónde es?\n—Soy de Filipinas, pero vivo en {city}.\n—¡Qué interesante! ¿Quién es su amigo?\n—Le presento a mi amigo Marco. Es italiano y es cocinero.\n—Encantado. Bienvenidos a la academia. ¿Qué tal la fiesta?\n—¡Muy bien! Muchas gracias por la fiesta. Es muy divertida.\n—Bueno, hasta mañana.\n—Hasta mañana, señor director. ¡Adiós y muchas gracias!",
+     "gloss": "Read the whole conversation aloud twice. It covers all four points and uses *usted* from start to finish. Then look only at the note card and say your part again."
     }
    ]
   },

@@ -304,7 +304,16 @@
         "la cama está al lado de la ventana"
        ],
        "why": "“La cama está al lado de la ventana.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "al",
+        "lado",
+        "de",
+        "la",
+        "ventana",
+        "puerta",
+        "en"
+       ]
       },
       {
        "q": "¿Qué hay debajo de la cama?",
@@ -342,7 +351,15 @@
         "a la derecha de la puerta"
        ],
        "why": "“Los libros están en la estantería, a la derecha de la puerta.” The dictionary is on the table.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "en",
+        "la",
+        "estantería",
+        "mesa",
+        "al",
+        "puerta"
+       ]
       },
       {
        "q": "¿Está la cocina en la habitación de Yuki?",
@@ -570,16 +587,49 @@
     {
      "type": "write",
      "title": "My favourite room",
-     "instructionsEn": "Write 3 sentences about your favourite room.",
+     "instructionsEn": "No long writing today. Complete the description with the words in the box. Use each word once.",
      "points": [
-      "which room it is, and what it's like",
+      "which room it is, and what it’s like",
       "two pieces of furniture in it, with *hay*",
       "where those two things are, with *estar*"
      ],
-     "template": "Mi habitación favorita es ____, porque es ____. Hay ____ y ____. ____ está ____, y ____ está ____.",
+     "box": [
+      "de",
+      "del",
+      "está",
+      "hay",
+      "porque"
+     ],
+     "gaps": "Mi habitación favorita es el salón, ____ es grande y luminoso. ____ un sofá y una televisión. El sofá ____ al lado ____ la ventana, y la televisión está delante ____ sofá.",
+     "items": [
+      {
+       "q": "Mi habitación favorita es el salón, ____ es grande y luminoso.",
+       "answer": 4,
+       "why": "*Porque* gives the reason."
+      },
+      {
+       "q": "____ un sofá y una televisión.",
+       "answer": 3,
+       "why": "*Hay* says what there is."
+      },
+      {
+       "q": "El sofá ____ al lado de la ventana.",
+       "answer": 2,
+       "why": "Place uses *estar*."
+      },
+      {
+       "q": "El sofá está al lado ____ la ventana.",
+       "answer": 0,
+       "why": "*De* and *la* stay apart: *de la ventana*."
+      },
+      {
+       "q": "La televisión está delante ____ sofá.",
+       "answer": 1,
+       "why": "*De* + *el* = *del*."
+      }
+     ],
      "models": [
       {
-       "level": 0,
        "text": "Mi habitación favorita es el salón, porque es grande y luminoso. Hay un sofá y una televisión. El sofá está al lado de la ventana, y la televisión está delante del sofá.",
        "note": "First *hay* + *un, una* for something new. Then *está* + place, with *el, la*."
       }
@@ -887,8 +937,8 @@
      "exam": "W1",
      "title": "Writing · Tarea 1",
      "instructions": "Usted ha recibido este correo de su amigo Marco. Escriba un correo de respuesta.",
-     "instructionsEn": "You have received this email from your friend Marco. Write a reply. In it you must cover every point.",
-     "note": "Longer version. The real task asks for 60–70 words.",
+     "instructionsEn": "You have received this email from your friend Marco. Today you don’t write the reply yourself. You build it, so you learn how a top answer is made. The reply must cover every point.",
+     "note": "In the real exam you write the reply: 60–70 words.",
      "words": [
       45,
       55
@@ -906,59 +956,132 @@
       "hacer dos preguntas a Marco (ask Marco two questions)",
       "despedirse (say goodbye)"
      ],
-     "bank": [
-      [
-       "Las llaves están en casa de mi vecina.",
-       "The keys are at my neighbour's home."
-      ],
-      [
-       "Tu habitación está al lado de… / entre … y …",
-       "Your room is next to… / between … and …"
-      ],
-      [
-       "Hay una cama, un armario y…",
-       "There's a bed, a wardrobe and…"
-      ],
-      [
-       "En la nevera hay…",
-       "In the fridge there is…"
-      ],
-      [
-       "El arroz está en el armario.",
-       "The rice is in the cupboard."
-      ],
-      [
-       "¿Viajas solo?",
-       "Are you travelling alone? (to a man)"
-      ],
-      [
-       "¿Necesitas una toalla?",
-       "Do you need a towel?"
-      ],
-      [
-       "¿Qué preparas para la cena?",
-       "What are you making for dinner?"
-      ],
-      [
-       "¡Hasta mañana!",
-       "See you tomorrow!"
-      ],
-      [
-       "Un abrazo,",
-       "a hug (friendly)"
-      ]
-     ],
-     "template": "¡Hola, Marco! Las llaves están ____. Tu habitación está ____. Hay ____, ____ y ____. En la cocina hay ____ y ____. ¿____? ¿____? ¡Hasta mañana! Un abrazo, ____",
-     "models": [
+     "texts": [
       {
-       "level": 2,
-       "text": "¡Hola, Marco! ¿Qué tal? Las llaves están en casa de mi vecina. Tu habitación está al lado del baño. Hay una cama, una mesa y un armario. En la cocina hay arroz y tomates. ¿Viajas solo? ¿Qué preparas para la cena? ¡Hasta mañana! Un abrazo, {name}",
-       "note": "Every point covered, simple sentences."
+       "title": "The reply, with gaps",
+       "text": "¡Hola, Marco! Mañana trabajo, (1) ____ las llaves están en casa de mi vecina Alicia, (2) ____ siempre está en casa. Tu habitación (3) ____ entre el baño y el salón. (4) ____ pequeña, pero hay una cama cómoda y un armario. En la nevera (5) ____ tomates y pescado. ¿Viajas solo? ¿(6) ____ una toalla? ¡Hasta mañana! Un abrazo, {name}",
+       "gloss": "*siempre* = always · *cómoda* = comfortable · *pescado* = fish · *solo* = alone · *una toalla* = a towel"
+      }
+     ],
+     "items": [
+      {
+       "q": "(1) Mañana trabajo, ____ las llaves están en casa de mi vecina Alicia.",
+       "options": [
+        "ni",
+        "pero",
+        "o"
+       ],
+       "answer": 1,
+       "why": "He works, **but** there is a solution: *pero*."
       },
       {
-       "level": 3,
+       "q": "(2) … en casa de mi vecina Alicia, ____ siempre está en casa.",
+       "options": [
+        "porque",
+        "o",
+        "ni"
+       ],
+       "answer": 0,
+       "why": "The reason: she is always at home."
+      },
+      {
+       "q": "(3) Tu habitación ____ entre el baño y el salón.",
+       "options": [
+        "es",
+        "hay",
+        "está"
+       ],
+       "answer": 2,
+       "why": "Place uses *estar*."
+      },
+      {
+       "q": "(4) ____ pequeña, pero hay una cama cómoda y un armario.",
+       "options": [
+        "Está",
+        "Es",
+        "Hay"
+       ],
+       "answer": 1,
+       "why": "What the room is like: *ser*."
+      },
+      {
+       "q": "(5) En la nevera ____ tomates y pescado.",
+       "options": [
+        "están",
+        "hay",
+        "es"
+       ],
+       "answer": 1,
+       "why": "What there is: *hay*. *Están* needs an article: *están los tomates*."
+      },
+      {
+       "q": "(6) ¿____ una toalla?",
+       "options": [
+        "Necesito",
+        "Necesita",
+        "Necesitas"
+       ],
+       "answer": 2,
+       "why": "Marco is a friend, so use *tú*: *necesitas*."
+      },
+      {
+       "q": "The sentence comes from another reply. Which point does it cover? Las llaves están en la mesa de la cocina.",
+       "options": [
+        "greet",
+        "the keys",
+        "the kitchen"
+       ],
+       "answer": 1,
+       "why": "*Cocina* is only the place where the keys are."
+      },
+      {
+       "q": "The sentence comes from another reply. Which point does it cover? Hay arroz en el armario y tomates en la nevera. (arroz = rice)",
+       "options": [
+        "the room and the furniture",
+        "the kitchen",
+        "say goodbye"
+       ],
+       "answer": 1,
+       "why": "It says what food there is."
+      },
+      {
+       "q": "The sentence comes from another reply. Which point does it cover? ¿Llegas por la tarde? ¿Viajas con Luca?",
+       "options": [
+        "two questions for Marco",
+        "greet",
+        "the keys"
+       ],
+       "answer": 0,
+       "why": "They ask Marco about his trip."
+      },
+      {
+       "q": "The sentence comes from another reply. Which point does it cover? Está al lado del baño, y hay una cama, una mesa y un armario.",
+       "options": [
+        "the kitchen",
+        "two questions for Marco",
+        "the room and the furniture"
+       ],
+       "answer": 2,
+       "why": "It says where the room is and names the furniture."
+      },
+      {
+       "q": "You are the examiner. Another student wrote this reply. Which of the six points is missing?",
+       "options": [
+        "the keys",
+        "the kitchen",
+        "two questions for Marco"
+       ],
+       "answer": 2,
+       "why": "*¿Qué tal?* is only a greeting. The instructions ask for two questions to Marco.",
+       "text": {
+        "text": "¡Hola, Marco! ¿Qué tal? Las llaves están en casa de mi vecina. Tu habitación está al lado del baño. Hay una cama, una mesa y un armario. En la cocina hay arroz y tomates. ¡Hasta mañana! Un abrazo, {name}"
+       }
+      }
+     ],
+     "models": [
+      {
        "text": "¡Hola, Marco! Mañana trabajo, pero las llaves están en casa de mi vecina Alicia, porque siempre está en casa. Tu habitación está entre el baño y el salón. Es pequeña, pero hay una cama cómoda y un armario. En la nevera hay tomates y pescado. ¿Viajas solo? ¿Necesitas una toalla? ¡Hasta mañana! Un abrazo, {name}",
-       "note": "Sentences joined with *pero*, *y* and *porque*, and extra details. *siempre* = always · *cómoda* = comfortable · *pescado* = fish"
+       "note": "A top answer. Find the six points and the two extra details: the neighbour is always at home, and the bed is comfortable."
       }
      ],
      "mistakes": [
@@ -981,7 +1104,7 @@
     },
     {
      "type": "tip",
-     "md": "**Check it like an examiner:** did I cover all six points, with **one extra detail**? Are my sentences joined with *y, pero, porque*, and does every *está* and *están* have its accent?"
+     "md": "**Useful phrases for any Writing 1**\n\n- *¡Hola, …! ¿Qué tal?* = Hello, …! How are you?\n- *Gracias por tu correo.* = Thank you for your email.\n- *… está al lado de…* = … is next to…\n- *Hay … y también …* = There is … and also …\n- *¿Necesitas…?* = Do you need…?\n- *¡Hasta mañana!* = See you tomorrow!\n- *Un abrazo,* = a hug (friendly)"
     }
    ]
   },
@@ -1090,11 +1213,21 @@
      "title": "D. Correct the mistake",
      "items": [
       {
-       "q": "Write the sentence without its mistake: Mi casa es lejos del centro.",
+       "q": "Find the mistake and tap the correct sentence: Mi casa es lejos del centro.",
        "accept": [
         "Mi casa está lejos del centro"
        ],
-       "why": "Place uses estar, never ser: está."
+       "why": "Place uses estar, never ser: está.",
+       "tiles": [
+        "mi",
+        "casa",
+        "es",
+        "está",
+        "lejos",
+        "del",
+        "de",
+        "centro"
+       ]
       }
      ]
     }

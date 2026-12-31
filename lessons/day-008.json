@@ -88,11 +88,16 @@
     {
       "test": "writing", "task": "Tarea 1",
       "instructions": "Conteste al correo de su amigo Raúl: «Hola, ¿qué tal? ¿Trabajas o estudias? ¿Dónde? ¿Cómo son tus compañeros? Un abrazo, Raúl». En el correo tiene que:",
-      "instructionsEn": "Answer Raúl's email about your work or studies. You must:",
-      "note": "The real task asks for 60–70 words. Today write 30–40.",
+      "instructionsEn": "An answer to Raúl's email about your work or studies must:",
+      "note": "In the real exam you write 60–70 words yourself. Today you build an answer by choosing, then read the whole email.",
       "bullets": ["saludar", "decir en qué trabaja o qué estudia", "decir dónde", "hablar de sus compañeros", "hacerle una pregunta y despedirse"],
-      "words": [30, 40],
-      "checklist": ["Did you cover all 5 points?", "Did you write your job without un or una?", "Do your -ar verbs end in -o for “I”?", "Is there one question with ¿ and ?"],
+      "items": [
+        {"q": "Soy ____ y trabajo en un restaurante italiano.", "options": ["camarera", "una camarera", "la camarera"], "answer": 0, "why": "Say your job without un, una, el or la."},
+        {"q": "Mis compañeros ____ de muchos países.", "options": ["son", "es", "somos"], "answer": 0, "why": "“Mis compañeros” = they: son."},
+        {"q": "También ____ español. (yo)", "options": ["estudio", "estudia", "estudias"], "answer": 0, "why": "The -ar ending for “I” is -o."},
+        {"q": "Which sentence asks Raúl a question?", "options": ["¿Tú dónde trabajas?", "Trabajo en Dubái.", "¿Dónde trabajo?"], "answer": 0, "why": "“Trabajas” is for “you”. “¿Dónde trabajo?” means “Where do I work?”"},
+        {"q": "Another student writes: “Hola, Raúl: Soy camarera. Mis compañeros son muy simpáticos. ¿Y tú? ¿Trabajas? Un abrazo, María”. Which point is missing?", "options": ["decir dónde", "hablar de sus compañeros", "hacerle una pregunta y despedirse"], "answer": 0, "why": "She never says where she works. The colleagues, the question and the goodbye are there."}
+      ],
       "model": "Hola, Raúl:\n¿Qué tal? Yo muy bien. Soy camarera y trabajo en un restaurante italiano en Dubái. Mis compañeros son de muchos países y son muy simpáticos. También estudio español. ¿Tú dónde trabajas?\nUn abrazo,\nMaría",
       "modelEn": "Hi Raúl, How are you? I'm very well. I'm a waitress and I work in an Italian restaurant in Dubai. My colleagues are from many countries and they are very nice. I also study Spanish. Where do you work? A hug, María"
     },
@@ -100,9 +105,15 @@
       "test": "speaking", "task": "Tarea 1",
       "instructions": "Hable de su trabajo o de sus estudios. Hable de:",
       "instructionsEn": "Talk about your work or studies. Cover these points.",
-      "note": "Real task: 2–3 minutes. Today aim for 1 minute. You may look at notes, but not read them aloud.",
+      "note": "The real task lasts 2–3 minutes. Choose the best answer to each question, then read the model text aloud.",
       "bullets": ["en qué trabaja o qué estudia", "dónde trabaja o estudia", "cómo son sus compañeros", "qué idiomas habla en el trabajo", "qué trabajo busca en España"],
-      "prep": 4, "talk": 1,
+      "items": [
+        {"q": "¿En qué trabaja usted?", "options": ["Soy enfermero.", "Trabajo de lunes a viernes.", "Soy muy simpático."], "answer": 0, "why": "“¿En qué trabaja?” asks for your job."},
+        {"q": "¿Dónde trabaja?", "options": ["Trabajo en un hospital grande.", "Hablo inglés en el trabajo.", "Soy de Filipinas."], "answer": 0, "why": "“¿Dónde?” asks for the place of work."},
+        {"q": "¿Cómo son sus compañeros?", "options": ["Son muy simpáticos.", "Son de Filipinas y de Egipto.", "Soy muy simpático."], "answer": 0, "why": "“¿Cómo son?” asks what they are like, not where they are from."},
+        {"q": "¿Qué idiomas habla en el trabajo?", "options": ["Hablo inglés.", "Habla inglés.", "Soy de Filipinas."], "answer": 0, "why": "You talk about yourself: hablo."},
+        {"q": "¿Qué trabajo busca en España?", "options": ["Busco trabajo en un hospital.", "Trabajo en Dubái.", "Busca un hospital."], "answer": 0, "why": "Answer with “busco”, the form for “I”."}
+      ],
       "model": "Buenas tardes. Voy a hablar de mi trabajo. Soy enfermero y trabajo en un hospital grande en Dubái. Trabajo de lunes a viernes. Mis compañeros son de Filipinas, de la India y de Egipto. Son muy simpáticos. En el trabajo hablo inglés, pero ahora también estudio español. En España busco trabajo en un hospital. Muchas gracias.",
       "modelEn": "Good afternoon. I am going to talk about my job. I am a nurse and I work in a big hospital in Dubai. I work from Monday to Friday. My colleagues are from the Philippines, India and Egypt. They are very nice. At work I speak English, but now I also study Spanish. In Spain I am looking for a job in a hospital. Thank you very much."
     }

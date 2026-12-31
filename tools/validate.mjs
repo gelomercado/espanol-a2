@@ -32,7 +32,12 @@ if (full.length !== config.daysReady) bad('config.json', `daysReady is ${config.
 const FIELDS = {
   text: ['md'], tip: ['md'], words: ['items'], grid: ['title', 'items'], table: ['head', 'rows'], examples: ['items'], repeat: ['items'],
   dialogue: ['title', 'lines'], quiz: ['title', 'items'], listen: ['title', 'instructionsEn', 'tracks', 'items'],
-  write: ['title', 'instructionsEn', 'points', 'models'], speak: ['title', 'instructionsEn', 'examiner'],
+  write: ['title', 'instructionsEn', 'models'], speak: ['title', 'instructionsEn'],
+};
+const flat = s => s.toLowerCase().replace(/[¿?¡!.,;:]/g, ' ').replace(/\s+/g, ' ').trim();
+const built = (answer, tiles) => { // can the answer be made with the words to tap?
+  const go = (rest, left) => !rest || left.some((t, i) => (rest + ' ').startsWith(flat(t) + ' ') && go(rest.slice(flat(t).length + 1), left.filter((_, j) => j !== i)));
+  return go(flat(answer), tiles);
 };
 const lines = (ls, where) => (ls || []).forEach(l => { if (!['M', 'F'].includes(l.who) || !l.text) bad(where, 'each line needs who (M/F) and text'); });
 const pairs = (list, where) => (list || []).forEach(p => { if (!Array.isArray(p) || p.length !== 2 || !p[0] || !p[1]) bad(where, `needs [Spanish, English] pairs: ${JSON.stringify(p)}`); });
@@ -53,20 +58,28 @@ full.forEach((f, i) => {
       const at = `${w} ${s.id}.${j} (${b.type})`;
       if (!FIELDS[b.type]) return bad(at, 'unknown block type');
       need(b, FIELDS[b.type], at);
-      if (b.exam) { tasks.push(b.exam); need(b, ['instructions', 'instructionsEn'], at); }
+      if (b.exam) { tasks.push(b.exam); need(b, ['instructions', 'instructionsEn', 'items'], at); }
+      if (b.type === 'write') need(b, b.exam ? ['items', 'points'] : ['items'], at);
       if (b.type === 'words') b.items.forEach(x => need(x, ['es', 'en'], at));
       if (b.type === 'table') b.rows.forEach(r => { if (r.length !== b.head.length) bad(at, 'a row has the wrong number of cells'); });
       if (['grid', 'examples'].includes(b.type)) pairs(b.items, at);
       if (b.type === 'dialogue') lines(b.lines, at);
       if (b.type === 'listen') b.tracks.forEach(t => { need(t, ['label', 'lines'], at); lines(t.lines, at); });
-      if (b.type === 'quiz' || b.type === 'listen') b.items.forEach((q, k) => {
+      if (b.box) {
+        if (new Set(b.box).size !== b.box.length || b.gaps.split('____').length !== b.items.length + 1) bad(at, 'needs different words in the box, and one question for each gap');
+        if (new Set(b.items.map(q => q.answer)).size !== b.items.length) bad(at, 'each word of the box can be used only once');
+      }
+      if (['quiz', 'listen', 'write', 'speak'].includes(b.type)) (b.items || []).forEach((q, k) => {
         const qa = `${at} question ${k + 1}`;
+        if (b.box) q.options = b.box;
+        if (q.tiles && !q.accept.some(a => built(a, q.tiles))) bad(qa, 'no accepted answer can be made with these words');
+        if (q.accept && !q.tiles && count(q.accept[0]) > (/ y /.test(q.accept[0]) ? 3 : 2)) bad(qa, 'too long to type: add tiles');
         if (q.options) options(q, qa, 2); else { need(q, ['q', 'accept', 'why'], qa); if (b.exam || b.type === 'listen') bad(qa, 'exam and listening questions need options'); }
         if (q.pics && q.pics.length !== q.options.length) bad(qa, 'needs one picture per option');
         if (/\b(option|answer) [a-c]\b|\b[a-c]\)/i.test(q.why)) bad(qa, 'explain the words, not the option letter');
       });
       if (b.type === 'write' && b.words) b.models.forEach(m => { const c = count(m.text); if (c < b.words[0] || c > b.words[1]) bad(at, `model answer has ${c} words, should be ${b.words.join('-')}`); });
-      if (b.type === 'speak') { pairs(b.examiner, at); if (b.exam) need(b, ['prep', 'talk'], at); if (b.exam || b.options) (b.options || [b]).forEach(o => need(o, b.options ? ['title', 'points', 'cards', 'model'] : ['cards', 'model'], at)); if (b.image && !existsSync(join(root, b.image.src))) bad(at, `no file ${b.image.src}`); if (b.image) need(b.image, ['alt'], at); }
+      if (b.type === 'speak') { pairs(b.examiner, at); if (!b.items) need(b, ['examiner'], at); if (b.exam || b.options) (b.options || [b]).forEach(o => need(o, b.options ? ['title', 'points', 'cards', 'model'] : ['cards', 'model'], at)); if (b.image && !existsSync(join(root, b.image.src))) bad(at, `no file ${b.image.src}`); if (b.image) need(b.image, ['alt'], at); }
       pairs(b.bank, at);
     });
   }

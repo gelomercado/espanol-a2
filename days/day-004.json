@@ -48,7 +48,7 @@
        "why": "vosotras sois"
       },
       {
-       "q": "Correct this sentence: Soy Filipino y hablo Inglés.",
+       "q": "Find the two mistakes and tap the correct sentence: Soy Filipino y hablo Inglés.",
        "accept": [
         "Soy filipino y hablo inglés",
         "Soy filipina y hablo inglés",
@@ -56,7 +56,16 @@
         "Yo soy filipina y hablo inglés"
        ],
        "why": "Nationalities and languages are written in small letters: Soy filipino y hablo inglés. (A woman writes filipina.)",
-       "strict": true
+       "strict": true,
+       "tiles": [
+        "soy",
+        "Filipino",
+        "filipino",
+        "y",
+        "hablo",
+        "Inglés",
+        "inglés"
+       ]
       }
      ]
     }
@@ -265,7 +274,15 @@
         "restaurante"
        ],
        "why": "En un restaurante (en Barcelona).",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "en",
+        "un",
+        "una",
+        "restaurante",
+        "hospital",
+        "oficina"
+       ]
       },
       {
        "q": "¿De dónde es Marco?",
@@ -294,10 +311,21 @@
         "hindi, inglés y un poco de español",
         "habla hindi, inglés y un poco de español",
         "hindi, inglés y español",
-        "habla hindi, inglés y español"
+        "habla hindi, inglés y español",
+        "inglés, hindi y un poco de español"
        ],
        "why": "Hindi, inglés y un poco de español.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "hindi",
+        "inglés",
+        "italiano",
+        "español",
+        "y",
+        "un",
+        "poco",
+        "de"
+       ]
       },
       {
        "q": "¿Luis es camarero todos los días (every day)?",
@@ -413,19 +441,85 @@
    "blocks": [
     {
      "type": "write",
-     "title": "Your job and a friend's job",
-     "instructionsEn": "Write 3 sentences.",
+     "title": "Your job and a friend’s job",
+     "instructionsEn": "No long writing today. Complete the text with the words in the box. Use each word once.",
      "points": [
-      "your job (or *Soy estudiante*) and where you work",
+      "your job and where you work",
       "the languages you speak at work",
-      "a friend's job and workplace"
+      "a friend’s job and workplace"
      ],
-     "template": "Soy ____ y trabajo en ____. En el trabajo hablo ____. Mi amigo / amiga ____ es ____ y trabaja en ____.",
+     "box": [
+      "enfermera",
+      "es",
+      "hablo",
+      "soy",
+      "trabaja",
+      "trabajo"
+     ],
+     "gaps": "¡Hola! ____ camarero y ____ en un restaurante. En el trabajo ____ inglés y un poco de español. Mi amiga Ana ____ ____ y ____ en un hospital.",
+     "items": [
+      {
+       "q": "Yo ____ camarero.",
+       "answer": 3,
+       "why": "*Ser* for jobs. With *yo*: *soy*."
+      },
+      {
+       "q": "Soy camarero y ____ en un restaurante. (I work)",
+       "answer": 5,
+       "why": "With *yo*: *trabajo*. And *trabajo en* + place."
+      },
+      {
+       "q": "En el trabajo ____ inglés y un poco de español.",
+       "answer": 2,
+       "why": "With *yo*: *hablo*."
+      },
+      {
+       "q": "Mi amiga Ana ____ enfermera.",
+       "answer": 1,
+       "why": "With *ella*: *es*."
+      },
+      {
+       "q": "Mi amiga Ana es ____.",
+       "answer": 0,
+       "why": "Ana is a woman, so the job ends in *-a*."
+      },
+      {
+       "q": "Ana es enfermera y ____ en un hospital. (she works)",
+       "answer": 4,
+       "why": "With *ella*: *trabaja*."
+      }
+     ],
      "models": [
       {
-       "level": 0,
-       "text": "Soy recepcionista y trabajo en un hotel. En el trabajo hablo inglés y un poco de árabe. Mi amiga Ana es enfermera y trabaja en un hospital.",
-       "note": "No *un / una* before the job, and the job agrees with the person: *mi amiga es enfermera*."
+       "text": "¡Hola! Soy camarero y trabajo en un restaurante. En el trabajo hablo inglés y un poco de español. Mi amiga Ana es enfermera y trabaja en un hospital.",
+       "note": "There is no *un / una* before the job. Now say it with your own details: *Soy… y trabajo en… · En el trabajo hablo… · Mi amigo / Mi amiga… es… y trabaja en…* If you’re a student, say *Soy estudiante de español*."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Soy una camarera.",
+        "Soy camarera.",
+        "Yo camarera."
+       ],
+       "answer": 1,
+       "why": "No *una* before the job, and the sentence needs its verb: *soy*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mi amigo Marco es cocinero.",
+        "Mi amigo Marco es cocinera.",
+        "Mi amigo Marco es cocineros."
+       ],
+       "answer": 0,
+       "why": "Marco is one man, so *-o*."
       }
      ]
     }
@@ -568,17 +662,17 @@
      "exam": "W2",
      "title": "Writing · Tarea 2",
      "instructions": "Escriba un texto sobre su trabajo. En él debe hablar de todos los puntos.",
-     "instructionsEn": "Write a text about your work and cover every point. If you study, write about your school. If you don't work now, write about a friend's job.",
+     "instructionsEn": "You have to write a text about your work. Today you don’t write it yourself. You build it, so you learn how a top answer is made. The text must cover every point.",
      "note": "Short version. The real task asks for 70–80 words.",
      "words": [
       25,
       35
      ],
      "points": [
-      "su profesión",
-      "dónde trabaja",
-      "de dónde son sus compañeros",
-      "qué idiomas habla en el trabajo"
+      "su profesión (your job)",
+      "dónde trabaja (where you work)",
+      "de dónde son sus compañeros (where your colleagues are from)",
+      "qué idiomas habla en el trabajo (the languages you speak at work)"
      ],
      "bank": [
       [
@@ -598,17 +692,102 @@
        "also"
       ]
      ],
-     "template": "Soy ____ y trabajo en ____ en {city}. Mis compañeros son de muchos países: ____, ____ y ____. En el trabajo hablo ____ y un poco de ____. ¡Mi trabajo es interesante!",
-     "models": [
+     "items": [
       {
-       "level": 2,
-       "text": "Soy recepcionista. Trabajo en un hotel en {city}. Mis compañeros son filipinos, indios y egipcios. En el trabajo hablo inglés y un poco de árabe.",
-       "note": "Every point covered, simple sentences. *egipcios* = Egyptian"
+       "q": "(1) Trabajo ____ un hotel.",
+       "options": [
+        "a",
+        "en",
+        "de"
+       ],
+       "answer": 1,
+       "why": "*Trabajo en* + place."
       },
       {
-       "level": 3,
+       "q": "(2) ____ compañeros son de muchos países.",
+       "options": [
+        "Mi",
+        "Me",
+        "Mis"
+       ],
+       "answer": 2,
+       "why": "*Compañeros* is plural, so *mis*."
+      },
+      {
+       "q": "(3) Mis compañeros son ____, indios y egipcios.",
+       "options": [
+        "filipinos",
+        "filipino",
+        "filipina"
+       ],
+       "answer": 0,
+       "why": "Plural, like *indios* and *egipcios*."
+      },
+      {
+       "q": "(4) En el trabajo yo ____ inglés.",
+       "options": [
+        "habla",
+        "hablo",
+        "hablan"
+       ],
+       "answer": 1,
+       "why": "With *yo*: *hablo*."
+      },
+      {
+       "q": "(5) Hablo un ____ de árabe.",
+       "options": [
+        "poco",
+        "mucho",
+        "dos"
+       ],
+       "answer": 0,
+       "why": "*Un poco de* = a little."
+      },
+      {
+       "q": "(6) ¡Mi trabajo ____ interesante!",
+       "options": [
+        "son",
+        "soy",
+        "es"
+       ],
+       "answer": 2,
+       "why": "*Mi trabajo* is one thing, so *es*."
+      },
+      {
+       "q": "The sentence comes from another text. Which point does it cover? Son mexicanos, españoles y chinos.",
+       "options": [
+        "su profesión",
+        "dónde trabaja",
+        "de dónde son sus compañeros"
+       ],
+       "answer": 2,
+       "why": "Nationalities say where people are from."
+      },
+      {
+       "q": "You are the examiner. Another student wrote this text. Which of the four points is missing?",
+       "options": [
+        "su profesión",
+        "dónde trabaja",
+        "qué idiomas habla en el trabajo"
+       ],
+       "answer": 1,
+       "why": "*Soy cocinera* gives the job, but there is no workplace. She needs *Trabajo en un restaurante*.",
+       "text": {
+        "text": "Soy cocinera. Mis compañeros son españoles y mexicanos. En el trabajo hablo español y un poco de inglés. ¡Mi trabajo es interesante!"
+       }
+      }
+     ],
+     "texts": [
+      {
+       "title": "The text, with gaps",
+       "text": "Soy recepcionista y trabajo (1) ____ un hotel en {city}. (2) ____ compañeros son de muchos países: (3) ____, indios y egipcios. En el trabajo (4) ____ inglés y también un (5) ____ de árabe. ¡Mi trabajo (6) ____ interesante!",
+       "gloss": "*egipcios* = Egyptian"
+      }
+     ],
+     "models": [
+      {
        "text": "Soy recepcionista y trabajo en un hotel en {city}. Mis compañeros son de muchos países: filipinos, indios y egipcios. En el trabajo hablo inglés y también un poco de árabe. ¡Mi trabajo es interesante!",
-       "note": "Linked with *y* and *también*, plus a personal comment."
+       "note": "A top answer. Find the four points and the personal comment. *Recepcionista* is the same for a man or a woman."
       }
      ],
      "mistakes": [
@@ -716,7 +895,7 @@
     },
     {
      "type": "quiz",
-     "title": "C. Correct the mistakes",
+     "title": "C. Find the mistakes and tap the correct sentence",
      "items": [
       {
        "q": "Soy un enfermero. (one mistake)",
@@ -724,7 +903,13 @@
         "soy enfermero",
         "yo soy enfermero"
        ],
-       "why": "No article with jobs after ser."
+       "why": "No article with jobs after ser.",
+       "tiles": [
+        "soy",
+        "un",
+        "una",
+        "enfermero"
+       ]
       },
       {
        "q": "Ella es camarero en una restaurante. (two mistakes)",
@@ -732,7 +917,17 @@
         "ella es camarera en un restaurante",
         "es camarera en un restaurante"
        ],
-       "why": "She's a woman: camarera. Restaurante is masculine: un restaurante."
+       "why": "She's a woman: camarera. Restaurante is masculine: un restaurante.",
+       "tiles": [
+        "ella",
+        "es",
+        "camarero",
+        "camarera",
+        "en",
+        "una",
+        "un",
+        "restaurante"
+       ]
       }
      ]
     }

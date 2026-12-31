@@ -48,11 +48,19 @@
        "why": "In the plural, z changes to c."
       },
       {
-       "q": "Write the sentence without its mistake: Mi hermano es un cocinero.",
+       "q": "Find the mistake and tap the correct sentence: Mi hermano es un cocinero.",
        "accept": [
         "Mi hermano es cocinero"
        ],
-       "why": "No un or una before a job after ser."
+       "why": "No un or una before a job after ser.",
+       "tiles": [
+        "mi",
+        "hermano",
+        "es",
+        "un",
+        "una",
+        "cocinero"
+       ]
       }
      ]
     }
@@ -317,7 +325,15 @@
         "nuria trabaja en un hospital de valencia"
        ],
        "why": "“Trabajo en un hospital de Valencia.” Nuria is the writer, so her verbs end in -o.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "en",
+        "un",
+        "hospital",
+        "restaurante",
+        "de",
+        "Valencia"
+       ]
       },
       {
        "q": "¿Quién prepara los medicamentos?",
@@ -509,24 +525,86 @@
    "blocks": [
     {
      "type": "write",
-     "title": "Someone's job",
-     "instructionsEn": "Write 4 sentences about someone in your family or a friend, and that person's job. Use the él / ella form of the verbs.",
-     "words": [
-      25,
-      35
-     ],
+     "title": "Someone’s job",
+     "instructionsEn": "No long writing today. This text is about a sister and her job. Complete it with the words in the box. Use each word once.",
      "points": [
       "the person's job",
       "where and when he or she works",
       "two activities at work",
       "one thing he or she doesn't do, with *no*"
      ],
-     "template": "Mi ____ es ____. Trabaja en ____ de ____ a ____. En el trabajo ____ y ____. No trabaja ____.",
+     "box": [
+      "ayuda",
+      "de",
+      "enseña",
+      "los",
+      "prepara",
+      "trabaja"
+     ],
+     "gaps": "Mi hermana es profesora. ____ en un colegio ____ lunes a viernes. En el trabajo ____ inglés, ____ las clases y ____ a los niños con problemas. No trabaja ____ fines de semana.",
+     "items": [
+      {
+       "q": "My sister works in a school: Mi hermana ____ en un colegio.",
+       "answer": 5,
+       "why": "*Trabajar en* + place."
+      },
+      {
+       "q": "Trabaja ____ lunes a viernes.",
+       "answer": 1,
+       "why": "*De lunes a viernes* = from Monday to Friday."
+      },
+      {
+       "q": "She teaches English: Mi hermana ____ inglés.",
+       "answer": 2,
+       "why": "*Enseñar* = to teach."
+      },
+      {
+       "q": "She prepares her classes: Mi hermana ____ las clases.",
+       "answer": 4,
+       "why": "*Preparar* = to prepare."
+      },
+      {
+       "q": "She helps the children: Mi hermana ____ a los niños.",
+       "answer": 0,
+       "why": "*Ayudar a* + person."
+      },
+      {
+       "q": "No trabaja ____ fines de semana.",
+       "answer": 3,
+       "why": "*Los fines de semana* = at weekends."
+      }
+     ],
      "models": [
       {
-       "level": 0,
-       "text": "Mi hermana es profesora. Trabaja en un colegio de lunes a viernes. En el trabajo enseña inglés, prepara las clases y ayuda a los niños. No trabaja los fines de semana.",
-       "note": "Every verb ends in *-a*, because the text is about *ella*."
+       "text": "Mi hermana es profesora. Trabaja en un colegio de lunes a viernes. En el trabajo enseña inglés, prepara las clases y ayuda a los niños con problemas. No trabaja los fines de semana.",
+       "note": "The verbs *trabaja, enseña, prepara* and *ayuda* end in *-a*, because the text is about *ella*. Now say it about someone you know: *Mi… es… · Trabaja en… de… a… · En el trabajo… y… · No trabaja…*"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mi jefe y yo trabajamos mucho.",
+        "Mi jefe y yo trabajan mucho.",
+        "Mi jefe y yo trabajo mucho."
+       ],
+       "answer": 0,
+       "why": "*Mi jefe y yo* = *nosotros*: *trabajamos*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Ayudo mis compañeros.",
+        "Ayudo a mis compañeros.",
+        "Yo ayuda a mis compañeros."
+       ],
+       "answer": 1,
+       "why": "Use *a* before a person who receives the action. And with *yo*: *ayudo*."
       }
      ]
     }
@@ -667,7 +745,7 @@
      "exam": "W2",
      "title": "Writing · Tarea 2",
      "instructions": "Escriba un texto sobre su trabajo o sus estudios. En él debe hablar de todos los puntos. Número de palabras: entre 30 y 40.",
-     "instructionsEn": "Write a text about your work or your studies and cover every point, in 30 to 40 words.",
+     "instructionsEn": "You have to write a text about your work or your studies. Today you don’t write it yourself. You build it, so you learn how a top answer is made. The text must cover every point.",
      "note": "Longer than on Día 4. The real task asks for 70–80 words.",
      "words": [
       30,
@@ -705,17 +783,101 @@
        "and · but · also"
       ]
      ],
-     "template": "Trabajo en ____ de ____ a ____. En el trabajo ____, ____ y ____. Mis compañeros son ____ y mi jefe es ____. Creo que mi trabajo es ____, pero ____.",
-     "models": [
+     "items": [
       {
-       "level": 2,
-       "text": "Trabajo en una oficina de lunes a viernes. Contesto el teléfono, mando correos y ayudo a los clientes. Mis compañeros son simpáticos y mi jefa es muy trabajadora. Mi trabajo es interesante.",
-       "note": "Every point covered, simple sentences."
+       "q": "(1) Yo ____ en un hotel por la tarde.",
+       "options": [
+        "trabajas",
+        "trabaja",
+        "trabajo"
+       ],
+       "answer": 2,
+       "why": "With *yo*, the verb ends in *-o*."
       },
       {
-       "level": 3,
+       "q": "(2) ____ con los clientes. (yo)",
+       "options": [
+        "Hablo",
+        "Hablan",
+        "Habla"
+       ],
+       "answer": 0,
+       "why": "With *yo*, the verb ends in *-o*."
+      },
+      {
+       "q": "(3) Contesto el teléfono y ____ organizo reuniones.",
+       "options": [
+        "muy",
+        "también",
+        "bastante"
+       ],
+       "answer": 1,
+       "why": "One more activity: *también*."
+      },
+      {
+       "q": "(4) Mis compañeros ____ muy divertidos.",
+       "options": [
+        "es",
+        "somos",
+        "son"
+       ],
+       "answer": 2,
+       "why": "*Mis compañeros* = *ellos*: *son*."
+      },
+      {
+       "q": "(5) ____ que mi trabajo es importante.",
+       "options": [
+        "Creo",
+        "Soy",
+        "Hablo"
+       ],
+       "answer": 0,
+       "why": "*Creo que* = I think that."
+      },
+      {
+       "q": "The sentence comes from another text. Which point does it cover? Mi jefa es muy amable y ayuda a todos.",
+       "options": [
+        "dónde y cuándo trabaja",
+        "sus compañeros o su jefe",
+        "su opinión: cómo es su trabajo"
+       ],
+       "answer": 1,
+       "why": "*Mi jefa* is the boss."
+      },
+      {
+       "q": "The sentence comes from another text. Which point does it cover? Creo que es un trabajo difícil, pero interesante.",
+       "options": [
+        "sus actividades",
+        "sus compañeros o su jefe",
+        "su opinión: cómo es su trabajo"
+       ],
+       "answer": 2,
+       "why": "*Creo que…* tells you it’s an opinion."
+      },
+      {
+       "q": "You are the examiner. Another student wrote this text. Which of the four points is missing?",
+       "options": [
+        "sus actividades (dos o más)",
+        "dónde y cuándo trabaja",
+        "su opinión"
+       ],
+       "answer": 0,
+       "why": "The text says where and when, who the people are, and an opinion, but not what the person **does** there. It needs, for example, *Ayudo a los clientes y organizo la tienda.*",
+       "text": {
+        "text": "Trabajo en una tienda los fines de semana. Mis compañeros son jóvenes y mi jefa es simpática. Creo que mi trabajo es interesante."
+       }
+      }
+     ],
+     "texts": [
+      {
+       "title": "The text, with gaps",
+       "text": "Soy recepcionista y (1) ____ en un hotel por la tarde. (2) ____ con los clientes, contesto el teléfono y (3) ____ organizo reuniones. Mis compañeros (4) ____ muy divertidos, pero mi jefe es bastante serio. (5) ____ que mi trabajo es importante."
+      }
+     ],
+     "models": [
+      {
        "text": "Soy recepcionista y trabajo en un hotel por la tarde. Hablo con los clientes, contesto el teléfono y también organizo reuniones. Mis compañeros son muy divertidos, pero mi jefe es bastante serio. Creo que mi trabajo es importante.",
-       "note": "Sentences joined with *y*, *pero* and *también*, plus an opinion with *creo que*."
+       "note": "A top answer. Find the four points. The sentences are joined with *y*, *pero* and *también*, and *creo que* gives an opinion."
       }
      ],
      "mistakes": [
@@ -820,20 +982,39 @@
      "title": "C. Questions and mistakes",
      "items": [
       {
-       "q": "Write the question with tú: ¿____? — Sí, trabajo los sábados.",
+       "q": "Tap the question with *tú*: ¿____? — Sí, trabajo los sábados.",
        "accept": [
         "¿Trabajas los sábados?",
         "¿tú trabajas los sábados?",
         "¿trabajas tú los sábados?"
        ],
-       "why": "Tú → -as. Spanish has no word for “do” in questions."
+       "why": "Tú → -as. Spanish has no word for “do” in questions.",
+       "tiles": [
+        "trabajas",
+        "trabaja",
+        "los",
+        "en",
+        "sábados",
+        "domingos"
+       ]
       },
       {
-       "q": "Write the sentence without its mistake: Mi compañero y yo trabajan en un hospital.",
+       "q": "Find the mistake and tap the correct sentence: Mi compañero y yo trabajan en un hospital.",
        "accept": [
         "Mi compañero y yo trabajamos en un hospital"
        ],
-       "why": "Mi compañero y yo = nosotros: trabajamos."
+       "why": "Mi compañero y yo = nosotros: trabajamos.",
+       "tiles": [
+        "mi",
+        "compañero",
+        "y",
+        "yo",
+        "trabajan",
+        "trabajamos",
+        "en",
+        "un",
+        "hospital"
+       ]
       }
      ]
     }

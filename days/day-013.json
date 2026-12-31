@@ -49,12 +49,20 @@
        "why": "With tú, the question is ¿Cómo te llamas?"
       },
       {
-       "q": "Write the sentence without its mistake: Ayudo mis padres.",
+       "q": "Find the mistake and tap the correct sentence: Ayudo mis padres.",
        "accept": [
         "Ayudo a mis padres",
         "yo ayudo a mis padres"
        ],
-       "why": "Use a before a person who receives the action."
+       "why": "Use a before a person who receives the action.",
+       "tiles": [
+        "ayudo",
+        "a",
+        "mis",
+        "padres",
+        "mi",
+        "los"
+       ]
       }
      ]
     }
@@ -300,7 +308,15 @@
         "amparo cumple años hoy"
        ],
        "why": "“Hoy es el cumpleaños de mi abuela Amparo.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "la",
+        "el",
+        "abuela",
+        "padre",
+        "Amparo",
+        "Alba"
+       ]
       },
       {
        "q": "¿Cuántos años tiene la madre de Eva?",
@@ -311,7 +327,15 @@
         "su madre tiene sesenta y un años",
         "sesenta y uno"
        ],
-       "why": "“Mi madre tiene sesenta y un años.” Before años, uno changes to un."
+       "why": "“Mi madre tiene sesenta y un años.” Before años, uno changes to un.",
+       "tiles": [
+        "sesenta",
+        "setenta",
+        "y",
+        "un",
+        "uno",
+        "años"
+       ]
       },
       {
        "q": "¿Trabaja el padre de Eva?",
@@ -324,7 +348,15 @@
         "no, tampoco trabaja"
        ],
        "why": "“Mi padre tiene setenta años y tampoco trabaja.” Tampoco repeats the negative idea: her mother is retired and doesn't work.",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "no",
+        "no",
+        "sí",
+        "trabaja",
+        "tampoco",
+        "también"
+       ]
       },
       {
        "q": "¿Quién tiene dos hijos?",
@@ -352,7 +384,15 @@
         "no, no come"
        ],
        "why": "“Alba no come tarta, y el bebé tampoco.”",
-       "loose": true
+       "loose": true,
+       "tiles": [
+        "no",
+        "no",
+        "sí",
+        "come",
+        "tarta",
+        "también"
+       ]
       }
      ]
     }
@@ -510,23 +550,88 @@
     {
      "type": "write",
      "title": "The ages in your family",
-     "instructionsEn": "Write 4 sentences about the ages in your family. Write the numbers in words.",
-     "words": [
-      25,
-      35
-     ],
+     "instructionsEn": "No long writing today. Complete the text about ages in a family. Use each word in the box once.",
      "points": [
       "your age",
       "the ages of two people",
       "something that is the same for two people, with *también*",
       "something negative that is the same for two people, with *tampoco*"
      ],
-     "template": "Tengo ____ años. Mi ____ tiene ____ años y mi ____ tiene ____. Mi ____ trabaja en ____, y mi ____ también. Mi ____ no ____, y mi ____ tampoco.",
+     "box": [
+      "años",
+      "en",
+      "también",
+      "tampoco",
+      "tiene"
+     ],
+     "gaps": "Tengo treinta y tres ____. Mi padre ____ sesenta y cinco y mi hermana tiene veintiocho. Mi hermana trabaja ____ un hospital, y yo ____. Mi padre no trabaja, y mi madre ____.",
+     "items": [
+      {
+       "q": "Tengo treinta y tres ____.",
+       "answer": 0,
+       "why": "Age: *tener* + number + *años*."
+      },
+      {
+       "q": "Mi padre ____ sesenta y cinco.",
+       "answer": 4,
+       "why": "Age uses *tener*. The first sentence says *años*, so you don’t need to repeat it."
+      },
+      {
+       "q": "Mi hermana trabaja ____ un hospital.",
+       "answer": 1,
+       "why": "The place where you work takes *en*."
+      },
+      {
+       "q": "Mi hermana trabaja en un hospital, y yo ____.",
+       "answer": 2,
+       "why": "The first part is positive: *también*."
+      },
+      {
+       "q": "Mi padre no trabaja, y mi madre ____.",
+       "answer": 3,
+       "why": "The first part is negative: *tampoco*."
+      }
+     ],
      "models": [
       {
-       "level": 0,
-       "text": "Tengo treinta y tres años. Mi padre tiene sesenta y cinco y mi hermana tiene veintiocho. Mi hermana trabaja en un hospital, y yo también. Mi padre no trabaja, y mi madre tampoco.",
-       "note": "The first sentence says *años*, so you don't need to repeat it: *tiene sesenta y cinco*."
+       "text": "Tengo treinta y tres años. Mi padre tiene sesenta y cinco y mi hermana tiene veintiocho. Mi hermana trabaja en un hospital, y yo también. Mi padre no trabaja, y mi madre tampoco."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "skill": "writing",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Tengo treinta y uno años.",
+        "Tengo treinta y un años.",
+        "Soy treinta y un años."
+       ],
+       "answer": 1,
+       "why": "*Uno* becomes *un* before *años*, and age uses *tener*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mi hijo no lee, y mi hija también.",
+        "Mi hijo no lee, y mi hija no también.",
+        "Mi hijo no lee, y mi hija tampoco."
+       ],
+       "answer": 2,
+       "why": "The first part is negative, so you need *tampoco*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Mi abuela cumple noventa años.",
+        "Mi abuela es noventa años.",
+        "Mi abuela tiene noventa anos."
+       ],
+       "answer": 0,
+       "why": "Age never uses *es*. And *anos* has no **ñ**: it is a different word, and a rude mistake to make. Always write *años*."
       }
      ]
     }
@@ -644,10 +749,8 @@
      "exam": "S3",
      "title": "Speaking · Tarea 3",
      "instructions": "Imagine que usted está en una biblioteca y busca un club de lectura. Usted habla con el empleado de la biblioteca. Tiene que hacer estas cosas:",
-     "instructionsEn": "Imagine that you are in a library and you are looking for a reading club. You are talking to the library employee (the examiner). First warm up: describe the picture aloud in 3 sentences. Then prepare a note card with 5 lines, and do the role play. You have to do these things:",
-     "note": "Short version, 1–2 minutes. The real role play lasts 3–4 minutes and is linked to the photo from Tarea 2.",
-     "prep": 240,
-     "talk": 90,
+     "instructionsEn": "Imagine that you are in a library and you are looking for a reading club. You are talking to the library employee (the examiner). Look at the picture first. Then hear each line of the employee, choose the best answer and say it aloud. In the task you have to do these things:",
+     "note": "The real role play lasts 3–4 minutes and is linked to the photo from Tarea 2, so today you start with the picture.",
      "image": {
       "src": "images/day-013-library.svg",
       "alt": "The front desk of a library. A man with glasses sits behind the desk. A woman with a book in her hand is talking to him. There are shelves full of books, and a poster on the wall says Club de lectura."
@@ -659,57 +762,83 @@
       "hacer una pregunta sobre el club (ask a question about the club)",
       "dar las gracias y despedirse (say thank you and goodbye)"
      ],
-     "bank": [
-      [
-       "Busco el club de lectura.",
-       "I'm looking for the reading club."
-      ],
-      [
-       "Leo libros y periódicos.",
-       "I read books and newspapers."
-      ],
-      [
-       "Leo en inglés y un poco en español.",
-       "I read in English and a little in Spanish."
-      ],
-      [
-       "¿Cuándo es el club?",
-       "When is the club?"
-      ],
-      [
-       "¿Es gratis?",
-       "Is it free?"
-      ],
-      [
-       "¡Hasta el jueves!",
-       "See you on Thursday!"
-      ]
-     ],
-     "examiner": [
-      [
-       "Buenas tardes. ¿Necesita ayuda?",
-       "Good afternoon. Do you need help?"
-      ],
-      [
-       "Muy bien. ¿Cómo se llama y cuántos años tiene?",
-       "Very good. What's your name and how old are you?"
-      ],
-      [
-       "¿Y qué lee usted? ¿Libros? ¿Periódicos?",
-       "And what do you read? Books? Newspapers?"
-      ],
-      [
-       "Yo no leo en inglés. ¿Y usted?",
-       "I don't read in English. And you?"
-      ],
-      [
-       "¿Tiene alguna pregunta sobre el club?",
-       "Do you have any questions about the club? (alguna = any)"
-      ],
-      [
-       "Es los jueves por la tarde y es gratis. ¡Hasta el jueves!",
-       "It's on Thursday afternoons and it's free. See you on Thursday!"
-      ]
+     "items": [
+      {
+       "q": "The picture. Which sentence describes it?",
+       "options": [
+        "El hombre tiene un libro.",
+        "La mujer tiene un libro.",
+        "La mujer lleva gafas."
+       ],
+       "answer": 1,
+       "why": "The other two change the people: the man is the one with glasses."
+      },
+      {
+       "q": "You are the visitor. The employee says: Buenas tardes. ¿Necesita ayuda?",
+       "options": [
+        "Sí, por favor. Busco el club de lectura.",
+        "Sí, trabajo aquí.",
+        "No, gracias. ¡Adiós!"
+       ],
+       "answer": 0,
+       "why": "It answers the question and says what you are looking for, which is the first point of the task.",
+       "say": "Buenas tardes. ¿Necesita ayuda?"
+      },
+      {
+       "q": "You are the visitor. The employee says: Muy bien. ¿Cómo se llama y cuántos años tiene?",
+       "options": [
+        "Se llama Víctor y tiene treinta y tres años.",
+        "Me llamo Víctor Cruz y soy treinta y tres años.",
+        "Me llamo Víctor Cruz y tengo treinta y tres años."
+       ],
+       "answer": 2,
+       "why": "*Me llamo* and *tengo* are the *yo* forms. *Se llama* talks about another person, and age never uses *ser*.",
+       "say": "Muy bien. ¿Cómo se llama y cuántos años tiene?"
+      },
+      {
+       "q": "You are the visitor. The employee says: ¿Y qué lee usted? ¿Libros? ¿Periódicos?",
+       "options": [
+        "Leo libros y también leo periódicos en internet.",
+        "Sí, lee mucho.",
+        "Escribo correos."
+       ],
+       "answer": 0,
+       "why": "It answers with *leo*. *Lee* talks about another person, and *escribo* is about writing.",
+       "say": "¿Y qué lee usted? ¿Libros? ¿Periódicos?"
+      },
+      {
+       "q": "You are the visitor. The employee says: Yo no leo en inglés. ¿Y usted?",
+       "options": [
+        "Yo también.",
+        "Yo sí. Leo en inglés todos los días.",
+        "Yo no también."
+       ],
+       "answer": 1,
+       "why": "The employee says no, and you are different: *Yo sí*. An extra detail like this is what the top mark asks for.",
+       "say": "Yo no leo en inglés. ¿Y usted?"
+      },
+      {
+       "q": "You are the visitor. The employee says: ¿Tiene alguna pregunta sobre el club? (alguna = any)",
+       "options": [
+        "No, gracias.",
+        "Sí, leo muchos libros.",
+        "Sí. ¿Cuándo es el club? ¿Y es gratis?"
+       ],
+       "answer": 2,
+       "why": "The task tells you to ask a question. With the other two answers you miss that point.",
+       "say": "¿Tiene alguna pregunta sobre el club?"
+      },
+      {
+       "q": "You are the visitor. The employee says: Es los jueves por la tarde y es gratis. ¡Hasta el jueves!",
+       "options": [
+        "¡Muy bien! Muchas gracias. ¡Hasta el jueves!",
+        "De nada. ¡Buenos días!",
+        "Lo siento mucho."
+       ],
+       "answer": 0,
+       "why": "You thank the employee and say goodbye, the last point of the task.",
+       "say": "Es los jueves por la tarde y es gratis. ¡Hasta el jueves!"
+      }
      ],
      "cards": [
       "buenas tardes, busco: club de lectura",
@@ -718,12 +847,12 @@
       "pregunta: ¿cuándo?, ¿gratis?",
       "gracias, hasta el jueves"
      ],
-     "model": "Buenas tardes. Sí, por favor. Busco el club de lectura. Me llamo {name} y tengo treinta y tres años. Leo libros y también leo periódicos en internet. Yo sí. Leo en inglés todos los días, y ahora también leo un poco en español. Sí. ¿Cuándo es el club? ¿Y es gratis? ¡Muy bien! Muchas gracias. ¡Hasta el jueves!",
-     "gloss": "The parts answer the employee's lines, one after another. *Yo sí* answers “Yo no leo en inglés”. Change the details to yours. · The picture in 3 sentences: *En la foto veo a un hombre y a una mujer en una biblioteca. El hombre lleva gafas, y la mujer tiene un libro. Creo que hablan del club de lectura.*"
+     "model": "—Buenas tardes. ¿Necesita ayuda?\n—Buenas tardes. Sí, por favor. Busco el club de lectura.\n—Muy bien. ¿Cómo se llama y cuántos años tiene?\n—Me llamo Víctor Cruz y tengo treinta y tres años.\n—¿Y qué lee usted? ¿Libros? ¿Periódicos?\n—Leo libros y también leo periódicos en internet.\n—Yo no leo en inglés. ¿Y usted?\n—Yo sí. Leo en inglés todos los días, y ahora también leo un poco en español.\n—¿Tiene alguna pregunta sobre el club?\n—Sí. ¿Cuándo es el club? ¿Y es gratis?\n—Es los jueves por la tarde y es gratis. ¡Hasta el jueves!\n—¡Muy bien! Muchas gracias. ¡Hasta el jueves!",
+     "gloss": "Read the whole conversation aloud twice. Then look only at the note card and say your part again. · The picture in 3 sentences: *En la foto veo a un hombre y a una mujer en una biblioteca. El hombre lleva gafas, y la mujer tiene un libro. Creo que hablan del club de lectura.*"
     },
     {
      "type": "tip",
-     "md": "**Speaking 3: react, then add something.** It's a conversation, not a list of answers. When the examiner says something about himself or herself, react first with *Yo también*, *Yo tampoco*, *Yo sí* or *Yo no*, and then add one short sentence: *Yo sí. Leo en inglés todos los días.* Prepare **one question** to ask too. *¿Cuándo es?* and *¿Es gratis?* work in many situations.\n\n**Why it matters:** two examiners mark you. One talks to you, and the other only listens. For the one who listens, Speaking 3 counts as much as Speaking 1 and 2 **together**. After you record yourself, check two things: did I do **every** point of the task, and did I add one detail of my own?"
+     "md": "**Speaking 3: react, then add something.** It's a conversation, not a list of answers. When the examiner says something about himself or herself, react first with *Yo también*, *Yo tampoco*, *Yo sí* or *Yo no*, and then add one short sentence: *Yo sí. Leo en inglés todos los días.* Prepare **one question** to ask too. *¿Cuándo es?* and *¿Es gratis?* work in many situations.\n\n**Why it matters:** two examiners mark you. One talks to you, and the other only listens. For the one who listens, Speaking 3 counts as much as Speaking 1 and 2 **together**. So when you practise, check two things: does my part cover **every** point of the task, and is there one extra detail?"
     }
    ]
   },
@@ -819,14 +948,22 @@
        "why": "You need no twice: the first answers the question, and the second goes with the verb."
       },
       {
-       "q": "Write the sentence without its mistake: Yo no también hablo francés.",
+       "q": "Find the mistake and tap the correct sentence: Yo no también hablo francés.",
        "accept": [
         "Yo tampoco hablo francés",
         "tampoco hablo francés",
         "yo no hablo francés tampoco",
         "no hablo francés tampoco"
        ],
-       "why": "No también doesn't work here. Tampoco goes before the verb, without no."
+       "why": "No también doesn't work here. Tampoco goes before the verb, without no.",
+       "tiles": [
+        "yo",
+        "no",
+        "también",
+        "tampoco",
+        "hablo",
+        "francés"
+       ]
       }
      ]
     }
