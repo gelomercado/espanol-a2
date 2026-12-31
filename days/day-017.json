@@ -1,0 +1,896 @@
+{
+ "day": 17,
+ "topic": "La ciudad y los servicios públicos",
+ "topicEn": "City places and public services",
+ "minutes": 120,
+ "goals": [
+  "name the main places and public services in a city",
+  "choose between *hay* and *estar* to say what there is and where it is, as in Speaking 2",
+  "find one exact detail in a short notice, as in Reading 2"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From earlier days",
+     "items": [
+      {
+       "q": "El baño está al lado ____ habitación.",
+       "options": [
+        "del",
+        "de la",
+        "de"
+       ],
+       "answer": 1,
+       "why": "*Habitación* is feminine, and *de* + *la* never contract: *de la*. Only *de* + *el* becomes *del*."
+      },
+      {
+       "q": "Write the opposite: un piso luminoso → un piso ____",
+       "accept": [
+        "oscuro",
+        "un piso oscuro"
+       ],
+       "why": "Luminoso = bright, full of light. Oscuro = dark."
+      },
+      {
+       "q": "Complete (trabajar): Mi amigo y yo ____ en un hotel.",
+       "accept": [
+        "trabajamos"
+       ],
+       "why": "Mi amigo y yo = nosotros: trabajamos."
+      },
+      {
+       "q": "Habla español ____ inglés. (and)",
+       "options": [
+        "e",
+        "y"
+       ],
+       "answer": 0,
+       "why": "*Y* becomes *e* before the sound *i*: *español e inglés*."
+      },
+      {
+       "q": "Complete the question: ¿____ años tienes?",
+       "accept": [
+        "cuántos",
+        "cuántos años tienes"
+       ],
+       "why": "Años is masculine plural: cuántos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "Los lugares de la ciudad (places in the city)",
+     "items": [
+      {
+       "es": "la plaza",
+       "en": "square",
+       "tl": "plasa"
+      },
+      {
+       "es": "el parque",
+       "en": "park",
+       "tl": "parke"
+      },
+      {
+       "es": "el mercado",
+       "en": "market"
+      },
+      {
+       "es": "el supermercado",
+       "en": "supermarket"
+      },
+      {
+       "es": "la panadería",
+       "en": "bakery",
+       "tl": "panaderya"
+      },
+      {
+       "es": "la farmacia",
+       "en": "chemist’s, pharmacy"
+      },
+      {
+       "es": "el banco",
+       "en": "bank",
+       "tl": "bangko",
+       "note": "It’s also a bench in a park. The rest of the sentence tells you which one."
+      },
+      {
+       "es": "el bar",
+       "en": "bar",
+       "note": "In Spain it isn’t only for alcohol. People have breakfast, coffee and lunch there."
+      },
+      {
+       "es": "la cafetería",
+       "en": "café"
+      },
+      {
+       "es": "el museo",
+       "en": "museum",
+       "tl": "museo"
+      },
+      {
+       "es": "el cine",
+       "en": "cinema",
+       "tl": "sine"
+      },
+      {
+       "es": "la piscina",
+       "en": "swimming pool"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Los servicios públicos y el transporte (public services and transport)",
+     "items": [
+      {
+       "es": "el ayuntamiento",
+       "en": "town hall"
+      },
+      {
+       "es": "el centro de salud",
+       "en": "health centre"
+      },
+      {
+       "es": "la comisaría",
+       "en": "police station"
+      },
+      {
+       "es": "la oficina de correos / Correos",
+       "en": "post office",
+       "note": "*Correos* is the name of the Spanish post office. It has a capital letter and no article: *Correos está en la plaza.* With a small letter, *un correo* is an email.",
+       "say": "la oficina de correos, Correos"
+      },
+      {
+       "es": "la oficina de turismo",
+       "en": "tourist office"
+      },
+      {
+       "es": "la estación de tren",
+       "en": "train station",
+       "tl": "istasyon (estación)",
+       "note": "*La estación* is for trains and the metro."
+      },
+      {
+       "es": "la estación de metro",
+       "en": "metro station"
+      },
+      {
+       "es": "la parada de autobús",
+       "en": "bus stop",
+       "note": "The stop in the street. For trains and the metro, say *la estación*."
+      },
+      {
+       "es": "abierto / abierta",
+       "en": "open",
+       "say": "abierto, abierta"
+      },
+      {
+       "es": "cerrado / cerrada",
+       "en": "closed",
+       "say": "cerrado, cerrada"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "You already know *el hospital, la biblioteca, la tienda, la calle* and *el aeropuerto*. Two more Tagalog links: *siyudad* = *ciudad*, *ospital* = *hospital*."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: hay or estar",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "You know both words. Today you learn to choose.\n\n|  | hay | está / están |\n|---|---|---|\n| **It tells you** | that something exists | where something is |\n| **English** | there is / there are | it is / they are (in a place) |\n| **With** | *un, una* · numbers · *mucho/a, muchos/as* · a noun without an article | *el, la, los, las* · *mi, tu, su…* · names |\n| **Example** | **Hay un** banco en mi calle. | **El** banco **está** en mi calle. |\n\n**Key points**\n\n- **Look at the word before the noun.** *Un, una, dos, muchos* or nothing → *hay*. *El, la, los, las, mi, tu* or a name → *estar*.\n- **The question changes too:** *¿**Hay una** farmacia por aquí?* (Is there one?) *¿Dónde **está la** farmacia?* (I know there is one, but where?)\n- A real conversation often uses both. First you say that the thing exists, and then you say where it is: *Sí, **hay una** en la plaza. **Está** al lado del banco.*\n- When *un* stands alone, it becomes ***uno***: *¿Hay **un** banco por aquí? — Sí, hay **uno** en la calle Mayor.* *Una* doesn’t change.\n- It’s the same with people: *En la plaza **hay tres** niños.* ***Marina está** en la plaza.*\n\n*por aquí* = around here"
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Perdone, ¿hay un supermercado por aquí?",
+       "Excuse me, is there a supermarket around here?"
+      ],
+      [
+       "Sí, hay dos. Están en la calle Mayor.",
+       "Yes, there are two. They’re in Calle Mayor."
+      ],
+      [
+       "En mi ciudad hay muchos parques.",
+       "There are many parks in my city."
+      ],
+      [
+       "El ayuntamiento está en el centro.",
+       "The town hall is in the centre."
+      ],
+      [
+       "Los museos están cerca de la estación.",
+       "The museums are near the station."
+      ],
+      [
+       "No hay piscina en mi barrio.",
+       "There’s no swimming pool in my neighbourhood."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "El barrio de Carmen",
+     "skill": "reading",
+     "instructionsEn": "Read the text, then answer in Spanish with a short answer.",
+     "texts": [
+      {
+       "text": "Me llamo Carmen y soy profesora de español. Soy de Toledo, pero vivo en Madrid, en un barrio tranquilo.\n\nEn mi calle hay una panadería, una farmacia y dos bares. La panadería está al lado de mi casa, y por la mañana compro pan para mi familia.\n\nCerca de mi casa hay un parque muy grande. El centro de salud y la biblioteca están en la plaza, delante del parque. También hay una estación de metro, pero está un poco lejos.\n\nEn mi barrio no hay cines ni museos. Los cines están en el centro. Tampoco hay piscina, pero hay una en el barrio de mi hermana.\n\n¿Y tú? ¿Qué hay en tu barrio?",
+       "gloss": "*compro* = I buy · *pan* = bread"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Cómo es el barrio de Carmen?",
+       "accept": [
+        "Tranquilo",
+        "es tranquilo",
+        "muy tranquilo",
+        "es un barrio tranquilo",
+        "el barrio de carmen es tranquilo",
+        "un barrio tranquilo"
+       ],
+       "why": "“Vivo en Madrid, en un barrio tranquilo.”",
+       "loose": true
+      },
+      {
+       "q": "¿Qué hay al lado de su casa?",
+       "accept": [
+        "Una panadería",
+        "hay una panadería",
+        "la panadería",
+        "panadería",
+        "al lado de su casa hay una panadería"
+       ],
+       "why": "“La panadería está al lado de mi casa.” In your answer, use una after hay, not la.",
+       "loose": true
+      },
+      {
+       "q": "¿Dónde está el centro de salud?",
+       "accept": [
+        "En la plaza",
+        "está en la plaza",
+        "el centro de salud está en la plaza",
+        "en la plaza delante del parque",
+        "está en la plaza delante del parque",
+        "delante del parque",
+        "está delante del parque"
+       ],
+       "why": "“El centro de salud y la biblioteca están en la plaza, delante del parque.”",
+       "loose": true,
+       "tiles": [
+        "en",
+        "la",
+        "el",
+        "plaza",
+        "parque",
+        "delante",
+        "del"
+       ]
+      },
+      {
+       "q": "¿Está cerca la estación de metro?",
+       "accept": [
+        "No",
+        "no está cerca",
+        "no, no está cerca",
+        "no, está lejos",
+        "no, está un poco lejos",
+        "está un poco lejos",
+        "está lejos"
+       ],
+       "why": "“Está un poco lejos.” Lejos = far, the opposite of cerca.",
+       "loose": true
+      },
+      {
+       "q": "¿Dónde están los cines?",
+       "accept": [
+        "En el centro",
+        "están en el centro",
+        "los cines están en el centro",
+        "en el centro de madrid",
+        "están en el centro de madrid"
+       ],
+       "why": "“Los cines están en el centro.”",
+       "loose": true,
+       "tiles": [
+        "en",
+        "el",
+        "la",
+        "centro",
+        "plaza",
+        "barrio"
+       ]
+      },
+      {
+       "q": "¿Qué hay en el barrio de su hermana?",
+       "accept": [
+        "Una piscina",
+        "hay una piscina",
+        "piscina",
+        "en el barrio de su hermana hay una piscina"
+       ],
+       "why": "“Tampoco hay piscina, pero hay una en el barrio de mi hermana.” Here una = una piscina.",
+       "loose": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Perdone, ¿hay una farmacia por aquí?",
+       "tip": "per-DO-ne, far-MA-thya, a-KEE"
+      },
+      {
+       "es": "Sí, hay una en la plaza.",
+       "tip": "eye OO-na, PLA-tha: z sounds like “th”"
+      },
+      {
+       "es": "¿Dónde está la estación de metro?",
+       "tip": "es-TA, es-ta-THYON"
+      },
+      {
+       "es": "Está cerca del ayuntamiento.",
+       "tip": "THER-ka, a-yoon-ta-MYEN-to"
+      },
+      {
+       "es": "La comisaría está en el centro.",
+       "tip": "ko-mee-sa-REE-a, THEN-tro"
+      },
+      {
+       "es": "El centro de salud está cerrado.",
+       "tip": "sa-LOOD, the-RRA-do"
+      },
+      {
+       "es": "No hay piscina en mi barrio.",
+       "tip": "pees-THEE-na, BA-rryo"
+      },
+      {
+       "es": "La parada de autobús está delante del cine.",
+       "tip": "pa-RA-da, ow-to-BOOS, THEE-ne"
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "Your street",
+     "instructionsEn": "Hear each question and answer aloud in full sentences. Think of the street where you live.",
+     "examiner": [
+      [
+       "¿Qué hay en su calle?",
+       "What is there in your street?"
+      ],
+      [
+       "¿Hay un supermercado cerca de su casa? ¿Dónde está?",
+       "Is there a supermarket near your home? Where is it?"
+      ],
+      [
+       "¿Qué lugares interesantes hay en su ciudad?",
+       "What interesting places are there in your city?"
+      ],
+      [
+       "¿Qué no hay en su barrio?",
+       "What isn’t there in your neighbourhood?"
+      ]
+     ],
+     "bank": [
+      [
+       "En mi calle hay…",
+       "In my street there is / are…"
+      ],
+      [
+       "Está al lado de… / cerca de…",
+       "It’s next to… / near…"
+      ],
+      [
+       "En mi ciudad hay muchos / muchas…",
+       "In my city there are many…"
+      ],
+      [
+       "En mi barrio no hay… ni…",
+       "In my neighbourhood there isn’t… or…"
+      ]
+     ],
+     "model": "En mi calle hay un supermercado, un banco y muchos restaurantes. El supermercado está al lado de mi casa. En mi ciudad hay parques muy grandes y museos muy interesantes. En mi barrio no hay cine ni piscina, pero hay un cine en el centro."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "A message about your neighbourhood",
+     "instructionsEn": "No long writing today. Complete the message to Omar with the words in the box. Use each word once.",
+     "points": [
+      "what the neighbourhood is like, with a contrast",
+      "what there is, with *hay*",
+      "where two things are, with *estar*",
+      "a question for Omar"
+     ],
+     "box": [
+      "cerca",
+      "está",
+      "están",
+      "hay",
+      "pero",
+      "un"
+     ],
+     "gaps": "¡Hola, Omar! Vivo en ____ barrio ruidoso, ____ muy divertido. ____ muchas tiendas y dos supermercados. La parada de autobús ____ delante de mi casa, y los bares ____ en la plaza. Mi trabajo está muy ____ de mi casa. ¿Cómo es tu barrio?",
+     "items": [
+      {
+       "q": "Vivo en ____ barrio ruidoso.",
+       "answer": 5,
+       "why": "*Barrio* is masculine: *un barrio*."
+      },
+      {
+       "q": "Vivo en un barrio ruidoso, ____ muy divertido.",
+       "answer": 4,
+       "why": "A contrast: noisy, **but** fun."
+      },
+      {
+       "q": "____ muchas tiendas y dos supermercados.",
+       "answer": 3,
+       "why": "Before *muchas tiendas*, use *hay*."
+      },
+      {
+       "q": "La parada de autobús ____ delante de mi casa.",
+       "answer": 1,
+       "why": "With *la*, use *estar*. *La parada* is one thing: *está*."
+      },
+      {
+       "q": "Los bares ____ en la plaza.",
+       "answer": 2,
+       "why": "With *los*, use *estar*. *Los bares* is plural: *están*."
+      },
+      {
+       "q": "My work is very near my home: Mi trabajo está muy ____ de mi casa.",
+       "answer": 0,
+       "why": "*Cerca de* = near."
+      }
+     ],
+     "models": [
+      {
+       "text": "¡Hola, Omar! Vivo en un barrio ruidoso, pero muy divertido. Hay muchas tiendas y dos supermercados. La parada de autobús está delante de mi casa, y los bares están en la plaza. Mi trabajo está muy cerca de mi casa. ¿Cómo es tu barrio?",
+       "note": "See how it works: *hay* + *muchas, dos* for what there is, and *está, están* with *la, los, mi* for where things are."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "En mi barrio está un parque.",
+        "En mi barrio hay un parque.",
+        "En mi barrio hay el parque."
+       ],
+       "answer": 1,
+       "why": "With *un*, use *hay*. *Está* doesn’t go before *un*, and *el* doesn’t go after *hay*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "El banco es en la plaza.",
+        "El banco hay en la plaza.",
+        "El banco está en la plaza."
+       ],
+       "answer": 2,
+       "why": "With *el*, use *estar*. Place is never *ser*, and *hay* doesn’t go with *el banco*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "el lugar",
+       "en": "the place"
+      },
+      {
+       "es": "los objetos",
+       "en": "the objects"
+      },
+      {
+       "es": "la relación entre las personas",
+       "en": "how the people are connected (friends, family…)"
+      },
+      {
+       "es": "este anuncio es para…",
+       "en": "this notice is for…",
+       "say": "este anuncio es para"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "exam": "R2",
+     "skill": "reading",
+     "title": "Reading · Tarea 2",
+     "instructions": "Usted va a leer seis anuncios. Lea las preguntas y elija la opción correcta (a, b o c).",
+     "instructionsEn": "You are going to read six notices. Read the questions and choose the correct option.",
+     "note": "Longer than on Día 10. The real task has 8 texts of 50–80 words.",
+     "items": [
+      {
+       "q": "En esta biblioteca…",
+       "options": [
+        "abren todos los días.",
+        "venden ordenadores.",
+        "hay un espacio para los niños."
+       ],
+       "answer": 2,
+       "why": "“Una sala para niños.” It isn’t open every day: “Domingos, cerrada”. And there are twenty computers to use, but the library doesn’t sell them.",
+       "text": {
+        "title": "Anuncio 1 · BIBLIOTECA MUNICIPAL",
+        "text": "La biblioteca está ahora en la plaza Nueva, al lado del ayuntamiento. Tenemos muchos libros, periódicos de diez países, veinte ordenadores y una sala para niños. El carné de la biblioteca es gratis. Abierta de lunes a sábado, de 9:00 a 20:30. Domingos, cerrada.",
+        "gloss": "*municipal* = of the town · *sala* = room · *carné* = membership card"
+       }
+      },
+      {
+       "q": "El 11 de enero por la tarde, el centro de salud…",
+       "options": [
+        "está cerrado.",
+        "tiene enfermeras, pero no médicos.",
+        "tiene médicos, pero no enfermeras."
+       ],
+       "answer": 1,
+       "why": "“No hay médicos por la tarde. Las enfermeras trabajan todo el día.” The nurses are working, so it isn’t closed.",
+       "text": {
+        "title": "Anuncio 2 · CENTRO DE SALUD SAN MIGUEL · AVISO",
+        "text": "El lunes 11 de enero no hay médicos por la tarde. Las enfermeras trabajan todo el día. ¿Necesita un médico con urgencia? El hospital está en la avenida del Puerto, al lado de la estación de autobuses. Está abierto día y noche.",
+        "gloss": "*aviso* = notice · *todo el día* = all day · *con urgencia* = urgently"
+       }
+      },
+      {
+       "q": "En esta piscina necesitas…",
+       "options": [
+        "tu toalla.",
+        "un carné.",
+        "cinco euros."
+       ],
+       "answer": 0,
+       "why": "“Hay duchas, pero no hay toallas.” The card isn’t necessary: “No es necesario tener carné”. And *cinco* is the children’s age. The price is **three** euros.",
+       "text": {
+        "title": "Anuncio 3 · PISCINA MUNICIPAL",
+        "text": "Abierta todos los días, de 8:00 a 21:00. Precio: tres euros al día. Los niños de cero a cinco años no pagan. No es necesario tener carné. En la piscina hay duchas, pero no hay toallas. Los sábados por la mañana hay clases para niños.",
+        "gloss": "*precio* = price · *pagan* = pay · *toallas* = towels"
+       }
+      },
+      {
+       "q": "Este anuncio es para…",
+       "options": [
+        "los trabajadores del museo.",
+        "las personas que buscan trabajo.",
+        "las personas que visitan la ciudad."
+       ],
+       "answer": 2,
+       "why": "“¿Visitas nuestra ciudad por primera vez?” The office sells tickets for the museums, but the notice isn’t for the people who work there. And *oficina* is only the name of the place: there’s no job here.",
+       "text": {
+        "title": "Anuncio 4 · OFICINA DE TURISMO",
+        "text": "¿Visitas nuestra ciudad por primera vez? Aquí tienes planos gratis en seis idiomas y mucha información. También vendemos entradas para los museos. La oficina está dentro de la estación de tren, delante de la cafetería. Abierta todos los días, también los domingos.",
+        "gloss": "*por primera vez* = for the first time · *planos* = city maps · *vendemos entradas* = we sell tickets"
+       }
+      },
+      {
+       "q": "Del 4 al 15 de enero, la parada del autobús 27 está…",
+       "options": [
+        "en la calle Mayor.",
+        "cerca de un banco.",
+        "al lado de Correos."
+       ],
+       "answer": 1,
+       "why": "“Está en la plaza de España, delante del banco.” The roadworks are in calle Mayor, so the 27 has “otra parada”. The stop next to Correos is for bus **5**.",
+       "text": {
+        "title": "Anuncio 5 · AUTOBUSES DE LA CIUDAD · AVISO",
+        "text": "Del 4 al 15 de enero hay obras en la calle Mayor. Estos días, el autobús 27 tiene otra parada. Está en la plaza de España, delante del banco. El autobús 5 no cambia: su parada está al lado de Correos, como siempre.",
+        "gloss": "*obras* = roadworks · *otra* = another · *cambia* = changes · *como siempre* = as always"
+       }
+      },
+      {
+       "q": "En este mercado…",
+       "options": [
+        "los clientes no pagan el aparcamiento.",
+        "llevan la compra a casa gratis.",
+        "hay cuatro bares."
+       ],
+       "answer": 0,
+       "why": "“Es gratis para los clientes.” They take the shopping to your home “por cuatro euros”, so it isn’t free. And there are **three** bars: *cuatro* is the price of the delivery.",
+       "text": {
+        "title": "Anuncio 6 · MERCADO DEL CENTRO",
+        "text": "En nuestro mercado hay cuarenta tiendas de fruta, carne, pescado y pan. También hay tres bares para comer. El aparcamiento está debajo del mercado y es gratis para los clientes. ¿No tienes coche? Llevamos la compra a tu casa por cuatro euros.",
+        "gloss": "*fruta* = fruit · *aparcamiento* = car park · *coche* = car · *llevamos la compra* = we take the shopping"
+       }
+      }
+     ],
+     "lesson": "The right option often says the same idea with other words: *una sala para niños* = *un espacio para los niños*, *gratis* = *no pagan*. And if a stop is *delante del banco*, it’s also *cerca de un banco*."
+    },
+    {
+     "type": "tip",
+     "md": "**Reading 2: find the proof, not the word.** The wrong options often use a word or a number from the notice, but they change the idea: *cinco* is the children’s age, not the price. Read the question first, and then find the words in the notice that prove your answer. If you can only find the same **word**, and not the same **idea**, it’s a trap. In the exam, plan about 15 minutes for the eight notices, so a little less than two minutes for each one."
+    },
+    {
+     "type": "speak",
+     "exam": "S2",
+     "title": "Speaking · Tarea 2",
+     "instructions": "Observe la fotografía y descríbala durante un minuto y medio. Hable de estos puntos:",
+     "instructionsEn": "Look at the picture. In the exam you describe it. Today you learn how a good description is built. First hear each question, choose the best answer and say it aloud. Then read the model answer aloud twice, first slowly and then at a normal speed. After that, look only at its note card and say as much as you remember.",
+     "note": "Longer than on Día 10. In the real exam you choose one of two photos and speak for 2–3 minutes.",
+     "points": [
+      "las personas: su aspecto físico y su ropa (the people: what they look like and wear)",
+      "el lugar (the place)",
+      "los objetos: qué hay y dónde están (the objects: what there is and where)",
+      "la relación entre las personas: ¿quiénes cree que son? (how the people are connected: who do you think they are?)"
+     ],
+     "image": {
+      "src": "images/day-017-square.svg",
+      "alt": "A sunny square. Outside a bar, a young woman and a young man sit at a table. She has long blonde hair and glasses and wears a red T-shirt. He has dark hair and a beard and wears a blue shirt. On the table there are two coffees and a city map, and under it there is a backpack. Behind them are a pharmacy and a bank. On the right, an older man reads a newspaper at a bus stop."
+     },
+     "bank": [
+      [
+       "En la foto veo una plaza.",
+       "In the photo I see a square."
+      ],
+      [
+       "A la derecha hay…",
+       "On the right there is…"
+      ],
+      [
+       "Detrás hay…",
+       "Behind, there is…"
+      ],
+      [
+       "Encima de la mesa hay…",
+       "On the table there is…"
+      ],
+      [
+       "Creo que son amigos.",
+       "I think they’re friends."
+      ],
+      [
+       "Creo que son turistas.",
+       "I think they’re tourists."
+      ],
+      [
+       "Miran un plano.",
+       "They’re looking at a city map."
+      ]
+     ],
+     "items": [
+      {
+       "q": "¿Dónde están las dos personas jóvenes?",
+       "options": [
+        "Están en la terraza de un bar.",
+        "Están en una estación de metro.",
+        "Son un hombre y una mujer."
+       ],
+       "answer": 0,
+       "why": "They’re sitting outside a bar. There’s no metro station in the picture, and *son un hombre y una mujer* says who they are, not where.",
+       "say": "¿Dónde están las dos personas jóvenes?"
+      },
+      {
+       "q": "¿Qué hay encima de la mesa?",
+       "options": [
+        "Hay una mochila.",
+        "Hay una farmacia y un banco.",
+        "Hay dos cafés y un plano."
+       ],
+       "answer": 2,
+       "why": "The backpack is **under** the table, and the pharmacy and the bank are behind the tables.",
+       "say": "¿Qué hay encima de la mesa?"
+      },
+      {
+       "q": "¿Qué relación cree que tienen?",
+       "options": [
+        "Creo que están en una plaza.",
+        "Creo que son amigos.",
+        "Creo que ella es rubia."
+       ],
+       "answer": 1,
+       "why": "*Relación* asks how they are connected. The other two say where they are and what she looks like.",
+       "say": "¿Qué relación cree que tienen?"
+      },
+      {
+       "q": "Now about you. ¿Cómo es su barrio?",
+       "options": [
+        "Es bastante ruidoso, pero hay muchas tiendas.",
+        "Vivo con dos amigos.",
+        "Trabajo en el centro."
+       ],
+       "answer": 0,
+       "why": "*¿Cómo es?* asks for a description. The other two aren’t about the neighbourhood.",
+       "say": "¿Cómo es su barrio?"
+      },
+      {
+       "q": "Now about you. ¿Hay una farmacia cerca de su casa?",
+       "options": [
+        "Sí, está una al lado del banco.",
+        "Sí, hay una al lado del banco.",
+        "Sí, la farmacia es al lado del banco."
+       ],
+       "answer": 1,
+       "why": "With *una*, use *hay*. *Está* doesn’t go before *una*, and place is never *ser*.",
+       "say": "¿Hay una farmacia cerca de su casa?"
+      }
+     ],
+     "cards": [
+      "Plaza, ciudad, bar con terraza",
+      "Mujer: rubia, pelo largo, gafas, camiseta roja",
+      "Hombre: moreno, barba, camisa azul",
+      "Mesa: dos cafés, plano · debajo: mochila",
+      "Detrás: farmacia, banco · derecha: parada, hombre mayor · creo que: amigos, porque…"
+     ],
+     "model": "En la foto veo una plaza. Creo que es el centro de una ciudad. Hay un bar con terraza. En la terraza hay un hombre y una mujer jóvenes. La mujer es rubia, tiene el pelo largo y lleva gafas y una camiseta roja. El hombre es moreno, tiene barba y lleva una camisa azul. Encima de la mesa hay dos cafés y un plano, y debajo de la mesa hay una mochila. Detrás hay una farmacia y un banco. A la derecha hay una parada de autobús, y un hombre mayor lee el periódico. Creo que el chico y la chica son amigos y que visitan la ciudad, porque miran un plano."
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Complete with hay, está or están",
+     "items": [
+      {
+       "q": "En mi ciudad ____ dos hospitales.",
+       "accept": [
+        "hay"
+       ],
+       "why": "A number, dos: use hay."
+      },
+      {
+       "q": "El hospital ____ lejos del centro.",
+       "accept": [
+        "está"
+       ],
+       "why": "With el, use estar. One thing: está."
+      },
+      {
+       "q": "Perdone, ¿____ una comisaría por aquí?",
+       "accept": [
+        "hay"
+       ],
+       "why": "Before una, use hay."
+      },
+      {
+       "q": "¿Dónde ____ los museos?",
+       "accept": [
+        "están"
+       ],
+       "why": "With los, use estar. Los museos is plural: están."
+      },
+      {
+       "q": "Mi hermana ____ en la farmacia.",
+       "accept": [
+        "está"
+       ],
+       "why": "With mi, use estar: my sister is there now."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Choose the correct option",
+     "items": [
+      {
+       "q": "—¿Hay un supermercado por aquí? —Sí, hay ____ en la calle Mayor.",
+       "options": [
+        "un",
+        "uno",
+        "el"
+       ],
+       "answer": 1,
+       "why": "*Un* stands alone here, without *supermercado*, so it becomes *uno*."
+      },
+      {
+       "q": "Necesitas un médico, pero no es urgente. Buscas…",
+       "options": [
+        "el centro de salud.",
+        "la comisaría.",
+        "el ayuntamiento."
+       ],
+       "answer": 0,
+       "why": "Doctors work in the health centre. *La comisaría* is the police station, and *el ayuntamiento* is the town hall."
+      },
+      {
+       "q": "Mandas una carta a tu familia. Buscas… (una carta = a letter)",
+       "options": [
+        "el cine.",
+        "la panadería.",
+        "la oficina de correos."
+       ],
+       "answer": 2,
+       "why": "You send letters from the post office. *La panadería* sells bread."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Write the word",
+     "items": [
+      {
+       "q": "La tienda de pan es la ____.",
+       "accept": [
+        "panadería",
+        "la panadería"
+       ],
+       "why": "Pan = bread, panadería = bakery. It has an accent on the í."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "D. Correct the mistake",
+     "items": [
+      {
+       "q": "Find the mistake and tap the correct sentence: Los cines hay en el centro.",
+       "accept": [
+        "Los cines están en el centro"
+       ],
+       "why": "With los, use estar: están. Hay doesn’t go with los.",
+       "tiles": [
+        "los",
+        "cines",
+        "hay",
+        "están",
+        "está",
+        "en",
+        "el",
+        "centro"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,3 +1,4 @@
+troja			[["noun","f|plural trojas",[["garner","","La producción diaria de la granja se guarda en una troja.","The farm's daily produce is stored in a garner."],["saddlebag","","Mantenía siempre los esenciales en las trojas.","He always kept the essentials in the saddlebags."],["a slim bag made of linen cloth","","El hombre guardó el cambio en la troja que traía a cuestas.","The man put the change in the linen bag he was carrying."]]]]
 troje			[["noun","f|plural trojes",[["alternative form of troj (“garner”)",""]]]]
 trole			[["noun","m|plural troles",[["trolley bus",""]]]]
 trolo			[["noun","m|plural trolos",[["a gay man, especially an effeminate one","Rioplatense, insulting, vulgar"]]]]
@@ -23771,7 +23772,3 @@ rapiñera			[["noun","f|plural rapiñeras",[["female equivalent of rapiñero (�
 rapiñero			[["noun","m|plural rapiñeros, feminine rapiñera, feminine plural rapiñeras",[["thief, shoplifter",""]]]]
 raquilla			[["noun","f|plural raquillas",[["rachilla",""]]]]
 raquitis			[["noun","f|",[["rickets","medicine, less common"]]]]
-raquídeo			[["adjective","|feminine raquídea, masculine plural raquídeos, feminine plural raquídeas",[["rachidian",""]]]]
-rarísimo			[["adjective","|feminine rarísima, masculine plural rarísimos, feminine plural rarísimas",[["superlative degree of raro (“strange; rare”)",""]]]]
-rascacio			[["noun","m|plural rascacios",[["the black scorpionfish (Scorpaena porcus)",""]]]]
-rascañar			[["verb","",[["to scratch","no longer used"]]]]
