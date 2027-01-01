@@ -1,9 +1,9 @@
 {
-  "version": 7,
+  "version": 8,
   "startDate": "2026-12-18",
   "examDate": "2027-04-02",
   "registrationCloses": "2027-02-10",
   "timezone": "Asia/Dubai",
-  "daysReady": 17,
+  "daysReady": 18,
   "lessonsReady": 14
 }

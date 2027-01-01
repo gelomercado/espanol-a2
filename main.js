@@ -17,7 +17,7 @@ let config, plan, curriculum, openedOn;
             t = texts, p = ticked points, m = self-marks 0-3, done = date finished
    mine = words added from the dictionary, looked = last words looked up */
 const KEY = 'dele-a2-progress';
-const VERSION = 7; // the same number as "version" in config.json: see newVersion()
+const VERSION = 8; // the same number as "version" in config.json: see newVersion()
 let state = { done: {}, scores: {}, texts: {}, theme: 'dark', days: {}, srs: {}, miss: {}, active: {}, best: {}, mine: {}, looked: [], name: '', city: '', slow: false };
 try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* start fresh */ }
 function save() {
@@ -833,6 +833,8 @@ async function searchHtml(d, q) {
   const exact = byWord(d, q), forms = await formsOf(d, q), known = forms.filter(f => d.at.has(keyOf(f.of))), many = k.includes(' ');
   const variant = many && !exact.length ? await phraseOf(d, k.split(' ')) : null; // "tengo hambre" → tener hambre
   if (variant) exact.push(variant);
+  const rest = q.trim().replace(/^(el|la|los|las|una?|unos|unas)\s+/i, ''); // "el avión" → avión
+  if (many && !exact.length && rest !== q.trim() && (byWord(d, rest).length || (await formsOf(d, rest)).some(f => d.at.has(keyOf(f.of))))) return searchHtml(d, rest);
   const low = q.trim().toLowerCase(), formFirst = known.length && known[0].form === low && !exact.some(e => e.word.toLowerCase() === low);
   const exactHtml = exact.slice(0, 5).map(e => wordRow(e.word, brief(e))).join(''), formsHtml = known.slice(0, 4).map(f => formRow(d, f)).join('');
   if (formFirst) h += formsHtml + (exactHtml ? '<h3>Similar spelling</h3>' + exactHtml : '');
