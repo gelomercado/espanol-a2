@@ -1,4 +1,4 @@
-"""Small drawings of rooms, objects, a cat and a street for picture questions (inline SVG, no ids).
+"""Small drawings of rooms, objects, a cat, a street and a street map for picture questions (inline SVG, no ids).
 Things stand on the floor at y=92. x is always the left edge."""
 WOOD='#a9713f'; DARK='#7a5230'; F=92
 def frame(inner,back,w,px): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 104" style="width:{px}px;height:{round(px*104/w)}px;fill:#000;stroke:none;display:block">{back}{inner}</svg>'
@@ -46,7 +46,17 @@ def restaurant(x): return f'<rect x="{x}" y="40" width="46" height="48" fill="#e
 def clothes(x): return f'<rect x="{x}" y="34" width="46" height="54" fill="#d9c4e6"/><rect x="{x}" y="34" width="46" height="15" fill="#7a3b8f"/><path d="M{x+14} 38l5-2q4 3 8 0l5 2 3 5-4 2-1.5-1v4h-13v-4l-1.5 1-4-2z" fill="#fff"/><rect x="{x+4}" y="54" width="26" height="30" fill="#fff" stroke="#7a3b8f" stroke-width="2"/><path d="M{x+12} 57h3l2 2 2-2h3l-1.5 8 5 15h-17l5-15z" fill="#d95d4e"/><rect x="{x+33}" y="56" width="10" height="32" fill="#7a3b8f"/>'
 def hospital(x): return f'<rect x="{x}" y="14" width="62" height="74" fill="#fbfbfb" stroke="#9db4bb" stroke-width="2"/><rect x="{x+4}" y="18" width="54" height="13" rx="2" fill="#2f6fb5"/>'+label('HOSPITAL',x+7,28.2,48,9.5)+panes(x,(36,51),(7,20,33,46),'#9fd0e6')+f'<rect x="{x+20}" y="67" width="22" height="21" fill="#9fd0e6" stroke="#2f6fb5" stroke-width="2"/><path d="M{x+31} 67v21" stroke="#2f6fb5" stroke-width="2"/>'
 def park(x): return f'<path d="M{x} 78h70v11h-70z" fill="#7fb86a"/>'+''.join(f'<rect x="{x+a-3}" y="{y}" width="6" height="{88-y}" fill="{DARK}"/><circle cx="{x+a}" cy="{y-10}" r="{r}" fill="#3f8a55"/><circle cx="{x+a-7}" cy="{y-3}" r="{r*.62:.1f}" fill="#4c9a62"/>' for a,y,r in((15,56,15),(57,52,14)))+f'<path d="M{x+25} 74h21M{x+25} 79h21M{x+28} 79v9M{x+43} 79v9" stroke="{WOOD}" stroke-width="3"/>'
+# street map seen from above: you start at the blue dot and walk up
+def way(stop,turn=0,lights=False,square=False,px=150):
+    """stop: 1 or 2 = the first or second side street, 3 = the end of the street. turn: -1 left, 1 right, 0 straight on"""
+    ys=(82,18) if square else (74,38); R='#fff'; B='#2563eb'; y=(*ys,18)[stop-1]
+    o='<rect width="150" height="104" rx="8" fill="#d8c7a4"/>'+''.join(f'<path d="M0 {a}h150" stroke="{R}" stroke-width="15"/>' for a in ys)+f'<path d="M75 104V{6 if square else 9}" stroke="{R}" stroke-width="17"/>'
+    if square: o+=f'<rect x="42" y="30" width="66" height="40" fill="{R}"/><rect x="45" y="33" width="60" height="34" fill="#f1e6cd"/>'+''.join(f'<circle cx="{a}" cy="{b}" r="6" fill="#4c9a62"/>' for a in(54,96) for b in(42,58))
+    if lights: o+=''.join(f'<rect x="87" y="{a+9}" width="8" height="18" rx="2" fill="#222"/>'+''.join(f'<circle cx="91" cy="{a+b}" r="2" fill="{c}"/>' for b,c in((12.5,'#e5484d'),(18,'#f5b82e'),(23.5,'#3fb56b'))) for a in ys)
+    line,tip=(f'H{75+turn*48}',f'M{75+turn*60} {y}l{-turn*14}-8v16z') if turn else ('',f'M75 {y-5}l-8 14h16z')
+    o+=f'<path d="M75 97V{y if turn else y+8}{line}" fill="none" stroke="{B}" stroke-width="5.5" stroke-linejoin="round"/><path d="{tip}" fill="{B}"/><circle cx="75" cy="97" r="5.5" fill="{B}" stroke="#fff" stroke-width="1.5"/>'
+    return frame('',o,150,px)
 if __name__=='__main__':  # python3 tools/rooms.py out.html shows every thing
     import sys
     one=[table(40),bed(40),wardrobe(50),wardrobe(50,opened=True),sofa(30),armchair(50),door(50),window(50),tv(45),lamp(50),mirror(50),fridge(50),washer(50),microwave(45),oven(50),bag(40)+keys(72,60),cat(60),lying(50)]
-    open(sys.argv[1],'w').write('<body>'+''.join(f'<div style="display:inline-block;margin:6px">{p}</div>' for p in [room(o) for o in one]+[street(o) for o in(hotel(50),restaurant(50),clothes(50),hospital(40),park(40))]))
+    open(sys.argv[1],'w').write('<body>'+''.join(f'<div style="display:inline-block;margin:6px">{p}</div>' for p in [room(o) for o in one]+[street(o) for o in(hotel(50),restaurant(50),clothes(50),hospital(40),park(40))]+[way(1,1),way(2,-1),way(3),way(2,1,lights=True),way(2,-1,square=True),way(1,-1,square=True)]))

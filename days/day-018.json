@@ -1,0 +1,1155 @@
+{
+ "day": 18,
+ "topic": "Preguntar y explicar el camino",
+ "topicEn": "Asking for and giving directions",
+ "minutes": 120,
+ "goals": [
+  "ask for directions politely and understand the answer",
+  "use *primero, segundo, tercero…* for streets and floors, and *aquí, ahí, allí*",
+  "understand short radio adverts about places in a city, as in Listening 2",
+  "see how a good text about my neighbourhood is built, as in Writing 2"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From earlier days",
+     "items": [
+      {
+       "q": "¿Dónde ____ la comisaría?",
+       "options": [
+        "hay",
+        "está",
+        "están"
+       ],
+       "answer": 1,
+       "why": "*La comisaría* is one thing, with *la*: *está*."
+      },
+      {
+       "q": "—¿Hay un banco por aquí? —Sí, hay ____ en la plaza.",
+       "options": [
+        "uno",
+        "un"
+       ],
+       "answer": 0,
+       "why": "*Un* stands alone here, without *banco*, so it becomes *uno*."
+      },
+      {
+       "q": "Write the plural: el jardín → los ____",
+       "accept": [
+        "jardines",
+        "los jardines"
+       ],
+       "why": "Add -es. There is no accent in the plural."
+      },
+      {
+       "q": "Complete (viajar): ¿Usted ____ mucho?",
+       "accept": [
+        "viaja",
+        "usted viaja mucho"
+       ],
+       "why": "Usted uses the él / ella form: viaja."
+      },
+      {
+       "q": "Choose the article: ____ mapa",
+       "options": [
+        "la",
+        "el"
+       ],
+       "answer": 1,
+       "why": "*Mapa* ends in *a*, but it’s masculine: *el mapa*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "Preguntar el camino (ask the way)",
+     "items": [
+      {
+       "es": "Perdone, ¿para ir a la estación?",
+       "en": "Excuse me, how do I get to the station?"
+      },
+      {
+       "es": "¿Cómo llego al museo?",
+       "en": "How do I get to the museum?"
+      },
+      {
+       "es": "¿Está lejos?",
+       "en": "Is it far?"
+      },
+      {
+       "es": "¿Está cerca?",
+       "en": "Is it near?"
+      },
+      {
+       "es": "Está a cinco minutos a pie.",
+       "en": "It’s five minutes away on foot."
+      },
+      {
+       "es": "a pie",
+       "en": "on foot"
+      },
+      {
+       "es": "en metro",
+       "en": "by metro"
+      },
+      {
+       "es": "en autobús",
+       "en": "by bus"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Explicar el camino (explain the way)",
+     "md": "Use the *tú* form with a friend and the *usted* form with a person you don’t know."
+    },
+    {
+     "type": "words",
+     "title": "With a friend (tú)",
+     "items": [
+      {
+       "es": "Sigues todo recto.",
+       "en": "You go straight on.",
+       "note": "With *usted*: **Sigue** todo recto."
+      },
+      {
+       "es": "Giras a la derecha.",
+       "en": "You turn right.",
+       "note": "With *usted*: **Gira** a la derecha."
+      },
+      {
+       "es": "Giras a la izquierda.",
+       "en": "You turn left.",
+       "note": "With *usted*: **Gira** a la izquierda."
+      },
+      {
+       "es": "Cruzas la calle.",
+       "en": "You cross the street.",
+       "note": "With *usted*: **Cruza** la calle."
+      },
+      {
+       "es": "Coges la primera calle.",
+       "en": "You take the first street.",
+       "note": "With *usted*: **Coge** la primera calle."
+      },
+      {
+       "es": "Llegas a una plaza.",
+       "en": "You come to a square.",
+       "note": "With *usted*: **Llega** a una plaza."
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "En el camino (on the way)",
+     "items": [
+      {
+       "es": "hasta",
+       "en": "as far as, until",
+       "note": "The same word as in *hasta luego*: *hasta el semáforo* = as far as the traffic lights."
+      },
+      {
+       "es": "el semáforo",
+       "en": "traffic lights"
+      },
+      {
+       "es": "la esquina",
+       "en": "(street) corner",
+       "note": "In Tagalog, *kanto* (from *canto*) is a street corner. In Spanish, say *la esquina*."
+      },
+      {
+       "es": "al final de la calle",
+       "en": "at the end of the street"
+      },
+      {
+       "es": "enfrente de",
+       "en": "opposite",
+       "note": "On the other side of the street. *Delante de* is in front of."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Watch out**\n\n- **Derecha** is right, and **recto** is straight. Don’t mix them. 🇵🇭 *Deretso* comes from *derecho*, but in Spain the usual phrase for “straight on” is *todo recto*.\n- **Coger** is the normal word for “to take” in Spain: *coger el metro*. In much of Latin America it’s a rude word, and people say *tomar*.\n- These sentences are in the present tense, which is correct and very common. People also use commands (*gire, siga*). You’ll learn those later in the plan."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: first, second, third; here, there",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "A. First, second, third…",
+     "items": [
+      {
+       "es": "primero / primera",
+       "en": "first (1.º / 1.ª)",
+       "note": "Before a masculine noun: *el **primer** piso*.",
+       "say": "primero, primera"
+      },
+      {
+       "es": "segundo / segunda",
+       "en": "second (2.º / 2.ª)",
+       "say": "segundo, segunda"
+      },
+      {
+       "es": "tercero / tercera",
+       "en": "third (3.º / 3.ª)",
+       "note": "Before a masculine noun: *el **tercer** semáforo*.",
+       "say": "tercero, tercera"
+      },
+      {
+       "es": "cuarto / cuarta",
+       "en": "fourth (4.º / 4.ª)",
+       "say": "cuarto, cuarta"
+      },
+      {
+       "es": "quinto / quinta",
+       "en": "fifth (5.º / 5.ª)",
+       "say": "quinto, quinta"
+      },
+      {
+       "es": "sexto / sexta",
+       "en": "sixth (6.º / 6.ª)",
+       "say": "sexto, sexta"
+      },
+      {
+       "es": "séptimo / séptima",
+       "en": "seventh (7.º / 7.ª)",
+       "say": "séptimo, séptima"
+      },
+      {
+       "es": "octavo / octava",
+       "en": "eighth (8.º / 8.ª)",
+       "say": "octavo, octava"
+      },
+      {
+       "es": "noveno / novena",
+       "en": "ninth (9.º / 9.ª)",
+       "say": "noveno, novena"
+      },
+      {
+       "es": "décimo / décima",
+       "en": "tenth (10.º / 10.ª)",
+       "say": "décimo, décima"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Key points**\n\n- They agree with the noun: *el **segundo** piso*, *la **segunda** calle*.\n- ***Primero*** and ***tercero*** lose the **-o** before a masculine singular noun: *el **primer** piso*, *el **tercer** semáforo*. With a feminine noun they don’t change: *la **primera** calle*, *la **tercera** puerta*.\n- Without the noun, use the full form: *Vivo en el **tercero**.* (= in the third-floor flat)\n- After 10, people normally use the ordinary number: *el piso **doce***.\n- In an address, *Calle Mayor, 15, 3.º B* means number 15, **third floor**, door B.\n\nIn Spain, *la planta baja* is the ground floor, and *el primer piso* is the one **above** it."
+    },
+    {
+     "type": "words",
+     "title": "B. Aquí, ahí, allí",
+     "items": [
+      {
+       "es": "aquí",
+       "en": "here",
+       "note": "Near me. It goes with *este, esta*: ***Este** libro está **aquí**.*"
+      },
+      {
+       "es": "ahí",
+       "en": "there",
+       "note": "Near you, or a little way off. It goes with *ese, esa*: ***Ese** libro está **ahí**, en tu mesa.*"
+      },
+      {
+       "es": "allí",
+       "en": "over there",
+       "note": "Far from both of us. It goes with *aquel, aquella*: ***Aquel** edificio de **allí** es el museo.*"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "You know *este, ese, aquel* from Día 5. These three words work in the same way."
+    },
+    {
+     "type": "examples",
+     "items": [
+      [
+       "Perdone, ¿para ir al museo?",
+       "Excuse me, how do I get to the museum?"
+      ],
+      [
+       "Sigue todo recto y gira a la derecha en el segundo semáforo.",
+       "You go straight on and turn right at the second traffic lights."
+      ],
+      [
+       "El museo está allí, enfrente del parque.",
+       "The museum is over there, opposite the park."
+      ],
+      [
+       "¿Está lejos? — No, está a cinco minutos a pie.",
+       "Is it far? — No, it’s five minutes away on foot."
+      ],
+      [
+       "Mi casa está en la tercera calle a la izquierda.",
+       "My house is in the third street on the left."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "El camino a la casa de Javier",
+     "skill": "reading",
+     "instructionsEn": "Read the email, then answer in Spanish with a short answer.",
+     "texts": [
+      {
+       "text": "¡Hola, Lucía!\n\n¡El sábado es mi cumpleaños! Mi casa está cerca del metro, y el camino es muy fácil.\n\nDesde la estación de metro, sigues todo recto hasta el semáforo. Cruzas la calle y giras a la izquierda. Coges la segunda calle a la derecha y llegas a una plaza pequeña. Mi edificio está en la plaza, enfrente de una farmacia.\n\nSon diez minutos a pie. También hay un autobús, pero la parada está un poco lejos.\n\nVivo en el tercer piso, en la primera puerta a la izquierda. ¡No hay ascensor!\n\n¡Hasta el sábado! Un abrazo,\nJavier",
+       "gloss": "*camino* = way, route · *fácil* = easy · *desde* = from"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Dónde gira Lucía a la izquierda?",
+       "options": [
+        "En la plaza",
+        "En el semáforo",
+        "En la estación de metro"
+       ],
+       "answer": 1,
+       "why": "“Sigues todo recto hasta el semáforo. Cruzas la calle y giras a la izquierda.” The square comes later, and from the station she goes straight on."
+      },
+      {
+       "q": "¿Qué calle a la derecha coge Lucía, la primera o la segunda?",
+       "accept": [
+        "La segunda",
+        "segunda",
+        "la segunda calle",
+        "coge la segunda",
+        "coge la segunda calle",
+        "la segunda calle a la derecha",
+        "coge la segunda calle a la derecha"
+       ],
+       "why": "“Coges la segunda calle a la derecha.”",
+       "loose": true
+      },
+      {
+       "q": "¿Qué hay enfrente del edificio de Javier?",
+       "accept": [
+        "Una farmacia",
+        "hay una farmacia",
+        "farmacia",
+        "la farmacia",
+        "enfrente del edificio hay una farmacia"
+       ],
+       "why": "“Mi edificio está en la plaza, enfrente de una farmacia.”",
+       "loose": true
+      },
+      {
+       "q": "¿Cuántos minutos son a pie?",
+       "accept": [
+        "Diez",
+        "10",
+        "diez minutos",
+        "10 minutos",
+        "son diez",
+        "son 10",
+        "son diez minutos",
+        "son diez minutos a pie"
+       ],
+       "why": "“Son diez minutos a pie.”",
+       "loose": true
+      },
+      {
+       "q": "¿En qué piso vive Javier?",
+       "accept": [
+        "En el tercer piso",
+        "en el tercero",
+        "el tercer piso",
+        "el tercero",
+        "tercer piso"
+       ],
+       "why": "“Vivo en el tercer piso.” Before piso, use tercer. Without piso, say en el tercero.",
+       "tiles": [
+        "en",
+        "el",
+        "la",
+        "tercero",
+        "tercer",
+        "tercera",
+        "piso"
+       ]
+      },
+      {
+       "q": "¿Hay ascensor en el edificio?",
+       "accept": [
+        "No",
+        "no hay",
+        "no hay ascensor",
+        "no, no hay ascensor",
+        "no, no hay"
+       ],
+       "why": "“¡No hay ascensor!”",
+       "loose": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "Perdone, ¿para ir al museo?",
+       "tip": "per-DO-ne, moo-SE-o"
+      },
+      {
+       "es": "Sigue todo recto hasta el semáforo.",
+       "tip": "SEE-ghe, REK-to, se-MA-fo-ro: the u in sigue is silent, and the g is hard, as in “get”"
+      },
+      {
+       "es": "Gira a la izquierda.",
+       "tip": "HEE-ra, eeth-KYER-da: g before i is the strong Spanish j"
+      },
+      {
+       "es": "Coge la segunda calle a la derecha.",
+       "tip": "KO-he, se-GOON-da, de-RE-cha: g before e is the strong Spanish j"
+      },
+      {
+       "es": "Cruza la plaza.",
+       "tip": "KROO-tha, PLA-tha"
+      },
+      {
+       "es": "Está enfrente del banco.",
+       "tip": "en-FREN-te"
+      },
+      {
+       "es": "Vivo en el tercer piso.",
+       "tip": "ter-THER, PEE-so"
+      },
+      {
+       "es": "Está a cinco minutos a pie.",
+       "tip": "THEEN-ko, PYE"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "Which way?",
+     "instructionsEn": "You start at the blue dot and walk up. Listen to the directions and choose the map.",
+     "items": [
+      {
+       "q": "Listen. Which way do you go?",
+       "options": [
+        "first street on the right",
+        "first street on the left",
+        "second street on the right"
+       ],
+       "answer": 0,
+       "why": "“Coge la primera calle a la derecha.” *Primera* = first. *A la derecha* = on the right.",
+       "say": "Coge la primera calle a la derecha.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><path d=\"M75 97V74H123\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M135 74l-14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><path d=\"M75 97V74H27\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M15 74l14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><path d=\"M75 97V38H123\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M135 38l-14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>"
+       ]
+      },
+      {
+       "q": "Listen. Which way do you go?",
+       "options": [
+        "second street on the right",
+        "first street on the left",
+        "second street on the left"
+       ],
+       "answer": 2,
+       "why": "“Coge la segunda calle a la izquierda.” *Segunda* = second. *A la izquierda* = on the left.",
+       "say": "Coge la segunda calle a la izquierda.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><path d=\"M75 97V38H123\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M135 38l-14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><path d=\"M75 97V74H27\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M15 74l14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><path d=\"M75 97V38H27\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M15 38l14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>"
+       ]
+      },
+      {
+       "q": "Listen. Which way do you go?",
+       "options": [
+        "second street on the right",
+        "straight on to the end",
+        "first street on the left"
+       ],
+       "answer": 1,
+       "why": "“Sigue todo recto hasta el final de la calle.” *Todo recto* = straight on. *Recto* is not *derecha*, so you don’t turn.",
+       "say": "Sigue todo recto hasta el final de la calle.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><path d=\"M75 97V38H123\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M135 38l-14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><path d=\"M75 97V26\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M75 13l-8 14h16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><path d=\"M75 97V74H27\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M15 74l14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>"
+       ]
+      },
+      {
+       "q": "Listen. Which way do you go?",
+       "options": [
+        "right at the second traffic lights",
+        "right at the first traffic lights",
+        "left at the second traffic lights"
+       ],
+       "answer": 0,
+       "why": "“Gira a la derecha en el segundo semáforo.” You pass the first traffic lights and turn right at the second ones: *el segundo semáforo*.",
+       "say": "Gira a la derecha en el segundo semáforo.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><rect x=\"87\" y=\"83\" width=\"8\" height=\"18\" rx=\"2\" fill=\"#222\"/><circle cx=\"91\" cy=\"86.5\" r=\"2\" fill=\"#e5484d\"/><circle cx=\"91\" cy=\"92\" r=\"2\" fill=\"#f5b82e\"/><circle cx=\"91\" cy=\"97.5\" r=\"2\" fill=\"#3fb56b\"/><rect x=\"87\" y=\"47\" width=\"8\" height=\"18\" rx=\"2\" fill=\"#222\"/><circle cx=\"91\" cy=\"50.5\" r=\"2\" fill=\"#e5484d\"/><circle cx=\"91\" cy=\"56\" r=\"2\" fill=\"#f5b82e\"/><circle cx=\"91\" cy=\"61.5\" r=\"2\" fill=\"#3fb56b\"/><path d=\"M75 97V38H123\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M135 38l-14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><rect x=\"87\" y=\"83\" width=\"8\" height=\"18\" rx=\"2\" fill=\"#222\"/><circle cx=\"91\" cy=\"86.5\" r=\"2\" fill=\"#e5484d\"/><circle cx=\"91\" cy=\"92\" r=\"2\" fill=\"#f5b82e\"/><circle cx=\"91\" cy=\"97.5\" r=\"2\" fill=\"#3fb56b\"/><rect x=\"87\" y=\"47\" width=\"8\" height=\"18\" rx=\"2\" fill=\"#222\"/><circle cx=\"91\" cy=\"50.5\" r=\"2\" fill=\"#e5484d\"/><circle cx=\"91\" cy=\"56\" r=\"2\" fill=\"#f5b82e\"/><circle cx=\"91\" cy=\"61.5\" r=\"2\" fill=\"#3fb56b\"/><path d=\"M75 97V74H123\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M135 74l-14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 74h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 38h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V9\" stroke=\"#fff\" stroke-width=\"17\"/><rect x=\"87\" y=\"83\" width=\"8\" height=\"18\" rx=\"2\" fill=\"#222\"/><circle cx=\"91\" cy=\"86.5\" r=\"2\" fill=\"#e5484d\"/><circle cx=\"91\" cy=\"92\" r=\"2\" fill=\"#f5b82e\"/><circle cx=\"91\" cy=\"97.5\" r=\"2\" fill=\"#3fb56b\"/><rect x=\"87\" y=\"47\" width=\"8\" height=\"18\" rx=\"2\" fill=\"#222\"/><circle cx=\"91\" cy=\"50.5\" r=\"2\" fill=\"#e5484d\"/><circle cx=\"91\" cy=\"56\" r=\"2\" fill=\"#f5b82e\"/><circle cx=\"91\" cy=\"61.5\" r=\"2\" fill=\"#3fb56b\"/><path d=\"M75 97V38H27\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M15 38l14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>"
+       ]
+      },
+      {
+       "q": "Listen. Which way do you go?",
+       "options": [
+        "left before the square",
+        "across the square, then right",
+        "across the square, then left"
+       ],
+       "answer": 2,
+       "why": "“Cruza la plaza y gira a la izquierda.” First you cross the square, and then you turn left.",
+       "say": "Cruza la plaza y gira a la izquierda.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 82h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 18h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V6\" stroke=\"#fff\" stroke-width=\"17\"/><rect x=\"42\" y=\"30\" width=\"66\" height=\"40\" fill=\"#fff\"/><rect x=\"45\" y=\"33\" width=\"60\" height=\"34\" fill=\"#f1e6cd\"/><circle cx=\"54\" cy=\"42\" r=\"6\" fill=\"#4c9a62\"/><circle cx=\"54\" cy=\"58\" r=\"6\" fill=\"#4c9a62\"/><circle cx=\"96\" cy=\"42\" r=\"6\" fill=\"#4c9a62\"/><circle cx=\"96\" cy=\"58\" r=\"6\" fill=\"#4c9a62\"/><path d=\"M75 97V82H27\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M15 82l14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 82h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 18h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V6\" stroke=\"#fff\" stroke-width=\"17\"/><rect x=\"42\" y=\"30\" width=\"66\" height=\"40\" fill=\"#fff\"/><rect x=\"45\" y=\"33\" width=\"60\" height=\"34\" fill=\"#f1e6cd\"/><circle cx=\"54\" cy=\"42\" r=\"6\" fill=\"#4c9a62\"/><circle cx=\"54\" cy=\"58\" r=\"6\" fill=\"#4c9a62\"/><circle cx=\"96\" cy=\"42\" r=\"6\" fill=\"#4c9a62\"/><circle cx=\"96\" cy=\"58\" r=\"6\" fill=\"#4c9a62\"/><path d=\"M75 97V18H123\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M135 18l-14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#d8c7a4\"/><path d=\"M0 82h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M0 18h150\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M75 104V6\" stroke=\"#fff\" stroke-width=\"17\"/><rect x=\"42\" y=\"30\" width=\"66\" height=\"40\" fill=\"#fff\"/><rect x=\"45\" y=\"33\" width=\"60\" height=\"34\" fill=\"#f1e6cd\"/><circle cx=\"54\" cy=\"42\" r=\"6\" fill=\"#4c9a62\"/><circle cx=\"54\" cy=\"58\" r=\"6\" fill=\"#4c9a62\"/><circle cx=\"96\" cy=\"42\" r=\"6\" fill=\"#4c9a62\"/><circle cx=\"96\" cy=\"58\" r=\"6\" fill=\"#4c9a62\"/><path d=\"M75 97V18H27\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/><path d=\"M15 18l14-8v16z\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"97\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg>"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "The way from your home",
+     "instructionsEn": "A visitor asks you the way. Hear each question and answer aloud in full sentences, with usted: sigue, gira, coge, cruza.",
+     "examiner": [
+      [
+       "¿Cómo llego de su casa al supermercado?",
+       "How do I get from your home to the supermarket?"
+      ],
+      [
+       "¿Está lejos? ¿Cuántos minutos son a pie?",
+       "Is it far? How many minutes is it on foot?"
+      ],
+      [
+       "¿En qué piso vive usted?",
+       "Which floor do you live on?"
+      ],
+      [
+       "¿Qué hay enfrente de su casa?",
+       "What is there opposite your home?"
+      ]
+     ],
+     "bank": [
+      [
+       "Sigue todo recto hasta…",
+       "You go straight on as far as…"
+      ],
+      [
+       "Gira a la… en…",
+       "You turn… at…"
+      ],
+      [
+       "Está a… minutos a pie.",
+       "It’s … minutes away on foot."
+      ],
+      [
+       "Vivo en el… piso.",
+       "I live on the … floor."
+      ],
+      [
+       "Enfrente de mi casa hay…",
+       "Opposite my home there is…"
+      ]
+     ],
+     "model": "Para ir al supermercado, sigue todo recto hasta el semáforo y gira a la izquierda. El supermercado está al final de la calle. No está lejos: está a cinco minutos a pie. Vivo en el segundo piso. Enfrente de mi casa hay un parque y una farmacia."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "The way to the library",
+     "instructionsEn": "No long writing today. Complete the message to Sara with the words in the box. Use each word once.",
+     "note": "después = then, after that",
+     "box": [
+      "coges",
+      "cruzas",
+      "enfrente",
+      "hasta",
+      "primera",
+      "recto"
+     ],
+     "gaps": "¡Hola, Sara! La biblioteca está cerca. Sigues todo ____ ____ el semáforo. Después ____ la plaza y ____ la ____ calle a la derecha. La biblioteca está ____ del cine. ¡Hasta luego!",
+     "items": [
+      {
+       "q": "You go straight on: Sigues todo ____.",
+       "answer": 5,
+       "why": "*Todo recto* = straight on."
+      },
+      {
+       "q": "As far as the traffic lights: ____ el semáforo.",
+       "answer": 3,
+       "why": "*Hasta* = as far as."
+      },
+      {
+       "q": "You cross the square: ____ la plaza.",
+       "answer": 1,
+       "why": "You cross a square: *cruzas*."
+      },
+      {
+       "q": "You take a street: ____ una calle.",
+       "answer": 0,
+       "why": "You take a street: *coges*."
+      },
+      {
+       "q": "The first street (1.ª): la ____ calle a la derecha.",
+       "answer": 4,
+       "why": "*Calle* is feminine: *primera*."
+      },
+      {
+       "q": "Opposite the cinema: ____ del cine.",
+       "answer": 2,
+       "why": "*Enfrente del cine* = opposite the cinema."
+      }
+     ],
+     "models": [
+      {
+       "text": "¡Hola, Sara! La biblioteca está cerca. Sigues todo recto hasta el semáforo. Después cruzas la plaza y coges la primera calle a la derecha. La biblioteca está enfrente del cine. ¡Hasta luego!",
+       "note": "Sara is a friend, so the verbs are in the *tú* form: *sigues, cruzas, coges*."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Vivo en el tercero piso.",
+        "Vivo en el tercer piso.",
+        "Vivo en la tercer piso."
+       ],
+       "answer": 1,
+       "why": "Before a masculine singular noun, *tercero* becomes *tercer*. *Piso* is masculine, so it needs *el*, not *la*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "El banco está en la primera calle.",
+        "El banco está en la primer calle.",
+        "El banco está en el primera calle."
+       ],
+       "answer": 0,
+       "why": "*Primera* doesn’t change before a feminine noun. *Calle* is feminine, so it needs *la*, not *el*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "la audición",
+       "en": "the recording"
+      },
+      {
+       "es": "elija una de las dos opciones",
+       "en": "choose one of the two options"
+      },
+      {
+       "es": "los datos",
+       "en": "the facts, the information"
+      },
+      {
+       "es": "cómo llega a…",
+       "en": "how he / she gets to…, how you get to… (usted)",
+       "say": "cómo llega a"
+      }
+     ]
+    },
+    {
+     "type": "listen",
+     "exam": "L2",
+     "title": "Listening · Tarea 2",
+     "instructions": "Usted va a escuchar seis anuncios o noticias de radio. Escuchará cada audición dos veces. Lea las preguntas y seleccione la opción correcta (a, b o c).",
+     "instructionsEn": "You will hear six radio adverts or news items, each one twice. Read the questions and select the correct option.",
+     "note": "Six texts, as in the real exam. There, each one has 40–60 words. Words to know: a la semana = per week · funciona = works",
+     "tracks": [
+      {
+       "label": "Anuncio 1",
+       "lines": [
+        {
+         "who": "F",
+         "text": "¿Conoce el Museo del Tren? Está en la plaza del Puerto, enfrente de la estación. Abrimos de martes a domingo. La entrada es de cuatro euros, pero los domingos es gratis para todos. Los lunes, el museo está cerrado. ¡Hasta pronto!"
+        }
+       ],
+       "gloss": "*¿Conoce…?* = Do you know…?"
+      },
+      {
+       "label": "Noticia 2",
+       "lines": [
+        {
+         "who": "M",
+         "text": "Noticias de la ciudad. Mañana no hay metro en el centro por un problema técnico. Pero hay autobuses gratis desde la plaza Mayor hasta la estación de tren. En los otros barrios, el metro funciona como siempre."
+        }
+       ],
+       "gloss": "*como siempre* = as always"
+      },
+      {
+       "label": "Anuncio 3",
+       "lines": [
+        {
+         "who": "F",
+         "text": "¿Busca un piso nuevo en un barrio tranquilo? En el edificio Los Jardines hay pisos de dos y tres habitaciones, con garaje y piscina. Está a diez minutos del centro en metro, y hay un colegio enfrente. Nuestra oficina está en la calle del Parque, número ocho."
+        }
+       ]
+      },
+      {
+       "label": "Anuncio 4",
+       "lines": [
+        {
+         "who": "M",
+         "text": "El restaurante La Esquina tiene una sorpresa para este fin de semana. El sábado preparamos comida filipina, y el domingo, comida italiana. De lunes a viernes, comida española, como siempre. Estamos en la calle Mayor, al lado del ayuntamiento."
+        }
+       ],
+       "gloss": "*sorpresa* = surprise"
+      },
+      {
+       "label": "Noticia 5",
+       "lines": [
+        {
+         "who": "F",
+         "text": "Noticias del barrio. La biblioteca municipal ya no está en la calle Mayor. Ahora está en el centro cultural de la plaza del Mercado, en el tercer piso. En el primer piso hay una cafetería, y en el segundo hay un cine pequeño. También hay dos ascensores."
+        }
+       ],
+       "gloss": "*ya no* = no longer"
+      },
+      {
+       "label": "Anuncio 6",
+       "lines": [
+        {
+         "who": "M",
+         "text": "¿Llega a la ciudad en avión? El autobús del aeropuerto sale cada veinte minutos y llega al centro en media hora. El billete es de cinco euros para adultos y de tres euros para niños. También vendemos billetes por internet."
+        }
+       ],
+       "gloss": "*avión* = plane · *sale cada veinte minutos* = leaves every twenty minutes · *media hora* = half an hour · *billete* = (transport) ticket"
+      }
+     ],
+     "items": [
+      {
+       "q": "El Museo del Tren…",
+       "options": [
+        "es gratis un día a la semana.",
+        "está dentro de la estación.",
+        "abre los lunes."
+       ],
+       "answer": 0,
+       "why": "“Los domingos es gratis para todos.” The museum is *enfrente de la estación*, not inside it, and “los lunes, el museo está cerrado”."
+      },
+      {
+       "q": "Mañana, en el centro…",
+       "options": [
+        "no hay autobuses.",
+        "el metro es gratis.",
+        "el metro no funciona."
+       ],
+       "answer": 2,
+       "why": "“Mañana no hay metro en el centro.” There **are** buses, and the free transport is the bus, not the metro."
+      },
+      {
+       "q": "Este anuncio es para…",
+       "options": [
+        "personas que buscan casa.",
+        "personas que buscan trabajo.",
+        "niños que buscan colegio."
+       ],
+       "answer": 0,
+       "why": "“¿Busca un piso nuevo en un barrio tranquilo?” *Nuestra oficina* is only the address of the company. The school is a good thing about the area, but the advert sells flats."
+      },
+      {
+       "q": "El sábado, en el restaurante La Esquina hay comida…",
+       "options": [
+        "española.",
+        "filipina.",
+        "italiana."
+       ],
+       "answer": 1,
+       "why": "“El sábado preparamos comida filipina.” Spanish food is from Monday to Friday, and Italian food is on Sunday."
+      },
+      {
+       "q": "La biblioteca está ahora…",
+       "options": [
+        "en el primer piso.",
+        "en el segundo piso.",
+        "en el tercer piso."
+       ],
+       "answer": 2,
+       "why": "“Ahora está en el centro cultural…, en el tercer piso.” The café is on the first floor, and the cinema is on the second."
+      },
+      {
+       "q": "En el autobús del aeropuerto, un adulto paga…",
+       "options": [
+        "tres euros.",
+        "cinco euros.",
+        "veinte euros."
+       ],
+       "answer": 1,
+       "why": "“Cinco euros para adultos.” Three euros is the price for children, and *veinte* is the number of minutes between two buses."
+      }
+     ],
+     "lesson": "In texts 4, 5 and 6 you hear **all three options**. The right one is the detail that belongs to the key word in the question: *el sábado*, *la biblioteca*, *un adulto*."
+    },
+    {
+     "type": "tip",
+     "md": "**Listening 2: you often hear all three options.** In an advert you may hear three days, three prices or three floors, and only one of them answers the question. So first read the question and find the **key word**: *el sábado*, *un adulto*, *la biblioteca*. When you listen, wait for that word, and choose the detail that belongs to it. Use the second play to check that the other two options belong to something else."
+    },
+    {
+     "type": "write",
+     "exam": "W2",
+     "title": "Writing · Tarea 2",
+     "instructions": "Elija una de las dos opciones y escriba un texto. Opción A: «Mi barrio». Opción B: «El barrio de Omar». Número de palabras: entre 40 y 50.",
+     "instructionsEn": "Choose one of the two options and write a text. Today you don’t write it yourself. You build both texts, first option A and then option B, so you learn how a top answer is made. For option A, talk about the points below. For option B, use the facts about Omar.",
+     "note": "In the real exam you also choose one of two options, and you write 70–80 words.",
+     "words": [
+      40,
+      50
+     ],
+     "points": [
+      "dónde está su barrio y cómo es (where your neighbourhood is and what it’s like)",
+      "qué lugares hay (what places there are)",
+      "cómo llega al trabajo o a clase (how you get to work or class)",
+      "su lugar favorito y por qué (your favourite place and why)"
+     ],
+     "bank": [
+      [
+       "Mi barrio está en… y es…",
+       "My neighbourhood is in… and it’s…"
+      ],
+      [
+       "Hay… y también…",
+       "There is / are… and also…"
+      ],
+      [
+       "Llego al trabajo en… / a pie.",
+       "I get to work by… / on foot."
+      ],
+      [
+       "Mi lugar favorito es…, porque…",
+       "My favourite place is…, because…"
+      ]
+     ],
+     "texts": [
+      {
+       "title": "Opción A. «Mi barrio»",
+       "text": "Mi barrio está en {city}. Es bastante ruidoso, (1) ____ muy divertido. (2) ____ muchas tiendas, dos supermercados y un parque. (3) ____ al trabajo a (4) ____, porque está muy cerca: cruzo la plaza y giro a la derecha. Mi lugar favorito es el parque, (5) ____ es grande y tranquilo."
+      }
+     ],
+     "items": [
+      {
+       "q": "(1) Mi barrio es bastante ruidoso, ____ muy divertido.",
+       "options": [
+        "ni",
+        "o",
+        "pero"
+       ],
+       "answer": 2,
+       "why": "A contrast: noisy, **but** fun."
+      },
+      {
+       "q": "(2) ____ muchas tiendas, dos supermercados y un parque.",
+       "options": [
+        "Hay",
+        "Están",
+        "Es"
+       ],
+       "answer": 0,
+       "why": "Before *muchas tiendas*, without an article, use *hay*."
+      },
+      {
+       "q": "(3) Cruzo la plaza y ____ al trabajo. (yo)",
+       "options": [
+        "llega",
+        "llego",
+        "llegas"
+       ],
+       "answer": 1,
+       "why": "With *yo*, the verb ends in *-o*."
+      },
+      {
+       "q": "(4) … al trabajo a ____, porque está muy cerca.",
+       "options": [
+        "pie",
+        "metro",
+        "autobús"
+       ],
+       "answer": 0,
+       "why": "*A pie* = on foot. The other two need *en*: *en metro, en autobús*."
+      },
+      {
+       "q": "(5) Mi lugar favorito es el parque, ____ es grande y tranquilo.",
+       "options": [
+        "ni",
+        "o",
+        "porque"
+       ],
+       "answer": 2,
+       "why": "The reason: *porque*."
+      },
+      {
+       "q": "(6) Omar vive en la calle Mayor, 15, 3.º B: en el ____ piso.",
+       "options": [
+        "tercero",
+        "tercer",
+        "tercera"
+       ],
+       "answer": 1,
+       "why": "*3.º* before *piso*, a masculine noun: *tercer*.",
+       "text": {
+        "title": "Opción B. «El barrio de Omar»",
+        "text": "Vive: con su hermano, en la calle Mayor, 15, 3.º B\nSu barrio: tranquilo; un parque y dos bares\nEstudia: español, en una academia del centro\nLlega a clase: en metro\nLugar favorito: la biblioteca (muchos libros, tranquila)\n\nOmar vive con su hermano en la calle Mayor, en el (6) ____ piso. Su barrio es tranquilo, y hay un parque y dos bares. (7) ____ español en una academia del centro y (8) ____ a clase en metro. Su lugar favorito es la biblioteca, porque es tranquila y tiene muchos libros."
+       }
+      },
+      {
+       "q": "(7) Omar vive con su hermano. ____ español en una academia del centro.",
+       "options": [
+        "Estudia",
+        "Estudio",
+        "Estudias"
+       ],
+       "answer": 0,
+       "why": "Omar = *él*: *estudia*."
+      },
+      {
+       "q": "(8) Omar ____ a clase en metro.",
+       "options": [
+        "llego",
+        "llegas",
+        "llega"
+       ],
+       "answer": 2,
+       "why": "Omar = *él*: *llega*."
+      },
+      {
+       "q": "You are the examiner. Another student wrote this text for option A, «Mi barrio». Which of the four points is missing?",
+       "options": [
+        "qué lugares hay",
+        "cómo llega al trabajo o a clase",
+        "su lugar favorito y por qué"
+       ],
+       "answer": 1,
+       "why": "The text says where the neighbourhood is, what there is and the favourite place, but not how the person gets to work or class.",
+       "text": {
+        "title": "A text for option A",
+        "text": "Vivo en un barrio tranquilo de Madrid. Hay un mercado, una farmacia y tres bares. Mi lugar favorito es el mercado, porque la fruta es muy buena."
+       }
+      },
+      {
+       "q": "Look at the same text again. Which sentence adds the missing point?",
+       "options": [
+        "Llego a clase en autobús.",
+        "Mi clase es muy divertida.",
+        "El autobús es nuevo."
+       ],
+       "answer": 0,
+       "why": "It says how the person gets to class. The other two only describe the class and the bus.",
+       "text": {
+        "title": "A text for option A",
+        "text": "Vivo en un barrio tranquilo de Madrid. Hay un mercado, una farmacia y tres bares. Mi lugar favorito es el mercado, porque la fruta es muy buena."
+       }
+      }
+     ],
+     "models": [
+      {
+       "text": "Mi barrio está en {city}. Es bastante ruidoso, pero muy divertido. Hay muchas tiendas, dos supermercados y un parque. Llego al trabajo a pie, porque está muy cerca: cruzo la plaza y giro a la derecha. Mi lugar favorito es el parque, porque es grande y tranquilo.",
+       "note": "Option A, a top answer. Find the four points and the extra detail: the way to work."
+      },
+      {
+       "text": "Omar vive con su hermano en la calle Mayor, en el tercer piso. Su barrio es tranquilo, y hay un parque y dos bares. Estudia español en una academia del centro y llega a clase en metro. Su lugar favorito es la biblioteca, porque es tranquila y tiene muchos libros.",
+       "note": "Option B, a top answer. It uses all the facts, and every verb is in the *él* form."
+      }
+     ],
+     "mistakes": [
+      [
+       "Llego en pie al trabajo.",
+       "Llego a pie al trabajo.",
+       "On foot = a pie."
+      ],
+      [
+       "Vivo en el primero piso.",
+       "Vivo en el primer piso.",
+       "Primero loses its -o before a masculine noun."
+      ],
+      [
+       "Omar vivo con su hermano.",
+       "Omar vive con su hermano.",
+       "In option B, the verbs are in the él form."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Write the ordinal in words",
+     "items": [
+      {
+       "q": "Write 1.º in words: Mi oficina está en el ____ piso.",
+       "accept": [
+        "primer",
+        "el primer"
+       ],
+       "why": "Piso is masculine, so primero becomes primer."
+      },
+      {
+       "q": "Write 2.ª in words: Coges la ____ calle a la izquierda.",
+       "accept": [
+        "segunda",
+        "la segunda"
+       ],
+       "why": "Calle is feminine: segunda."
+      },
+      {
+       "q": "Write 4.º in words: Mis padres viven en el ____ piso.",
+       "accept": [
+        "cuarto",
+        "el cuarto"
+       ],
+       "why": "Piso is masculine: cuarto. Only primero and tercero lose the -o."
+      },
+      {
+       "q": "Write 5.ª in words: Es la ____ puerta a la derecha.",
+       "accept": [
+        "quinta",
+        "la quinta"
+       ],
+       "why": "Puerta is feminine: quinta."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Choose the correct option",
+     "items": [
+      {
+       "q": "The phone is near me: Tu móvil está ____, en mi bolso.",
+       "options": [
+        "aquí",
+        "ahí",
+        "allí"
+       ],
+       "answer": 0,
+       "why": "Near me = *aquí*."
+      },
+      {
+       "q": "The house is far from both of us: Aquella casa de ____ es muy antigua.",
+       "options": [
+        "aquí",
+        "cerca",
+        "allí"
+       ],
+       "answer": 2,
+       "why": "*Allí* goes with *aquella*."
+      },
+      {
+       "q": "You want to get there: Perdone, ¿____ la estación de tren?",
+       "options": [
+        "enfrente de",
+        "para ir a",
+        "al final de"
+       ],
+       "answer": 1,
+       "why": "*¿Para ir a…?* asks the way. *Enfrente de* = opposite, and *al final de* = at the end of."
+      },
+      {
+       "q": "No giras a la derecha ni a la izquierda. Sigues todo ____.",
+       "options": [
+        "cerca",
+        "lejos",
+        "recto"
+       ],
+       "answer": 2,
+       "why": "*Todo recto* = straight on."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Write the word",
+     "items": [
+      {
+       "q": "Write the Spanish for “traffic lights”: Giras a la derecha en el ____.",
+       "accept": [
+        "semáforo",
+        "el semáforo"
+       ],
+       "why": "Semáforo has an accent on the á."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "D. Correct the mistake",
+     "items": [
+      {
+       "q": "Find the mistake and tap the correct sentence: Coges la tercer calle a la derecha.",
+       "accept": [
+        "Coges la tercera calle a la derecha"
+       ],
+       "why": "Calle is feminine: la tercera calle.",
+       "tiles": [
+        "coges",
+        "la",
+        "la",
+        "tercera",
+        "tercer",
+        "tercero",
+        "calle",
+        "a",
+        "derecha"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
