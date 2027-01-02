@@ -17,7 +17,7 @@ let config, plan, curriculum, openedOn;
             t = texts, p = ticked points, m = self-marks 0-3, done = date finished
    mine = words added from the dictionary, looked = last words looked up */
 const KEY = 'dele-a2-progress';
-const VERSION = 8; // the same number as "version" in config.json: see newVersion()
+const VERSION = 9; // the same number as "version" in config.json: see newVersion()
 let state = { done: {}, scores: {}, texts: {}, theme: 'dark', days: {}, srs: {}, miss: {}, active: {}, best: {}, mine: {}, looked: [], name: '', city: '', slow: false };
 try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* start fresh */ }
 function save() {
@@ -262,7 +262,7 @@ const BLOCK = {
       ${w.note ? `<div class="small soft">${inline(w.note)}</div>` : ''}${w.tl ? `<div class="tl">🇵🇭 ${esc(w.tl)}</div>` : ''}</div>${sayBtn(w.say || w.es, w.es)}</div>`).join('')),
   grid: b => head(b) + `<div class="grid${b.items.length < 27 ? ' wide' : ''}">${b.items.map(([k, w]) => `<button type="button" data-do="say" data-x="${esc(w)}"><b>${esc(k)}</b><span lang="es">${esc(w)}</span></button>`).join('')}</div>`,
   table: b => head(b) + tableHtml(b.head.map(esc), b.rows.map(r => r.map((c, i) => (i === b.say ? `<button type="button" class="hear" lang="es" data-do="say" data-x="${esc(c)}">${ICON.sound}<span>${esc(c)}</span></button>` : esc(c))))),
-  examples: b => '<h3>Examples</h3>' + b.items.map(pairRow).join(''),
+  examples: b => `<h3>${esc(b.title || 'Examples')}</h3>` + b.items.map(pairRow).join(''),
   repeat: b => `<h3 class="big">Listen and repeat</h3><p class="soft small">Play each line, then say it aloud three times.</p>` + b.items.map(x => `<div class="word"><div><div class="es" lang="es">${esc(x.es)}</div>${x.tip ? `<div class="small soft">${esc(x.tip)}</div>` : ''}</div>
       <button type="button" class="say slow" data-do="slow" data-x="${esc(x.es)}" aria-label="Hear slowly: ${esc(x.es)}">slow</button>${sayBtn(x.es)}</div>`).join(''),
   dialogue: (b, k) => head(b) + `<button type="button" class="wide" data-do="lines" data-k="${k}">${ICON.sound} Hear the conversation</button><div class="chat">` +
@@ -731,6 +731,8 @@ async function formsOf(d, q) {
   // A rare verb must not hide the everyday one, and forms used only with "vos" come last.
   return out.map(f => ({ ...f, n: (f.form === typedWord ? 0 : 1e6) + (f.how.every(h => h.startsWith('vos ')) ? 5e5 : 0) + common(f) })).sort((a, b) => a.n - b.n);
 }
+// "barata" is first of all the feminine of barato. Its own entry (a cockroach in Chile) has no checked meaning, so it goes second.
+const formWins = (d, exact, forms, low) => !exact.some(e => e.main || e.rank < 99999) && forms.some(f => f.form === low && f.how.some(h => h.endsWith(' form')) && byWord(d, f.of).some(e => e.word === f.of && e.main));
 const fromEnglish = (d, q) => {
   const k = keyOf(q), out = [];
   if (k.length < 2) return out;
@@ -835,9 +837,9 @@ async function searchHtml(d, q) {
   if (variant) exact.push(variant);
   const rest = q.trim().replace(/^(el|la|los|las|una?|unos|unas)\s+/i, ''); // "el avión" → avión
   if (many && !exact.length && rest !== q.trim() && (byWord(d, rest).length || (await formsOf(d, rest)).some(f => d.at.has(keyOf(f.of))))) return searchHtml(d, rest);
-  const low = q.trim().toLowerCase(), formFirst = known.length && known[0].form === low && !exact.some(e => e.word.toLowerCase() === low);
+  const low = q.trim().toLowerCase(), wins = formWins(d, exact, known, low), formFirst = wins || (known.length && known[0].form === low && !exact.some(e => e.word.toLowerCase() === low));
   const exactHtml = exact.slice(0, 5).map(e => wordRow(e.word, brief(e))).join(''), formsHtml = known.slice(0, 4).map(f => formRow(d, f)).join('');
-  if (formFirst) h += formsHtml + (exactHtml ? '<h3>Similar spelling</h3>' + exactHtml : '');
+  if (formFirst) h += formsHtml + (exactHtml ? `<h3>${wins ? 'It can also be' : 'Similar spelling'}</h3>` + exactHtml : '');
   else h += exactHtml + (formsHtml && exactHtml ? '<h3>Also a form of</h3>' : '') + formsHtml;
   const own = d.own.filter(w => (many ? w.k.includes(` ${k} `) || bare(w.en).includes(k) : w.k.includes(` ${k} `) || ` ${keyOf(w.en)} `.includes(` ${k} `))).sort((a, b) => a.k.length - b.k.length).slice(0, 4);
   const english = fromEnglish(d, q);
@@ -961,7 +963,8 @@ async function peekWord(at) {
     const d = await openDict(), exact = byWord(d, word), forms = (await formsOf(d, word)).filter(f => d.at.has(keyOf(f.of))), low = word.toLowerCase();
     const same = exact.filter(e => e.word.toLowerCase() === low), list = same.length ? same : forms.some(f => f.form === low) ? [] : exact;
     const phrase = await phraseAround(d, at);
-    h = (phrase ? wordRow(phrase.word, brief(phrase), 'phrase') : '') + list.slice(0, 2).map(e => wordRow(e.word, brief(e))).join('') + forms.filter(f => f.form === low || !list.length).slice(0, 2).map(f => formRow(d, f)).join('') || '<p>No reliable entry for this word. It may be a name.</p>';
+    const own = list.slice(0, 2).map(e => wordRow(e.word, brief(e))).join(''), formOf = forms.filter(f => f.form === low || !list.length).slice(0, 2).map(f => formRow(d, f)).join('');
+    h = (phrase ? wordRow(phrase.word, brief(phrase), 'phrase') : '') + (formWins(d, exact, forms, low) ? formOf + own : own + formOf) || '<p>No reliable entry for this word. It may be a name.</p>';
   } catch (e) { h = '<p>The dictionary is not saved on your phone yet. Connect to the internet once.</p>'; }
   $('sheet').innerHTML = `<div class="split"><h2 lang="es">${esc(word)}</h2><button type="button" class="round" data-do="closeSheet" aria-label="Close">✕</button></div>${h}`;
   $('sheet').hidden = false;

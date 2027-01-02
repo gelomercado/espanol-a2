@@ -1,0 +1,1106 @@
+{
+ "day": 19,
+ "topic": "Estados de ánimo y estados físicos",
+ "topicEn": "Moods and states",
+ "minutes": 120,
+ "goals": [
+  "say how I am and how other people are today",
+  "choose between *ser* and *estar*, two verbs you need in every writing and speaking task",
+  "work out **who** each detail belongs to, in three texts (Reading 3) and in a conversation (Listening 3)"
+ ],
+ "sections": [
+  {
+   "id": "recall",
+   "title": "Recall",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "From earlier days",
+     "items": [
+      {
+       "q": "Write the ordinal (3.º): Vivo en el ____ piso.",
+       "accept": [
+        "tercer",
+        "el tercer"
+       ],
+       "why": "Before a masculine singular noun, tercero becomes tercer."
+      },
+      {
+       "q": "Está a cinco minutos ____ pie.",
+       "options": [
+        "en",
+        "de",
+        "a"
+       ],
+       "answer": 2,
+       "why": "*A pie* = on foot. With transport it’s *en*: *en metro*."
+      },
+      {
+       "q": "Write the opposite: encima de la mesa → ____ de la mesa",
+       "accept": [
+        "debajo"
+       ],
+       "why": "Encima de = on top of, debajo de = under."
+      },
+      {
+       "q": "Complete (leer, vosotros): ¿____ mucho?",
+       "accept": [
+        "leéis",
+        "vosotros leéis"
+       ],
+       "why": "Verbs in -er use -éis with vosotros, and the accent is on the é."
+      },
+      {
+       "q": "The keys are near me: ____ llaves son de Ana.",
+       "options": [
+        "Esas",
+        "Estas",
+        "Estos"
+       ],
+       "answer": 1,
+       "why": "Near me = *estas*. *Llaves* is feminine and plural, so *estos* is wrong. *Esas* is for things near you."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "words",
+     "title": "¿Cómo estás? (How are you?)",
+     "items": [
+      {
+       "es": "muy bien",
+       "en": "very well"
+      },
+      {
+       "es": "regular",
+       "en": "so-so"
+      },
+      {
+       "es": "mal",
+       "en": "bad, unwell"
+      },
+      {
+       "es": "contento / contenta",
+       "en": "happy, pleased",
+       "tl": "kontento",
+       "say": "contento, contenta"
+      },
+      {
+       "es": "triste",
+       "en": "sad",
+       "note": "The same for a man or a woman."
+      },
+      {
+       "es": "cansado / cansada",
+       "en": "tired",
+       "say": "cansado, cansada"
+      },
+      {
+       "es": "nervioso / nerviosa",
+       "en": "nervous",
+       "tl": "nerbiyoso",
+       "say": "nervioso, nerviosa"
+      },
+      {
+       "es": "preocupado / preocupada",
+       "en": "worried",
+       "say": "preocupado, preocupada"
+      },
+      {
+       "es": "enfadado / enfadada",
+       "en": "angry",
+       "note": "This is the word in Spain. In Latin America people say *enojado*.",
+       "say": "enfadado, enfadada"
+      },
+      {
+       "es": "está aburrido / está aburrida",
+       "en": "he is bored / she is bored",
+       "note": "With *es*, the meaning changes: ***es** aburrido* = he is boring.",
+       "say": "está aburrido, está aburrida"
+      },
+      {
+       "es": "ocupado / ocupada",
+       "en": "busy; taken (a seat, a table)",
+       "tl": "okupado",
+       "say": "ocupado, ocupada"
+      },
+      {
+       "es": "enfermo / enferma",
+       "en": "ill",
+       "say": "enfermo, enferma"
+      },
+      {
+       "es": "solo / sola",
+       "en": "alone",
+       "note": "*Ana está sola* = Ana is alone. You also know *solo* = only.",
+       "say": "solo, sola"
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "¿Cómo está? (How are things?)",
+     "items": [
+      {
+       "es": "abierto / abierta",
+       "en": "open",
+       "note": "Opposite: *cerrado / cerrada*",
+       "say": "abierto, abierta"
+      },
+      {
+       "es": "cerrado / cerrada",
+       "en": "closed",
+       "note": "Opposite: *abierto / abierta*",
+       "say": "cerrado, cerrada"
+      },
+      {
+       "es": "limpio / limpia",
+       "en": "clean",
+       "note": "Opposite: *sucio / sucia*",
+       "say": "limpio, limpia"
+      },
+      {
+       "es": "sucio / sucia",
+       "en": "dirty",
+       "note": "Opposite: *limpio / limpia*",
+       "say": "sucio, sucia"
+      },
+      {
+       "es": "lleno / llena",
+       "en": "full",
+       "note": "Opposite: *vacío / vacía*",
+       "say": "lleno, llena"
+      },
+      {
+       "es": "vacío / vacía",
+       "en": "empty",
+       "note": "Opposite: *lleno / llena*",
+       "say": "vacío, vacía"
+      },
+      {
+       "es": "caliente",
+       "en": "hot",
+       "note": "For things: *El café está caliente.* Opposite: *frío / fría*"
+      },
+      {
+       "es": "frío / fría",
+       "en": "cold",
+       "note": "For things: *La cena está fría.* Opposite: *caliente*",
+       "say": "frío, fría"
+      },
+      {
+       "es": "libre",
+       "en": "free, available",
+       "note": "*La mesa está libre.* Opposite: *ocupado / ocupada*. In Tagalog, *libre* is often “at no cost”. For that, Spanish says *gratis*."
+      },
+      {
+       "es": "roto / rota",
+       "en": "broken",
+       "say": "roto, rota"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Watch out**\n\n- All these words go with ***estar***, and they agree with the person or the thing: *Ana está cansad**a***. *Los niños están cansad**os***.\n- *Triste*, *caliente* and *libre* are the same for masculine and feminine. In the plural they add **-s**: *Están triste**s***.\n- When someone asks *¿Qué tal?*, the short answers are *Bien, gracias*, *Regular* and *Mal*."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar: ser or estar",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Both verbs mean “to be”. The question helps you to choose."
+    },
+    {
+     "type": "table",
+     "title": "ser",
+     "head": [
+      "The question",
+      "Example"
+     ],
+     "say": 1,
+     "rows": [
+      [
+       "Who or what? (identity, job)",
+       "Ana es enfermera."
+      ],
+      [
+       "Where from?",
+       "Yuki es de Japón."
+      ],
+      [
+       "What is he, she or it like? (personality, looks)",
+       "Mi jefe es simpático."
+      ],
+      [
+       "Where is the event?",
+       "La fiesta es en mi casa."
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "estar",
+     "head": [
+      "The question",
+      "Example"
+     ],
+     "say": 1,
+     "rows": [
+      [
+       "Where is the person or thing?",
+       "Ana está en casa."
+      ],
+      [
+       "How is he or she now? (mood, health)",
+       "Mi jefe está enfadado."
+      ],
+      [
+       "What state is it in?",
+       "La tienda está cerrada."
+      ],
+      [
+       "bien, mal, regular",
+       "Estoy bien, gracias."
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**Key points**\n\n- **Two questions, two verbs.** *¿Cómo **es** Javier?* asks what he’s like: *Es alto y alegre.* *¿Cómo **está** Javier?* asks how he is today: *Está cansado.*\n- Don’t think “for ever = *ser*”. *Mi casa **está** en Manila* never changes, but it’s a place, so it’s *estar*. And people usually say *Ana **está** casada*.\n- **Events use *ser*** (a party, a class, a meeting, a dinner): *La clase **es** en la biblioteca.* But people and things use *estar*: *El profesor **está** en la biblioteca.*"
+    },
+    {
+     "type": "examples",
+     "title": "Some words change their meaning",
+     "items": [
+      [
+       "El libro es aburrido.",
+       "The book is boring."
+      ],
+      [
+       "Ana está aburrida.",
+       "Ana is bored."
+      ],
+      [
+       "Carla es lista.",
+       "Carla is clever."
+      ],
+      [
+       "Carla está lista.",
+       "Carla is ready."
+      ],
+      [
+       "Omar es nervioso.",
+       "Omar is a nervous person."
+      ],
+      [
+       "Omar está nervioso.",
+       "Omar is nervous now."
+      ]
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "More examples",
+     "items": [
+      [
+       "¿Por qué estás triste? — Porque mi familia está muy lejos.",
+       "Why are you sad? — Because my family is very far away."
+      ],
+      [
+       "Mi hermana es muy alegre, pero hoy está preocupada.",
+       "My sister is very cheerful, but today she’s worried."
+      ],
+      [
+       "La reunión es en el segundo piso.",
+       "The meeting is on the second floor."
+      ],
+      [
+       "El baño está limpio, pero la cocina está sucia.",
+       "The bathroom is clean, but the kitchen is dirty."
+      ],
+      [
+       "¿Está libre esta silla? — No, está ocupada.",
+       "Is this chair free? — No, it’s taken."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "La noche de Reyes",
+     "skill": "reading",
+     "instructionsEn": "Read the email, then answer the questions.",
+     "texts": [
+      {
+       "text": "¡Hola, {name}!\n\n¿Cómo estás? Hoy estoy en Sevilla, en casa de mis padres. Es la noche de los Reyes Magos, y en el centro hay una cabalgata muy grande. Las calles están llenas de niños.\n\nMi sobrina Carla es muy tranquila, pero hoy está nerviosa. Mi hermano Diego está cansado, porque Carla no descansa. Su mujer, Ana, no está aquí: esta noche trabaja en el hospital.\n\nMi padre está un poco enfermo, pero está contento, porque hay fútbol en la tele. Mi madre y mi hermana Irene están en la cocina. ¡Están muy ocupadas!\n\nHoy la cena es en casa, y mañana la comida es en un restaurante.\n\nUn abrazo,\nLucía",
+       "gloss": "*la cabalgata* = parade · *la cena* = dinner · *la comida* = lunch (and also food)"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿En qué ciudad está Lucía hoy?",
+       "accept": [
+        "En Sevilla",
+        "Sevilla",
+        "está en Sevilla",
+        "hoy está en Sevilla",
+        "Lucía está en Sevilla"
+       ],
+       "why": "“Hoy estoy en Sevilla, en casa de mis padres.”",
+       "loose": true
+      },
+      {
+       "q": "¿Cómo es Carla normalmente?",
+       "accept": [
+        "Muy tranquila",
+        "tranquila",
+        "es tranquila",
+        "es muy tranquila",
+        "Carla es muy tranquila",
+        "Carla es tranquila"
+       ],
+       "why": "“Mi sobrina Carla es muy tranquila.” Ser tells you what she’s like.",
+       "loose": true
+      },
+      {
+       "q": "¿Cómo está Carla hoy?",
+       "accept": [
+        "Nerviosa",
+        "está nerviosa",
+        "hoy está nerviosa",
+        "Carla está nerviosa"
+       ],
+       "why": "“Pero hoy está nerviosa.” Estar tells you how she is today.",
+       "loose": true
+      },
+      {
+       "q": "¿Quién está cansado?",
+       "accept": [
+        "Diego",
+        "Diego está cansado",
+        "su hermano",
+        "su hermano Diego",
+        "el hermano de Lucía",
+        "Diego, el hermano de Lucía"
+       ],
+       "why": "“Mi hermano Diego está cansado, porque Carla no descansa.”",
+       "loose": true
+      },
+      {
+       "q": "¿Dónde está Ana?",
+       "options": [
+        "En la cocina",
+        "En el hospital",
+        "En casa de los padres de Lucía"
+       ],
+       "answer": 1,
+       "why": "“Su mujer, Ana, no está aquí: esta noche trabaja en el hospital.” Lucía’s mother and Irene are in the kitchen."
+      },
+      {
+       "q": "¿Dónde es la comida mañana?",
+       "options": [
+        "En un restaurante",
+        "En casa",
+        "En el hospital"
+       ],
+       "answer": 0,
+       "why": "“Mañana la comida es en un restaurante.” *En casa* is the trap: that’s the dinner tonight. Both are events, so they use *es*."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "**In Spain:** on the night of 5 January, the three Kings (*los Reyes Magos*) bring presents to the children. 6 January is a public holiday, and families eat *roscón de Reyes*, a sweet ring-shaped cake."
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "title": "Listen and speak",
+   "minutes": 15,
+   "blocks": [
+    {
+     "type": "repeat",
+     "items": [
+      {
+       "es": "¿Cómo estás? — Muy bien, gracias.",
+       "tip": "KO-mo, es-TAS, GRA-thyas"
+      },
+      {
+       "es": "Estoy cansado, pero contento.",
+       "tip": "kan-SA-do, kon-TEN-to. A woman says cansada and contenta."
+      },
+      {
+       "es": "Mi madre está preocupada.",
+       "tip": "pre-o-koo-PA-da"
+      },
+      {
+       "es": "¿Por qué estás triste?",
+       "tip": "por KE, TREES-te"
+      },
+      {
+       "es": "La tienda está cerrada.",
+       "tip": "TYEN-da, the-RRA-da"
+      },
+      {
+       "es": "Mi jefe es simpático, pero hoy está enfadado.",
+       "tip": "HE-fe, seem-PA-tee-ko, en-fa-DA-do"
+      },
+      {
+       "es": "La fiesta es en mi casa.",
+       "tip": "FYES-ta"
+      },
+      {
+       "es": "La nevera está vacía.",
+       "tip": "ne-BE-ra, ba-THEE-a"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "How are they today?",
+     "instructionsEn": "Listen and choose the picture. The ending tells you if it’s a man or a woman: cansado, cansada.",
+     "items": [
+      {
+       "q": "Listen. How is this person today?",
+       "options": [
+        "happy",
+        "sad",
+        "angry"
+       ],
+       "answer": 1,
+       "why": "“Está triste.” *Triste* = sad. It’s the same for a man or a woman.",
+       "say": "Está triste.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M35 38q6-4 11-1M65 38q-6-4-11-1\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M38 56q12 2 24 0-2 13-12 13T38 56z\" fill=\"#9a3b30\"/><path d=\"M40.5 57.5q9.5 1.5 19 0l-1 3h-17z\" fill=\"#fff\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M34 41l10-5M66 41l-10-5\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M42 66q8-8 16 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36 51q-4.5 7 0 9 4.5-2 0-9z\" fill=\"#3f9be0\"/><path d=\"M64 51q-4.5 7 0 9 4.5-2 0-9z\" fill=\"#3f9be0\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M33 35l13 6M67 35l-13 6\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M42 66q8-7 16 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+       ]
+      },
+      {
+       "q": "Listen. How is this person today?",
+       "options": [
+        "a happy man",
+        "a sad woman",
+        "a happy woman"
+       ],
+       "answer": 2,
+       "why": "“Está contenta.” *Contenta* = happy. With a man, you hear *contento*.",
+       "say": "Está contenta.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3f78b5\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#2a1a12\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M35 38q6-4 11-1M65 38q-6-4-11-1\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M38 56q12 2 24 0-2 13-12 13T38 56z\" fill=\"#9a3b30\"/><path d=\"M40.5 57.5q9.5 1.5 19 0l-1 3h-17z\" fill=\"#fff\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M34 41l10-5M66 41l-10-5\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M42 66q8-8 16 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36 51q-4.5 7 0 9 4.5-2 0-9z\" fill=\"#3f9be0\"/><path d=\"M64 51q-4.5 7 0 9 4.5-2 0-9z\" fill=\"#3f9be0\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M35 38q6-4 11-1M65 38q-6-4-11-1\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M38 56q12 2 24 0-2 13-12 13T38 56z\" fill=\"#9a3b30\"/><path d=\"M40.5 57.5q9.5 1.5 19 0l-1 3h-17z\" fill=\"#fff\"/></svg>"
+       ]
+      },
+      {
+       "q": "Listen. How is this person today?",
+       "options": [
+        "an angry man",
+        "an angry woman",
+        "a tired man"
+       ],
+       "answer": 0,
+       "why": "“Está enfadado.” *Enfadado* = angry. With a woman, you hear *enfadada*.",
+       "say": "Está enfadado.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3f78b5\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#2a1a12\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M33 35l13 6M67 35l-13 6\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M42 66q8-7 16 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M33 35l13 6M67 35l-13 6\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M42 66q8-7 16 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3f78b5\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#2a1a12\"/><path d=\"M35 46q6 5 12 0M53 46q6 5 12 0\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"50\" cy=\"63\" rx=\"4.5\" ry=\"5.5\" fill=\"#9a3b30\"/><path d=\"M76 26h8l-8 9h8M87 10h10l-10 11h10\" fill=\"none\" stroke=\"#3f78b5\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+       ]
+      },
+      {
+       "q": "Listen. How is this person today?",
+       "options": [
+        "a tired man",
+        "a tired woman",
+        "an ill woman"
+       ],
+       "answer": 1,
+       "why": "“Está cansada.” *Cansada* = tired. With a man, you hear *cansado*.",
+       "say": "Está cansada.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3f78b5\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#2a1a12\"/><path d=\"M35 46q6 5 12 0M53 46q6 5 12 0\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"50\" cy=\"63\" rx=\"4.5\" ry=\"5.5\" fill=\"#9a3b30\"/><path d=\"M76 26h8l-8 9h8M87 10h10l-10 11h10\" fill=\"none\" stroke=\"#3f78b5\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><path d=\"M35 46q6 5 12 0M53 46q6 5 12 0\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"50\" cy=\"63\" rx=\"4.5\" ry=\"5.5\" fill=\"#9a3b30\"/><path d=\"M76 26h8l-8 9h8M87 10h10l-10 11h10\" fill=\"none\" stroke=\"#3f78b5\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M35 38q6-2 11 1M65 38q-6-2-11 1\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M43 64q7-4 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"56\" r=\"5\" fill=\"#e0604f\" opacity=\".6\"/><circle cx=\"66\" cy=\"56\" r=\"5\" fill=\"#e0604f\" opacity=\".6\"/><path d=\"M54 62l22 9\" fill=\"none\" stroke=\"#8d979c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 62l22 9\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 62l13 5.3\" fill=\"none\" stroke=\"#d92f2f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+       ]
+      },
+      {
+       "q": "Listen. How is this person today?",
+       "options": [
+        "an ill woman",
+        "a worried man",
+        "an ill man"
+       ],
+       "answer": 2,
+       "why": "“Está enfermo.” *Enfermo* = ill. With a woman, you hear *enferma*.",
+       "say": "Está enfermo.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M35 38q6-2 11 1M65 38q-6-2-11 1\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M43 64q7-4 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"56\" r=\"5\" fill=\"#e0604f\" opacity=\".6\"/><circle cx=\"66\" cy=\"56\" r=\"5\" fill=\"#e0604f\" opacity=\".6\"/><path d=\"M54 62l22 9\" fill=\"none\" stroke=\"#8d979c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 62l22 9\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 62l13 5.3\" fill=\"none\" stroke=\"#d92f2f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3f78b5\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#2a1a12\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M34 41l10-4M66 41l-10-4\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41 64q3-4 6 0t6 0 6 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M76 24q-4.5 7 0 9 4.5-2 0-9z\" fill=\"#3f9be0\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3f78b5\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#2a1a12\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M35 38q6-2 11 1M65 38q-6-2-11 1\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M43 64q7-4 14 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"56\" r=\"5\" fill=\"#e0604f\" opacity=\".6\"/><circle cx=\"66\" cy=\"56\" r=\"5\" fill=\"#e0604f\" opacity=\".6\"/><path d=\"M54 62l22 9\" fill=\"none\" stroke=\"#8d979c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 62l22 9\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 62l13 5.3\" fill=\"none\" stroke=\"#d92f2f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+       ]
+      },
+      {
+       "q": "Listen. How is this person today?",
+       "options": [
+        "a worried woman",
+        "an angry woman",
+        "a worried man"
+       ],
+       "answer": 0,
+       "why": "“Está preocupada.” *Preocupada* = worried. With a man, you hear *preocupado*.",
+       "say": "Está preocupada.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M34 41l10-4M66 41l-10-4\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41 64q3-4 6 0t6 0 6 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M76 24q-4.5 7 0 9 4.5-2 0-9z\" fill=\"#3f9be0\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M24 46q0-30 26-30t26 30v38q-26 8-52 0z\" fill=\"#8a5a34\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#d95d4e\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#8a5a34\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M33 35l13 6M67 35l-13 6\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M42 66q8-7 16 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" style=\"width:104px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"100\" height=\"100\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M12 100q2-24 28-26h20q26 2 28 26z\" fill=\"#3f78b5\"/><rect x=\"43\" y=\"62\" width=\"14\" height=\"16\" fill=\"#e8b98f\"/><circle cx=\"27.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><circle cx=\"72.5\" cy=\"47\" r=\"4.5\" fill=\"#e8b98f\"/><ellipse cx=\"50\" cy=\"46\" rx=\"22\" ry=\"25\" fill=\"#e8b98f\"/><path d=\"M27 44q-3-28 23-28t23 28q-5-14-14-15-14 4-24 1-6 4-8 14z\" fill=\"#2a1a12\"/><ellipse cx=\"41\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"41\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><ellipse cx=\"59\" cy=\"46\" rx=\"4.6\" ry=\"3.7\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.3\" fill=\"#3a2a20\"/><circle cx=\"59\" cy=\"46\" r=\"1.4\" fill=\"#111\"/><path d=\"M34 41l10-4M66 41l-10-4\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41 64q3-4 6 0t6 0 6 0\" fill=\"none\" stroke=\"#9a3b30\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M76 24q-4.5 7 0 9 4.5-2 0-9z\" fill=\"#3f9be0\"/></svg>"
+       ]
+      },
+      {
+       "q": "Listen. How is the fridge?",
+       "options": [
+        "full",
+        "closed",
+        "empty"
+       ],
+       "answer": 2,
+       "why": "“La nevera está vacía.” *Vacía* = empty. Full is *llena*, and closed is *cerrada*.",
+       "say": "La nevera está vacía.",
+       "pics": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"40\" y=\"14\" width=\"46\" height=\"78\" rx=\"4\" fill=\"#e9f4f8\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><path d=\"M86 14l24 7v76l-24-5z\" fill=\"#fff\" stroke=\"#8d979c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M42 39h42M42 64h42\" stroke=\"#8d979c\" stroke-width=\"2\"/><path d=\"M45 24h9v14h-9zM47 19h5v6h-5z\" fill=\"#3f78b5\"/><circle cx=\"62\" cy=\"32\" r=\"6\" fill=\"#d95d4e\"/><circle cx=\"75\" cy=\"32\" r=\"6\" fill=\"#e9952f\"/><path d=\"M45 63l16-11v11z\" fill=\"#f3c83f\"/><path d=\"M65 50h16v13h-16z\" fill=\"#a84560\"/><path d=\"M46 76h16v14h-16z\" fill=\"#4c9a62\"/><circle cx=\"73\" cy=\"82\" r=\"8\" fill=\"#8cc152\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"56\" y=\"18\" width=\"38\" height=\"74\" rx=\"4\" fill=\"#fff\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><path d=\"M56 42h38\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><path d=\"M63 28v9M63 48v16\" stroke=\"#8d979c\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M76 50h10v9h-10z\" fill=\"#f0b93a\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 104\" style=\"width:150px;height:104px;fill:#000;stroke:none;display:block\"><rect width=\"150\" height=\"104\" rx=\"8\" fill=\"#f3ead9\"/><path d=\"M0 82h150v14q0 8-8 8H8q-8 0-8-8z\" fill=\"#d8bf98\"/><rect x=\"40\" y=\"14\" width=\"46\" height=\"78\" rx=\"4\" fill=\"#e9f4f8\" stroke=\"#8d979c\" stroke-width=\"2.5\"/><path d=\"M86 14l24 7v76l-24-5z\" fill=\"#fff\" stroke=\"#8d979c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M42 39h42M42 64h42\" stroke=\"#8d979c\" stroke-width=\"2\"/></svg>"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "title": "How are you today?",
+     "instructionsEn": "Hear each question and answer aloud in full sentences. Use estar for today and ser for what a person is like.",
+     "examiner": [
+      [
+       "¿Cómo está usted hoy? ¿Por qué?",
+       "How are you today? Why?"
+      ],
+      [
+       "¿Cómo está su familia?",
+       "How is your family?"
+      ],
+      [
+       "¿Cómo es su mejor amigo? ¿Y cómo está hoy?",
+       "What is your best friend like? And how is he today?"
+      ],
+      [
+       "¿Cómo está su habitación ahora: limpia o sucia?",
+       "How is your room now: clean or dirty?"
+      ]
+     ],
+     "bank": [
+      [
+       "Hoy estoy…, porque…",
+       "Today I’m…, because…"
+      ],
+      [
+       "Mi familia está…",
+       "My family is…"
+      ],
+      [
+       "Mi amigo es…, pero hoy está…",
+       "My friend is…, but today he’s…"
+      ],
+      [
+       "Mi habitación está…",
+       "My room is…"
+      ]
+     ],
+     "model": "Hoy estoy un poco cansado, porque trabajo mucho esta semana. Mi familia está bien, gracias. Todos están en Manila. Mi mejor amigo es muy alegre y divertido, pero hoy está preocupado, porque tiene un examen. Mi habitación está limpia."
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "write",
+     "title": "A message to Marina",
+     "instructionsEn": "No long writing today. Complete the message with the words in the box. Use each word once.",
+     "box": [
+      "bien",
+      "contenta",
+      "enferma",
+      "es",
+      "está",
+      "estoy"
+     ],
+     "gaps": "¡Hola, Marina! ¿Qué tal? Yo ____ muy ____, pero un poco cansado. Mi compañera Clara no trabaja hoy, porque está ____. Su hija ____ en casa con los abuelos. Mi jefa ____ muy amable, y hoy está ____, porque tenemos muchos clientes. ¡Hasta pronto!",
+     "items": [
+      {
+       "q": "How I am today: Yo ____ muy bien.",
+       "answer": 5,
+       "why": "With *yo*: *estoy*."
+      },
+      {
+       "q": "I’m very well: Estoy muy ____.",
+       "answer": 0,
+       "why": "*Estar bien* = to be well."
+      },
+      {
+       "q": "Clara isn’t working today, because she’s ill: está ____.",
+       "answer": 2,
+       "why": "*Enferma* gives the reason why she isn’t working."
+      },
+      {
+       "q": "A place: Su hija ____ en casa con los abuelos.",
+       "answer": 4,
+       "why": "A place uses *estar*: *está en casa*."
+      },
+      {
+       "q": "What my boss is like: Mi jefa ____ muy amable.",
+       "answer": 3,
+       "why": "Personality uses *ser*: *es amable*."
+      },
+      {
+       "q": "The boss is happy today: hoy está ____.",
+       "answer": 1,
+       "why": "Her mood today: *contenta*. There are many customers."
+      }
+     ],
+     "models": [
+      {
+       "text": "¡Hola, Marina! ¿Qué tal? Yo estoy muy bien, pero un poco cansado. Mi compañera Clara no trabaja hoy, porque está enferma. Su hija está en casa con los abuelos. Mi jefa es muy amable, y hoy está contenta, porque tenemos muchos clientes. ¡Hasta pronto!",
+       "note": "The boss has both verbs: *es amable* is her personality, and *está contenta* is her mood today. A woman writes *un poco cansada*."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "Which sentence is correct?",
+     "items": [
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "Estoy profesor de inglés.",
+        "Soy muy cansado hoy.",
+        "Soy profesor de inglés."
+       ],
+       "answer": 2,
+       "why": "A job uses *ser*. *Cansado* is a state, so it needs *estoy*."
+      },
+      {
+       "q": "Which sentence is correct?",
+       "options": [
+        "La fiesta es en mi casa.",
+        "La fiesta está en mi casa.",
+        "Mi casa es en Madrid."
+       ],
+       "answer": 0,
+       "why": "A party is an event, so it uses *ser*. A house is a thing in a place, so it needs *está*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Mini exam",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "words",
+     "compact": true,
+     "title": "Exam instruction words",
+     "items": [
+      {
+       "es": "relacione",
+       "en": "match"
+      },
+      {
+       "es": "se refieren a",
+       "en": "refer to, are about"
+      },
+      {
+       "es": "ninguno de los dos",
+       "en": "neither of the two"
+      },
+      {
+       "es": "otro / otra",
+       "en": "another",
+       "say": "otro, otra"
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "exam": "R3",
+     "skill": "reading",
+     "title": "Reading · Tarea 3",
+     "instructions": "Usted va a leer tres textos. Tres personas hablan de su vida en enero. Relacione las preguntas con los textos. Un texto puede corresponder a más de una pregunta.",
+     "instructionsEn": "You are going to read three texts. Three people talk about their life in January. Match the questions with the texts. One text can match more than one question.",
+     "note": "Six questions, as in the real exam. There, each text has 100–120 words.",
+     "texts": [
+      {
+       "title": "Joaquín",
+       "text": "Soy conductor de autobús en Zaragoza. Trabajo por la noche, y por la mañana estoy muy cansado. Mi trabajo es tranquilo, porque a esas horas no hay muchos coches. Solo estoy nervioso los sábados: el autobús está lleno de jóvenes y hay mucho ruido. Este mes estoy contento, porque mi hija mayor está en casa. Ella estudia en otra ciudad.",
+       "gloss": "*a esas horas* = at that time · *ruido* = noise"
+      },
+      {
+       "title": "Rocío",
+       "text": "Soy dependienta en una tienda de ropa. En enero, la ropa es más barata y la tienda está siempre llena. Mis compañeras son muy divertidas, pero dos están enfermas, y ahora trabajo de lunes a sábado. Mi marido está preocupado, porque no descanso mucho. Por la noche leo un libro en el sofá y estoy muy tranquila.",
+       "gloss": "*más barata* = cheaper"
+      },
+      {
+       "title": "Emilio",
+       "text": "Soy jubilado y vivo solo en un pueblo, pero no estoy triste. Mis vecinos son muy amables y mi perro es muy divertido. Los lunes estoy ocupado, porque enseño español a dos jóvenes de Marruecos. Mi hijo trabaja en Alemania y hablamos por teléfono todos los días. Este mes estoy un poco enfermo, pero no es nada serio.",
+       "gloss": "*nada serio* = nothing serious"
+      }
+     ],
+     "items": [
+      {
+       "q": "¿Quién tiene mucho trabajo en enero?",
+       "options": [
+        "Joaquín",
+        "Rocío",
+        "Emilio"
+       ],
+       "answer": 1,
+       "why": "“En enero… la tienda está siempre llena” and “ahora trabajo de lunes a sábado”. Joaquín works at night, but his job is *tranquilo*. Emilio is retired."
+      },
+      {
+       "q": "¿Quién trabaja por la noche?",
+       "options": [
+        "Joaquín",
+        "Rocío",
+        "Emilio"
+       ],
+       "answer": 0,
+       "why": "“Trabajo por la noche.” Rocío is the trap: at night she reads a book."
+      },
+      {
+       "q": "¿Quién tiene un hijo en otro país?",
+       "options": [
+        "Joaquín",
+        "Rocío",
+        "Emilio"
+       ],
+       "answer": 2,
+       "why": "“Mi hijo trabaja en Alemania.” Joaquín is the trap: his daughter studies in another city, not in another country."
+      },
+      {
+       "q": "¿Quién tiene compañeras enfermas?",
+       "options": [
+        "Joaquín",
+        "Rocío",
+        "Emilio"
+       ],
+       "answer": 1,
+       "why": "“Mis compañeras… dos están enfermas.” Emilio is the trap: he’s ill himself."
+      },
+      {
+       "q": "¿Quién ayuda a otras personas con un idioma?",
+       "options": [
+        "Joaquín",
+        "Rocío",
+        "Emilio"
+       ],
+       "answer": 2,
+       "why": "“Enseño español a dos jóvenes de Marruecos.” Nobody else teaches."
+      },
+      {
+       "q": "¿Quién está nervioso un día a la semana?",
+       "options": [
+        "Joaquín",
+        "Rocío",
+        "Emilio"
+       ],
+       "answer": 0,
+       "why": "“Solo estoy nervioso los sábados.” Emilio has a special day too, *los lunes*, but on that day he’s busy, not nervous."
+      }
+     ],
+     "lesson": "The question uses other words than the text: *enseño español* = *ayuda con un idioma*. And a detail can belong to another person in the text: a daughter, a husband or a colleague."
+    },
+    {
+     "type": "tip",
+     "md": "**Reading 3 and Listening 3: the trap is another person.** You hear or read the right detail, but it belongs to a husband, a sister or a colleague. Before you choose, ask **“Who?”** and say the name: *Who is ill? The speaker, or the speaker’s husband?* In Listening 3, if the detail belongs to a third person, the answer is *ninguno de los dos*."
+    },
+    {
+     "type": "listen",
+     "exam": "L3",
+     "title": "Listening · Tarea 3",
+     "instructions": "Usted va a escuchar una conversación entre dos compañeros de trabajo, Sergio y Laura. Escuchará la conversación dos veces. Indique si los enunciados se refieren a Sergio, a Laura o a ninguno de los dos.",
+     "instructionsEn": "You will hear a conversation between two colleagues, Sergio and Laura, twice. Say whether each statement is about Sergio, Laura or neither of them. Read the statements first.",
+     "note": "Six statements, as in the real exam. There, the conversation has 225–275 words.",
+     "tracks": [
+      {
+       "label": "Conversación",
+       "gloss": "*¡Tranquila!* = Don’t worry! · *la directora* = the head, director · *bueno* = well, OK",
+       "lines": [
+        {
+         "who": "F",
+         "name": "Laura",
+         "text": "¡Hola, Sergio! ¿Cómo estás?"
+        },
+        {
+         "who": "M",
+         "name": "Sergio",
+         "text": "Regular. Estoy muy cansado. Mi hijo tiene dos meses y no descansamos por la noche. ¿Y tú?"
+        },
+        {
+         "who": "F",
+         "name": "Laura",
+         "text": "Yo estoy un poco nerviosa. Mañana tengo una reunión con la directora."
+        },
+        {
+         "who": "M",
+         "name": "Sergio",
+         "text": "¡Tranquila! La directora es muy simpática. ¿Dónde es la reunión?"
+        },
+        {
+         "who": "F",
+         "name": "Laura",
+         "text": "En su oficina, en el quinto piso."
+        },
+        {
+         "who": "M",
+         "name": "Sergio",
+         "text": "¿Y cómo está tu marido?"
+        },
+        {
+         "who": "F",
+         "name": "Laura",
+         "text": "Está enfermo. Hoy está en casa con mi madre. Mi madre es enfermera, y cuida muy bien a mi marido."
+        },
+        {
+         "who": "M",
+         "name": "Sergio",
+         "text": "¡Qué bien! Mi mujer también está en casa hoy, pero ella está bien. Trabaja por internet."
+        },
+        {
+         "who": "F",
+         "name": "Laura",
+         "text": "Oye, Sergio, ¿tomamos un café? Hay un bar en la esquina."
+        },
+        {
+         "who": "M",
+         "name": "Sergio",
+         "text": "Lo siento, hoy estoy muy ocupado. Tengo tres reuniones y veinte correos."
+        },
+        {
+         "who": "F",
+         "name": "Laura",
+         "text": "Bueno, no pasa nada. ¡Hasta luego!"
+        }
+       ]
+      }
+     ],
+     "items": [
+      {
+       "q": "Tiene un bebé.",
+       "options": [
+        "Sergio",
+        "Laura",
+        "Ninguno de los dos"
+       ],
+       "answer": 0,
+       "why": "Sergio says “Mi hijo tiene dos meses”. A child of two months is a baby."
+      },
+      {
+       "q": "Tiene una reunión mañana.",
+       "options": [
+        "Sergio",
+        "Laura",
+        "Ninguno de los dos"
+       ],
+       "answer": 1,
+       "why": "Laura says “Mañana tengo una reunión con la directora”. Sergio has meetings too, but today."
+      },
+      {
+       "q": "Está en casa, enfermo.",
+       "options": [
+        "Sergio",
+        "Laura",
+        "Ninguno de los dos"
+       ],
+       "answer": 2,
+       "why": "It’s Laura’s husband who is ill and at home. Sergio is only tired, and Laura is nervous."
+      },
+      {
+       "q": "Trabaja por internet.",
+       "options": [
+        "Sergio",
+        "Laura",
+        "Ninguno de los dos"
+       ],
+       "answer": 2,
+       "why": "It’s Sergio’s wife who works online."
+      },
+      {
+       "q": "Su madre es enfermera.",
+       "options": [
+        "Sergio",
+        "Laura",
+        "Ninguno de los dos"
+       ],
+       "answer": 1,
+       "why": "Laura says “Mi madre es enfermera”."
+      },
+      {
+       "q": "Hoy tiene mucho trabajo.",
+       "options": [
+        "Sergio",
+        "Laura",
+        "Ninguno de los dos"
+       ],
+       "answer": 0,
+       "why": "Sergio says “Hoy estoy muy ocupado. Tengo tres reuniones y veinte correos”."
+      }
+     ],
+     "lesson": "Two of these details are true, but for a **third** person: Laura’s husband and Sergio’s wife. And the right answer often comes with other words: *un hijo de dos meses* = *un bebé*, *estoy ocupado* = *tengo mucho trabajo*."
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "title": "Practice",
+   "minutes": 10,
+   "blocks": [
+    {
+     "type": "quiz",
+     "title": "A. Write the correct form of ser or estar",
+     "items": [
+      {
+       "q": "(yo) Hoy ____ muy cansado.",
+       "accept": [
+        "estoy",
+        "yo estoy"
+       ],
+       "why": "How I am today: estoy."
+      },
+      {
+       "q": "Mis padres ____ de Manila.",
+       "accept": [
+        "son"
+       ],
+       "why": "Where they are from: son."
+      },
+      {
+       "q": "El café ____ frío.",
+       "accept": [
+        "está"
+       ],
+       "why": "The state of the coffee: está."
+      },
+      {
+       "q": "La reunión ____ en el tercer piso.",
+       "accept": [
+        "es"
+       ],
+       "why": "A meeting is an event, so it uses ser: es."
+      },
+      {
+       "q": "Mis compañeros ____ preocupados por el examen.",
+       "accept": [
+        "están"
+       ],
+       "why": "Their mood now: están."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "B. Choose the correct option",
+     "items": [
+      {
+       "q": "Este libro no es interesante. Estoy ____.",
+       "options": [
+        "ocupado",
+        "roto",
+        "aburrido"
+       ],
+       "answer": 2,
+       "why": "*Estar aburrido* = to be bored."
+      },
+      {
+       "q": "What does this mean? Mi hijo es muy listo.",
+       "options": [
+        "My son is ready.",
+        "My son is clever.",
+        "My son is tired."
+       ],
+       "answer": 1,
+       "why": "*Es listo* = he’s clever. *Está listo* = he’s ready."
+      },
+      {
+       "q": "Mi móvil no funciona. Está ____.",
+       "options": [
+        "roto",
+        "lleno",
+        "libre"
+       ],
+       "answer": 0,
+       "why": "It doesn’t work, because it’s broken: *roto*."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "C. Write the opposite",
+     "items": [
+      {
+       "q": "La farmacia está abierta. → La farmacia está ____.",
+       "accept": [
+        "cerrada"
+       ],
+       "why": "Open and closed. Farmacia is feminine: cerrada."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "title": "D. Correct the mistake",
+     "items": [
+      {
+       "q": "Find the mistake and tap the correct sentence: Mi hermana es enferma hoy.",
+       "accept": [
+        "Mi hermana está enferma hoy",
+        "Hoy mi hermana está enferma",
+        "Mi hermana hoy está enferma"
+       ],
+       "why": "Health today uses estar: está enferma.",
+       "tiles": [
+        "mi",
+        "hermana",
+        "es",
+        "está",
+        "enferma",
+        "enfermo",
+        "hoy"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

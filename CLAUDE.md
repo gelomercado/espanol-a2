@@ -19,7 +19,7 @@ A static web app (no build step, no dependencies) for studying one full day of t
 - `docs/exam-facts.md`: official exam format, scoring, dates, sources, and what is unconfirmed
 - `dict/`: the offline dictionary. Generated, never edit by hand. `tools/dictionary/build.py` makes it, `tools/dictionary/main-meanings.json` holds the checked short meanings (see “Dictionary”)
 - `index.html`, `main.js`, `main.css`, `sw.js`, `manifest.json`, `icons/`: the app
-- `tools/faces.py`, `tools/rooms.py`: small drawings for picture questions (people; furniture, kitchen, cat, street, street map). A question's `pics[]` holds one emoji or inline SVG per option
+- `tools/faces.py`, `tools/rooms.py`: small drawings for picture questions (people and moods; furniture, kitchen, cat, street, street map). A question's `pics[]` holds one emoji or inline SVG per option
 - `tools/validate.mjs`: the checker (`node tools/validate.mjs`). `tools/serve.ps1`: local preview at http://localhost:8123
 
 ## “Add the next reviewer to the app”
@@ -43,7 +43,7 @@ Block types:
 - `words`: `items[]` with `es`, `en`, optional `tl` (Tagalog cognate), `note`, `say` (what the voice reads). `compact: true` folds the list and leaves it out of the cards
 - `grid`: `items[]` of `[big, Spanish]` to tap, for letters and numbers. Titles that start with “Num” join the cards
 - `table`: `head`, `rows`, `say` (the column that can be tapped to hear)
-- `examples`: `items[]` of `[Spanish, English]`. `repeat`: `items[]` of `es`, optional `tip`
+- `examples`: `items[]` of `[Spanish, English]`, optional `title`. `repeat`: `items[]` of `es`, optional `tip`
 - `dialogue`: `lines[]` with `who` (M or F), `name`, `text`
 - `quiz`: `items[]`, optional `texts[]` and `skill` (`reading`). Each answer is checked at once
 - `listen`: `tracks[]` with `label`, `lines[]`, optional `gloss`; `items[]`. Transcripts stay hidden until the answers are checked. With one track per question, each question shows under its track
@@ -60,6 +60,7 @@ Questions: `q`, `why`, and either `options` + `answer` (position from 0) or `acc
 Spanish to English and back, about 121,000 entries, for any word the learner meets. Meanings come from the English Wiktionary and are not rewritten. When there is no entry the app says so; it must never guess.
 
 - `main-meanings.json` is the only text written for the app: the short meaning shown first for everyday words, plus fixed phrases and “se” verbs without a Wiktionary page. When a new day teaches a word, look it up in the app; if the first meaning is not the one a beginner needs, add it here and rebuild. Check each one in a real dictionary, and prefer Spain Spanish.
+- A plural or feminine with a rare page of its own (“manzanas” = butterfingers, “barata” = cockroach in Chile) shows its usual word first: `formWins` in `main.js`. If the form itself needs another first meaning, add the form to `main-meanings.json`.
 - `not-everyday.json` lists names, abbreviations and foreign words that are common in films and news but only confuse a beginner. They stay searchable, but not in the everyday list. The first meaning of every word in that list was read once by Claude, not by a teacher; words without a line in `main-meanings.json` show Wiktionary's own first meaning.
 - To rebuild: download the Spanish JSONL from [kaikki.org](https://kaikki.org/dictionary/Spanish/) and `freq.json` from the npm package `@langle/es`, then run `python3 -I tools/dictionary/build.py es.jsonl.gz freq.json` and `node tools/validate.mjs`. Never commit the downloads.
 - Every file name in `dict/index.json` contains its version, so phones download only what changed. `keyOf` in `main.js` and `bare` in `build.py` must stay the same.
